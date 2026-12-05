@@ -1,0 +1,439 @@
+=== PDF PAGE 1 | HEAD: Making and Evaluating Point Forecasts | Tilmann Gneiting | arXiv:0912.0902v2 [math.ST] 7 Mar 2010 | Institut f ===
+Making and Evaluating Point Forecasts
+Tilmann Gneiting
+
+arXiv:0912.0902v2 [math.ST] 7 Mar 2010
+
+Institut für Angewandte Mathematik
+Universität Heidelberg
+November 26, 2024
+
+Abstract
+Single-valued point forecasts continue to be issued and used in almost all realms of
+science and society. Typically, competing point forecasters or forecasting procedures
+are compared and assessed by means of an error measure or scoring function, such as
+the absolute error or the squared error, that depends both on the point forecast and the
+realizing observation. The individual scores are then averaged over forecast cases, to
+result in a summary measure of the predictive performance, such as the mean absolute
+error or the (root) mean squared error. I demonstrate that this common practice can
+lead to grossly misguided inferences, unless the scoring function and the forecasting
+task are carefully matched.
+Effective point forecasting requires that the scoring function be specified a priori,
+or that the forecaster receives a directive in the form of a statistical functional, such
+as the mean or a quantile of the predictive distribution. If the scoring function is
+specified a priori, the forecaster can issue an optimal point forecast, namely, the Bayes
+rule, which minimizes the expected loss under the forecaster’s predictive distribution.
+If the forecaster receives a directive in the form of a functional, it is critical that the
+scoring function be consistent for it, in the sense that the expected score is minimized
+when following the directive. Any consistent scoring function induces a proper scoring
+rule for probabilistic forecasts, and a duality principle links Bayes rules and consistent
+scoring functions.
+A functional is elicitable if there exists a scoring function that is strictly consistent
+for it. Expectations, ratios of expectations and quantiles are elicitable. For example,
+a scoring function is consistent for the mean functional if and only if it is a Bregman
+function. It is consistent for a quantile if and only if it is generalized piecewise linear.
+Similar characterizations apply to ratios of expectations and to expectiles. Weighted
+scoring functions are consistent for functionals that adapt to the weighting in peculiar
+ways. Not all functionals are elicitable; for instance, conditional value-at-risk is not,
+despite its popularity in quantitative finance.
+Key words and phrases: Bayes rule; Bregman function; conditional value-at-risk
+(CVaR); consistency; decision theory; elicitability; expectile; mean; median; mode;
+optimal point forecast; piecewise linear; proper scoring rule; quantile; statistical functional
+
+1
+
+
+
+=== PDF PAGE 2 | HEAD: 1 | Introduction | In many aspects of human activity, a major desire is to make forecasts for an uncertain fut ===
+1
+
+Introduction
+
+In many aspects of human activity, a major desire is to make forecasts for an uncertain future.
+Consequently, forecasts ought to be probabilistic in nature, taking the form of probability
+distributions over future quantities or events (Dawid 1984; Gneiting 2008a). Still, many
+practical situations require single-valued point forecasts, for reasons of decision making,
+market mechanisms, reporting requirements, communications, or tradition, among others.
+
+1.1
+
+Using scoring functions to evaluate point forecasts
+
+In this type of situation, competing point forecasters or forecasting procedures are compared
+and assessed by means of an error measure, such as the absolute error or the squared error,
+which is averaged over forecast cases. Thus, the performance criterion takes the form
+n
+
+1X
+S̄ =
+S(xi , yi ),
+n i=1
+
+(1)
+
+where there are n forecast cases with corresponding point forecasts, x1 , . . . , xn , and verifying
+observations, y1 , . . . , yn . The function S depends both on the forecast and the realization,
+and we refer to it as a scoring function.
+Table 1 lists some commonly used scoring functions. We generally take scoring functions to
+be negatively oriented, that is, the smaller, the better. The absolute error and the squared
+error are of the prediction error form, in that they depend on the forecast error, x − y, only,
+and they are symmetric, in that S(x, y) = S(y, x). The absolute percentage error and the
+relative error are used for strictly positive quantities only; they are neither of the prediction
+error form nor symmetric. Patton (2009) discusses these as well as many other scoring
+functions that have been used to assess point forecasts for a strictly positive quantity, such
+as an asset value or a volatility proxy.
+Table 1: Some commonly used scoring functions.
+S(x, y) = (x − y)2
+S(x, y) = |x − y|
+S(x, y) = |(x − y)/y|
+S(x, y) = |(x − y)/x|
+
+squared error (SE)
+absolute error (AE)
+absolute percentage error (APE)
+relative error (RE)
+
+Our next two tables summarize the use of scoring functions in academia, the public and the
+private sector. Table 2 surveys the 2008 volumes of peer-reviewed journals in forecasting
+(Group I) and statistics (Group II), along with premier journals in the most prominent
+application areas, namely econometrics (Group III) and meteorology (Group IV). We call an
+2
+
+
+
+=== PDF PAGE 3 | HEAD: article a forecasting paper if it contains a table or a figure in which the predictive performance | of a fore ===
+article a forecasting paper if it contains a table or a figure in which the predictive performance
+of a forecaster or forecasting method is summarized in the form of the mean score (1), or
+a monotone transformation thereof, such as the root mean squared error. Not surprisingly,
+the majority of the Group I papers are forecasting papers, and many of them employ several
+scoring functions simultaneously. Overall, the squared error is the most popular scoring
+function in academia, particularly in Groups III and IV, followed by the absolute error and
+the absolute percentage error.
+Table 3 reports the use of scoring functions in businesses and organizations, according to
+surveys conducted or summarized by Carbone and Armstrong (1982), Mentzner and Kahn
+(1995), McCarthy et al. (2006) and Fildes and Goodwin (2007). In addition to the squared
+error and the absolute error, the absolute percentage error has been very widely used in
+practice, presumably because business forecasts focus on demand, sales, or costs, all of
+which are nonnegative quantities.
+There are many options and considerations in choosing a scoring function. What scoring
+function ought to be used in practice? Do the standard choices have theoretical support?
+Arguably, there is considerable contention in the scientific community, along with a critical
+need for theoretically principled guidance. Some 20 years ago, Murphy and Winkler (1987,
+p. 1330) commented on the state of the art in forecast evaluation, noting that
+“[. . . ] verification measures have tended to proliferate, with relatively little effort being
+made to develop general concepts and principles [. . . ] This state of affairs has impacted
+the development of a science of forecast verification.”
+
+Nothing much has changed since. Armstrong (2001) called for further research, while
+Moskaitis and Hansen (2006) asked
+“Deterministic forecasting and verification: A busted system?”
+
+Similarly, the recent review by Fildes et al. (2008, p. 1158) states that
+“Defining the basic requirements of a good error measure is still a controversial issue.”
+
+1.2
+
+Simulation study
+
+To focus issues and ideas, we consider a simulation study, in which we seek point forecasts
+for a highly volatile daily asset value, yt . The data generating process is such that yt is a
+realization of the random variable
+Yt = Zt2 ,
+(2)
+where Zt follows a Gaussian conditionally heteroscedastic time series model (Engle 1982;
+Bollerslev 1986), with the parameter values proposed by Christoffersen and Diebold (1996),
+in that
+2
+2
+Zt ∼ N (0, σt2) where σt2 = 0.20 Zt−1
++ 0.75 σt−1
++ 0.05.
+3
+
+
+
+=== PDF PAGE 4 | HEAD: Table 2: Use of scoring functions in the 2008 volumes of leading peer-reviewed journals | in forecasting (Grou ===
+Table 2: Use of scoring functions in the 2008 volumes of leading peer-reviewed journals
+in forecasting (Group I), statistics (Group II), econometrics (Group III) and meteorology
+(Group IV). Column 2 shows the total number of papers published in 2008 under Web of
+Science document type article, note or review. Column 3 shows the number of forecasting
+papers (FP), that is, the number of articles with a table or figure that summarizes predictive performance in the form of the mean score (1) or a monotone transformation thereof.
+Columns 4 through 7 show the number of papers employing the squared error (SE), absolute
+error (AE), absolute percentage error (APE), or miscellaneous (MSC) other scoring functions. The sum of columns 4 through 7 may exceed the number in column 3, because of
+the simultaneous use of multiple scoring functions in some articles. Papers that apply error
+measures to evaluate estimation methods, rather than forecasting methods, have not been
+considered in this study.
+Total
+
+FP
+
+SE
+
+AE
+
+APE
+
+MSC
+
+Group I: Forecasting
+International Journal of Forecasting
+Journal of Forecasting
+
+41
+39
+
+32
+25
+
+21
+23
+
+10
+13
+
+8
+5
+
+4
+3
+
+Group II: Statistics
+Annals of Applied Statistics
+Annals of Statistics
+Journal of the American Statistical Association
+Journal of the Royal Statistical Society Ser. B
+
+62
+100
+129
+49
+
+8
+5
+10
+5
+
+6
+3
+9
+4
+
+3
+2
+1
+1
+
+1
+0
+0
+0
+
+0
+0
+0
+0
+
+Group III: Econometrics
+Journal of Business and Economic Statistics
+Journal of Econometrics
+
+26
+118
+
+9
+5
+
+8
+5
+
+2
+0
+
+1
+0
+
+0
+0
+
+Group IV: Meteorology
+Bulletin of the American Meteorological Society
+Monthly Weather Review
+Quarterly Journal of the Royal Meteorological Society
+Weather and Forecasting
+
+73
+300
+148
+79
+
+1
+63
+19
+26
+
+1
+58
+19
+20
+
+0
+8
+0
+11
+
+0
+2
+0
+0
+
+0
+0
+0
+1
+
+4
+
+
+
+=== PDF PAGE 5 | HEAD: Table 3: Use of scoring functions in the evaluation of point forecasts in businesses and | organizations. Colu ===
+Table 3: Use of scoring functions in the evaluation of point forecasts in businesses and
+organizations. Columns 2 through 4 show the percentage of survey respondents using the
+squared error (SE), absolute error (AE) and absolute percentage error (APE), with the
+source of the survey listed in column 1.
+Source
+
+SE
+
+AE
+
+APE
+
+Carbone and Armstrong (1982), Table 1
+Mentzner and Kahn (1995), Table VIII
+McCarthy, Davis, Golicic and Mentzner (2006), Table VIII
+Fildes and Goodwin (2007), Table 5
+
+27%
+10%
+6%
+9%
+
+19%
+25%
+20%
+36%
+
+9%
+52%
+45%
+44%
+
+Table 4: The mean error measure (1) for the three point forecasters in the simulation study,
+using the squared error (SE), absolute error (AE), absolute percentage error (APE) and
+relative error (RE) scoring functions.
+Forecaster
+Statistician
+Optimist
+Pessimist
+
+SE
+5.07
+22.73
+7.61
+
+AE
+
+APE
+
+RE
+
+0.97
+4.35
+0.96
+
+2.58 × 105
+
+0.97
+0.87
+19.24
+
+13.96 × 105
+0.14 × 105
+
+We consider three forecasters, each of whom issues a one-day ahead point forecast for the
+asset value. The statistician has knowledge of the data generating process and the actual
+value of the conditional variance σt , and thus predicts the true conditional mean,
+x̂t = E(Yt |σt2 ) = σt2 ,
+as her point forecast. The optimist always predicts x̂t = 5. The pessimist always issues the
+point forecast x̂t = 0.05. Figure 1 shows these point forecasts along with the realizing asset
+value for 200 successive trading days. There ought to be little contention as to the predictive
+performance, in that the statistician is more skilled than the optimist or the pessimist.
+Table 4 provides a formal evaluation of the three forecasters for a sequence of n = 100, 000
+sequential forecasts, using the mean score (1) and the scoring functions listed in Table 1.
+The results are counterintuitive and disconcerting, in that the pessimist has the best (lowest)
+score both under the absolute error and the absolute percentage error scoring functions. In
+terms of relative error, the optimist performs best. Yet, what we have done here is common
+practice in academia and businesses, in that point forecasts are evaluated by means of these
+scoring functions.
+
+5
+
+
+
+=== PDF PAGE 6 | HEAD: 5 | 4 | 3 | 2 | 0 ===
+5
+4
+3
+2
+0
+
+1
+
+ASSET PRICE
+
+Statistician
+Optimist
+Pessimist
+
+0
+
+50
+
+100
+
+150
+
+200
+
+TRADING DAY
+
+Figure 1: A realized series of volatile daily asset prices under the data generating process
+(2), shown by circles, along with the one-day ahead point forecasts by the statistician (blue
+line), the optimist (orange line at top) and the pessimist (red line at bottom).
+
+1.3
+
+Discussion
+
+The source of these disconcerting results is aptly explained in a recent paper by Engelberg,
+Manski and Williams (2009, p. 30):
+“Our concern is prediction of real-valued outcomes such as firm profit, GDP, growth,
+or temperature. In these cases, the users of point predictions sometimes presume
+that forecasters report the means of their subjective probability distributions; that is,
+their best point predictions under square loss. However, forecasters are not specifically
+asked to report subjective means. Nor are they asked to report subjective medians
+or modes, which are best predictors under other loss functions. Instead, they are
+simply asked to ‘predict’ the outcome or to provide their ‘best prediction’, without
+definition of the word ‘best.’ In the absence of explicit guidance, forecasters may report
+different distributional features as their point predictions. Some may report subjective
+means, others subjective medians or modes, and still others, applying asymmetric loss
+functions, may report various quantiles of their subjective probability distributions.”
+
+Similarly, Murphy and Daan (1985, p. 391) noted that
+“It will be assumed here that the forecasters receive a ‘directive’ concerning the procedure to be followed [. . . ] and that it is desirable to choose an evaluation measure
+that is consistent with this concept. An example may help to illustrate this concept.
+Consider a continuous [. . . ] predictand, and suppose that the directive states ‘forecast
+
+6
+
+

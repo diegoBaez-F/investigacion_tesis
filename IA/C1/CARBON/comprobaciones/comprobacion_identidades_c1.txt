@@ -1,0 +1,12 @@
+=== COMPROBACIÓN CUANTITATIVA PRELIMINAR DE PUNTOS CRÍTICOS (C1) ===
+1. Identidad exacta en muestra finita Var(X_bar_N) para AR(1) con N=24, phi=0.85:
+   Var matricial exacta       = 1.388720837422
+   Var por doble suma plegada = 1.388720837422
+   Discrepancia absoluta      = 6.661e-16
+   Factor exacto B_N          = 9.248881  -> N_ef exacto = 2.595
+   Factor asintótico B_inf    = 12.333333 -> N_ef asint. = 1.946
+   Sesgo relativo al usar B_inf en N=24: 33.35% (justifica validar V7 en muestra finita).
+
+2. Autocovarianza inducida por ventana móvil de M=24 pasos sobre ruido blanco:
+   gamma_W(0) = 0.041667, rho_W(1) = 0.958333, rho_W(12) = 0.500000, rho_W(24) = 0.000000
+   Discrepancia máxima fórmula vs operador matricial = 6.939e-18

@@ -1,0 +1,325 @@
+     TIME DOMAIN—II. CONTINUOUS DATA                                                            363
+
+                  TABLE 8.3 Illustration of order selection for autoregressive models
+                  to represent the January 1987 Canandaigua minimum temperature series,
+                  assuming stationarity. Presented are the autocorrelation function for the
+                  first seven lags m, the estimated white-noise variance for each ARm
+                  model, and the BIC and AIC statistics for each trial order. For m = 0 the
+                  autocorrelation function is 1.00, and the white-noise variance is equal to
+                  the sample variance of the series. The AR(1) model is selected by both
+                  the BIC and AIC criteria.
+                  Lag, m           rm           s2 m            BICm        AICm
+                  0              1000          7758              13832          13689
+                  1              0672          4255              12520          12234
+                  2              0507          4211              12941          12511
+                  3              0397          4204              13391          12818
+                  4              0432          3972              13676          12959
+                  5              0198          3439              13694          12834
+                  6              0183          3303              14039          13035
+                  7              0161          3302              14514          13366
+
+
+
+8.3.5 The Variance of a Time Average
+     An important application of time series models in atmospheric data analysis is estimation
+     of the sampling distribution of the average of a correlated time series. Recall that a
+     sampling distribution characterizes the batch-to-batch variability of a statistic computed
+     from a finite data sample. If the data values making up a sample average are independent,
+     the variance of the sampling distribution of that average is given by the variance of the
+     data, sx2 , divided by the sample size (Equation 5.4).
+         Since atmospheric data are often positively correlated, using Equation 5.4 to calculate
+     the variance of (the sampling distribution of) a time average leads to an underestimate.
+     This discrepancy is a consequence of the tendency for nearby values of correlated time
+     series to be similar, leading to less batch-to-batch consistency of the sample average.
+     The phenomenon is illustrated in Figure 5.4. As discussed in Chapter 5, underestimating
+     the variance of the sampling distribution of the mean can lead to serious problems for
+     hypothesis tests, leading in general to unwarranted rejection of null hypotheses.
+         The effect of serial correlation on the variance of a time average over a sufficiently
+     large sample can be accounted for through a variance inflation factor, V , modifying
+     Equation 5.4:
+
+                                                          Vx2
+                                              Varx̄ =                                       (8.36)
+                                                           n
+     If the data series is uncorrelated, V = 1 and Equation 8.36 corresponds to Equation 5.4. If
+     the data exhibit positive serial correlation, V > 1 and the variance of the time average is
+     inflated above what would result from independent data. Note, however, that even if the
+     underlying data are correlated, the mean of the sampling distribution of the time average
+     is the same as the underlying mean of the data being averaged,
+
+                                         Ex̄ = x̄ = Ext  = x                            (8.37)
+364   C H A P T E R o 8 Time Series
+
+
+         For large sample size, the variance inflation factor depends on the autocorrelation
+      function according to
+
+                                                       
+                                          V = 1+2            k                         (8.38)
+                                                       k=1
+
+
+      However, the variance inflation factor can be estimated with greater ease and precision if
+      a data series is well represented by an autoregressive model. In terms of the parameters
+      of an ARK model, the large-sample variance inflation factor in Equation 8.38 is
+
+                                                    
+                                                    K
+                                               1−         k k
+                                                    k=1
+                                         V=                     2                     (8.39)
+                                                      
+                                                      K
+                                               1−           k
+                                                      k=1
+
+
+      Note that the theoretical autocorrelations k in Equation 8.39 can be expressed in terms
+      of the autoregressive parameters by solving the Yule-Walker Equations (8.24) for the
+      correlations. In the special case of an AR(1) model being appropriate for a time series of
+      interest, Equation 8.39 reduces to
+
+                                                 1 + 1
+                                            V=                                          (8.40)
+                                                 1 − 1
+
+      which was used to estimate the effective sample size in Equation 5.12, and the variance of
+      the sampling distribution of a sample mean in Equation 5.13. Equations 8.39 and 8.40 are
+      convenient large-sample approximations to the formula for the variance inflation factor
+      based on sample autocorrelation estimates
+                                                                  
+                                                
+                                                n
+                                                                 k
+                                      V = 1+2          1−            r                  (8.41)
+                                                k=1
+                                                                 n k
+
+      Equation 8.41 approaches Equations 8.39 and 8.40 for large sample size n, when the auto-
+      correlations rk are expressed in terms of the autoregressive parameters (Equation 8.24),
+      but yields V = 1 for n = 1. Usually either Equation 8.39 or 8.40, as appropriate, would
+      be used to compute the variance inflation factor.
+
+      EXAMPLE 8.5 Variances of Time Averages of Different Lengths
+      The relationship between the variance of a time average and the variance of the individual
+      elements of a time series in Equation 8.36 can be useful in surprising ways. Consider, for
+      example, the average winter (December–February) geopotential heights, and the standard
+      deviations of those averages, for the northern hemisphere shown in Figures 8.9a and b,
+      respectively. Figure 8.9a shows the average field (Equation 8.37), and Figure 8.9b shows
+      the standard deviation of 90-day averages of winter 500 mb heights, representing the
+      interannual variability. That is, Figure 8.9b shows the square root of Equation 8.36, with
+      sx2 being the variance of the daily 500 mb height measurements and n = 90.
+           Suppose, however, that the sampling distribution of 500 mb heights averaged over
+      a different length of time were needed. We might be interested in the variance of
+      10-day averages of 500 mb heights at selected locations, for use as a climatological
+TIME DOMAIN—II. CONTINUOUS DATA                                                                                                                                                                        365
+
+                   (a)
+
+
+                                                                                                       0000
+
+
+
+                                                                                                                                                          00
+                                                                                                                                                               00
+
+
+
+
+                                                       00
+                                                                               00
+
+
+
+
+                                                     00
+                                                                          00                                               0000
+
+                                                                                                0000
+
+
+
+
+                                                                          00
+                                                                        00
+
+
+
+
+                                                                                                                                                                                                0000
+                                                                                                                                                                             0000
+                                                                                                                                              00
+                                                                                                                                               00
+                                                     0000
+                                         0000
+                          0000
+
+
+
+
+                                                                                                              NP                GM
+
+
+
+
+                                                                                          0
+                                                                                          000
+
+
+
+
+                                                                                                                                                0000
+                                                                          00
+                                                                             00
+                                                                    0
+                                                                 00
+
+
+
+
+                                                                                                                              00
+                                                                   0
+
+
+
+
+                                                                                                                          00
+
+
+
+
+                                                                                                                                                          00
+                                  00
+
+
+
+
+                                                                                                                                                                                     00
+                                    00
+
+
+
+
+                                                                                                                                                          00
+
+
+
+
+                                                                                                                                                                                    00
+                                                                                                          0000
+
+                                                                                                                                    000
+                                                                                                                                   0
+                                                                                  0
+                                                                                    000
+
+
+
+
+                    (b)
+
+
+
+
+                                                                             00.0
+
+
+
+
+                                                                   00.0
+                                                                                                                                                                              .0
+                                                                                                                                                                               00
+
+
+
+
+                                                                                                   00.0             00.0
+                                 .0
+                             00
+
+
+
+
+                                                                                                                                                   00.0
+
+
+
+
+                                                                                                                    H
+                                                            .0
+                                                        00
+
+
+
+
+                                                                                                                   197
+                                 00.0
+
+
+
+
+                                                                                                              NP                GM
+                                                                                                                          L
+                                                                                                        H                197
+                                                                   H                                   197
+                                                                  197
+                                                                                                                                               H
+                                                                                                                                              186
+                                            .0
+
+
+
+
+                                                                                                                                                               00.0
+
+
+
+
+                                                                                                                                                                                         00.0
+                                                00
+
+
+
+
+                                                                                                                                                                      00.0
+
+
+
+
+                                                                                                                           .0
+                                                                                                                         00
+                                                  .0
+
+
+
+
+                                                                               00.0
+                                                00
+
+
+
+
+                                                                                              .0
+                                                                                          00
+
+
+                                                                                                                                00.0                .0
+                                                                                                                                               00
+                                                                                              00.0
+
+
+                                                                                                                                       00.0
+
+
+
+
+FIGURE 8.9 Average 500 mb height field for the northern hemisphere winter (a), and the field of
+standard deviations of that average, reflecting winter-to-winter variations (b). From Blackmon (1976).
+
+
+reference for calculating the skill of forecasts of 10-day averages of this quantity, using
+Equation 7.32. (Note that the variance of the climatological distribution is exactly the
+mean-squared error of the climatological reference forecast.) Assuming that time series
+of winter 500 mb heights are stationary, the variance of an average over some different
+

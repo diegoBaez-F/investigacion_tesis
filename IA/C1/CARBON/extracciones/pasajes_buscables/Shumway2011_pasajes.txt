@@ -1,0 +1,3677 @@
+=== PDF PAGE 14 | HEAD: 1 | Characteristics of Time Series | 1.1 Introduction | The analysis of experimental data that have been obser ===
+1
+Characteristics of Time Series
+
+1.1 Introduction
+The analysis of experimental data that have been observed at different points
+in time leads to new and unique problems in statistical modeling and inference. The obvious correlation introduced by the sampling of adjacent points
+in time can severely restrict the applicability of the many conventional statistical methods traditionally dependent on the assumption that these adjacent
+observations are independent and identically distributed. The systematic approach by which one goes about answering the mathematical and statistical
+questions posed by these time correlations is commonly referred to as time
+series analysis.
+The impact of time series analysis on scientific applications can be partially documented by producing an abbreviated listing of the diverse fields
+in which important time series problems may arise. For example, many familiar time series occur in the field of economics, where we are continually
+exposed to daily stock market quotations or monthly unemployment figures.
+Social scientists follow population series, such as birthrates or school enrollments. An epidemiologist might be interested in the number of influenza cases
+observed over some time period. In medicine, blood pressure measurements
+traced over time could be useful for evaluating drugs used in treating hypertension. Functional magnetic resonance imaging of brain-wave time series
+patterns might be used to study how the brain reacts to certain stimuli under
+various experimental conditions.
+Many of the most intensive and sophisticated applications of time series
+methods have been to problems in the physical and environmental sciences.
+This fact accounts for the basic engineering flavor permeating the language of
+time series analysis. One of the earliest recorded series is the monthly sunspot
+numbers studied by Schuster (1906). More modern investigations may center on whether a warming is present in global temperature measurements
+R.H. Shumway and D.S. Stoffer, Time Series Analysis and Its Applications: With R Examples,
+Springer Texts in Statistics, DOI 10.1007/978-1-4419-7865-3_1,
+© Springer Science+Business Media, LLC 2011
+
+1
+
+
+
+=== PDF PAGE 15 | HEAD: 2 | 1 Characteristics of Time Series | or whether levels of pollution may influence daily mortality in Los Ang ===
+2
+
+1 Characteristics of Time Series
+
+or whether levels of pollution may influence daily mortality in Los Angeles.
+The modeling of speech series is an important problem related to the efficient
+transmission of voice recordings. Common features in a time series characteristic known as the power spectrum are used to help computers recognize and
+translate speech. Geophysical time series such as those produced by yearly depositions of various kinds can provide long-range proxies for temperature and
+rainfall. Seismic recordings can aid in mapping fault lines or in distinguishing
+between earthquakes and nuclear explosions.
+The above series are only examples of experimental databases that can
+be used to illustrate the process by which classical statistical methodology
+can be applied in the correlated time series framework. In our view, the first
+step in any time series investigation always involves careful scrutiny of the
+recorded data plotted over time. This scrutiny often suggests the method of
+analysis as well as statistics that will be of use in summarizing the information
+in the data. Before looking more closely at the particular statistical methods,
+it is appropriate to mention that two separate, but not necessarily mutually
+exclusive, approaches to time series analysis exist, commonly identified as the
+time domain approach and the frequency domain approach.
+The time domain approach is generally motivated by the presumption
+that correlation between adjacent points in time is best explained in terms
+of a dependence of the current value on past values. The time domain approach focuses on modeling some future value of a time series as a parametric
+function of the current and past values. In this scenario, we begin with linear
+regressions of the present value of a time series on its own past values and
+on the past values of other series. This modeling leads one to use the results
+of the time domain approach as a forecasting tool and is particularly popular
+with economists for this reason.
+One approach, advocated in the landmark work of Box and Jenkins (1970;
+see also Box et al., 1994), develops a systematic class of models called autoregressive integrated moving average (ARIMA) models to handle timecorrelated modeling and forecasting. The approach includes a provision for
+treating more than one input series through multivariate ARIMA or through
+transfer function modeling. The defining feature of these models is that they
+are multiplicative models, meaning that the observed data are assumed to
+result from products of factors involving differential or difference equation
+operators responding to a white noise input.
+A more recent approach to the same problem uses additive models more
+familiar to statisticians. In this approach, the observed data are assumed to
+result from sums of series, each with a specified time series structure; for example, in economics, assume a series is generated as the sum of trend, a seasonal
+effect, and error. The state-space model that results is then treated by making
+judicious use of the celebrated Kalman filters and smoothers, developed originally for estimation and control in space applications. Two relatively complete
+presentations from this point of view are in Harvey (1991) and Kitagawa and
+Gersch (1996). Time series regression is introduced in Chapter 2, and ARIMA
+
+
+
+=== PDF PAGE 16 | HEAD: 1.2 The Nature of Time Series Data | 3 | and related time domain models are studied in Chapter 3, with the emp ===
+1.2 The Nature of Time Series Data
+
+3
+
+and related time domain models are studied in Chapter 3, with the emphasis on classical, statistical, univariate linear regression. Special topics on time
+domain analysis are covered in Chapter 5; these topics include modern treatments of, for example, time series with long memory and GARCH models
+for the analysis of volatility. The state-space model, Kalman filtering and
+smoothing, and related topics are developed in Chapter 6.
+Conversely, the frequency domain approach assumes the primary characteristics of interest in time series analyses relate to periodic or systematic
+sinusoidal variations found naturally in most data. These periodic variations
+are often caused by biological, physical, or environmental phenomena of interest. A series of periodic shocks may influence certain areas of the brain; wind
+may affect vibrations on an airplane wing; sea surface temperatures caused
+by El Niño oscillations may affect the number of fish in the ocean. The study
+of periodicity extends to economics and social sciences, where one may be
+interested in yearly periodicities in such series as monthly unemployment or
+monthly birth rates.
+In spectral analysis, the partition of the various kinds of periodic variation
+in a time series is accomplished by evaluating separately the variance associated with each periodicity of interest. This variance profile over frequency is
+called the power spectrum. In our view, no schism divides time domain and
+frequency domain methodology, although cliques are often formed that advocate primarily one or the other of the approaches to analyzing data. In many
+cases, the two approaches may produce similar answers for long series, but
+the comparative performance over short samples is better done in the time
+domain. In some cases, the frequency domain formulation simply provides a
+convenient means for carrying out what is conceptually a time domain calculation. Hopefully, this book will demonstrate that the best path to analyzing
+many data sets is to use the two approaches in a complementary fashion. Expositions emphasizing primarily the frequency domain approach can be found
+in Bloomfield (1976, 2000), Priestley (1981), or Jenkins and Watts (1968).
+On a more advanced level, Hannan (1970), Brillinger (1981, 2001), Brockwell
+and Davis (1991), and Fuller (1996) are available as theoretical sources. Our
+coverage of the frequency domain is given in Chapters 4 and 7.
+The objective of this book is to provide a unified and reasonably complete
+exposition of statistical methods used in time series analysis, giving serious
+consideration to both the time and frequency domain approaches. Because a
+myriad of possible methods for analyzing any particular experimental series
+can exist, we have integrated real data from a number of subject fields into
+the exposition and have suggested methods for analyzing these data.
+
+1.2 The Nature of Time Series Data
+Some of the problems and questions of interest to the prospective time series analyst can best be exposed by considering real experimental data taken
+
+
+
+=== PDF PAGE 17 | HEAD: 4 | 1 Characteristics of Time Series | Fig. 1.1. Johnson & Johnson quarterly earnings per share, 84 quarters,  ===
+4
+
+1 Characteristics of Time Series
+
+Fig. 1.1. Johnson & Johnson quarterly earnings per share, 84 quarters, 1960-I to
+1980-IV.
+
+from different subject areas. The following cases illustrate some of the common kinds of experimental time series data as well as some of the statistical
+questions that might be asked about such data.
+Example 1.1 Johnson & Johnson Quarterly Earnings
+Figure 1.1 shows quarterly earnings per share for the U.S. company Johnson
+& Johnson, furnished by Professor Paul Griffin (personal communication) of
+the Graduate School of Management, University of California, Davis. There
+are 84 quarters (21 years) measured from the first quarter of 1960 to the
+last quarter of 1980. Modeling such series begins by observing the primary
+patterns in the time history. In this case, note the gradually increasing underlying trend and the rather regular variation superimposed on the trend
+that seems to repeat over quarters. Methods for analyzing data such as these
+are explored in Chapter 2 (see Problem 2.1) using regression techniques and
+in Chapter 6, §6.5, using structural equation modeling.
+To plot the data using the R statistical package, type the following:1
+load("tsa3.rda")
+# SEE THE FOOTNOTE
+plot(jj, type="o", ylab="Quarterly Earnings per Share")
+
+1
+2
+
+Example 1.2 Global Warming
+Consider the global temperature series record shown in Figure 1.2. The data
+are the global mean land–ocean temperature index from 1880 to 2009, with
+1
+
+We assume that tsa3.rda has been downloaded to a convenient directory. See
+Appendix R for further details.
+
+
+
+=== PDF PAGE 18 | HEAD: 1.2 The Nature of Time Series Data | 5 | Fig. 1.2. Yearly average global temperature deviations (1880–2009) in ===
+1.2 The Nature of Time Series Data
+
+5
+
+Fig. 1.2. Yearly average global temperature deviations (1880–2009) in degrees centigrade.
+
+the base period 1951-1980. In particular, the data are deviations, measured
+in degrees centigrade, from the 1951-1980 average, and are an update of
+Hansen et al. (2006). We note an apparent upward trend in the series during
+the latter part of the twentieth century that has been used as an argument
+for the global warming hypothesis. Note also the leveling off at about 1935
+and then another rather sharp upward trend at about 1970. The question of
+interest for global warming proponents and opponents is whether the overall
+trend is natural or whether it is caused by some human-induced interface.
+Problem 2.8 examines 634 years of glacial sediment data that might be taken
+as a long-term temperature proxy. Such percentage changes in temperature
+do not seem to be unusual over a time period of 100 years. Again, the
+question of trend is of more interest than particular periodicities.
+The R code for this example is similar to the code in Example 1.1:
+1
+
+plot(gtemp, type="o", ylab="Global Temperature Deviations")
+
+Example 1.3 Speech Data
+More involved questions develop in applications to the physical sciences.
+Figure 1.3 shows a small .1 second (1000 point) sample of recorded speech
+for the phrase aaa · · · hhh, and we note the repetitive nature of the signal
+and the rather regular periodicities. One current problem of great interest is computer recognition of speech, which would require converting this
+particular signal into the recorded phrase aaa · · · hhh. Spectral analysis can
+be used in this context to produce a signature of this phrase that can be
+compared with signatures of various library syllables to look for a match.
+
+
+
+=== PDF PAGE 19 | HEAD: 1 Characteristics of Time Series | 2000 | 0 | 1000 ===
+1 Characteristics of Time Series
+
+2000
+0
+
+1000
+
+speech
+
+3000
+
+4000
+
+6
+
+0
+
+200
+
+400
+
+600
+
+800
+
+1000
+
+Time
+
+Fig. 1.3. Speech recording of the syllable aaa · · · hhh sampled at 10,000 points per
+second with n = 1020 points.
+
+One can immediately notice the rather regular repetition of small wavelets.
+The separation between the packets is known as the pitch period and represents the response of the vocal tract filter to a periodic sequence of pulses
+stimulated by the opening and closing of the glottis.
+In R, you can reproduce Figure 1.3 as follows:
+1
+
+plot(speech)
+
+Example 1.4 New York Stock Exchange
+As an example of financial time series data, Figure 1.4 shows the daily
+returns (or percent change) of the New York Stock Exchange (NYSE) from
+February 2, 1984 to December 31, 1991. It is easy to spot the crash of
+October 19, 1987 in the figure. The data shown in Figure 1.4 are typical of
+return data. The mean of the series appears to be stable with an average
+return of approximately zero, however, the volatility (or variability) of data
+changes over time. In fact, the data show volatility clustering; that is, highly
+volatile periods tend to be clustered together. A problem in the analysis of
+these type of financial data is to forecast the volatility of future returns.
+Models such as ARCH and GARCH models (Engle, 1982; Bollerslev, 1986)
+and stochastic volatility models (Harvey, Ruiz and Shephard, 1994) have
+been developed to handle these problems. We will discuss these models and
+the analysis of financial data in Chapters 5 and 6. The R code for this
+example is similar to the previous examples:
+1
+
+plot(nyse, ylab="NYSE Returns")
+
+
+
+=== PDF PAGE 20 | HEAD: 7 | 0.00 | −0.15 −0.10 −0.05 | NYSE Returns ===
+7
+
+0.00
+−0.15 −0.10 −0.05
+
+NYSE Returns
+
+0.05
+
+1.2 The Nature of Time Series Data
+
+0
+
+500
+
+1000
+
+1500
+
+2000
+
+Time
+
+Fig. 1.4. Returns of the NYSE. The data are daily value weighted market returns
+from February 2, 1984 to December 31, 1991 (2000 trading days). The crash of
+October 19, 1987 occurs at t = 938.
+
+Example 1.5 El Niño and Fish Population
+We may also be interested in analyzing several time series at once. Figure 1.5 shows monthly values of an environmental series called the Southern
+Oscillation Index (SOI) and associated Recruitment (number of new fish)
+furnished by Dr. Roy Mendelssohn of the Pacific Environmental Fisheries
+Group (personal communication). Both series are for a period of 453 months
+ranging over the years 1950–1987. The SOI measures changes in air pressure,
+related to sea surface temperatures in the central Pacific Ocean. The central
+Pacific warms every three to seven years due to the El Niño effect, which has
+been blamed, in particular, for the 1997 floods in the midwestern portions
+of the United States. Both series in Figure 1.5 tend to exhibit repetitive
+behavior, with regularly repeating cycles that are easily visible. This periodic behavior is of interest because underlying processes of interest may be
+regular and the rate or frequency of oscillation characterizing the behavior
+of the underlying series would help to identify them. One can also remark
+that the cycles of the SOI are repeating at a faster rate than those of the
+Recruitment series. The Recruitment series also shows several kinds of oscillations, a faster frequency that seems to repeat about every 12 months and a
+slower frequency that seems to repeat about every 50 months. The study of
+the kinds of cycles and their strengths is the subject of Chapter 4. The two
+series also tend to be somewhat related; it is easy to imagine that somehow
+the fish population is dependent on the SOI. Perhaps even a lagged relation
+exists, with the SOI signaling changes in the fish population. This possibility
+
+
+
+=== PDF PAGE 21 | HEAD: 8 | 1 Characteristics of Time Series | −1.0 −0.5 ===
+8
+
+1 Characteristics of Time Series
+
+−1.0 −0.5
+
+0.0
+
+0.5
+
+1.0
+
+Southern Oscillation Index
+
+1950
+
+1960
+
+1970
+
+1980
+
+0
+
+20
+
+40
+
+60
+
+80 100
+
+Recruitment
+
+1950
+
+1960
+
+1970
+
+1980
+
+Fig. 1.5. Monthly SOI and Recruitment (estimated new fish), 1950-1987.
+
+suggests trying some version of regression analysis as a procedure for relating the two series. Transfer function modeling, as considered in Chapter 5,
+can be applied in this case to obtain a model relating Recruitment to its
+own past and the past values of the SOI.
+The following R code will reproduce Figure 1.5:
+par(mfrow = c(2,1)) # set up the graphics
+plot(soi, ylab="", xlab="", main="Southern Oscillation Index")
+3 plot(rec, ylab="", xlab="", main="Recruitment")
+1
+2
+
+Example 1.6 fMRI Imaging
+A fundamental problem in classical statistics occurs when we are given a
+collection of independent series or vectors of series, generated under varying
+experimental conditions or treatment configurations. Such a set of series is
+shown in Figure 1.6, where we observe data collected from various locations
+in the brain via functional magnetic resonance imaging (fMRI). In this example, five subjects were given periodic brushing on the hand. The stimulus
+was applied for 32 seconds and then stopped for 32 seconds; thus, the signal
+period is 64 seconds. The sampling rate was one observation every 2 seconds
+for 256 seconds (n = 128). For this example, we averaged the results over
+subjects (these were evoked responses, and all subjects were in phase). The
+
+
+
+=== PDF PAGE 22 | HEAD: 1.2 The Nature of Time Series Data | 9 | −0.6 ===
+1.2 The Nature of Time Series Data
+
+9
+
+−0.6
+
+BOLD
+−0.2
+0.2
+
+0.6
+
+Cortex
+
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+120
+
+100
+
+120
+
+−0.6
+
+−0.2
+
+BOLD
+
+0.2 0.4 0.6
+
+Thalamus & Cerebellum
+
+0
+
+20
+
+40
+
+60
+
+80
+
+Time (1 pt = 2 sec)
+
+Fig. 1.6. fMRI data from various locations in the cortex, thalamus, and cerebellum;
+n = 128 points, one observation taken every 2 seconds.
+
+series shown in Figure 1.6 are consecutive measures of blood oxygenationlevel dependent (bold) signal intensity, which measures areas of activation
+in the brain. Notice that the periodicities appear strongly in the motor cortex series and less strongly in the thalamus and cerebellum. The fact that
+one has series from different areas of the brain suggests testing whether the
+areas are responding differently to the brush stimulus. Analysis of variance
+techniques accomplish this in classical statistics, and we show in Chapter 7
+how these classical techniques extend to the time series case, leading to a
+spectral analysis of variance.
+The following R commands were used to plot the data:
+par(mfrow=c(2,1), mar=c(3,2,1,0)+.5, mgp=c(1.6,.6,0))
+ts.plot(fmri1[,2:5], lty=c(1,2,4,5), ylab="BOLD", xlab="",
+main="Cortex")
+3 ts.plot(fmri1[,6:9], lty=c(1,2,4,5), ylab="BOLD", xlab="",
+main="Thalamus & Cerebellum")
+4 mtext("Time (1 pt = 2 sec)", side=1, line=2)
+1
+2
+
+Example 1.7 Earthquakes and Explosions
+As a final example, the series in Figure 1.7 represent two phases or arrivals
+along the surface, denoted by P (t = 1, . . . , 1024) and S (t = 1025, . . . , 2048),
+
+
+
+=== PDF PAGE 23 | HEAD: 10 | 1 Characteristics of Time Series | 0.0 | −0.4 ===
+10
+
+1 Characteristics of Time Series
+
+0.0
+−0.4
+
+EQ5
+
+0.4
+
+Earthquake
+
+0
+
+500
+
+1000
+
+1500
+
+2000
+
+1500
+
+2000
+
+Time
+
+0.0
+−0.4
+
+EXP6
+
+0.4
+
+Explosion
+
+0
+
+500
+
+1000
+Time
+
+Fig. 1.7. Arrival phases from an earthquake (top) and explosion (bottom) at 40
+points per second.
+
+at a seismic recording station. The recording instruments in Scandinavia are
+observing earthquakes and mining explosions with one of each shown in Figure 1.7. The general problem of interest is in distinguishing or discriminating
+between waveforms generated by earthquakes and those generated by explosions. Features that may be important are the rough amplitude ratios of the
+first phase P to the second phase S, which tend to be smaller for earthquakes than for explosions. In the case of the two events in Figure 1.7, the
+ratio of maximum amplitudes appears to be somewhat less than .5 for the
+earthquake and about 1 for the explosion. Otherwise, note a subtle difference exists in the periodic nature of the S phase for the earthquake. We can
+again think about spectral analysis of variance for testing the equality of the
+periodic components of earthquakes and explosions. We would also like to be
+able to classify future P and S components from events of unknown origin,
+leading to the time series discriminant analysis developed in Chapter 7.
+To plot the data as in this example, use the following commands in R:
+par(mfrow=c(2,1))
+plot(EQ5, main="Earthquake")
+3 plot(EXP6, main="Explosion")
+1
+2
+
+
+
+=== PDF PAGE 24 | HEAD: 1.3 Time Series Statistical Models | 11 | 1.3 Time Series Statistical Models | The primary objective of time s ===
+1.3 Time Series Statistical Models
+
+11
+
+1.3 Time Series Statistical Models
+The primary objective of time series analysis is to develop mathematical models that provide plausible descriptions for sample data, like that encountered
+in the previous section. In order to provide a statistical setting for describing
+the character of data that seemingly fluctuate in a random fashion over time,
+we assume a time series can be defined as a collection of random variables indexed according to the order they are obtained in time. For example, we may
+consider a time series as a sequence of random variables, x1 , x2 , x3 , . . . , where
+the random variable x1 denotes the value taken by the series at the first time
+point, the variable x2 denotes the value for the second time period, x3 denotes
+the value for the third time period, and so on. In general, a collection of random variables, {xt }, indexed by t is referred to as a stochastic process. In this
+text, t will typically be discrete and vary over the integers t = 0, ±1, ±2, ...,
+or some subset of the integers. The observed values of a stochastic process are
+referred to as a realization of the stochastic process. Because it will be clear
+from the context of our discussions, we use the term time series whether we
+are referring generically to the process or to a particular realization and make
+no notational distinction between the two concepts.
+It is conventional to display a sample time series graphically by plotting
+the values of the random variables on the vertical axis, or ordinate, with
+the time scale as the abscissa. It is usually convenient to connect the values
+at adjacent time periods to reconstruct visually some original hypothetical
+continuous time series that might have produced these values as a discrete
+sample. Many of the series discussed in the previous section, for example,
+could have been observed at any continuous point in time and are conceptually
+more properly treated as continuous time series. The approximation of these
+series by discrete time parameter series sampled at equally spaced points
+in time is simply an acknowledgment that sampled data will, for the most
+part, be discrete because of restrictions inherent in the method of collection.
+Furthermore, the analysis techniques are then feasible using computers, which
+are limited to digital computations. Theoretical developments also rest on the
+idea that a continuous parameter time series should be specified in terms of
+finite-dimensional distribution functions defined over a finite number of points
+in time. This is not to say that the selection of the sampling interval or rate
+is not an extremely important consideration. The appearance of data can be
+changed completely by adopting an insufficient sampling rate. We have all
+seen wagon wheels in movies appear to be turning backwards because of the
+insufficient number of frames sampled by the camera. This phenomenon leads
+to a distortion called aliasing (see §4.2).
+The fundamental visual characteristic distinguishing the different series
+shown in Examples 1.1–1.7 is their differing degrees of smoothness. One possible explanation for this smoothness is that it is being induced by the supposition that adjacent points in time are correlated, so the value of the series at
+time t, say, xt , depends in some way on the past values xt−1 , xt−2 , . . .. This
+
+
+
+=== PDF PAGE 25 | HEAD: 12 | 1 Characteristics of Time Series | model expresses a fundamental way in which we might think about genera ===
+12
+
+1 Characteristics of Time Series
+
+model expresses a fundamental way in which we might think about generating realistic-looking time series. To begin to develop an approach to using
+collections of random variables to model time series, consider Example 1.8.
+Example 1.8 White Noise
+A simple kind of generated series might be a collection of uncorrelated ran2
+. The time series
+dom variables, wt , with mean 0 and finite variance σw
+generated from uncorrelated variables is used as a model for noise in engineering applications, where it is called white noise; we shall sometimes
+2
+). The designation white originates
+denote this process as wt ∼ wn(0, σw
+from the analogy with white light and indicates that all possible periodic
+oscillations are present with equal strength.
+We will, at times, also require the noise to be independent and identically
+2
+. We shall
+distributed (iid) random variables with mean 0 and variance σw
+distinguish this case by saying white independent noise, or by writing wt ∼
+2
+). A particularly useful white noise series is Gaussian white noise,
+iid(0, σw
+wherein the wt are independent normal random variables, with mean 0 and
+2
+2
+; or more succinctly, wt ∼ iid N(0, σw
+). Figure 1.8 shows in the
+variance σw
+2
+upper panel a collection of 500 such random variables, with σw
+= 1, plotted
+in the order in which they were drawn. The resulting series bears a slight
+resemblance to the explosion in Figure 1.7 but is not smooth enough to
+serve as a plausible model for any of the other experimental series. The plot
+tends to show visually a mixture of many different kinds of oscillations in
+the white noise series.
+If the stochastic behavior of all time series could be explained in terms of
+the white noise model, classical statistical methods would suffice. Two ways
+of introducing serial correlation and more smoothness into time series models
+are given in Examples 1.9 and 1.10.
+Example 1.9 Moving Averages
+We might replace the white noise series wt by a moving average that smooths
+the series. For example, consider replacing wt in Example 1.8 by an average
+of its current value and its immediate neighbors in the past and future. That
+is, let
+
+(1.1)
+vt = 31 wt−1 + wt + wt+1 ,
+which leads to the series shown in the lower panel of Figure 1.8. Inspecting
+the series shows a smoother version of the first series, reflecting the fact that
+the slower oscillations are more apparent and some of the faster oscillations
+are taken out. We begin to notice a similarity to the SOI in Figure 1.5, or
+perhaps, to some of the fMRI series in Figure 1.6.
+To reproduce Figure 1.8 in R use the following commands. A linear combination of values in a time series such as in (1.1) is referred to, generically,
+as a filtered series; hence the command filter.
+
+
+
+=== PDF PAGE 26 | HEAD: 1.3 Time Series Statistical Models | 13 | −1 0 | −3 ===
+1.3 Time Series Statistical Models
+
+13
+
+−1 0
+−3
+
+w
+
+1
+
+2
+
+white noise
+
+0
+
+100
+
+200
+
+300
+
+400
+
+500
+
+400
+
+500
+
+Time
+
+−1.5
+
+−0.5
+
+v
+
+0.5
+
+1.5
+
+moving average
+
+0
+
+100
+
+200
+
+300
+
+Fig. 1.8. Gaussian white noise series (top) and three-point moving average of the
+Gaussian white noise series (bottom).
+
+w = rnorm(500,0,1)
+v = filter(w, sides=2, rep(1/3,3))
+3 par(mfrow=c(2,1))
+4 plot.ts(w, main="white noise")
+5 plot.ts(v, main="moving average")
+1
+2
+
+# 500 N(0,1) variates
+# moving average
+
+The speech series in Figure 1.3 and the Recruitment series in Figure 1.5,
+as well as some of the MRI series in Figure 1.6, differ from the moving average
+series because one particular kind of oscillatory behavior seems to predominate, producing a sinusoidal type of behavior. A number of methods exist
+for generating series with this quasi-periodic behavior; we illustrate a popular
+one based on the autoregressive model considered in Chapter 3.
+Example 1.10 Autoregressions
+Suppose we consider the white noise series wt of Example 1.8 as input and
+calculate the output using the second-order equation
+xt = xt−1 − .9xt−2 + wt
+
+(1.2)
+
+successively for t = 1, 2, . . . , 500. Equation (1.2) represents a regression or
+prediction of the current value xt of a time series as a function of the past
+two values of the series, and, hence, the term autoregression is suggested
+
+
+
+=== PDF PAGE 27 | HEAD: 14 | 1 Characteristics of Time Series | 0 | −6 ===
+14
+
+1 Characteristics of Time Series
+
+0
+−6
+
+−4
+
+−2
+
+x
+
+2
+
+4
+
+6
+
+autoregression
+
+0
+
+100
+
+200
+
+300
+
+400
+
+500
+
+Fig. 1.9. Autoregressive series generated from model (1.2).
+
+for this model. A problem with startup values exists here because (1.2) also
+depends on the initial conditions x0 and x−1 , but, for now, we assume that
+we are given these values and generate the succeeding values by substituting
+into (1.2). The resulting output series is shown in Figure 1.9, and we note
+the periodic behavior of the series, which is similar to that displayed by
+the speech series in Figure 1.3. The autoregressive model above and its
+generalizations can be used as an underlying model for many observed series
+and will be studied in detail in Chapter 3.
+One way to simulate and plot data from the model (1.2) in R is to use
+the following commands (another way is to use arima.sim).
+w = rnorm(550,0,1) # 50 extra to avoid startup problems
+x = filter(w, filter=c(1,-.9), method="recursive")[-(1:50)]
+3 plot.ts(x, main="autoregression")
+1
+2
+
+Example 1.11 Random Walk with Drift
+A model for analyzing trend such as seen in the global temperature data in
+Figure 1.2, is the random walk with drift model given by
+xt = δ + xt−1 + wt
+
+(1.3)
+
+for t = 1, 2, . . ., with initial condition x0 = 0, and where wt is white noise.
+The constant δ is called the drift, and when δ = 0, (1.3) is called simply a
+random walk. The term random walk comes from the fact that, when δ = 0,
+the value of the time series at time t is the value of the series at time t − 1
+plus a completely random movement determined by wt . Note that we may
+rewrite (1.3) as a cumulative sum of white noise variates. That is,
+xt = δ t +
+
+t
+X
+j=1
+
+wj
+
+(1.4)
+
+
+
+=== PDF PAGE 28 | HEAD: 1.3 Time Series Statistical Models | 15 | 0 ===
+1.3 Time Series Statistical Models
+
+15
+
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+random walk
+
+0
+
+50
+
+100
+
+150
+
+200
+
+Fig. 1.10. Random walk, σw = 1, with drift δ = .2 (upper jagged line), without
+drift, δ = 0 (lower jagged line), and a straight line with slope .2 (dashed line).
+
+for t = 1, 2, . . .; either use induction, or plug (1.4) into (1.3) to verify this
+statement. Figure 1.10 shows 200 observations generated from the model
+with δ = 0 and .2, and with σw = 1. For comparison, we also superimposed
+the straight line .2t on the graph.
+To reproduce Figure 1.10 in R use the following code (notice the use of
+multiple commands per line using a semicolon).
+set.seed(154)
+# so you can reproduce the results
+w = rnorm(200,0,1); x = cumsum(w)
+# two commands in one line
+3 wd = w +.2;
+xd = cumsum(wd)
+4 plot.ts(xd, ylim=c(-5,55), main="random walk")
+5 lines(x); lines(.2*(1:200), lty="dashed")
+1
+2
+
+Example 1.12 Signal in Noise
+Many realistic models for generating time series assume an underlying signal
+with some consistent periodic variation, contaminated by adding a random
+noise. For example, it is easy to detect the regular cycle fMRI series displayed
+on the top of Figure 1.6. Consider the model
+xt = 2 cos(2πt/50 + .6π) + wt
+
+(1.5)
+
+for t = 1, 2, . . . , 500, where the first term is regarded as the signal, shown in
+the upper panel of Figure 1.11. We note that a sinusoidal waveform can be
+written as
+A cos(2πωt + φ),
+(1.6)
+where A is the amplitude, ω is the frequency of oscillation, and φ is a phase
+shift. In (1.5), A = 2, ω = 1/50 (one cycle every 50 time points), and
+φ = .6π.
+
+
+
+=== PDF PAGE 29 | HEAD: 16 | 1 Characteristics of Time Series | −2 ===
+16
+
+1 Characteristics of Time Series
+
+−2
+
+−1
+
+0
+
+1
+
+2
+
+2cos2t 50  0.6
+
+0
+
+100
+
+200
+
+300
+
+400
+
+500
+
+400
+
+500
+
+400
+
+500
+
+−4
+
+−2
+
+0
+
+2
+
+4
+
+2cos2t 50  0.6  N01
+
+0
+
+100
+
+200
+
+300
+
+−15
+
+−5
+
+0
+
+5
+
+10
+
+15
+
+2cos2t 50  0.6  N025
+
+0
+
+100
+
+200
+
+300
+
+Fig. 1.11. Cosine wave with period 50 points (top panel) compared with the cosine
+wave contaminated with additive white Gaussian noise, σw = 1 (middle panel) and
+σw = 5 (bottom panel); see (1.5).
+
+An additive noise term was taken to be white noise with σw = 1 (middle panel) and σw = 5 (bottom panel), drawn from a normal distribution.
+Adding the two together obscures the signal, as shown in the lower panels of
+Figure 1.11. Of course, the degree to which the signal is obscured depends
+on the amplitude of the signal and the size of σw . The ratio of the amplitude
+of the signal to σw (or some function of the ratio) is sometimes called the
+signal-to-noise ratio (SNR); the larger the SNR, the easier it is to detect
+the signal. Note that the signal is easily discernible in the middle panel of
+Figure 1.11, whereas the signal is obscured in the bottom panel. Typically,
+we will not observe the signal but the signal obscured by noise.
+To reproduce Figure 1.11 in R, use the following commands:
+cs = 2*cos(2*pi*1:500/50 + .6*pi)
+w = rnorm(500,0,1)
+3 par(mfrow=c(3,1), mar=c(3,2,2,1), cex.main=1.5)
+4 plot.ts(cs, main=expression(2*cos(2*pi*t/50+.6*pi)))
+5 plot.ts(cs+w, main=expression(2*cos(2*pi*t/50+.6*pi) + N(0,1)))
+6 plot.ts(cs+5*w, main=expression(2*cos(2*pi*t/50+.6*pi) + N(0,25)))
+1
+2
+
+In Chapter 4, we will study the use of spectral analysis as a possible
+technique for detecting regular or periodic signals, such as the one described
+
+
+
+=== PDF PAGE 30 | HEAD: 1.4Measures of Dependence | 17 | in Example 1.12. In general, we would emphasize the importance of simple | ad ===
+1.4Measures of Dependence
+
+17
+
+in Example 1.12. In general, we would emphasize the importance of simple
+additive models such as given above in the form
+xt = st + vt ,
+
+(1.7)
+
+where st denotes some unknown signal and vt denotes a time series that may
+be white or correlated over time. The problems of detecting a signal and then
+in estimating or extracting the waveform of st are of great interest in many
+areas of engineering and the physical and biological sciences. In economics,
+the underlying signal may be a trend or it may be a seasonal component of a
+series. Models such as (1.7), where the signal has an autoregressive structure,
+form the motivation for the state-space model of Chapter 6.
+In the above examples, we have tried to motivate the use of various combinations of random variables emulating real time series data. Smoothness
+characteristics of observed time series were introduced by combining the random variables in various ways. Averaging independent random variables over
+adjacent time points, as in Example 1.9, or looking at the output of difference equations that respond to white noise inputs, as in Example 1.10, are
+common ways of generating correlated data. In the next section, we introduce
+various theoretical measures used for describing how time series behave. As
+is usual in statistics, the complete description involves the multivariate distribution function of the jointly sampled values x1 , x2 , . . . , xn , whereas more
+economical descriptions can be had in terms of the mean and autocorrelation
+functions. Because correlation is an essential feature of time series analysis, the
+most useful descriptive measures are those expressed in terms of covariance
+and correlation functions.
+
+1.4 Measures of Dependence: Autocorrelation and
+Cross-Correlation
+A complete description of a time series, observed as a collection of n random
+variables at arbitrary integer time points t1 , t2 , . . . , tn , for any positive integer
+n, is provided by the joint distribution function, evaluated as the probability
+that the values of the series are jointly less than the n constants, c1 , c2 , . . . , cn ;
+i.e.,
+
+(1.8)
+F (c1 , c2 , . . . , cn ) = P xt1 ≤ c1 , xt2 ≤ c2 , . . . , xtn ≤ cn .
+Unfortunately, the multidimensional distribution function cannot usually be
+written easily unless the random variables are jointly normal, in which case
+the joint density has the well-known form displayed in (1.31).
+Although the joint distribution function describes the data completely, it
+is an unwieldy tool for displaying and analyzing time series data. The distribution function (1.8) must be evaluated as a function of n arguments, so
+any plotting of the corresponding multivariate density functions is virtually
+impossible. The marginal distribution functions
+
+
+
+=== PDF PAGE 31 | HEAD: 18 | 1 Characteristics of Time Series | Ft (x) = P {xt ≤ x} | or the corresponding marginal density functions ===
+18
+
+1 Characteristics of Time Series
+
+Ft (x) = P {xt ≤ x}
+or the corresponding marginal density functions
+ft (x) =
+
+∂Ft (x)
+,
+∂x
+
+when they exist, are often informative for examining the marginal behavior
+of a series.2 Another informative marginal descriptive measure is the mean
+function.
+Definition 1.1 The mean function is defined as
+Z ∞
+xft (x) dx,
+µxt = E(xt ) =
+
+(1.9)
+
+−∞
+
+provided it exists, where E denotes the usual expected value operator. When
+no confusion exists about which time series we are referring to, we will drop
+a subscript and write µxt as µt .
+Example 1.13 Mean Function of a Moving Average Series
+If wt denotes a white noise series, then µwt = E(wt ) = 0 for all t. The top
+series in Figure 1.8 reflects this, as the series clearly fluctuates around a
+mean value of zero. Smoothing the series as in Example 1.9 does not change
+the mean because we can write
+µvt = E(vt ) = 13 [E(wt−1 ) + E(wt ) + E(wt+1 )] = 0.
+Example 1.14 Mean Function of a Random Walk with Drift
+Consider the random walk with drift model given in (1.4),
+xt = δ t +
+
+t
+X
+
+wj ,
+
+t = 1, 2, . . . .
+
+j=1
+
+Because E(wt ) = 0 for all t, and δ is a constant, we have
+µxt = E(xt ) = δ t +
+
+t
+X
+
+E(wj ) = δ t
+
+j=1
+
+which is a straight line with slope δ. A realization of a random walk with
+drift can be compared to its mean function in Figure 1.10.
+2
+
+If xt is Gaussian with mean µt and variance σt2 , abbreviated as xt ∼ N(µt , σt2 ),
+n
+o
+1
+the marginal density is given by ft (x) = √ exp − 2σ1 2 (x − µt )2 .
+t
+σt 2π
+
+
+
+=== PDF PAGE 32 | HEAD: 1.4Measures of Dependence | 19 | Example 1.15 Mean Function of Signal Plus Noise | A great many practical appl ===
+1.4Measures of Dependence
+
+19
+
+Example 1.15 Mean Function of Signal Plus Noise
+A great many practical applications depend on assuming the observed data
+have been generated by a fixed signal waveform superimposed on a zeromean noise process, leading to an additive signal model of the form (1.5). It
+is clear, because the signal in (1.5) is a fixed function of time, we will have
+
+
+µxt = E(xt ) = E 2 cos(2πt/50 + .6π) + wt
+= 2 cos(2πt/50 + .6π) + E(wt )
+= 2 cos(2πt/50 + .6π),
+and the mean function is just the cosine wave.
+The lack of independence between two adjacent values xs and xt can be
+assessed numerically, as in classical statistics, using the notions of covariance
+and correlation. Assuming the variance of xt is finite, we have the following
+definition.
+Definition 1.2 The autocovariance function is defined as the second moment product
+γx (s, t) = cov(xs , xt ) = E[(xs − µs )(xt − µt )],
+
+(1.10)
+
+for all s and t. When no possible confusion exists about which time series we
+are referring to, we will drop the subscript and write γx (s, t) as γ(s, t).
+Note that γx (s, t) = γx (t, s) for all time points s and t. The autocovariance
+measures the linear dependence between two points on the same series observed at different times. Very smooth series exhibit autocovariance functions
+that stay large even when the t and s are far apart, whereas choppy series tend
+to have autocovariance functions that are nearly zero for large separations.
+The autocovariance (1.10) is the average cross-product relative to the joint
+distribution F (xs , xt ). Recall from classical statistics that if γx (s, t) = 0, xs
+and xt are not linearly related, but there still may be some dependence structure between them. If, however, xs and xt are bivariate normal, γx (s, t) = 0
+ensures their independence. It is clear that, for s = t, the autocovariance
+reduces to the (assumed finite) variance, because
+γx (t, t) = E[(xt − µt )2 ] = var(xt ).
+Example 1.16 Autocovariance of White Noise
+The white noise series wt has E(wt ) = 0 and
+(
+2
+σw
+s = t,
+γw (s, t) = cov(ws , wt ) =
+0
+s 6= t.
+
+(1.11)
+
+(1.12)
+
+2
+= 1 is shown in the top panel of
+A realization of white noise with σw
+Figure 1.8.
+
+
+
+=== PDF PAGE 33 | HEAD: 20 | 1 Characteristics of Time Series | Example 1.17 Autocovariance of a Moving Average | Consider applying a  ===
+20
+
+1 Characteristics of Time Series
+
+Example 1.17 Autocovariance of a Moving Average
+Consider applying a three-point moving average to the white noise series wt
+of the previous example as in Example 1.9. In this case,
+
+γv (s, t) = cov(vs , vt ) = cov 13 (ws−1 + ws + ws+1 ) , 13 (wt−1 + wt + wt+1 ) .
+When s = t we have3
+γv (t, t) = 19 cov{(wt−1 + wt + wt+1 ), (wt−1 + wt + wt+1 )}
+= 19 [cov(wt−1 , wt−1 ) + cov(wt , wt ) + cov(wt+1 , wt+1 )]
+2
+.
+= 39 σw
+
+When s = t + 1,
+γv (t + 1, t) = 19 cov{(wt + wt+1 + wt+2 ), (wt−1 + wt + wt+1 )}
+= 19 [cov(wt , wt ) + cov(wt+1 , wt+1 )]
+2
+,
+= 29 σw
+2
+/9, γv (t + 2, t) =
+using (1.12). Similar computations give γv (t − 1, t) = 2σw
+2
+γv (t − 2, t) = σw /9, and 0 when |t − s| > 2. We summarize the values for all
+s and t as
+
+3 2
+
+s = t,
+
+9 σw
+
+
+ 2 σ 2 |s − t| = 1,
+(1.13)
+γv (s, t) = 91 w
+2
+
+|s − t| = 2,
+
+9 σw
+
+
+0
+|s − t| > 2.
+
+Example 1.17 shows clearly that the smoothing operation introduces a
+covariance function that decreases as the separation between the two time
+points increases and disappears completely when the time points are separated
+by three or more time points. This particular autocovariance is interesting
+because it only depends on the time separation or lag and not on the absolute
+location of the points along the series. We shall see later that this dependence
+suggests a mathematical model for the concept of weak stationarity.
+Example 1.18 Autocovariance of a Random Walk
+Pt
+For the random walk model, xt = j=1 wj , we have
+
+
+s
+t
+X
+X
+2
+wj ,
+wk  = min{s, t} σw
+,
+γx (s, t) = cov(xs , xt ) = cov 
+j=1
+
+k=1
+
+because the wt are uncorrelated random variables. Note that, as opposed
+to the previous examples, the autocovariance function of a random walk
+3
+
+Pm
+Pr
+If the random variables U =
+j=1 aj Xj and V =
+k=1 bk Yk are linear combinations
+Pm Pr of random variables {Xj } and {Yk }, respectively, then cov(U, V ) =
+j=1
+k=1 aj bk cov(Xj , Yk ). Furthermore, var(U ) = cov(U, U ).
+
+
+
+=== PDF PAGE 34 | HEAD: 1.4Measures of Dependence | 21 | depends on the particular time values s and t, and not on the time separation ===
+1.4Measures of Dependence
+
+21
+
+depends on the particular time values s and t, and not on the time separation
+or lag. Also, notice that the variance of the random walk, var(xt ) = γx (t, t) =
+2
+, increases without bound as time t increases. The effect of this variance
+t σw
+increase can be seen in Figure 1.10 where the processes start to move away
+from their mean functions δ t (note that δ = 0 and .2 in that example).
+As in classical statistics, it is more convenient to deal with a measure of
+association between −1 and 1, and this leads to the following definition.
+Definition 1.3 The autocorrelation function (ACF) is defined as
+γ(s, t)
+ρ(s, t) = p
+.
+γ(s, s)γ(t, t)
+
+(1.14)
+
+The ACF measures the linear predictability of the series at time t, say xt ,
+using only the value xs . We can show easily that −1 ≤ ρ(s, t) ≤ 1 using the
+Cauchy–Schwarz inequality.4 If we can predict xt perfectly from xs through
+a linear relationship, xt = β0 + β1 xs , then the correlation will be +1 when
+β1 > 0, and −1 when β1 < 0. Hence, we have a rough measure of the ability
+to forecast the series at time t from the value at time s.
+Often, we would like to measure the predictability of another series yt from
+the series xs . Assuming both series have finite variances, we have the following
+definition.
+Definition 1.4 The cross-covariance function between two series, xt and
+yt , is
+(1.15)
+γxy (s, t) = cov(xs , yt ) = E[(xs − µxs )(yt − µyt )].
+
+There is also a scaled version of the cross-covariance function.
+Definition 1.5 The cross-correlation function (CCF) is given by
+γxy (s, t)
+ρxy (s, t) = p
+.
+γx (s, s)γy (t, t)
+
+(1.16)
+
+We may easily extend the above ideas to the case of more than two series,
+say, xt1 , xt2 , . . . , xtr ; that is, multivariate time series with r components. For
+example, the extension of (1.10) in this case is
+γjk (s, t) = E[(xsj − µsj )(xtk − µtk )]
+
+j, k = 1, 2, . . . , r.
+
+(1.17)
+
+In the definitions above, the autocovariance and cross-covariance functions
+may change as one moves along the series because the values depend on both s
+4
+
+The Cauchy–Schwarz inequality implies |γ(s, t)|2 ≤ γ(s, s)γ(t, t).
+
+
+
+=== PDF PAGE 35 | HEAD: 22 | 1 Characteristics of Time Series | and t, the locations of the points in time. In Example 1.17, the autoc ===
+22
+
+1 Characteristics of Time Series
+
+and t, the locations of the points in time. In Example 1.17, the autocovariance
+function depends on the separation of xs and xt , say, h = |s − t|, and not on
+where the points are located in time. As long as the points are separated by
+h units, the location of the two points does not matter. This notion, called
+weak stationarity, when the mean is constant, is fundamental in allowing us
+to analyze sample time series data when only a single series is available.
+
+1.5 Stationary Time Series
+The preceding definitions of the mean and autocovariance functions are completely general. Although we have not made any special assumptions about
+the behavior of the time series, many of the preceding examples have hinted
+that a sort of regularity may exist over time in the behavior of a time series.
+We introduce the notion of regularity using a concept called stationarity.
+Definition 1.6 A strictly stationary time series is one for which the probabilistic behavior of every collection of values
+{xt1 , xt2 , . . . , xtk }
+is identical to that of the time shifted set
+{xt1 +h , xt2 +h , . . . , xtk +h }.
+That is,
+P {xt1 ≤ c1 , . . . , xtk ≤ ck } = P {xt1 +h ≤ c1 , . . . , xtk +h ≤ ck }
+
+(1.18)
+
+for all k = 1, 2, ..., all time points t1 , t2 , . . . , tk , all numbers c1 , c2 , . . . , ck , and
+all time shifts h = 0, ±1, ±2, ... .
+If a time series is strictly stationary, then all of the multivariate distribution functions for subsets of variables must agree with their counterparts
+in the shifted set for all values of the shift parameter h. For example, when
+k = 1, (1.18) implies that
+P {xs ≤ c} = P {xt ≤ c}
+
+(1.19)
+
+for any time points s and t. This statement implies, for example, that the
+probability that the value of a time series sampled hourly is negative at 1 am
+is the same as at 10 am. In addition, if the mean function, µt , of the series xt
+exists, (1.19) implies that µs = µt for all s and t, and hence µt must be constant. Note, for example, that a random walk process with drift is not strictly
+stationary because its mean function changes with time; see Example 1.14 on
+page 18.
+When k = 2, we can write (1.18) as
+
+
+
+=== PDF PAGE 36 | HEAD: 1.5 Stationary Time Series | P {xs ≤ c1 , xt ≤ c2 } = P {xs+h ≤ c1 , xt+h ≤ c2 } | 23 ===
+1.5 Stationary Time Series
+
+P {xs ≤ c1 , xt ≤ c2 } = P {xs+h ≤ c1 , xt+h ≤ c2 }
+
+23
+
+(1.20)
+
+for any time points s and t and shift h. Thus, if the variance function of the
+process exists, (1.20) implies that the autocovariance function of the series xt
+satisfies
+γ(s, t) = γ(s + h, t + h)
+for all s and t and h. We may interpret this result by saying the autocovariance
+function of the process depends only on the time difference between s and t,
+and not on the actual times.
+The version of stationarity in Definition 1.6 is too strong for most applications. Moreover, it is difficult to assess strict stationarity from a single data
+set. Rather than imposing conditions on all possible distributions of a time
+series, we will use a milder version that imposes conditions only on the first
+two moments of the series. We now have the following definition.
+Definition 1.7 A weakly stationary time series, xt , is a finite variance
+process such that
+(i) the mean value function, µt , defined in (1.9) is constant and does not
+depend on time t, and
+(ii) the autocovariance function, γ(s, t), defined in (1.10) depends on s and
+t only through their difference |s − t|.
+Henceforth, we will use the term stationary to mean weakly stationary; if a
+process is stationary in the strict sense, we will use the term strictly stationary.
+It should be clear from the discussion of strict stationarity following Definition 1.6 that a strictly stationary, finite variance, time series is also stationary.
+The converse is not true unless there are further conditions. One important
+case where stationarity implies strict stationarity is if the time series is Gaussian [meaning all finite distributions, (1.18), of the series are Gaussian]. We
+will make this concept more precise at the end of this section.
+Because the mean function, E(xt ) = µt , of a stationary time series is
+independent of time t, we will write
+µt = µ.
+
+(1.21)
+
+Also, because the autocovariance function, γ(s, t), of a stationary time series,
+xt , depends on s and t only through their difference |s − t|, we may simplify
+the notation. Let s = t + h, where h represents the time shift or lag. Then
+γ(t + h, t) = cov(xt+h , xt ) = cov(xh , x0 ) = γ(h, 0)
+because the time difference between times t + h and t is the same as the
+time difference between times h and 0. Thus, the autocovariance function of
+a stationary time series does not depend on the time argument t. Henceforth,
+for convenience, we will drop the second argument of γ(h, 0).
+
+
+
+=== PDF PAGE 37 | HEAD: 1 Characteristics of Time Series | 0.15 | 0.00 | ACovF ===
+1 Characteristics of Time Series
+
+0.15
+0.00
+
+ACovF
+
+0.30
+
+24
+
+−4
+
+−2
+
+0
+
+2
+
+4
+
+Lag
+
+Fig. 1.12. Autocovariance function of a three-point moving average.
+
+Definition 1.8 The autocovariance function of a stationary time series will be written as
+γ(h) = cov(xt+h , xt ) = E[(xt+h − µ)(xt − µ)].
+
+(1.22)
+
+Definition 1.9 The autocorrelation function (ACF) of a stationary
+time series will be written using (1.14) as
+γ(t + h, t)
+
+ρ(h) = p
+
+γ(t + h, t + h)γ(t, t)
+
+=
+
+γ(h)
+.
+γ(0)
+
+(1.23)
+
+The Cauchy–Schwarz inequality shows again that −1 ≤ ρ(h) ≤ 1 for all
+h, enabling one to assess the relative importance of a given autocorrelation
+value by comparing with the extreme values −1 and 1.
+Example 1.19 Stationarity of White Noise
+The mean and autocovariance functions of the white noise series discussed
+in Examples 1.8 and 1.16 are easily evaluated as µwt = 0 and
+(
+2
+h = 0,
+σw
+γw (h) = cov(wt+h , wt ) =
+0
+h 6= 0.
+Thus, white noise satisfies the conditions of Definition 1.7 and is weakly
+stationary or stationary. If the white noise variates are also normally distributed or Gaussian, the series is also strictly stationary, as can be seen by
+evaluating (1.18) using the fact that the noise would also be iid.
+Example 1.20 Stationarity of a Moving Average
+The three-point moving average process of Example 1.9 is stationary because, from Examples 1.13 and 1.17, the mean and autocovariance functions
+µvt = 0, and
+
+
+
+=== PDF PAGE 38 | HEAD: 1.5 Stationary Time Series | 3 2 | σ |  |  ===
+1.5 Stationary Time Series
+
+3 2
+σ
+
+
+ 92 w
+
+σ2
+γv (h) = 91 w
+2
+
+σw
+
+
+9
+0
+
+25
+
+h = 0,
+h = ±1,
+h = ±2,
+|h| > 2
+
+are independent of time t, satisfying the conditions of Definition 1.7. Figure 1.12 shows a plot of the autocovariance as a function of lag h with
+2
+= 1. Interestingly, the autocovariance function is symmetric about lag
+σw
+zero and decays as a function of lag.
+The autocovariance function of a stationary process has several useful
+properties (also, see Problem 1.25). First, the value at h = 0, namely
+γ(0) = E[(xt − µ)2 ]
+
+(1.24)
+
+is the variance of the time series; note that the Cauchy–Schwarz inequality
+implies
+|γ(h)| ≤ γ(0).
+A final useful property, noted in the previous example, is that the autocovariance function of a stationary series is symmetric around the origin; that
+is,
+γ(h) = γ(−h)
+(1.25)
+for all h. This property follows because shifting the series by h means that
+γ(h) = γ(t + h − t)
+= E[(xt+h − µ)(xt − µ)]
+= E[(xt − µ)(xt+h − µ)]
+= γ(t − (t + h))
+= γ(−h),
+which shows how to use the notation as well as proving the result.
+When several series are available, a notion of stationarity still applies with
+additional conditions.
+Definition 1.10 Two time series, say, xt and yt , are said to be jointly stationary if they are each stationary, and the cross-covariance function
+γxy (h) = cov(xt+h , yt ) = E[(xt+h − µx )(yt − µy )]
+
+(1.26)
+
+is a function only of lag h.
+Definition 1.11 The cross-correlation function (CCF) of jointly stationary time series xt and yt is defined as
+γxy (h)
+.
+ρxy (h) = p
+γx (0)γy (0)
+
+(1.27)
+
+
+
+=== PDF PAGE 39 | HEAD: 26 | 1 Characteristics of Time Series | Again, we have the result −1 ≤ ρxy (h) ≤ 1 which enables comparison wi ===
+26
+
+1 Characteristics of Time Series
+
+Again, we have the result −1 ≤ ρxy (h) ≤ 1 which enables comparison with
+the extreme values −1 and 1 when looking at the relation between xt+h and
+yt . The cross-correlation function is not generally symmetric about zero [i.e.,
+typically ρxy (h) 6= ρxy (−h)]; however, it is the case that
+ρxy (h) = ρyx (−h),
+
+(1.28)
+
+which can be shown by manipulations similar to those used to show (1.25).
+Example 1.21 Joint Stationarity
+Consider the two series, xt and yt , formed from the sum and difference of
+two successive values of a white noise process, say,
+xt = wt + wt−1
+and
+yt = wt − wt−1 ,
+where wt are independent random variables with zero means and variance
+2
+2
+. It is easy to show that γx (0) = γy (0) = 2σw
+and γx (1) = γx (−1) =
+σw
+2
+2
+σw , γy (1) = γy (−1) = −σw . Also,
+2
+γxy (1) = cov(xt+1 , yt ) = cov(wt+1 + wt , wt − wt−1 ) = σw
+
+because only one term is nonzero (recall footnote 3 on page 20). Similarly,
+2
+. We obtain, using (1.27),
+γxy (0) = 0, γxy (−1) = −σw
+
+
+
+
+
+
+0
+1/2
+ρxy (h) =
+
+−1/2
+
+
+
+0
+
+h = 0,
+h = 1,
+h = −1,
+|h| ≥ 2.
+
+Clearly, the autocovariance and cross-covariance functions depend only on
+the lag separation, h, so the series are jointly stationary.
+Example 1.22 Prediction Using Cross-Correlation
+As a simple example of cross-correlation, consider the problem of determining possible leading or lagging relations between two series xt and yt . If the
+model
+yt = Axt−` + wt
+holds, the series xt is said to lead yt for ` > 0 and is said to lag yt for ` < 0.
+Hence, the analysis of leading and lagging relations might be important in
+predicting the value of yt from xt . Assuming, for convenience, that xt and
+yt have zero means, and the noise wt is uncorrelated with the xt series, the
+cross-covariance function can be computed as
+
+
+
+=== PDF PAGE 40 | HEAD: 1.5 Stationary Time Series | 27 | γyx (h) = cov(yt+h , xt ) = cov(Axt+h−` + wt+h , xt ) | = cov(Axt+h−` , xt ) ===
+1.5 Stationary Time Series
+
+27
+
+γyx (h) = cov(yt+h , xt ) = cov(Axt+h−` + wt+h , xt )
+= cov(Axt+h−` , xt ) = Aγx (h − `).
+The cross-covariance function will look like the autocovariance of the input
+series xt , with a peak on the positive side if xt leads yt and a peak on the
+negative side if xt lags yt .
+The concept of weak stationarity forms the basis for much of the analysis performed with time series. The fundamental properties of the mean and
+autocovariance functions (1.21) and (1.22) are satisfied by many theoretical
+models that appear to generate plausible sample realizations. In Examples 1.9
+and 1.10, two series were generated that produced stationary looking realizations, and in Example 1.20, we showed that the series in Example 1.9 was, in
+fact, weakly stationary. Both examples are special cases of the so-called linear
+process.
+Definition 1.12 A linear process, xt , is defined to be a linear combination
+of white noise variates wt , and is given by
+xt = µ +
+
+∞
+X
+
+ψj wt−j ,
+
+j=−∞
+
+∞
+X
+
+|ψj | < ∞.
+
+(1.29)
+
+j=−∞
+
+For the linear process (see Problem 1.11), we may show that the autocovariance function is given by
+2
+γ(h) = σw
+
+∞
+X
+
+ψj+h ψj
+
+(1.30)
+
+j=−∞
+
+for h ≥ 0; recall that γ(−h) = γ(h). This method exhibits the autocovariance
+function of the process in terms of the lagged products of the coefficients. Note
+that, for Example 1.9, we have ψ0 = ψ−1 = ψ1 = 1/3 and the result in Example 1.20 comes out immediately. The autoregressive series in Example 1.10
+can also be put in this form, as can the general autoregressive moving average
+processes considered in Chapter 3.
+Finally, as previously mentioned, an important case in which a weakly
+stationary series is also strictly stationary is the normal or Gaussian series.
+Definition 1.13 A process, {xt }, is said to be a Gaussian process if the
+n-dimensional vectors x = (xt1 , xt2 , . . . , xtn )0 , for every collection of time
+points t1 , t2 , . . . , tn , and every positive integer n, have a multivariate normal
+distribution.
+Defining the n × 1 mean vector E(x
+x) ≡ µ = (µt1 , µt2 , . . . , µtn )0 and the
+n × n covariance matrix as var(x
+x) ≡ Γ = {γ(ti , tj ); i, j = 1, . . . , n}, which is
+
+
+
+=== PDF PAGE 41 | HEAD: 28 | 1 Characteristics of Time Series | assumed to be positive definite, the multivariate normal density funct ===
+28
+
+1 Characteristics of Time Series
+
+assumed to be positive definite, the multivariate normal density function can
+be written as
+
+
+1
+−n/2
+−1/2
+0 −1
+f (x
+x) = (2π)
+x − µ) Γ (x
+|Γ |
+exp − (x
+x − µ) ,
+(1.31)
+2
+where |·| denotes the determinant. This distribution forms the basis for solving
+problems involving statistical inference for time series. If a Gaussian time
+series, {xt }, is weakly stationary, then µt = µ and γ(ti , tj ) = γ(|ti − tj |),
+so that the vector µ and the matrix Γ are independent of time. These facts
+imply that all the finite distributions, (1.31), of the series {xt } depend only
+on time lag and not on the actual times, and hence the series must be strictly
+stationary.
+
+1.6 Estimation of Correlation
+Although the theoretical autocorrelation and cross-correlation functions are
+useful for describing the properties of certain hypothesized models, most of
+the analyses must be performed using sampled data. This limitation means
+the sampled points x1 , x2 , . . . , xn only are available for estimating the mean,
+autocovariance, and autocorrelation functions. From the point of view of classical statistics, this poses a problem because we will typically not have iid
+copies of xt that are available for estimating the covariance and correlation
+functions. In the usual situation with only one realization, however, the assumption of stationarity becomes critical. Somehow, we must use averages
+over this single realization to estimate the population means and covariance
+functions.
+Accordingly, if a time series is stationary, the mean function (1.21) µt = µ
+is constant so that we can estimate it by the sample mean,
+n
+
+x̄ =
+
+1X
+xt .
+n t=1
+
+(1.32)
+
+The standard error of the estimate is the square root of var(x̄), which can be
+computed using first principles (recall footnote 3 on page 20), and is given by
+!
+!
+n
+n
+n
+X
+X
+1
+1X
+xt = 2 cov
+xt ,
+xs
+var(x̄) = var
+n t=1
+n
+t=1
+s=1
+1
+= 2 nγx (0) + (n − 1)γx (1) + (n − 2)γx (2) + · · · + γx (n − 1)
+n
+
++ (n − 1)γx (−1) + (n − 2)γx (−2) + · · · + γx (1 − n)
+n
+
+1 X
+|h| 
+=
+γx (h).
+1−
+n
+n
+h=−n
+
+(1.33)
+
+
+
+=== PDF PAGE 42 | HEAD: 1.6 Estimation of Correlation | 29 | If the process is white noise, (1.33) reduces to the familiar σx2 /n reca ===
+1.6 Estimation of Correlation
+
+29
+
+If the process is white noise, (1.33) reduces to the familiar σx2 /n recalling that
+γx (0) = σx2 . Note that, in the case of dependence, the standard error of x̄ may
+be smaller or larger than the white noise case depending on the nature of the
+correlation structure (see Problem 1.19)
+The theoretical autocovariance function, (1.22), is estimated by the sample
+autocovariance function defined as follows.
+Definition 1.14 The sample autocovariance function is defined as
+γ
+b(h) = n−1
+
+n−h
+X
+
+(xt+h − x̄)(xt − x̄),
+
+(1.34)
+
+t=1
+
+with γ
+b(−h) = γ
+b(h) for h = 0, 1, . . . , n − 1.
+The sum in (1.34) runs over a restricted range because xt+h is not available
+for t + h > n. The estimator in (1.34) is preferred to the one that would be
+obtained by dividing by n−h because (1.34) is a non-negative definite function.
+The autocovariance function, γ(h), of a stationary process is non-negative
+definite (see Problem 1.25) ensuring that variances of linear combinations of
+the variates xt will never be negative. And, because var(a1 xt1 + · · · + an xtn )
+is never negative, the estimate of that variance should also be non-negative.
+The estimator in (1.34) guarantees this result, but no such guarantee exists if
+we divide by n − h; this is explored further in Problem 1.25. Note that neither
+dividing by n nor n − h in (1.34) yields an unbiased estimator of γ(h).
+Definition 1.15 The sample autocorrelation function is defined, analogously to (1.23), as
+γ
+b(h)
+ρb(h) =
+.
+(1.35)
+γ
+b(0)
+The sample autocorrelation function has a sampling distribution that allows us to assess whether the data comes from a completely random or white
+series or whether correlations are statistically significant at some lags.
+Property 1.1 Large-Sample Distribution of the ACF
+Under general conditions,5 if xt is white noise, then for n large, the sample
+ACF, ρbx (h), for h = 1, 2, . . . , H, where H is fixed but arbitrary, is approximately normally distributed with zero mean and standard deviation given by
+1
+σρ̂x (h) = √ .
+n
+
+5
+
+(1.36)
+
+The general conditions are that xt is iid with finite fourth moment. A sufficient
+condition for this to hold is that xt is white Gaussian noise. Precise details are
+given in Theorem A.7 in Appendix A.
+
+
+
+=== PDF PAGE 43 | HEAD: 30 | 1 Characteristics of Time Series | Based on the previous result, we obtain a rough method of assessing |  ===
+30
+
+1 Characteristics of Time Series
+
+Based on the previous result, we obtain a rough method of assessing
+whether peaks in ρb(h) are significant
+by determining whether the observed
+√
+peak is outside the interval ±2/ n (or plus/minus two standard errors); for
+a white noise sequence, approximately 95% of the sample ACFs should be
+within these limits. The applications of this property develop because many
+statistical modeling procedures depend on reducing a time series to a white
+noise series using various kinds of transformations. After such a procedure is
+applied, the plotted ACFs of the residuals should then lie roughly within the
+limits given above.
+Definition 1.16 The estimators for the cross-covariance function, γxy (h), as
+given in (1.26) and the cross-correlation, ρxy (h), in (1.27) are given, respectively, by the sample cross-covariance function
+γ
+bxy (h) = n−1
+
+n−h
+X
+
+(xt+h − x̄)(yt − ȳ),
+
+(1.37)
+
+t=1
+
+byx (h) determines the function for negative lags, and the
+where γ
+bxy (−h) = γ
+sample cross-correlation function
+γ
+bxy (h)
+.
+ρbxy (h) = p
+γ
+bx (0)b
+γy (0)
+
+(1.38)
+
+The sample cross-correlation function can be examined graphically as a
+function of lag h to search for leading or lagging relations in the data using
+the property mentioned in Example 1.22 for the theoretical cross-covariance
+function. Because −1 ≤ ρbxy (h) ≤ 1, the practical importance of peaks can
+be assessed by comparing their magnitudes with their theoretical maximum
+values. Furthermore, for xt and yt independent linear processes of the form
+(1.29), we have the following property.
+Property 1.2 Large-Sample Distribution of Cross-Correlation
+Under Independence
+The large sample distribution of ρbxy (h) is normal with mean zero and
+1
+σρ̂xy = √
+n
+
+(1.39)
+
+if at least one of the processes is independent white noise (see Theorem A.8
+in Appendix A).
+Example 1.23 A Simulated Time Series
+To give an example of the procedure for calculating numerically the autocovariance and cross-covariance functions, consider a contrived set of data
+
+
+
+=== PDF PAGE 44 | HEAD: 1.6 Estimation of Correlation | 31 | Table 1.1. Sample Realization of the Contrived Series yt | t ===
+1.6 Estimation of Correlation
+
+31
+
+Table 1.1. Sample Realization of the Contrived Series yt
+t
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+Coin
+H H
+T
+H
+T
+T
+T
+H
+T
+H
+xt
+1
+1
+−1
+1
+−1
+−1
+−1
+1
+−1
+1
+yt
+6.7 5.3
+3.3 6.7
+3.3
+4.7
+4.7 6.7
+3.3 6.7
+yt − ȳ 1.56 .16 −1.84 1.56 −1.84 −.44 −.44 1.56 −1.84 1.56
+
+generated by tossing a fair coin, letting xt = 1 when a head is obtained and
+xt = −1 when a tail is obtained. Construct yt as
+yt = 5 + xt − .7xt−1 .
+
+(1.40)
+
+Table 1.1 shows sample realizations of the appropriate processes with x0 =
+−1 and n = 10.
+The sample autocorrelation for the series yt can be calculated using (1.34)
+and (1.35) for h = 0, 1, 2, . . .. It is not necessary to calculate for negative
+values because of the symmetry. For example, for h = 3, the autocorrelation
+becomes the ratio of
+1
+γ
+by (3) = 10
+
+7
+X
+(yt+3 − ȳ)(yt − ȳ)
+t=1
+
+1
+= 10
+
+h
+(1.56)(1.56) + (−1.84)(.16) + (−.44)(−1.84) + (−.44)(1.56)
+i
++ (1.56)(−1.84) + (−1.84)(−.44) + (1.56)(−.44) = −.048
+
+to
+1
+[(1.56)2 + (.16)2 + · · · + (1.56)2 ] = 2.030
+γ
+by (0) = 10
+
+so that
+
+−.048
+= −.024.
+2.030
+The theoretical ACF can be obtained from the model (1.40) using the fact
+that the mean of xt is zero and the variance of xt is one. It can be shown
+that
+−.7
+= −.47
+ρy (1) =
+1 + .72
+ρby (3) =
+
+and ρy (h) = 0 for |h| > 1 (Problem 1.24). Table 1.2 compares the theoretical ACF with sample ACFs for a realization where n = 10 and another
+realization where n = 100; we note the increased variability in the smaller
+size sample.
+
+
+
+=== PDF PAGE 45 | HEAD: 32 | 1 Characteristics of Time Series | Table 1.2. Theoretical and Sample ACFs | for n = 10 and n = 100 | h ===
+32
+
+1 Characteristics of Time Series
+Table 1.2. Theoretical and Sample ACFs
+for n = 10 and n = 100
+h
+
+ρy (h)
+
+0
+±1
+±2
+±3
+±4
+±5
+
+1.00
+−.47
+.00
+.00
+.00
+.00
+
+n = 10 n = 100
+ρby (h)
+ρby (h)
+1.00
+−.55
+.17
+−.02
+.15
+−.46
+
+1.00
+−.45
+−.12
+.14
+.01
+−.01
+
+Example 1.24 ACF of a Speech Signal
+Computing the sample ACF as in the previous example can be thought of
+as matching the time series h units in the future, say, xt+h against itself, xt .
+Figure 1.13 shows the ACF of the speech series of Figure 1.3. The original
+series appears to contain a sequence of repeating short signals. The ACF
+confirms this behavior, showing repeating peaks spaced at about 106-109
+points. Autocorrelation functions of the short signals appear, spaced at the
+intervals mentioned above. The distance between the repeating signals is
+known as the pitch period and is a fundamental parameter of interest in
+systems that encode and decipher speech. Because the series is sampled at
+10,000 points per second, the pitch period appears to be between .0106 and
+.0109 seconds.
+To put the data into speech as a time series object (if it is not there
+already from Example 1.3) and compute the sample ACF in R, use
+1
+
+acf(speech, 250)
+
+Example 1.25 SOI and Recruitment Correlation Analysis
+The autocorrelation and cross-correlation functions are also useful for analyzing the joint behavior of two stationary series whose behavior may be
+related in some unspecified way. In Example 1.5 (see Figure 1.5), we have
+considered simultaneous monthly readings of the SOI and the number of
+new fish (Recruitment) computed from a model. Figure 1.14 shows the autocorrelation and cross-correlation functions (ACFs and CCF) for these two
+series. Both of the ACFs exhibit periodicities corresponding to the correlation between values separated by 12 units. Observations 12 months or one
+year apart are strongly positively correlated, as are observations at multiples
+such as 24, 36, 48, . . . Observations separated by six months are negatively
+correlated, showing that positive excursions tend to be associated with negative excursions six months removed. This appearance is rather characteristic
+of the pattern that would be produced by a sinusoidal component with a period of 12 months. The cross-correlation function peaks at h = −6, showing
+that the SOI measured at time t − 6 months is associated with the Recruitment series at time t. We could say the SOI leads the Recruitment series by
+
+
+
+=== PDF PAGE 46 | HEAD: 33 | −0.5 | 0.0 ===
+33
+
+−0.5
+
+0.0
+
+ACF
+
+0.5
+
+1.0
+
+1.7 Vector-Valued and Multidimensional Series
+
+0
+
+50
+
+100
+
+150
+
+200
+
+250
+
+Lag
+
+Fig. 1.13. ACF of the speech series.
+
+six months. The sign of the ACF is negative, leading to the conclusion that
+the two series move in different directions; that is, increases in SOI lead to
+decreases in Recruitment and vice versa. Again, note the periodicity√of 12
+months in the CCF. The flat lines shown on the plots indicate ±2/ 453,
+so that upper values would be exceeded about 2.5% of the time if the noise
+were white [see (1.36) and (1.39)].
+To reproduce Figure 1.14 in R, use the following commands:
+par(mfrow=c(3,1))
+acf(soi, 48, main="Southern Oscillation Index")
+3 acf(rec, 48, main="Recruitment")
+4 ccf(soi, rec, 48, main="SOI vs Recruitment", ylab="CCF")
+1
+2
+
+1.7 Vector-Valued and Multidimensional Series
+We frequently encounter situations in which the relationships between a number of jointly measured time series are of interest. For example, in the previous
+sections, we considered discovering the relationships between the SOI and Recruitment series. Hence, it will be useful to consider the notion of a vector time
+series xt = (xt1 , xt2 , . . . , xtp )0 , which contains as its components p univariate
+time series. We denote the p × 1 column vector of the observed series as xt .
+The row vector x0t is its transpose. For the stationary case, the p × 1 mean
+vector
+(1.41)
+µ = E(x
+xt )
+of the form µ = (µt1 , µt2 , . . . , µtp )0 and the p × p autocovariance matrix
+
+
+
+=== PDF PAGE 47 | HEAD: 34 | 1 Characteristics of Time Series | 0.4 | −0.4 ===
+34
+
+1 Characteristics of Time Series
+
+0.4
+−0.4
+
+0.0
+
+ACF
+
+0.8
+
+Southern Oscillation Index
+
+0
+
+1
+
+2
+
+3
+
+4
+
+3
+
+4
+
+2
+
+4
+
+ACF
+
+−0.2
+
+0.2
+
+0.6
+
+1.0
+
+Recruitment
+
+0
+
+1
+
+2
+
+CCF
+
+−0.6
+
+−0.2
+
+0.2
+
+SOI vs Recruitment
+
+−4
+
+−2
+
+0
+Lag
+
+Fig. 1.14. Sample ACFs of the SOI series (top) and of the Recruitment series
+(middle), and the sample CCF of the two series (bottom); negative lags indicate
+SOI leads Recruitment. The lag axes are in terms of seasons (12 months).
+
+Γ (h) = E[(x
+xt+h − µ)(x
+xt − µ)0 ]
+
+(1.42)
+
+can be defined, where the elements of the matrix Γ (h) are the cross-covariance
+functions
+(1.43)
+γij (h) = E[(xt+h,i − µi )(xtj − µj )]
+for i, j = 1, . . . , p. Because γij (h) = γji (−h), it follows that
+Γ (−h) = Γ 0 (h).
+
+(1.44)
+
+Now, the sample autocovariance matrix of the vector series xt is the p × p
+matrix of sample cross-covariances, defined as
+Γb(h) = n−1
+
+n−h
+X
+
+(x
+xt+h − x̄
+x)(x
+xt − x̄
+x)0 ,
+
+t=1
+
+(1.45)
+
+
+
+=== PDF PAGE 48 | HEAD: 1.7 Vector-Valued and Multidimensional Series | 35 | 10 ===
+1.7 Vector-Valued and Multidimensional Series
+
+35
+
+10
+
+rature
+tempe
+
+8
+6
+4
+
+col
+
+20
+
+s
+
+30
+
+20
+40
+row
+s
+
+10
+60
+
+Fig. 1.15. Two-dimensional time series of temperature measurements taken on a
+rectangular field (64 × 36 with 17-foot spacing). Data are from Bazza et al. (1988).
+
+where
+x̄
+x = n−1
+
+n
+X
+
+xt
+
+(1.46)
+
+t=1
+
+denotes the p × 1 sample mean vector. The symmetry property of the theoretical autocovariance (1.44) extends to the sample autocovariance (1.45), which
+is defined for negative values by taking
+Γb(−h) = Γb(h)0 .
+
+(1.47)
+
+In many applied problems, an observed series may be indexed by more
+than time alone. For example, the position in space of an experimental unit
+might be described by two coordinates, say, s1 and s2 . We may proceed in
+these cases by defining a multidimensional process xs as a function of the r ×1
+vector s = (s1 , s2 , . . . , sr )0 , where si denotes the coordinate of the ith index.
+Example 1.26 Soil Surface Temperatures
+As an example, the two-dimensional (r = 2) temperature series xs1 ,s2 in
+Figure 1.15 is indexed by a row number s1 and a column number s2 that
+
+
+
+=== PDF PAGE 49 | HEAD: 36 | 1 Characteristics of Time Series | represent positions on a 64 × 36 spatial grid set out on an agricultur ===
+36
+
+1 Characteristics of Time Series
+
+represent positions on a 64 × 36 spatial grid set out on an agricultural field.
+The value of the temperature measured at row s1 and column s2 , is denoted
+by xs = xs1,s2 . We can note from the two-dimensional plot that a distinct
+change occurs in the character of the two-dimensional surface starting at
+about row 40, where the oscillations along the row axis become fairly stable
+and periodic. For example, averaging over the 36 columns, we may compute
+an average value for each s1 as in Figure 1.16. It is clear that the noise
+present in the first part of the two-dimensional series is nicely averaged out,
+and we see a clear and consistent temperature signal.
+To generate Figures 1.15 and 1.16 in R, use the following commands:
+persp(1:64, 1:36, soiltemp, phi=30, theta=30, scale=FALSE, expand=4,
+ticktype="detailed", xlab="rows", ylab="cols",
+zlab="temperature")
+2 plot.ts(rowMeans(soiltemp), xlab="row", ylab="Average Temperature")
+1
+
+The autocovariance function of a stationary multidimensional process, xs ,
+can be defined as a function of the multidimensional lag vector, say, h =
+(h1 , h2 , . . . , hr )0 , as
+γ(h
+h) = E[(xs+h − µ)(xs − µ)],
+
+(1.48)
+
+µ = E(xs )
+
+(1.49)
+
+where
+does not depend on the spatial coordinate s. For the two dimensional temperature process, (1.48) becomes
+γ(h1 , h2 ) = E[(xs1 +h1 ,s2 +h2 − µ)(xs1 ,s2 − µ)],
+
+(1.50)
+
+which is a function of lag, both in the row (h1 ) and column (h2 ) directions.
+The multidimensional sample autocovariance function is defined as
+XX X
+···
+(xs+h − x̄)(xs − x̄),
+(1.51)
+γ
+b(h
+h) = (S1 S2 · · · Sr )−1
+s1
+
+s2
+
+sr
+
+where s = (s1 , s2 , . . . , sr )0 and the range of summation for each argument is
+1 ≤ si ≤ Si −hi , for i = 1, . . . , r. The mean is computed over the r-dimensional
+array, that is,
+XX X
+···
+xs1 ,s2 ,··· ,sr ,
+(1.52)
+x̄ = (S1 S2 · · · Sr )−1
+s1
+
+s2
+
+sr
+
+where the arguments si are summed over 1 ≤ si ≤ Si . The multidimensional
+sample autocorrelation function follows, as usual, by taking the scaled ratio
+ρb(h
+h) =
+
+γ
+b(h
+h)
+.
+γ
+b(0)
+
+(1.53)
+
+
+
+=== PDF PAGE 50 | HEAD: 37 | 7.0 | 6.5 | 6.0 | 5.5 ===
+37
+
+7.0
+6.5
+6.0
+5.5
+
+Average Temperature
+
+7.5
+
+1.7 Vector-Valued and Multidimensional Series
+
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+row
+
+Fig.
+P 1.16. Row averages of the two-dimensional soil temperature profile. x̄s1 =
+s2 xs1 ,s2 /36.
+
+Example 1.27 Sample ACF of the Soil Temperature Series
+The autocorrelation function of the two-dimensional (2d) temperature process can be written in the form
+ρb(h1 , h2 ) =
+
+γ
+b(h1 , h2 )
+,
+γ
+b(0, 0)
+
+where
+γ
+b(h1 , h2 ) = (S1 S2 )−1
+
+XX
+(xs1 +h1 ,s2 +h2 − x̄)(xs1 ,s2 − x̄)
+s1
+
+s2
+
+Figure 1.17 shows the autocorrelation function for the temperature data,
+and we note the systematic periodic variation that appears along the rows.
+The autocovariance over columns seems to be strongest for h1 = 0, implying
+columns may form replicates of some underlying process that has a periodicity over the rows. This idea can be investigated by examining the mean
+series over columns as shown in Figure 1.16.
+The easiest way (that we know of) to calculate a 2d ACF in R is by
+using the fast Fourier transform (FFT) as shown below. Unfortunately, the
+material needed to understand this approach is given in Chapter 4, §4.4. The
+2d autocovariance function is obtained in two steps and is contained in cs
+below; γ
+b(0, 0) is the (1,1) element so that ρb(h1 , h2 ) is obtained by dividing
+each element by that value. The 2d ACF is contained in rs below, and the
+rest of the code is simply to arrange the results to yield a nice display.
+
+
+
+=== PDF PAGE 51 | HEAD: 38 | 1 Characteristics of Time Series | 1.0 | 0.8 ===
+38
+
+1 Characteristics of Time Series
+
+1.0
+0.8
+
+ACF
+
+0.6
+0.4
+0.2
+0.0
+−40
+20
+
+−20
+
+20
+
+n la
+
+col
+
+−10
+
+um
+
+0
+
+gs
+
+10
+
+row 0
+lags
+
+40
+
+−20
+
+Fig. 1.17. Two-dimensional autocorrelation function for the soil temperature data.
+
+fs = abs(fft(soiltemp-mean(soiltemp)))^2/(64*36)
+cs = Re(fft(fs, inverse=TRUE)/sqrt(64*36)) # ACovF
+3 rs = cs/cs[1,1]
+# ACF
+4 rs2 = cbind(rs[1:41,21:2], rs[1:41,1:21])
+5 rs3 = rbind(rs2[41:2,], rs2)
+6 par(mar = c(1,2.5,0,0)+.1)
+7 persp(-40:40, -20:20, rs3, phi=30, theta=30, expand=30,
+scale="FALSE", ticktype="detailed", xlab="row lags",
+ylab="column lags", zlab="ACF")
+1
+2
+
+The sampling requirements for multidimensional processes are rather severe because values must be available over some uniform grid in order to
+compute the ACF. In some areas of application, such as in soil science, we
+may prefer to sample a limited number of rows or transects and hope these
+are essentially replicates of the basic underlying phenomenon of interest. Onedimensional methods can then be applied. When observations are irregular in
+time space, modifications to the estimators need to be made. Systematic approaches to the problems introduced by irregularly spaced observations have
+been developed by Journel and Huijbregts (1978) or Cressie (1993). We shall
+not pursue such methods in detail here, but it is worth noting that the introduction of the variogram
+
+
+
+=== PDF PAGE 52 | HEAD: Problems | 2Vx (h | h) = var{xs+h − xs } | 39 ===
+Problems
+
+2Vx (h
+h) = var{xs+h − xs }
+
+39
+
+(1.54)
+
+and its sample estimator
+2Vbx (h
+h) =
+
+1 X
+(x
+− xs )2
+N (h
+h) s s+h
+
+(1.55)
+
+play key roles, where N (h
+h) denotes both the number of points located within
+h, and the sum runs over the points in the neighborhood. Clearly, substantial
+indexing difficulties will develop from estimators of the kind, and often it
+will be difficult to find non-negative definite estimators for the covariance
+function. Problem 1.27 investigates the relation between the variogram and
+the autocovariance function in the stationary case.
+
+Problems
+Section 1.2
+1.1 To compare the earthquake and explosion signals, plot the data displayed
+in Figure 1.7 on the same graph using different colors or different line types
+and comment on the results. (The R code in Example 1.11 may be of help on
+how to add lines to existing plots.)
+1.2 Consider a signal-plus-noise model of the general form xt = st + wt ,
+2
+= 1. Simulate and plot n = 200
+where wt is Gaussian white noise with σw
+observations from each of the following two models (Save the data or your
+code for use in Problem 1.22 ):
+(a) xt = st + wt , for t = 1, ..., 200, where
+
+0,
+t = 1, . . . , 100
+st =
+10 exp{− (t−100)
+}
+cos(2πt/4),
+t
+= 101, . . . , 200.
+20
+Hint:
+s = c(rep(0,100), 10*exp(-(1:100)/20)*cos(2*pi*1:100/4))
+x = ts(s + rnorm(200, 0, 1))
+3 plot(x)
+1
+2
+
+(b) xt = st + wt , for t = 1, . . . , 200, where
+
+0,
+t = 1, . . . , 100
+st =
+10 exp{− (t−100)
+}
+cos(2πt/4),
+t
+= 101, . . . , 200.
+200
+(c) Compare the general appearance of the series (a) and (b) with the earthquake series and the explosion series shown in Figure 1.7. In addition, plot
+(or sketch) and compare the signal modulators (a) exp{−t/20} and (b)
+exp{−t/200}, for t = 1, 2, . . . , 100.
+
+
+
+=== PDF PAGE 530 | HEAD: A.3 The Mean and Autocorrelation Functions | V = | ∞ | X ===
+A.3 The Mean and Autocorrelation Functions
+
+V =
+
+∞
+X
+
+2
+γx (h) = σw
+
+ X
+∞
+
+519
+
+2
+ψj
+
+(A.47)
+
+j=−∞
+
+h=−∞
+
+and γx (·) is the autocovariance function of xt .
+Proof. To prove the above, we can again use the Basic Approximation Theorem A.2 by first defining the strictly stationary 2m-dependent linear process
+with finite limits
+m
+X
+xm
+=
+ψj wt−j
+t
+j=−m
+
+as an approximation to xt to use in the approximating mean
+x̄n,m = n−1
+
+n
+X
+
+xm
+t .
+
+t=1
+
+Then, take
+ymn = n1/2 (x̄n,m − µx )
+as an approximation to n1/2 (x̄n − µx ).
+(i) Applying Theorem A.4, we have
+d
+
+ymn → ym ∼ N (0, Vm ),
+as n → ∞, where
+Vm =
+
+2m
+X
+
+2
+γx (h) = σw
+
+ X
+m
+
+2
+ψj
+
+.
+
+j=−m
+
+h=−2m
+
+To verify the above, we note that for the general linear process with
+infinite limits, (1.30) implies that
+∞
+X
+h=−∞
+
+2
+γx (h) = σw
+
+∞
+X
+
+∞
+X
+
+h=−∞ j=−∞
+
+2
+ψj+h ψj = σw
+
+ X
+∞
+
+2
+ψj
+
+,
+
+j=−∞
+
+so taking the special case ψj = 0, for |j| > m, we obtain Vm .
+(ii) Because Vm → V in (A.47) as m → ∞, we may use the same characteristic function argument as under (ii) in the proof of Theorem A.4 to
+note that
+d
+ym → y ∼ N (0, V ),
+where V is given by (A.47).
+(iii) Finally,
+
+
+
+=== PDF PAGE 531 | HEAD: 520 | Appendix A: Large Sample Theory |  |  ===
+520
+
+Appendix A: Large Sample Theory
+
+
+
+n X
+i
+h
+X
+var n1/2 (x̄n − µx ) − ymn = n var n−1
+ψj wt−j 
+t=1 |j|>m
+
+2
+
+
+X
+
+2 
+= σw
+
+ψj  → 0
+
+|j|>m
+
+as m → ∞.
+t
+u
+In order to develop the sampling distribution of the sample autocovariance
+function, γ
+bx (h), and the sample autocorrelation function, ρbx (h), we need to
+develop some idea as to the mean and variance of γ
+bx (h) under some reasonable
+assumptions. These computations for γ
+bx (h) are messy, and we consider a
+comparable quantity
+γ
+ex (h) = n−1
+
+n
+X
+(xt+h − µx )(xt − µx )
+
+(A.48)
+
+t=1
+
+as an approximation. By Problem 1.30,
+γx (h) − γ
+bx (h)] = op (1),
+n1/2 [e
+so that limiting distributional results proved for n1/2 γ
+ex (h) will hold for
+bx (h) by (A.32).
+n1/2 γ
+We begin by proving formulas for the variance and for the limiting variance
+of γ
+ex (h) under the assumptions that xt is a linear process of the form (A.43),
+2
+as before,
+satisfying (A.44) with the white noise variates wt having variance σw
+but also required to have fourth moments satisfying
+4
+E(wt4 ) = ησw
+< ∞,
+
+(A.49)
+
+where η is some constant. We seek results comparable with (A.39) and (A.40)
+for γ
+ex (h). To ease the notation, we will henceforth drop the subscript x from
+the notation.
+Using (A.48), E[e
+γ (h)] = γ(h). Under the above assumptions, we show now
+that, for p, q = 0, 1, 2, . . .,
+(n−1)
+
+cov [e
+γ (p), γ
+e(q)] = n
+
+−1
+
+X
+
+
+
+|u|
+Vu ,
+1−
+n
+
+(A.50)
+
+u=−(n−1)
+
+where
+Vu = γ(u)γ(u + p − q) + γ(u + p)γ(u − q)
+X
+4
+ψi+u+q ψi+u ψi+p ψi .
++ (η − 3)σw
+i
+
+(A.51)
+
+
+
+=== PDF PAGE 532 | HEAD: A.3 The Mean and Autocorrelation Functions | 521 | The absolute summability of the ψj can then be shown to imp ===
+A.3 The Mean and Autocorrelation Functions
+
+521
+
+The absolute summability of the ψj can then be shown to imply the absolute
+summability of the Vu .3 Thus, the dominated convergence theorem implies
+∞
+X
+
+n cov [e
+γ (p), γ
+e(q)] →
+
+Vu
+
+u=−∞
+
+= (η − 3)γ(p)γ(q)
+(A.52)
+
+
+∞
+X
++
+γ(u)γ(u + p − q) + γ(u + p)γ(u − q) .
+u=−∞
+
+To verify (A.50) is somewhat tedious, so we only go partially through the
+calculations, leaving the repetitive details to the reader. First, rewrite (A.43)
+as
+∞
+X
+ψt−i wi ,
+xt = µ +
+i=−∞
+
+so that
+E[e
+γ (p)e
+γ (q)] = n−2
+
+X X
+
+ψs+p−i ψs−j ψt+q−k ψt−` E(wi wj wk w` ).
+
+s,t i,j,k,`
+
+Then, evaluate, using the easily verified properties of the wt series
+
+4
+
+ησw if i = j = k = `
+4
+E(wi wj wk w` ) = σw
+if i = j 6= k = `
+
+
+0
+if i 6= j, i 6= k and i 6= `.
+To apply the rules, we break the sum over the subscripts i, j, k, ` into four
+terms, namely,
+X
+X
+X
+X
+X
+=
++
++
++
+= S1 + S2 + S3 + S4 .
+i,j,k,`
+
+i=j=k=`
+
+i=j6=k=`
+
+i=k6=j=`
+
+i=`6=j=k
+
+Now,
+4
+S1 = ησw
+
+X
+
+4
+ψs+p−i ψs−i ψt+q−i ψt−i = ησw
+
+i
+
+X
+
+ψi+s−t+p ψi+s−t ψi+q ψi ,
+
+i
+
+where we have let i0 = t − i to get the final form. For the second term,
+X
+ψs+p−i ψs−j ψt+q−k ψt−` E(wi wj wk w` )
+S2 =
+i=j6=k=`
+
+=
+
+X
+
+ψs+p−i ψs−i ψt+q−k ψt−k E(wi2 )E(wk2 ).
+
+i6=k
+
+Then, using the fact that
+3
+
+Note:
+
+P∞
+
+j=−∞ |aj | < ∞ and
+
+P∞
+
+j=−∞ |bj | < ∞ implies
+
+P∞
+
+j=−∞ |aj bj | < ∞.
+
+
+
+=== PDF PAGE 533 | HEAD: 522 | Appendix A: Large Sample Theory | X | i6=k ===
+522
+
+Appendix A: Large Sample Theory
+
+X
+i6=k
+
+=
+
+X
+i,k
+
+−
+
+X
+
+,
+
+i=k
+
+we have
+4
+S2 = σw
+
+X
+
+4
+ψs+p−i ψs−i ψt+q−k ψt−k − σw
+
+X
+
+ψs+p−i ψs−i ψt+q−i ψt−i
+
+i
+
+i,k
+4
+= γ(p)γ(q) − σw
+
+X
+
+ψi+s−t+p ψi+s−t ψi+q ψi ,
+
+i
+
+letting i0 = s − i, k 0 = t − k in the first term and i0 = s − i in the second term.
+Repeating the argument for S3 and S4 and substituting into the covariance
+expression yields
+X
+−2
+E[e
+γ (p)e
+γ (q)] = n
+γ(p)γ(q) + γ(s − t)γ(s − t + p − q)
+s,t
+
++ γ(s − t + p)γ(s − t − q)
+
+X
+4
+ψi+s−t+p ψi+s−t ψi+q ψi .
++ (η − 3)σw
+i
+
+Then, letting u = s − t and subtracting E[γ̃(p)]E[γ̃(q)] = γ(p)γ(q) from the
+summation leads to the result (A.51). Summing (A.51) over u and applying
+dominated convergence leads to (A.52).
+The above results for the variances and covariances of the approximating statistics γ
+e(·) enable proving the following central limit theorem for the
+autocovariance functions γ
+b(·).
+Theorem A.6 If xt is a stationary linear process of the form (A.43) satisfying the fourth moment condition (A.49), then, for fixed K,
+
+
+
+
+
+γ(0)
+γ
+b(0)
+
+ γ(1) 
+
+γ
+
+
+
+ b(1) 
+ ..  ∼ AN  ..  , n−1 V  ,
+ . 
+
+ . 
+γ(K)
+γ
+b(K)
+where V is the matrix with elements given by
+vpq = (η − 3)γ(p)γ(q)
+
+∞ 
+X
++
+γ(u)γ(u − p + q) + γ(u + q)γ(u − p) .
+
+(A.53)
+
+u=−∞
+
+Proof. It suffices to show the result for the approximate autocovariance (A.48)
+for γ
+e(·) by the remark given below it (see also Problem 1.30). First, define the
+strictly stationary (2m + K)-dependent (K + 1) × 1 vector
+
+
+
+=== PDF PAGE 534 | HEAD: A.3 The Mean and Autocorrelation Functions | 523 | 2 | (xm ===
+A.3 The Mean and Autocorrelation Functions
+
+523
+
+2
+(xm
+t − µ)
+m
+
+ (xm
+ t+1 − µ)(xt − µ) 
+ym
+=
+,
+
+.
+t
+..
+
+
+m
+−
+µ)(x
+−
+µ)
+(xm
+t
+t+K
+
+
+
+
+
+where
+
+m
+X
+
+xm
+t =µ+
+
+ψj wt−j
+
+j=−m
+
+is the usual approximation. The sample mean of the above vector is
+
+ mn
+γ
+e (0)
+mn
+n
+
+γ
+X
+ e (1) 
+−1
+m
+ȳy mn = n
+yt = 
+,
+..
+
+
+.
+t=1
+mn
+γ̃ (K)
+where
+γ
+emn (h) = n−1
+
+n
+X
+m
+(xm
+t+h − µ)(xt − µ)
+t=1
+
+denotes the sample autocovariance of the approximating series. Also,
+
+ m
+γ (0)
+ γ m (1) 
+
+
+Eyy m
+=
+ ..  ,
+t
+ . 
+γ m (K)
+
+where γ m (h) is the theoretical covariance function of the series xm
+t . Then,
+consider the vector
+y mn = n1/2 [ȳy mn − E(ȳy mn )]
+as an approximation to
+
+
+ 
+
+γ̃(0)
+γ(0)
+ γ̃(1)   γ(1) 
+
+ 
+
+y n = n1/2  .  −  .  ,
+.
+.
+ .   . 
+γ̃(K)
+
+γ(K)
+
+where E(ȳy mn ) is the same as E(yy m
+t ) given above. The elements of the vector
+approximation y mn are clearly n1/2 (γ̃ mn (h) − γ̃ m (h)). Note that the elements
+of y n are based on the linear process xt , whereas the elements of y mn are
+based on the m-dependent linear process xm
+t . To obtain a limiting distribution
+for y n , we apply the Basic Approximation Theorem A.2 using y mn as our
+approximation. We now verify (i), (ii), and (iii) of Theorem A.2.
+
+
+
+=== PDF PAGE 535 | HEAD: 524 | Appendix A: Large Sample Theory | (i) First, let c be a (K +1)×1 vector of constants, and apply the cent ===
+524
+
+Appendix A: Large Sample Theory
+
+(i) First, let c be a (K +1)×1 vector of constants, and apply the central limit
+theorem to the (2m+K)-dependent series c0y mn using the Cramér–Wold
+device (A.28). We obtain
+d
+
+c0y mn = n1/2c0 [ȳy mn − E(ȳy mn )] → c0y m ∼ N (0, c0 Vmc),
+as n → ∞, where Vm is a matrix containing the finite analogs of the
+elements vpq defined in (A.53).
+(ii) Note that, since Vm → V as m → ∞, it follows that
+d
+
+c0y m → c0y ∼ N (0, c0 V c),
+so, by the Cramér–Wold device, the limiting (K + 1) × 1 multivariate
+normal variable is N (00, V ).
+(iii) For this condition, we can focus on the element-by-element components
+of
+
+P |yy n − y mn | >  .
+For example, using the Tchebycheff inequality, the h-th element of the
+probability statement can be bounded by
+n−2 var (γ̃(h) − γ̃ m (h))
+= −2 {n var γ̃(h) + n var γ̃ m (h) − 2n cov[γ̃(h), γ̃ m (h)]} .
+Using the results that led to (A.52), we see that the preceding expression
+approaches
+(vhh + vhh − 2vhh )/2 = 0,
+as m, n → ∞.
+t
+u
+To obtain a result comparable to Theorem A.6 for the autocorrelation
+function ACF, we note the following theorem.
+Theorem A.7 If xt is a stationary linear process of the form (1.29) satisfying
+the fourth moment condition (A.49), then for fixed K,
+
+
+
+
+
+ρb(1)
+ρ(1)
+ .. 
+ .  −1 
+ .  ∼ AN  ..  , n W  ,
+ρb(K)
+
+ρ(K)
+
+where W is the matrix with elements given by
+wpq =
+
+∞ 
+X
+u=−∞
+
+ρ(u + p)ρ(u + q) + ρ(u − p)ρ(u + q) + 2ρ(p)ρ(q)ρ2 (u)
+
+
+
+=== PDF PAGE 536 | HEAD: A.3 The Mean and Autocorrelation Functions | 525 |  | − 2ρ(p)ρ(u)ρ(u + q) − 2ρ(q)ρ(u)ρ(u + p) ===
+A.3 The Mean and Autocorrelation Functions
+
+525
+
+
+− 2ρ(p)ρ(u)ρ(u + q) − 2ρ(q)ρ(u)ρ(u + p)
+=
+
+∞
+X
+
+[ρ(u + p) + ρ(u − p) − 2ρ(p)ρ(u)]
+
+u=1
+
+× [ρ(u + q) + ρ(u − q) − 2ρ(q)ρ(u)],
+
+(A.54)
+
+where the last form is more convenient.
+Proof. To prove the theorem, we use the delta method4 for the limiting distribution of a function of the form
+g (x0 , x1 , . . . , xK ) = (x1 /x0 , . . . , xK /x0 )0 ,
+b(h), for h = 0, 1, . . . , K. Hence, using the delta method and
+where xh = γ
+Theorem A.6,
+g (b
+γ (0), γ
+b(1), . . . , γ
+b(K)) = (b
+ρ(1), . . . , ρb(K))0
+is asymptotically normal with mean vector (ρ(1), . . . , ρ(K))0 and covariance
+matrix
+n−1 W = n−1 DV D0 ,
+where V is defined by (A.53) and D is the (K + 1) × K matrix of partial
+derivatives
+
+
+−x1 x0 0 . . . 0
+
+1 
+ −x2 0 x0 . . . 0 
+D= 2 .
+.
+.
+.
+.
+.. .. . . .. 
+x0  ..
+
+−xK 0 0 . . . x0 ,
+Substituting γ(h) for xh , we note that D can be written as the patterned
+matrix
+
+1
+−ρρ IK ,
+D=
+γ(0)
+where ρ = (ρ(1), ρ(2), . . . , ρ(K))0 is the K × 1 matrix of autocorrelations and
+IK is the K × K identity matrix. Then, it follows from writing the matrix V
+in the partitioned form
+
+
+v v0
+V = 00 1
+v 1 V22
+that
+
+
+W = γ −2 (0) v00ρρ0 − ρv 01 − v 1ρ0 + V22 ,
+where v 1 = (v10 , v20 , . . . , vK0 )0 and V22 = {vpq ; p, q = 1, . . . , K}. Hence,
+4
+
+The delta method states that if a k-dimensional vector sequence xn ∼
+AN (µ
+µ, a2n Σ), with an → 0, and g (x
+x) is an r × 1 continuously differentiable vector
+function of x, then g (x
+xn ) ∼ AN (gg (µ
+µ), a2n DΣD0 ) where D is the r × k matrix with
+∂gi (x )
+elements dij = ∂xj µ .
+
+
+
+=== PDF PAGE 537 | HEAD: 526 | Appendix A: Large Sample Theory |  |  ===
+526
+
+Appendix A: Large Sample Theory
+
+
+
+wpq = γ −2 (0) vpq − ρ(p)v0q − ρ(q)vp0 + ρ(p)ρ(q)v00
+=
+
+∞ 
+X
+
+ρ(u)ρ(u − p + q) + ρ(u − p)ρ(u + q) + 2ρ(p)ρ(q)ρ2 (u)
+u=−∞
+
+− 2ρ(p)ρ(u)ρ(u + q) − 2ρ(q)ρ(u)ρ(u − p) .
+
+Interchanging the summations, we get the wpq specified in the statement of
+the theorem, finishing the proof.
+t
+u
+Specializing the theorem to the case of interest in this chapter, we note
+that if {xt } is iid with finite fourth moment, then wpq = 1 for p = q and
+is zero otherwise. In this case, for h = 1, . . . , K, the ρb(h) are asymptotically
+independent and jointly normal with
+ρb(h) ∼ AN (0, n−1 ).
+
+(A.55)
+
+This justifies the use of (1.36) and the discussion below it as a method for
+testing whether a series is white noise.
+For the cross-correlation, it has been noted that the same kind of approximation holds and we quote the following theorem for the bivariate case,
+which can be proved using similar arguments (see Brockwell and Davis, 1991,
+p. 410).
+Theorem A.8 If
+xt =
+
+∞
+X
+
+αj wt−j,1
+
+j=−∞
+
+and
+yt =
+
+∞
+X
+
+βj wt−j,2
+
+j=−∞
+
+are two linear processes of the form with absolutely summable coefficients and
+the two white noise sequences are iid and independent of each other with variances σ12 and σ22 , then for h ≥ 0,
+
+
+X
+−1
+ρx (j)ρy (j)
+(A.56)
+ρbxy (h) ∼ AN ρxy (h), n
+j
+
+and the joint distribution of (b
+ρxy (h), ρbxy (k))0 is asymptotically normal with
+mean vector zero and
+X
+cov (b
+ρxy (h), ρbxy (k)) = n−1
+ρx (j)ρy (j + k − h).
+(A.57)
+j
+
+Again, specializing to the case of interest in this chapter, as long as at
+least one of the two series is white (iid) noise, we obtain
+
+ρbxy (h) ∼ AN 0, n−1 ,
+(A.58)
+which justifies Property 1.2.
+
+
+
+=== PDF PAGE 538 | HEAD: Appendix B | Time Domain Theory | B.1 Hilbert Spaces and the Projection Theorem | Most of the material on mean ===
+Appendix B
+Time Domain Theory
+
+B.1 Hilbert Spaces and the Projection Theorem
+Most of the material on mean square estimation and regression can be embedded in a more general setting involving an inner product space that is
+also complete (that is, satisfies the Cauchy condition). Two examples P
+of inner
+xi yi∗ ,
+products are E(xy ∗ ), where the elements are random variables, and
+where the elements are sequences. These examples include the possibility of
+complex elements, in which case, ∗ denotes the conjugation. We denote an inner product, in general, by the notation hx, yi. Now, define an inner product
+space by its properties, namely,
+∗
+
+(i) hx, yi = hy, xi
+(ii) hx + y, zi = hx, zi + hy, zi
+(iii) hαx, yi = α hx, yi
+(iv) hx, xi = kxk2 ≥ 0
+(v) hx, xi = 0 iff x = 0.
+We introduced the notation k · k for the norm or distance in property (iv).
+The norm satisfies the triangle inequality
+kx + yk ≤ kxk + kyk
+
+(B.1)
+
+and the Cauchy–Schwarz inequality
+| hx, yi |2 ≤ kxk2 kyk2 ,
+
+(B.2)
+
+which we have seen before for random variables in (A.35). Now, a Hilbert
+space, H, is defined as an inner product space with the Cauchy property. In
+other words, H is a complete inner product space. This means that every
+Cauchy sequence converges in norm; that is, xn → x ∈ H if an only if kxn −
+xm k → 0 as m, n → ∞. This is just the L2 completeness Theorem A.1 for
+random variables.
+
+
+
+=== PDF PAGE 539 | HEAD: 528 | Appendix B: Time Domain Theory | For a broad overview of Hilbert space techniques that are useful in sta ===
+528
+
+Appendix B: Time Domain Theory
+
+For a broad overview of Hilbert space techniques that are useful in statistical inference and in probability, see Small and McLeish (1994). Also, Brockwell
+and Davis (1991, Chapter 2) is a nice summary of Hilbert space techniques
+that are useful in time series analysis. In our discussions, we mainly use the
+projection theorem (Theorem B.1) and the associated orthogonality principle
+as a means for solving various kinds of linear estimation problems.
+Theorem B.1 (Projection Theorem) Let M be a closed subspace of the
+Hilbert space H and let y be an element in H. Then, y can be uniquely represented as
+y = yb + z,
+(B.3)
+where yb belongs to M and z is orthogonal to M; that is, hz, wi = 0 for all w
+in M. Furthermore, the point yb is closest to y in the sense that, for any w in
+M, ky − wk ≥ ky − ybk, where equality holds if and only if w = yb.
+We note that (B.3) and the statement following it yield the orthogonality
+property
+hy − yb, wi = 0
+(B.4)
+for any w belonging to M, which can sometimes be used easily to find an
+expression for the projection. The norm of the error can be written as
+ky − ybk2 = hy − yb, y − ybi
+= hy − yb, yi − hy − yb, ybi
+= hy − yb, yi
+
+(B.5)
+
+because of orthogonality.
+Using the notation of Theorem B.1, we call the mapping PM y = yb, for
+y ∈ H, the projection mapping of H onto M. In addition, the closed span of
+a finite set {x1 , . . . , xn } of elements in a Hilbert space, H, is defined to be
+the set of all linear combinations w = a1 x1 + · · · + an xn , where a1 , . . . , an
+are scalars. This subspace of H is denoted by M = sp{x1 , . . . , xn }. By the
+projection theorem, the projection of y ∈ H onto M is unique and given by
+PM y = a1 x1 + · · · + an xn ,
+where {a1 , . . . , an } are found using the orthogonality principle
+hy − PM y, xj i = 0 j = 1, . . . , n.
+Evidently, {a1 , . . . , an } can be obtained by solving
+n
+X
+
+ai hxi , xj i = hy, xj i
+
+j = 1, . . . , n.
+
+(B.6)
+
+i=1
+
+When the elements of H are vectors, this problem is the linear regression
+problem.
+
+
+
+=== PDF PAGE 540 | HEAD: B.1 Hilbert Spaces and the Projection Theorem | 529 | Example B.1 Linear Regression Analysis | For the regress ===
+B.1 Hilbert Spaces and the Projection Theorem
+
+529
+
+Example B.1 Linear Regression Analysis
+For the regression model introduced in §2.2, we want to find the regression
+coefficients βi that minimize the residual sum of squares. Consider the vectors y = (y1 , . . . , yn )0 and z i = (z1i , . . . , zni )0 , for i = 1, . . . , q and the inner
+product
+n
+X
+zti yt = z 0i y .
+hzz i , y i =
+t=1
+
+We solve the problem of finding a projection of the observed y on the linear
+space spanned by β1z 1 + · · · + βq z q , that is, linear combinations of the z i .
+The orthogonality principle gives
+q
+D
+E
+X
+y−
+βiz i , z j = 0
+i=1
+
+for j = 1, . . . , q. Writing the orthogonality condition, as in (B.6), in vector
+form gives
+q
+X
+y 0z j =
+βiz 0iz j j = 1, . . . , q,
+(B.7)
+i=1
+
+which can be written in the usual matrix form by letting Z = (zz 1 , . . . , z q ),
+which is assumed to be full rank. That is, (B.7) can be written as
+y 0 Z = β 0 (Z 0 Z),
+
+(B.8)
+
+where β = (β1 , . . . , βq )0 . Transposing both sides of (B.8) provides the solution for the coefficients,
+βb = (Z 0 Z)−1 Z 0y .
+The mean-square error in this case would be
+y−
+
+q
+X
+i=1
+
+2
+
+βbiz i
+
+q
+q
+D
+E
+X
+X
+b0 Z 0y ,
+= y−
+βbiz i , y = hyy , y i −
+βbi hzz i , y i = y 0y − β
+i=1
+
+i=1
+
+which is in agreement with §2.2.
+The extra generality in the above approach hardly seems necessary in
+the finite dimensional case, where differentiation works perfectly well. It is
+convenient, however, in many cases to regard the elements of H as infinite
+dimensional, so that the orthogonality principle becomes of use. For example,
+the projection of the process {xt ; t = 0 ± 1, ±2, . . .} on the linear manifold
+spanned by all filtered convolutions of the form
+x
+bt =
+
+∞
+X
+
+ak xt−k
+
+k=−∞
+
+would be in this form.
+There are some useful results, which we state without proof, pertaining to
+projection mappings.
+
+
+
+=== PDF PAGE 541 | HEAD: 530 | Appendix B: Time Domain Theory | Theorem B.2 Under established notation and conditions: | (i) PM (ax + b ===
+530
+
+Appendix B: Time Domain Theory
+
+Theorem B.2 Under established notation and conditions:
+(i) PM (ax + by) = aPM x + bPM y, for x, y ∈ H, where a and b are scalars.
+(ii) If ||yn − y|| → 0, then PM yn → PM y, as n → ∞.
+(iii) w ∈ M if and only if PM w = w. Consequently, a projection mapping
+2
+= PM , in the sense that,
+can be characterized by the property that PM
+for any y ∈ H, PM (PM y) = PM y.
+(iv) Let M1 and M2 be closed subspaces of H. Then, M1 ⊆ M2 if and only
+if PM1 (PM2 y) = PM1 y for all y ∈ H.
+(v) Let M be a closed subspace of H and let M⊥ denote the orthogonal
+complement of M. Then, M⊥ is also a closed subspace of H, and for
+any y ∈ H, y = PM y + PM⊥ y.
+Part (iii) of Theorem B.2 leads to the well-known result, often used in
+linear models, that a square matrix M is a projection matrix if and only
+if it is symmetric and idempotent (that is, M 2 = M ). For example, using
+the notation of Example B.1 for linear regression, the projection of y onto
+sp{zz 1 , . . . , z q }, the space generated by the columns of Z, is PZ (yy ) = Z βb =
+Z(Z 0 Z)−1 Z 0y . The matrix M = Z(Z 0 Z)−1 Z 0 is an n × n, symmetric and
+idempotent matrix of rank q (which is the dimension of the space that M
+projects y onto). Parts (iv) and (v) of Theorem B.2 are useful for establishing
+recursive solutions for estimation and prediction.
+By imposing extra structure, conditional expectation can be defined as a
+projection mapping for random variables in L2 with the equivalence relation
+that, for x, y ∈ L2 , x = y if Pr(x = y) = 1. In particular, for y ∈ L2 , if M is a
+closed subspace of L2 containing 1, the conditional expectation of y given M
+is defined to be the projection of y onto M, namely, EM y = PM y. This means
+that conditional expectation, EM , must satisfy the orthogonality principle of
+the Projection Theorem and that the results of Theorem B.2 remain valid
+(the most widely used tool in this case is item (iv) of the theorem). If we let
+M(x) denote the closed subspace of all random variables in L2 that can be
+written as a (measurable) function of x, then we may define, for x, y ∈ L2 ,
+the conditional expectation of y given x as E(y|x) = EM(x) y. This idea may
+be generalized in an obvious way to define the conditional expectation of y
+x) = EM(x) y. Of particular interest to
+given x = (x1 , . . . , xn ); that is E(y|x
+us is the following result which states that, in the Gaussian case, conditional
+expectation and linear prediction are equivalent.
+Theorem B.3 Under established notation and conditions, if (y, x1 , . . . , xn ) is
+multivariate normal, then
+E(y x1 , . . . , xn ) = Psp{1,x1 ,...,xn } y.
+Proof. First, by the projection theorem, the conditional expectation of y given
+x = {x1 , . . . , xn } is the unique element EM(x) y that satisfies the orthogonality
+principle,
+
+
+x).
+E y − EM(x) y w = 0 for all w ∈ M(x
+
+

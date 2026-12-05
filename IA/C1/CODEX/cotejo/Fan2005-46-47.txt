@@ -1,0 +1,85 @@
+2
+Characteristics of Time Series
+
+
+
+
+Statistical inference is about learning something that is unknown from the
+known. Time series analysis is no exception in this aspect. In order to
+achieve this, it is necessary to assume that at least some features of the un-
+derlying probability law are sustained over a time period of interest. This
+leads to the assumptions of diﬀerent types of stationarity, depending on
+the nature of the problem at hand. The dependence in the data marks the
+fundamental diﬀerence between time series analysis and classical statisti-
+cal analysis. Diﬀerent measures are employed to describe the dependence
+at diﬀerent levels to suit various practical needs. In this chapter, we intro-
+duce the most commonly used deﬁnitions for stationarity and dependence
+measures. We also make comments on when those deﬁnitions and measures
+are most relevant in practice.
+
+
+2.1 Stationarity
+2.1.1   Deﬁnition
+We introduce two types of stationarity, namely (weak) stationarity and
+strict stationarity, in this section. Both of them require that time series
+exhibit certain time-invariant behavior.
+Deﬁnition 2.1 A time series {Xt , t = 0, ±1, ±2, · · · } is stationary if
+E(Xt2 ) < ∞ for each t, and
+      (i) E(Xt ) is a constant, independent of t, and
+30      2. Characteristics of Time Series
+
+      (ii) Cov(Xt , Xt+k ) is independent of t for each k.
+Deﬁnition 2.2 A time series {Xt , t = 0, ±1, ±2, · · · } is strictly stationary
+if (X1 , · · · , Xn ) and (X1+k , · · · , Xn+k ) have the same joint distributions for
+any integer n ≥ 1 and any integer k.
+  The stationarity, which is often referred to as the weak stationarity in
+textbooks, assumes that only the ﬁrst two moments of time series are time-
+invariant and is generally weaker than the strict stationarity, provided that
+the process has ﬁnite second moments. Weak stationarity is primarily used
+for linear time series, such as ARMA processes, where we are mainly con-
+cerned with the linear relationships among variables at diﬀerent times. In
+fact, the assumption of stationarity suﬃces for most linear time series anal-
+ysis, such as in spectral analysis. In contrast, we have to look beyond the
+ﬁrst two moments if our focus is on nonlinear relationships. This explains
+why strict stationarity is often required in the context of nonlinear time
+series analysis.
+
+
+2.1.2    Stationary ARMA Processes
+It is obvious that a white noise process WN(0, σ 2 ) is stationary but not
+necessarily strictly stationary; see §1.3.1. In view of the discussion above,
+it is natural to use WN(0, σ 2 ) as a building block for general linear time
+series. For Gaussian time series, we need only to focus on the properties of
+the ﬁrst two moments, too. A stationary Gaussian process is also strictly
+stationary.
+   First, we consider moving average models. It is easy to see from (1.2) that
+any MA(q) process with ﬁnite q is stationary. Let us consider an MA(∞)
+model deﬁned as
+                                ∞
+                          Xt =      aj εt−j for all t,                   (2.1)
+                                     j=0
+                                    ∞
+where {εt } ∼ WN(0, σ ) and
+                         2
+                                       j=0 |aj | < ∞. Therefore
+
+                                              ∞
+                                              
+                          E|Xt | ≤ E|ε1 |           |aj | < ∞.
+                                              j=0
+
+This implies that the inﬁnite sum on the right-hand side of (2.1) converges
+in
+probability, and also in mean of order 1 as well as order 2, as the condition
+   j |aj | < ∞ implies    j aj < ∞. (Under the additional condition that
+                             2
+
+{εt } is independent, the inﬁnite sum also converges almost surely due to
+the Loève theorem; see Corollary 3, p. 117 of Chow and Teicher 1997.)
+Furthermore, EXt = 0, and
+                          ∞
+                                                                 ∞
+                                                                  
+     Cov(Xt , Xt+k ) =            aj ak E(εt−j , εt+k−l ) = σ 2         aj aj+|k| ,   (2.2)
+                          j,l=0                                   j=0
+

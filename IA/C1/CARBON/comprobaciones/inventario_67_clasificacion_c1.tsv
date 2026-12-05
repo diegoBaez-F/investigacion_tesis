@@ -1,0 +1,68 @@
+dir_relativo	archivo_normalizado	paginas_pdf	rol_respecto_c1	justificacion
+01_probabilidad_estadistica	Cover2006.pdf	774	FRONTERA_OPCIONAL	Teoría de la información y tasa de entropía; no requerida como base primaria de C1
+01_probabilidad_estadistica	Durrett2019.pdf	490	C1_RECTORA_R1_R3	Probabilidad en medida, E[Y|G], regularidad condicional, Birkhoff y Kolmogorov
+01_probabilidad_estadistica	Grimmett2001.pdf	608	C1_RESPALDO_R1_R3	Proyección en L2, procesos estacionarios y teorema ergódico débil/fuerte
+01_probabilidad_estadistica	Wasserman2004.pdf	459	DESCARTADA_C1	Condicionamiento elemental por densidades sin sigma-álgebras ni ergodicidad
+01_probabilidad_estadistica	Williams1991.pdf	265	C1_COMPLEMENTARIA_R1	Construcción geométrica L2 de E[Y|G], propiedades y filtraciones discretas
+02_series_temporales	Brockwell2016.pdf	428	DESCARTADA_POR_REDUNDANCIA	Versión introductoria superada en rigor para C1 por Brockwell1987
+02_series_temporales	Brockwell1987.pdf	530	C1_RECTORA_R2_COMP_R1	Procesos estacionarios, caracterización ACVF, E[Y|G] vs predicción lineal en L2 y series multivariadas
+02_series_temporales	Fan2005.pdf	565	C1_COMPLEMENTARIA_R3	Series no lineales ergódicas y coeficientes de mezcla alpha/beta/rho/phi/psi
+02_series_temporales	Hamilton1994.pdf	813	C1_RECTORA_R3_COMP_R2	Ergodicidad de media vs segundos momentos, VAR estacionarios y cadenas de Markov con cambios de régimen
+02_series_temporales	Shumway2011.pdf	606	C1_CONTRASTE_R2	Exposición aplicada limpia de CCF, series vectoriales y apéndices asintóticos (3.ª ed.)
+03_aprendizaje_estadistico	Bishop2006.pdf	758	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	Breiman2001.pdf	28	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	Chen2016.pdf	13	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	Friedman2001.pdf	44	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	Hastie2009.pdf	764	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	Mohri2012.pdf	427	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	Murphy2012.pdf	1098	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	Murphy2022.pdf	860	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+03_aprendizaje_estadistico	ShalevShwartz2014.pdf	449	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 03_aprendizaje_estadistico
+04_optimizacion_deep_learning	Bai2018.pdf	14	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+04_optimizacion_deep_learning	Bengio1994.pdf	10	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+04_optimizacion_deep_learning	Bishop2024.pdf	670	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+04_optimizacion_deep_learning	Boyd2004.pdf	714	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+04_optimizacion_deep_learning	Goodfellow2016.pdf	801	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+04_optimizacion_deep_learning	Hochreiter1997.pdf	46	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+04_optimizacion_deep_learning	Nocedal1999.pdf	651	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+04_optimizacion_deep_learning	Prince2023.pdf	541	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 04_optimizacion_deep_learning
+05_transformers	Bahdanau2015.pdf	15	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 05_transformers
+05_transformers	Kim2022.pdf	25	FRONTERA_C2_C5	Normalización reversible frente a desplazamiento de distribución; pertenece a C2/C5
+05_transformers	Lim2021.pdf	27	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 05_transformers
+05_transformers	Liu2024.pdf	25	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 05_transformers
+05_transformers	Nie2023.pdf	24	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 05_transformers
+05_transformers	Vaswani2017.pdf	11	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 05_transformers
+05_transformers	Zeng2023.pdf	8	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 05_transformers
+06_modelos_fundacionales_ts	Ansari2024.pdf	43	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Ansari2025.pdf	31	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Das2024.pdf	20	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Ekambaram2024.pdf	35	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Garza2024.pdf	12	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Goswami2024.pdf	38	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Hu2022.pdf	13	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Liang2024.pdf	12	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Pan2010.pdf	15	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Rasul2024.pdf	23	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Shi2025.pdf	33	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+06_modelos_fundacionales_ts	Woo2024.pdf	25	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 06_modelos_fundacionales_ts
+07_fisica_ia	Brunton2019.pdf	495	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 07_fisica_ia
+07_fisica_ia	Karniadakis2021.pdf	19	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 07_fisica_ia
+07_fisica_ia	Raissi2019.pdf	22	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 07_fisica_ia
+07_fisica_ia	Reichstein2019.pdf	10	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 07_fisica_ia
+07_fisica_ia	Thuerey2021.pdf	461	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 07_fisica_ia
+07_fisica_ia	Willard2023.pdf	35	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 07_fisica_ia
+08_evaluacion_y_calidad_aire	Bergmeir2018.pdf	18	FRONTERA_C3	Validación cruzada en series autorregresivas; pertenece a C3
+08_evaluacion_y_calidad_aire	Diebold1995.pdf	12	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 08_evaluacion_y_calidad_aire
+08_evaluacion_y_calidad_aire	Gneiting2011.pdf	38	FRONTERA_C2_C3	Funcionales puntuales óptimos según regla de pérdida (media condicional en L2 vs cuantiles/mediana en C2/C3)
+08_evaluacion_y_calidad_aire	Gneiting2007.pdf	20	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 08_evaluacion_y_calidad_aire
+08_evaluacion_y_calidad_aire	Hsieh2023.pdf	649	C1_COMPLEMENTARIA_R4	Filtrado de señales periódicas y efectos del promediado temporal por ventanas móviles
+08_evaluacion_y_calidad_aire	Hsieh2009.pdf	365	ILEGIBLE_DANADO	Archivo con errores de flujos comprimidos; suplido por Hsieh2023
+08_evaluacion_y_calidad_aire	Jolliffe2003.pdf	247	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 08_evaluacion_y_calidad_aire
+08_evaluacion_y_calidad_aire	Kuznetsov2016.pdf	24	FRONTERA_C3_C7	Aprendizaje bajo procesos no estacionarios y no mezclantes; delimita frontera con C3 y C7
+08_evaluacion_y_calidad_aire	Lerch2017.pdf	22	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 08_evaluacion_y_calidad_aire
+08_evaluacion_y_calidad_aire	Shmueli2010.pdf	22	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 08_evaluacion_y_calidad_aire
+08_evaluacion_y_calidad_aire	Sherman2011.pdf	297	FRONTERA_C6	Covarianza espaciotemporal continua; delimita frontera entre vector nodal (C1) y campo espacial (C6)
+08_evaluacion_y_calidad_aire	Tashman2000.pdf	14	FRONTERA_C3	Esquemas de evaluación fuera de muestra rolling/expanding; pertenece a C3
+08_evaluacion_y_calidad_aire	Vannitsem2018.pdf	348	FUERA_DE_ALCANCE_C1	Asignado a bloques posteriores (C2–C7) dentro de 08_evaluacion_y_calidad_aire
+08_evaluacion_y_calidad_aire	VonStorch1999.pdf	495	C1_COMPLEMENTARIA_R4	Inhomogeneidades observacionales, asimetría física de CCF, cicloestacionariedad y tiempo de decorrelación
+08_evaluacion_y_calidad_aire	Wilks2006.pdf	649	C1_RECTORA_R4	Distribuciones positivas asimétricas, cadenas de Markov, varianza finita de media temporal y ciclos armónicos

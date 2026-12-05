@@ -1,0 +1,11 @@
+Adenda U02-A | medias de U = 0, Cov(U) = 5 I_4
+Adenda U02-A | evento compartido = 1/2, producto = 1/4
+Adenda U02-A | W_j = B_j, Var(W_j) = 5/2, ley conjunta = producto
+C1-U03-06 | rango = 1, cuatro identidades de Penrose verificadas
+C1-U03-06 | (a, b1, b2) = (-6/5, 3/5, 6/5), predictor = 3V, ECM = 1
+C1-U03-07 | momentos normales exactos [1, 0, 1, 0, 3]
+C1-U03-07 | Cov(X,Y) = 0, ECM condicional = 1, ECM afín = 3, brecha = 2
+C1-U03-08 | media incondicional y de cada historia = 0
+C1-U03-08 | ley incondicional uniforme en {−2,−1,1,2}; varianza = 5/2
+C1-U03-08 | historia observada: ley uniforme en {−A,+A}; varianza = A²
+Todos los controles exactos pasaron.

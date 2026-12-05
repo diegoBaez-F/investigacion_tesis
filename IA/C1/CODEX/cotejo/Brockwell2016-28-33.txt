@@ -1,0 +1,318 @@
+                  1.4   Stationary Models and the Autocorrelation Function                                             13
+
+
+1.4 Stationary Models and the Autocorrelation Function
+                        Loosely speaking, a time series {Xt , t = 0, ±1, . . .} is said to be stationary if it has sta-
+                        tistical properties similar to those of the “time-shifted” series {Xt+h , t = 0, ±1, . . .},
+                        for each integer h. Restricting attention to those properties that depend only on the
+                        first- and second-order moments of {Xt }, we can make this idea precise with the
+                        following definitions.
+
+
+     Definition 1.4.1    Let {Xt } be a time series with E(Xt2 ) < ∞. The mean function of {Xt } is
+                                   μX (t) = E(Xt ).
+                         The covariance function of {Xt } is
+                                   γX (r, s) = Cov(Xr , Xs ) = E[(Xr − μX (r))(Xs − μX (s))]
+                         for all integers r and s.
+
+
+
+
+     Definition 1.4.2    {Xt } is (weakly) stationary if
+                                   (i) μX (t) is independent of t,
+                         and
+                                   (ii) γX (t + h, t) is independent of t for each h.
+
+
+                        Remark 1. Strict stationarity of a time series {Xt , t = 0, ±1, . . .} is defined by the
+                        condition that (X1 , . . . , Xn ) and (X1+h , . . . , Xn+h ) have the same joint distributions for
+                        all integers h and n > 0. It is easy to check that if {Xt } is strictly stationary and EXt2 <
+                        ∞ for all t, then {Xt } is also weakly stationary (Problem 1.3). Whenever we use the
+                        term stationary we shall mean weakly stationary as in Definition 1.4.2, unless we
+                        specifically indicate otherwise.                                                                
+
+
+                        Remark 2. In view of condition (ii), whenever we use the term covariance function
+                        with reference to a stationary time series {Xt } we shall mean the function γX of one
+                        variable, defined by
+                                 γX (h) := γX (h, 0) = γX (t + h, t).
+                        The function γX (·) will be referred to as the autocovariance function and γX (h) as its
+                        value at lag h.                                                                       
+
+
+
+     Definition 1.4.3    Let {Xt } be a stationary time series. The autocovariance function (ACVF) of
+                         {Xt } at lag h is
+                                   γX (h) = Cov(Xt+h , Xt ).
+                         The autocorrelation function (ACF) of {Xt } at lag h is
+                                              γX (h)
+                                   ρX (h) ≡          = Cor(Xt+h , Xt ).
+                                              γX (0)
+14        Chapter 1   Introduction
+
+
+                      In the following examples we shall frequently use the easily verified linearity prop-
+                      erty of covariances, that if EX 2 < ∞, EY 2 < ∞, EZ 2 < ∞ and a, b, and c are any
+                      real constants, then
+                               Cov(aX + bY + c, Z) = a Cov(X, Z) + b Cov(Y, Z).
+
+     Example 1.4.1    iid Noise
+
+                      If {Xt } is iid noise and E(Xt2) = σ 2 < ∞, then the first requirement of Def-
+                      inition 1.4.2 is obviously satisfied, since E(Xt ) = 0 for all t. By the assumed
+                      independence,
+                                               ⎧
+                                               ⎨σ 2 , if h = 0,
+                               γX (t + h, t) =
+                                               ⎩0,    if h = 0,
+                      which does not depend on t. Hence iid noise with finite second moment is stationary.
+                      We shall use the notation
+                               {Xt } ∼ IID 0, σ 2
+                      to indicate that the random variables Xt are independent and identically distributed
+                      random variables, each with mean 0 and variance σ 2 .
+                                                                                                        
+
+     Example 1.4.2    White Noise
+                      If {Xt } is a sequence of uncorrelated random variables, each with zero mean and
+                      variance σ 2 , then clearly {Xt } is stationary with the same covariance function as the
+                      iid noise in Example 1.4.1. Such a sequence is referred to as white noise (with mean
+                      0 and variance σ 2 ). This is indicated by the notation
+
+                               {Xt } ∼ WN 0, σ 2 .
+
+                      Clearly, every IID 0, σ 2 sequence is WN 0, σ 2 but not conversely (see Problem 1.8
+                      and the ARCH(1) process of Section 11.3).
+                                                                                                       
+
+     Example 1.4.3    The Random Walk
+                      If {St } is the random walk defined in Example 1.3.3 with {Xt } as in Example 1.4.1,
+                      then ESt = 0, E(St2 ) = tσ 2 < ∞ for all t, and, for h ≥ 0,
+                                  γS (t + h, t) = Cov(St+h , St )
+                                               = Cov(St + Xt+1 + · · · + Xt+h , St )
+                                               = Cov(St , St )
+                                               = tσ 2 .
+                      Since γS (t + h, t) depends on t, the series {St } is not stationary.
+                                                                                                           
+          1.4   Stationary Models and the Autocorrelation Function                                    15
+
+
+Example 1.4.4   First-Order Moving Average or MA(1) Process
+                Consider the series defined by the equation
+                        Xt = Zt + θZt−1 ,      t = 0, ±1, . . . ,                                 (1.4.1)
+                where {Zt } ∼ WN 0, σ 2 and θ is a real-valued constant. From (1.4.1) we see that
+                EXt = 0, EXt2 = σ 2 (1 + θ 2 ) < ∞, and
+                                       ⎧ 2
+                                       ⎪
+                                       ⎪ σ 1 + θ 2 , if h = 0,
+                                       ⎨
+                       γX (t + h, t) = σ 2 θ,           if h = ±1,
+                                       ⎪
+                                       ⎪
+                                       ⎩
+                                         0,             if |h| > 1.
+                Thus the requirements of Definition 1.4.2 are satisfied, and {Xt } is stationary. The
+                autocorrelation function of {Xt } is
+                                  ⎧
+                                  ⎪
+                                  ⎪ 1,               if h = 0,
+                                  ⎨
+                        ρX (h) = θ/ 1 + θ 2 , if h = ±1,                                       (1.4.2)
+                                  ⎪
+                                  ⎪
+                                  ⎩
+                                    0,               if |h| > 1.
+                                                                                                    
+
+Example 1.4.5   First-Order Autoregression or AR(1) Process
+                Let us assume now that {Xt } is a stationary series satisfying the equations
+                        Xt = φXt−1 + Zt ,      t = 0, ±1, . . . ,                                 (1.4.3)
+                where {Zt } ∼ WN(0, σ 2 ), |φ| < 1, and Zt is uncorrelated with Xs for each s < t. (We
+                shall show in Section 2.2 that there is in fact exactly one such solution of (1.4.3).) By
+                taking expectations on each side of (1.4.3) and using the fact that EZt = 0, we see at
+                once that
+                        EXt = 0.
+                To find the autocorrelation function of {Xt } we multiply each side of (1.4.3) by Xt−h
+                (h > 0) and then take expectations to get
+
+                          γX (h) = Cov(Xt , Xt−h )
+                                 = Cov(φXt−1 , Xt−h ) + Cov(Zt , Xt−h )
+                                 = φγX (h − 1) + 0 = · · · = φ h γX (0).
+
+                Observing that γ (h) = γ (−h) and using Definition 1.4.3, we find that
+
+                                   γX (h)
+                        ρX (h) =          = φ |h| ,   h = 0, ±1, . . . .
+                                   γX (0)
+                It follows from the linearity of the covariance function in each of its arguments and
+                the fact that Zt is uncorrelated with Xt−1 that
+                        γX (0) = Cov(Xt , Xt ) = Cov(φXt−1 + Zt , φXt−1 + Zt ) = φ 2 γX (0) + σ 2
+                and hence that γX (0) = σ 2 / 1 − φ 2 .
+                                                                                                      
+16          Chapter 1   Introduction
+
+
+                        1.4.1 The Sample Autocorrelation Function
+                        Although we have just seen how to compute the autocorrelation function for a few
+                        simple time series models, in practical problems we do not start with a model, but
+                        with observed data {x1 , x2 , . . . , xn }. To assess the degree of dependence in the data
+                        and to select a model for the data that reflects this, one of the important tools we use
+                        is the sample autocorrelation function (sample ACF) of the data. If we believe that
+                        the data are realized values of a stationary time series {Xt }, then the sample ACF will
+                        provide us with an estimate of the ACF of {Xt }. This estimate may suggest which of
+                        the many possible stationary time series models is a suitable candidate for representing
+                        the dependence in the data. For example, a sample ACF that is close to zero for all
+                        nonzero lags suggests that an appropriate model for the data might be iid noise. The
+                        following definitions are natural sample analogues of those for the autocovariance and
+                        autocorrelation functions given earlier for stationary time series models.
+
+
+
+     Definition 1.4.4    Let x1 , . . . , xn be observations of a time series. The sample mean of x1 , . . . , xn is
+                                               n
+                                          1
+                                   x̄ =             xt .
+                                          n
+                                              t=1
+                         The sample autocovariance function is
+                                                         n−|h|
+                                                    −1
+                                   γ̂ (h) := n                   (xt+|h| − x̄)(xt − x̄),   −n < h < n.
+                                                           t=1
+                         The sample autocorrelation function is
+                                               γ̂ (h)
+                                   ρ̂(h) =            ,          −n < h < n.
+                                               γ̂ (0)
+
+
+
+                        Remark 3. For h ≥ 0, γ̂ (h) is approximately equal to the sample covariance of the n−
+                        h pairs of observations (x1 , x1+h ), (x2 , x2+h ), . . . , (xn−h , xn ). The difference arises from
+                        use of the divisor n instead of n − h and the subtraction of the overall mean, x̄, from
+                        each factor of the summands. Use of the divisor n ensures that the sample covariance
+                        matrix Ŵ̂n := [γ̂ (i − j)]ni,j=1 is nonnegative definite (see Section 2.4.2).
+
+                        Remark 4. Like the sample covariance matrix defined in Remark 3, the sample
+                        correlation matrix R̂n := [ρ̂(i − j)]ni,j=1 is nonnegative definite. Each of its diagonal
+                        elements is equal to 1, since ρ̂(0) = 1.                                               
+
+
+      Example 1.4.6     Figure 1-12 shows a simulated sequence of 200 iid normal random variables with
+                        mean 0 and variance 1 (called an IID N(0, 1) sequence). Figure 1-13 shows the
+                        corresponding sample autocorrelation function at lags 0, 1, . . . , 40. Since ρ(h) = 0 for
+                        h > 0, one would also expect the corresponding sample autocorrelations to be near 0. It
+                        can be shown, in fact, that for iid noise with finite variance, the sample autocorrelations
+                        ρ̂(h), h > 0, are approximately IID N(0, 1/n) for n large (see Brockwell and
+                        Davis (1991) p. 222). Hence, approximately  √        95 % of the sample autocorrelations
+                        should fall between the bounds ±1.96/ n (since 1.96 is the 0.975 quantile of the
+                        1.4    Stationary Models and the Autocorrelation Function                                   17
+
+
+
+
+                               3
+                               2
+                               1
+                               0
+                               −1
+                               −2
+
+
+
+
+             Figure 1-12
+200 simulated values of IID
+              N(0,1) noise            0            50              100              150          200
+                                    1.0
+                                    0.8
+                                    0.6
+                               ACF
+                               0.4  0.2
+                                    0.0
+
+
+
+
+             Figure 1-13
+The sample autocorrelation
+    function for the data of
+  Figure 1-12 showing√   the              0             10             20             30            40
+       bounds ±1.96/ n                                                Lag
+
+
+
+                               standard normal distribution). Therefore, in Figure 1-13 we would expect roughly
+                               40(0.05) = 2 values to fall outside the bounds. To simulate IID N(0, 1) noise in
+                               ITSM, select File>Project>New>Univariate then Model>Simulate. In
+                               the resulting dialog box, enter 200 for the required Number of Observations.
+                               (The remaining entries in the dialog box can be left as they are, since the model
+                               assumed by ITSM, until you enter another, is IID N(0, 1) noise. If you wish to
+                               reproduce exactly the same sequence at a later date, record the Random Number
+                               Seed for later use. By specifying different values for the random number seed you can
+                               generate independent realizations of your time series.) Click on OK and you will see the
+                               graph of your simulated series. To see its sample autocorrelation function together with
+                               the autocorrelation function of the model that generated it, click on the third yellow
+                               button at the top of the screen and you will see the two graphs superimposed
+                                                                                                        √     (with the
+                               latter in red.) The horizontal lines on the graph are the bounds ±1.96/ n.
+                                                                                                                     
+18               Chapter 1     Introduction
+
+
+
+
+                                 1.0
+                                 0.8
+                                 0.6
+                                0.4
+                               ACF
+                                 0.2
+                                 0.0
+
+
+
+
+             Figure 1-14
+                                  −0.2
+
+
+
+
+The sample autocorrelation
+ function for the Australian
+red wine sales showing√  the             0                10             20               30               40
+        bounds ±1.96/ n                                                 Lag
+
+
+
+                               Remark 5. The sample autocovariance and autocorrelation functions can be com-
+                               puted for any data set {x1 , . . . , xn } and are not restricted to observations from a
+                               stationary time series. For data containing a trend, |ρ̂(h)| will exhibit slow decay as
+                               h increases, and for data with a substantial deterministic periodic component, |ρ̂(h)|
+                               will exhibit similar behavior with the same periodicity. (See the sample ACF of the
+                               Australian red wine sales in Figure 1-14 and Problem 1.9.) Thus ρ̂(·) can be useful as
+                               an indicator of nonstationarity (see also Section 6.1).                              
+
+
+
+                               1.4.2 A Model for the Lake Huron Data
+                               As noted earlier, an iid noise model for the residuals { y1 , . . . , y98 } obtained by fitting
+                               a straight line to the Lake Huron data in Example 1.3.5 appears to be inappropriate.
+                               This conclusion is confirmed by the sample ACF of the residuals           √(Figure 1-15), which
+                               has three of the first 40 values well outside the bounds ±1.96/ 98.
+                                     The roughly geometric decay of the first few sample autocorrelations (with
+                               ρ̂(h + 1)/ρ̂(h) ≈ 0.7) suggests that an AR(1) series (with φ ≈ 0.7) might pro-
+                               vide a reasonable model for these residuals. (The form of the ACF for an AR(1) process
+                               was computed in Example 1.4.5.)
+                                     To explore the appropriateness of such a model, consider the points ( y1 , y2 ),
+                               ( y2 , y3 ), . . . , ( y97 , y98 ) plotted in Figure 1-16. The graph does indeed suggest a linear
+                               relationship between yt and yt−1 . Using simple least squares estimation to fit a straight
+                               line of the form yt = ayt−1 , we obtain the model
+                                             Yt = 0.791Yt−1 + Zt ,                                                      (1.4.4)
+
+                               where {Zt } is iid noise with variance 98                      2
+                                                                         t=2 (yt − 0.791yt−1 ) /97 = 0.5024. The sample
+                               ACF of the estimated noise√sequence zt = yt − 0.791yt−1 , t = 2, . . . , 98, is slightly
+                               outside the bounds ±1.96/ 97 at lag 1 (ρ̂(1) = 0.216), but it is inside the bounds for
+                               all other lags up to 40. This check that the estimated noise sequence is consistent with
+                               the iid assumption of (1.4.3) reinforces our belief in the fitted model. More goodness
+

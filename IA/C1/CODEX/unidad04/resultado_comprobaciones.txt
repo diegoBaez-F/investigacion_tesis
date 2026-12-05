@@ -1,0 +1,7 @@
+C1-U04-04 | A aditivo en {−1,+1}, N=5: Var(media) = 1 + 1/5
+C1-U04-07 | amplitud compartida, N=5: Var(media) = 5/10; media de cuadrados = A²; ECM respecto de 5/2 = 9/4
+C1-U04-04/07 | fase uniforme, periodo 2: γ(h) = (−1)^h; Var(media) = 0 si N es par y 1/N² si N es impar
+C1-U04-05 | muestra (−1,0,1): γ̂(2) = −1/3 con N y −1 con N−h; determinante correspondiente a N−h = −5/9
+C1-U04-06 | dos canales iid: covarianza cruzada poblacional = 0; promedio contemporáneo del producto = B
+C1-U04-07 | V_t = A(ε_t + ε_{t−1}): esperanza de producto a h=1 condicionada en A = A²; γ(1) = 5/2
+Todos los controles exactos pasaron.

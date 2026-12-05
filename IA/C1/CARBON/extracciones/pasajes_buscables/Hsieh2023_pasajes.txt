@@ -1,0 +1,2495 @@
+=== PDF PAGE 50 | HEAD: 2.8 Median and Median Absolute Deviation | 2.8 | 29 ===
+2.8 Median and Median Absolute Deviation
+
+2.8
+
+29
+
+Median and Median Absolute Deviation
+A
+
+In the last few decades, there has been increasing usage of robust statistics to
+alleviate weaknesses in traditional statistical estimators (Wilcox, 2004). Traditional statistical methods commonly make assumptions (e.g. the random variables obey a Gaussian distribution) that may not be valid for some datasets,
+leading to poor statistical estimates. Statistical methods that perform poorly
+when the underlying assumptions are not satisfied are called non-robust. Robust
+methods are designed to work well with a broad range of datasets.
+Another weakness is referred to as being non-resistant to outliers in the
+data – an outlier being an extreme data value arising from a measurement or
+recording error, or from an abnormal event. For instance, someone entering
+data by hand may misread ‘.100’ as ‘100’, and ends up entering a number a
+thousand times larger than the actual value. Non-resistant methods yield poor
+estimates when given even a small number of outliers. Resistant methods are
+designed to work well even when the datasets contain outliers.
+It is desirable to have methods that are robust and resistant. Some authors,
+such as Wilks (2011), make a distinction between robustness and resistance.
+However, since most methods that are robust are also resistant, and vice versa,
+many authors do not make a distinction between robustness and resistance and
+simply refer to all such methods as robust methods.
+While the mean and standard deviation are the most common estimators
+of location and scale (or spread) of the data, they are not resistant to outliers.
+Suppose student A made seven repeated measurements in a laboratory experiment, recording the values (arranged in ascending order): 1.0, 1.2, 1.2, 1.3, 1.5,
+1.7 and 1.8. His lab partner, student B, also recorded the same measurements
+but mistakenly typed in ‘18.’ instead of ‘1.8’ for the final data point. The mean
+computed by A was 1.386, but was 3.700 by B. The computed standard deviation was 0.291 by A and 6.310 by B. Clearly, the mean and standard deviation
+are non-resistant to outliers.
+A robust/resistant alternative to the mean is the median, defined as the
+middle value of a population or a sample of measurements sorted in ascending
+order. In the above example of seven measurements, the middle is the fourth
+measurement, namely 1.3, as there are three measurements above and three
+below. What happens if there is an even number of data points? Suppose we
+drop the seventh data point and are left with six measurements. Then the third
+and fourth are the two middle points, and we take the average of these two
+values, that is, (1.2 + 1.3)/2 = 1.25, as the median. Thus, the median is defined
+to be the middle value if N , the number of data points, is odd, and to be the
+average of the two middle values if N is even.
+Let us return to the example with the students each recording seven measurements. Student A’s mean was 1.386 and his median was 1.3, while student
+B’s mean was 3.700 and his median was 1.3. Thus, with a completely erroneous
+seventh data point, student B managed to obtain the same median value as
+student A.
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 51 | HEAD: 30 | 2 Basics | The breakdown point of a statistical estimator is the proportion of incorrect | data points, f ===
+30
+
+2 Basics
+
+The breakdown point of a statistical estimator is the proportion of incorrect
+data points, for example data points with arbitrarily high or low values, the
+estimator can handle before giving a completely incorrect result. For the mean,
+the breakdown point is 0, since the mean cannot handle even one single incorrect
+data point. In contrast, the median has a breakdown point of 50%. For instance,
+if the above example has values recorded as 1.0, 1.2, 1.2, 1.3, 999, 999 and 999,
+the median will still be 1.3.
+A robust and resistant substitute for the standard deviation is the median
+absolute deviation (MAD), defined by
+MAD = median(|x − median(x)|),
+
+(2.46)
+
+with a breakdown point of 50%. The deviations, x − median(x), are around the
+median instead of the mean, and computing the absolute value avoids squaring
+the deviations in the standard deviation formula (2.28), which amplifies the
+large deviations.
+For student A, with median = 1.3, his deviations x − median(x) = −0.3,
+−0.1, −0.1, 0.0, 0.2, 0.4 and 0.5, and the absolute deviations sorted in ascending
+order are 0.0, 0.1, 0.1, 0.2, 0.3, 0.4 and 0.5, with MAD = 0.2. For student B,
+the absolute deviations arranged in ascending order are 0.0, 0.1, 0.1, 0.2, 0.3,
+0.4 and 16.7, again with MAD = 0.2.
+Unlike the mean and standard deviation, there are no simple online learning
+algorithms for the median and MAD, that is, algorithms where one can erase
+the old data as new data arrive to update the estimator.
+In this book, MAD stands for median absolute deviation around the median.
+Other estimators with the same acronym MAD can be defined, for example,
+mean absolute deviation around the mean, mean absolute deviation around the
+median or even median absolute deviation around the mean (though this final
+one is not commonly used).
+
+2.9
+
+Quantiles A
+
+Often one is interested in finding a value xα where P (x ≤ xα ) = α for a
+given value of α, with 0 ≤ α ≤ 1. For instance, one may want to know the
+value x0.95 where 95% of the distribution lies below the value x0.95 – that is,
+finding the 95th percentile. As the cumulative probability distribution function
+F (xα ) ≡ P (x ≤ xα ) from (2.14) is a monotonically increasing function, it has
+an inverse function F −1 (α). F −1 (α) is the value of xα where F (xα ) = α. We
+call qα ≡ xα the α quantile of F .
+Figure 2.3 illustrates how to obtain a quantile value from a cumulative distribution function F (x). Along the ordinate axis, we locate the value 0.95. To
+find F −1 (0.95), we simply look at the intersection between the cumulative distribution curve and the horizontal line with ordinate = 0.95, leading to the value
+of the quantile q0.95 along the abscissa. F −1 (0.5) = q0.5 is simply the median,
+with 50% of the x values distributed above and 50% below the median.
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 52 | HEAD: 31 | 2.9 Quantiles | 1 | 0.9 ===
+31
+
+2.9 Quantiles
+
+1
+0.9
+0.8
+0.7
+0.6
+
+F(x)
+
+Figure 2.3 A
+cumulative
+distribution function F (x).
+By inverse mapping from
+the ordinate to the abscissa,
+one can obtain the quantiles
+qα .
+The 95th percentile
+q0.95 and the median q0.5
+are shown.
+
+0.5
+0.4
+0.3
+0.2
+0.1
+0
+–5
+
+q 0.5 0
+
+q 0.95
+
+5
+
+x
+
+The median splits up the cumulative distribution into two equal halves.
+Other common ways to split up the cumulative distribution into quantiles include terciles, with q0.333 and q0.667 splitting the distribution into three equal
+parts, and quartiles, with q0.25 , q0.5 and q0.75 splitting the distribution into four
+equal parts. The interquartile range (IQR), defined by the separation between
+the third quartile and the first quartile,
+IQR = q0.75 − q0.25 ,
+
+(2.47)
+
+is often used to characterize the spread or scale of the data, as it measures the
+spread of the middle 50% of the data. Since it ignores the top and bottom 25%
+of the data, it is resistant to outliers.
+For a five-part split, quintiles use q0.2 , q0.4 , q0.6 and q0.8 . For a 10-part
+split, deciles use q0.1 , q0.2 , . . . , q0.9 . For a 100-part split, percentiles use q0.01 ,
+q0.02 , . . . , q0.99 .
+Next, we examine how quantiles can be computed from a dataset {x1 , . . . , xN}.
+We first sort the data points into ascending order, that is, x(1) , . . . , x(N ) , with
+x(1) the smallest and x(N ) the largest value in the original dataset.
+Computing quantiles with observed data is not entirely straightforward. The
+reason is that the quantile qα usually falls between x(i) and x(i+1) for some
+integer i. For example, with six data points, the median q0.5 falls between
+x(3) and x(4) , so we let q0.5 be the average of the two values. In general, qα
+need not fall midway between x(i) and x(i+1) , so various schemes compute qα
+differently. Hyndman and Y. N. Fan (1996) listed nine different schemes for
+computing quantiles. Fortunately, when N ≥ 100, the differences between the
+various schemes become negligible.
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 53 | HEAD: 32 | 2.10 | 2 Basics ===
+32
+
+2.10
+
+2 Basics
+
+Skewness and Kurtosis B
+
+As the mean is computed from the first moment of the data and the variance
+from the second moment, one can proceed onto skewness, a third moment statistic. The population skewness coefficient is traditionally defined by
+"
+3 #
+E[(x − µx )3 ]
+x − µx
+=
+,
+(2.48)
+γp = E
+σ
+σ3
+where µx and σ are the population mean and standard deviation, respectively.
+The sample skewness is computed from
+PN
+1
+(xi − x)3
+γ = N i=1 3
+,
+(2.49)
+s
+where x and s are the sample mean and standard deviation, respectively.
+The skewness is easily seen to be zero for a symmetric probability distribution, for example the Gaussian distribution (Section 3.4). If the right tail of
+the Gaussian is made longer or fatter, the skewness becomes positive. If the
+left tail is longer or fatter, the skewness becomes negative. Note that while
+symmetry implies zero skewness, the converse is not true, as one can make the
+left tail fatter and the right tail longer to compensate each other, leaving the
+skewness at zero. Distributions for variables that are non-negative, for example
+wind speed, precipitation amount, pollution concentration, and so on tend to
+have positive skewness.
+The cubic power makes the traditional skewness coefficient very non-resistant
+to outliers, thus rather unreliable to use in practice. A resistant skewness coefficient based on quartiles was introduced in Bowley (1901), generally regarded
+as the first English-language textbook on statistics, with
+γB =
+
+q0.75 + q0.25 − 2q0.5
+,
+q0.75 − q0.25
+
+(2.50)
+
+where the denominator is simply the IQR. Bowley’s skewness is also called Yule’s
+coefficient or the Yule–Kendall index (Yule, 1912).
+From the fourth moment of the data, the population kurtosis is defined by
+β=
+
+E[(x − µx )4 ]
+.
+σ4
+
+(2.51)
+
+For a Gaussian distribution, β = 3. Distributions with more outliers than the
+Gaussian has β > 3, while those with fewer outliers has β < 3. Many authors
+use ‘kurtosis’ to mean ‘excess kurtosis’ (i.e. the kurtosis of a distribution relative
+to that of a Gaussian), that is, β 0 ≡ β − 3, so the Gaussian has β 0 = 0. With
+the fourth power involved, the traditional kurtosis is obviously not resistant to
+outliers.
+For more resistant higher moments, L-moments are often used (Hosking,
+1990; von Storch and Zwiers, 1999).
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 54 | HEAD: 33 | 2.11 Correlation | 2.11 ===
+33
+
+2.11 Correlation
+
+2.11
+
+Correlation A
+
+2.11.1
+
+Pearson Correlation A
+
+The (Pearson) correlation coefficient, widely used to represent the strength of
+the linear relationship between two variables x and y, is defined by
+ρ̂xy =
+
+cov(x, y)
+,
+σx σy
+
+(2.52)
+
+where σx and σy are the population standard deviations for x and y, respectively.
+For a sample containing N pairs of (x, y) measurements or observations, the
+sample correlation is computed by
+XN
+
+ρ ≡ ρxy = 
+XN
+i=1
+
+(xi − x)(yi − y)
+ 12 X
+ 21 ,
+N
+2
+2
+(xi − x)
+(yi − y)
+i=1
+
+(2.53)
+
+i=1
+
+which lies between −1 and +1. At the value +1, x and y will show a perfect
+straight-line relation with a positive slope, whereas at −1, the perfect straight
+line will have a negative slope. With increasing noise in the data, the sample
+correlation moves towards 0.
+This formula for ρ involves two passes with the data, as it requires a first
+pass to compute the means x and y. Substituting in the formulas for the means
+(2.25), one can rewrite (2.53) as
+N
+ρ= "
+N
+
+XN
+i=1
+
+x2i −
+
+XN
+i=1
+
+X
+N
+i=1
+
+XN
+XN
+xi yi −
+xi
+yi
+i=1
+i=1
+, (2.54)
+1 "
+#
+2 2
+X
+2 # 12
+XN
+N
+xi
+N
+yi2 −
+yi
+i=1
+
+i=1
+
+where ρ can be computed by a single pass. For some datasets, this formula can
+lead to the subtraction of similar numbers, resulting in the loss of significant figures. For instance, consider a number with seven significant figures: 0.1234567.
+If one is to subtract from it the similar number 0.1234511, one gets 0.0000056,
+with only two significant figures.
+With two variables x and y, a scatterplot that plots the data points as
+dots in the x-y plane is often useful for visualizing the distribution of the data
+points. In Fig. 2.4, scatterplots of synthetic (x,y) data are shown, along with
+the corresponding correlation coefficient. The x variable is from a Gaussian
+distribution with zero mean and unit standard deviation, while y = x + noise in
+Figs. 2.4(a), (c) and (e), and y = −x + noise in Figs. 2.4(b), (d) and (f). The
+added random noise is Gaussian, with increasing noise lowering the magnitude
+of the correlation from (a) to (f).
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 55 | HEAD: 34 | 2 Basics | (a) correlation = 0.9 | 4 ===
+34
+
+2 Basics
+(a) correlation = 0.9
+
+4
+
+(c) correlation = 0.7
+
+2
+
+2
+
+0
+
+0
+
+y
+
+y
+
+5
+
+y
+
+4
+
+–2
+–2
+
+0
+
+–4
+
+–4
+–5
+
+0
+
+–6
+
+5
+
+–2
+
+x
+
+0
+
+–5
+
+2
+
+–2
+
+x
+10
+
+5
+
+0
+
+2
+
+4
+
+x
+
+(e) correlation = 0.3
+20
+10
+
+0
+
+y
+
+0
+
+y
+
+y
+
+5
+
+–5
+
+–4
+
+–10
+
+–10
+
+–5
+–2
+
+0
+
+x
+
+2
+
+–15
+–5
+
+0
+
+–20
+0
+
+x
+
+5
+
+–2
+
+0
+
+2
+
+x
+
+Figure 2.4 Scatterplots showing distribution of (x, y) data and the corresponding Pearson correlation coefficient as the noise level rises from (a) to (f).
+
+It will be instructive to look at scatterplots and correlations with real data.
+The daily surface air temperature, relative humidity, wind speed and sea level
+pressure at Vancouver, British Columbia, Canada, from averaged hourly observations by Environment and Climate Change Canada, were downloaded from
+www.weatherstats.ca. In Fig. 2.5(a), the correlation is −0.33 and, indeed, focusing on where the data density is high, we see lower relative humidity concurring with higher temperature, which is not surprising since Vancouver has
+rainy winters and dry summers. However, when temperature becomes very low,
+the relative humidity drops as temperature drops, opposite to our expectation
+from the negative correlation coefficient. The reason for this behaviour is that
+in winter there are occasional Arctic air outbreaks, bringing very cold, dry air
+from the Arctic. The strongest correlation of −0.38 was found between pressure and wind speed in Fig. 2.5(d), as low pressure systems give rise to stormy
+weather with high wind speeds.
+The Pearson correlation assumes a linear relation between x and y; however,
+the sample correlation is not robust to deviations from linearity in the relation,
+as illustrated in Fig. 2.6(a) where ρ ≈ 0 though there is a strong (non-linear)
+relationship between the two variables. Thus, the correlation can be misleading
+when the underlying relation is non-linear. Furthermore, the sample correlation
+is not resistant to outliers, where in Fig. 2.6(b) ρ = −0.50. If the single outlier is
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 56 | HEAD: 35 | 2.11 Correlation | (a) correlation = –0.33 | (b) correlation = 0.03 ===
+35
+
+2.11 Correlation
+(a) correlation = –0.33
+
+(b) correlation = 0.03
+
+14
+
+–1
+
+Wind speed (m s )
+
+Relative humidity (%)
+
+100
+
+80
+
+60
+
+40
+
+12
+10
+8
+6
+4
+2
+
+20
+–10
+
+0
+
+10
+
+20
+
+0
+–10
+
+30
+
+0
+
+o
+
+–1
+
+102
+
+100
+
+10
+
+20
+
+(d) correlation = –0.38
+
+14
+
+Wind speed (m s )
+
+Pressure (kPa)
+
+(c) correlation = –0.11
+
+0
+
+30
+
+Temperature ( C)
+
+104
+
+98
+–10
+
+20
+o
+
+Temperature ( C)
+106
+
+10
+
+30
+
+12
+10
+8
+6
+4
+2
+0
+
+98
+
+100
+
+102
+
+104
+
+Pressure (kPa)
+
+Temperature (o C)
+
+Figure 2.5 Scatterplots and Pearson correlation coefficients of daily weather
+variables from Vancouver, BC, Canada, with 25 years of data (1993–2017).
+[Data source: weatherstats.ca based on Environment and Climate Change
+Canada data.]
+
+removed, ρ changes from −0.50 to +0.70, that is, the strong positive correlation
+was completely masked by one outlier. Later in this chapter, we will study more
+robust/resistant estimates of the correlation.
+If there are d variables, for example d stations reporting the air pressure,
+then correlations between the variables lead to a correlation matrix
+
+
+ρ11 ρ12 · · · ρ1d
+ ρ21 ρ22 · · · ρ2d 
+
+
+C= .
+(2.55)
+..
+..  ,
+..
+ ..
+.
+.
+. 
+ρd1
+
+ρd2
+
+···
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+ρdd
+
+
+
+=== PDF PAGE 57 | HEAD: 36 | 2 Basics | (a) correlation = 0 | 1 ===
+36
+
+2 Basics
+(a) correlation = 0
+1
+
+1
+
+0
+
+0.8
+
+–1
+
+y
+
+y
+
+0.6
+0.4
+
+–2
+
+0.2
+
+–3
+
+0
+–0.2
+–1
+
+–4
+–0.5
+
+0
+
+0.5
+
+1
+
+–1
+
+x
+
+–0.5
+
+0
+
+0.5
+
+1
+
+x
+
+Figure 2.6 (a) An example illustrating that correlation is not robust to deviations from linearity. Here, the strong non-linear relation between x and y
+is completely missed by the near-zero correlation coefficient. (b) An example
+showing that correlation is not resistant to outliers. By removing the single outlier on the lower right corner, the correlation coefficient changes from negative
+to positive.
+
+where ρij is the correlation between the ith and the jth variables. The diagonal
+elements of the matrix satisfy ρii = 1, and the matrix is symmetric, that is,
+ρij = ρji . The jth column of C gives the correlations between the variable j
+and all other variables. The correlation matrix is simply the normalized version
+of the covariance matrix cov(x) in (2.33).
+
+2.11.2
+
+Serial Correlation A
+
+Often the observations are measurements at regular time intervals, that is, time
+series, and there is serial correlation in the time series – that is, neighbouring
+data points in the time series are correlated. Serial correlation is well illustrated
+by persistence in weather patterns, for example, if it rains one day, it increases
+the probability of rain the following day. Serial correlation in a single time
+series is called autocorrelation. Serial correlation can involve more than one
+time series, for example rainfall today can increase river runoff tomorrow.
+In making statistical estimates, it is common to also estimate the confidence
+interval (Section 4.4). For instance, for a statistical estimate z, we would like
+to estimate the interval [zlower , zupper ] containing z, where there is 95% chance
+that the true parameter ztrue lies within this confidence interval. In hypothesis
+testing (Section 4.1), one would like to know if the observed z is enough to
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 58 | HEAD: 37 | 2.11 Correlation | reject the null hypothesis at a certain level. In both cases, the answers depend | on  ===
+37
+
+2.11 Correlation
+
+reject the null hypothesis at a certain level. In both cases, the answers depend
+on the sample size N , that is, larger sample size makes the confidence intervals
+narrower, or z significant at a more desirable level.
+Unfortunately, traditional confidence interval estimates and significance tests
+assume the N data points are all independent observations. With serial correlation, this assumption is false, as the number of independent observations is
+smaller and sometimes much smaller than N . For example, suppose the weather
+is typically three days of rain, alternating with five days of sun, that is, one has
+a typical rainy event of three days alternating with a sunny event of five days,
+so over eight days, there are two events. If one has N = 80, there are only
+about 20 events, so the effective sample size Neff is only about 20. One needs to
+use Neff instead of N in the significance tests and confidence interval estimates
+when there is serial correlation in the data (see Section 4.2.4).
+To determine the degree of autocorrelation in a time series, we use the autocorrelation coefficient, where a copy of the time series is shifted in time by a lag
+of l time intervals and then correlated with the original time series. The lag-l
+autocorrelation coefficient is given by
+XN −l
+
+[(xi − x)(xi+l − x)]
+,
+XN
+(xi − x)2
+
+i=1
+
+ρ(l) =
+
+(2.56)
+
+i=1
+
+where x is the sample mean. There are other estimators of the autocorrelation
+function, though this version is most commonly used (von Storch and Zwiers,
+1999, p. 252). The function ρ(l) has the value 1 at lag 0. From symmetry, one
+defines ρ(−l) = ρ(l).
+The effective sample size can be derived as
+"
+Neff = N 1 + 2
+
+N
+−1 
+X
+l=1
+
+l
+1−
+N
+
+#−1
+
+
+ρ(l)
+
+,
+
+(2.57)
+
+(von Storch and Zwiers, 1999, p. 372; Thiébaux and Zwiers, 1984). Thiébaux
+and Zwiers (1984) compared several methods for estimating Neff . Their direct
+estimation approach involves substituting values of ρ(l) into (2.57), Unfortunately, direct estimation involves estimating ρ(l) at large lags (when the true
+autocorrelation function is effectively zero) and summing over many such terms.
+Even using the option of truncating the summation at large lags, direct estimation was not among the better methods (Thiébaux and Zwiers, 1984).
+A better approach is to assume an auto-regressive (AR) process (Section
+11.8). For the simplest AR process of order 1 (abbreviated as AR(1)), when N
+is large, the effective sample size is approximated by
+0
+Neff
+≈N
+
+1 − ρ(1)
+,
+1 + ρ(1)
+
+https://doi.org/10.1017/9781107588493.003 Published online by Cambridge University Press
+
+(2.58)
+
+
+
+=== PDF PAGE 110 | HEAD: 89 | 3.12 Gaussian Mixture Model | of fitting Gaussian mixture models. With x a one-dimensional variable, a sy ===
+89
+
+3.12 Gaussian Mixture Model
+
+of fitting Gaussian mixture models. With x a one-dimensional variable, a synthetic dataset is generated from mixing three Gaussian distributions, and the
+result from fitting a three-component (i.e. K = 3) Gaussian mixture model to
+this dataset is shown in Fig. 3.10(a).
+In Fig. 3.10(b), x is a two-dimensional variable describing the daily air pressure and wind speed, and a two-component Gaussian mixture model is fitted to
+this dataset. The mean position µk for the two Gaussian components are not
+far enough for the model distribution to show two separate peaks. It is interesting to compare with the K-means clustering result from Fig. 2.14(d). The
+difference between the Gaussian mixture model and K-means clustering is that
+K-means clustering did a ‘hard’ division of the data points into two clusters
+whereas the mixture model provides a ‘soft’ probability density distribution to
+describe the dataset. For more details on using Gaussian mixture models for
+clustering, see Section 10.2.3.
+
+(a)
+
+0.2
+
+(b)
+12
+
+Wind speed (m s –1)
+
+Frequency
+
+0.15
+
+0.1
+
+0.05
+
+10
+8
+6
+4
+2
+
+0
+
+0
+
+5
+
+10
+
+15
+
+20
+
+x
+
+0
+98
+
+100
+
+102
+
+104
+
+Pressure (kPa)
+
+Figure 3.10 (a) Histogram of a synthetic dataset generated from mixing three
+Gaussian distributions (shown individually by the three dashed curves). Fitting
+a three-component Gaussian mixture model to the data yields the solid curve
+with three peaks. (b) A two-component Gaussian mixture model is fitted to the
+daily pressure and wind speed data (indicated by dots), from Vancouver, BC
+during 2013–2017. The PDF from the Gaussian mixture model is shown by the
+contours, with the contour interval being 0.02. The two circles indicate the mean
+position µk for the two Gaussian components. [Data source: weatherstats.ca
+based on Environment and Climate Change Canada data.]
+
+https://doi.org/10.1017/9781107588493.004 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 111 | HEAD: 90 | 3.12.1 | 3 Probability Distributions ===
+90
+
+3.12.1
+
+3 Probability Distributions
+
+Expectation–Maximization (EM) Algorithm B
+
+The maximum likelihood solution is usually obtained by using the iterative
+expectation–maximization (EM) algorithm (Dempster et al., 1977; Meng and
+van Dyk, 1997; McLachlan and Krishnan, 2008). Setting the derivative of L
+with respect to µk in (3.88) to zero yields
+−
+
+N
+X
+
+πk N (xn | µk , Ck )
+Ck (xn − µk ) = 0.
+PK
+n=1
+j=1 πj N (xn | µj , Cj )
+
+(3.89)
+
+Substituting in (3.85) gives
+N
+X
+
+q(znk )Ck (xn − µk ) = 0.
+
+(3.90)
+
+n=1
+
+Left multiplying by C−1
+k and writing
+Qk ≡
+
+N
+X
+
+q(znk ),
+
+(3.91)
+
+n=1
+
+we get
+µk =
+
+N
+1 X
+q(znk )xn .
+Qk n=1
+
+(3.92)
+
+Similarly, by setting the derivative of L with respect to Ck to zero, one can
+derive
+N
+1 X
+Ck =
+q(znk )(xn − µk )(xn − µk )T .
+(3.93)
+Qk n=1
+Finally, to maximize L with respect to the mixing coefficients πk , we need
+to take into account the constraint that the mixing coefficients sum to one. The
+constraint can be incorporated by introducing a Lagrange multiplier λ when
+optimizing the quantity
+!
+K
+X
+L+λ
+πk − 1 ,
+(3.94)
+k=1
+
+yielding
+N
+X
+n=1
+
+N (xn | µk , Ck )
+PK
+
+j=1 πj N (xn | µj , Cj )
+
++ λ = 0.
+
+(3.95)
+
+Multiplying through by πk and summing over k, we get λ = −N . Eliminating
+λ from (3.95), multiplying through by πk and invoking (3.85) and (3.91), we get
+πk =
+
+Qk
+.
+N
+
+(3.96)
+
+Although the model parameters are given by (3.92), (3.93) and (3.96), we
+cannot estimate the parameters from them directly as they depend on q in
+
+https://doi.org/10.1017/9781107588493.004 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 112 | HEAD: 91 | 3.13 Kernel Density Estimation | (3.85), which in turn depends on the model parameters in a complicated w ===
+91
+
+3.13 Kernel Density Estimation
+
+(3.85), which in turn depends on the model parameters in a complicated way.
+Thus, we need an iterative algorithm to estimate the parameters. The EM algorithm iterates two steps – (i) compute the posterior probability q in (3.85)
+and (ii) compute the model parameters using (3.92), (3.93) and (3.96).
+
+The steps in the EM algorithm are as follows:
+1. Make an initial guess of the parameters µk , Ck and πk .
+2. E step: Compute
+πk N (xn | µk , Ck )
+,
+q(znk ) = XK
+πj N (xn | µj , Cj )
+
+(3.97)
+
+j=1
+
+N
+X
+
+Qk =
+
+q(znk ).
+
+(3.98)
+
+n=1
+
+3. M step: Re-estimate the parameters
+µk =
+
+N
+1 X
+q(znk ) xn ,
+Qk n=1
+
+(3.99)
+
+N
+1 X
+Ck =
+q(znk )(xn − µk )(xn − µk )T ,
+Qk n=1
+
+πk =
+
+Qk
+.
+N
+
+(3.100)
+(3.101)
+
+4. Compute the log likelihood
+L=
+
+N
+X
+n=1
+
+ln
+
+K
+X
+
+!
+πk N (xn | µk , Ck ) .
+
+(3.102)
+
+k=1
+
+Check if the convergence criterion for L or for the parameters has been
+satisfied. If not, go to step 2 for more iteration.
+
+In general, the log likelihood function will have multiple local maxima, and
+there is no guarantee that the EM algorithm will find the largest of the maxima.
+
+3.13
+
+Kernel Density Estimation B
+
+For much of this chapter, we have used various probability distributions governed by a small number of parameters to fit the observed data. This approach
+
+https://doi.org/10.1017/9781107588493.004 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 113 | HEAD: 92 | 3 Probability Distributions | is known as parametric density estimation. Unfortunately, sometimes the mod ===
+92
+
+3 Probability Distributions
+
+is known as parametric density estimation. Unfortunately, sometimes the model
+distribution is a poor match to the true distribution, for example trying to use
+a unimodal Gaussian distribution to fit a dataset with two peaks.
+Non-parametric density estimation is an alternative approach which avoids
+making strong assumptions about the form of the distribution. A very simple
+example is the histogram (see Section 2.12.1). For a variable x, the histogram
+partitions x into bins, with bin width ∆i for the ith bin, then counts the number
+of data points ni landing in the ith bin. To convert the counts ni to probability
+density, we define a probability density pi (uniform within the ith bin) as
+pi =
+
+ni
+,
+N ∆i
+
+(3.103)
+
+R
+where N is the total number of data points and the requirement p(x)dx = 1 is
+easily seen to be satisfied. Figure 3.11(a) shows a histogram probability density
+distribution of temperature, which displays two peaks. The disadvantage of the
+histogram is having sharp edges at the boundaries of the bins, so the probability
+density is not a continuous function.
+(a)
+
+0.06
+
+0.04
+
+0.02
+
+0
+–10
+
+0
+
+10
+
+(b)
+
+0.08
+
+Probability density
+
+Probability density
+
+0.08
+
+20
+
+30
+
+0.06
+
+0.04
+
+0.02
+
+0
+–10
+
+Temperature (oC)
+
+0
+
+10
+
+20
+
+30
+
+Temperature (oC)
+
+Figure 3.11 (a) Probability density distribution from histogram of daily temperature at Vancouver, BC (2014–2015), and from kernel density estimation
+(with Gaussian kernel and bandwidth h = 1.4◦ C) as shown by the smooth
+curve. (b) Kernel density estimation with h = 0.2◦ C (thin solid curve) and
+h = 5◦ C (dashed curve). [Data source: weatherstats.ca based on Environment
+and Climate Change Canada data.]
+
+Kernel density estimation (KDE) is similar to the histogram approach, but
+uses a smooth kernel function K to yield a smooth probability density estimation for a dataset (Silverman, 1986; Wand and Jones, 1995; Scott, 2015). Like
+the histogram approach, KDE sums up the contributions from individual data
+points xn to construct the PDF. Unlike the histogram, the contribution from a
+
+https://doi.org/10.1017/9781107588493.004 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 114 | HEAD: 93 | 3.14 Re-expressing Data | single data point xn is not a small vertical bar, but a smooth function centred ===
+93
+
+3.14 Re-expressing Data
+
+single data point xn is not a small vertical bar, but a smooth function centred
+around xn , that is, the PDF from KDE is
+N
+
+p(x) =
+
+1 X
+K
+N h n=1
+
+
+
+x − xn
+h
+
+
+,
+
+(3.104)
+
+where h > 0 is a parameter known as the bandwidth. A common choice for the
+kernel function K is the Gaussian kernel function
+ 2
+z
+1
+,
+(3.105)
+G(z) = √ exp −
+2
+2π
+which is simply the standard Gaussian function from (3.17). Thus,
+p(x) =
+
+
+
+N
+1 X 1
+(x − xn )2
+√ exp −
+.
+N h n=1 2π
+2h2
+
+(3.106)
+
+There are many ways to estimate the bandwidth. Silverman’s rule of thumb
+(Silverman, 1986; Sheather, 2004) estimates the bandwidth by
+ĥ = 0.9AN −1/5 ,
+
+(3.107)
+
+where A = min(sample standard deviation, (sample interquartile range)/1.34).
+Figure 3.11(a) shows the Gaussian KDE with h = 1.4◦ C from Silverman’s rule
+of thumb, yielding a smoothed version of the histogram function. However, if h
+is chosen to be too small, as in Fig. 3.11(b), the resulting PDF appears noisy,
+and when h is too large, fine structures are smoothed out.
+For a multi-dimensional variable x ∈ RD , the KDE PDF is given by
+
+
+N
+1 X
+x − xn
+p(x) =
+K
+.
+N hD n=1
+h
+
+(3.108)
+
+Using a multivariate Gaussian kernel, that is, N (x| µ, C) from (3.39), with µ
+set to the zero vector and C to the identity matrix, we get
+p(x) =
+
+3.14
+
+
+
+N
+1
+kx − xn k2
+1 X
+exp
+−
+.
+N hD n=1 (2π)D/2
+2h2
+
+(3.109)
+
+Re-expressing Data A
+
+In many situations, it is beneficial to re-express (i.e. transform) the data before
+one performs any data analysis. We have already encountered standardizing
+variables in (2.29). Often, the data are very skewed, for example wind speed,
+precipitation amount and pollutant concentration are all positively skewed (i.e.
+
+https://doi.org/10.1017/9781107588493.004 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 115 | HEAD: 94 | 3 Probability Distributions | skewed to the right) as they cannot have negative values. Many data methods ===
+94
+
+3 Probability Distributions
+
+skewed to the right) as they cannot have negative values. Many data methods work best when the observed data distribution is approximately Gaussian.
+Thus, there is advantage in re-expressing heavily skewed distributions into nonskewed, near-Gaussian distributions. In addition, many data methods assume a
+linear relation between two variables, for example linear regression, so if the observed data display non-linear behaviour, one may want to re-express one of the
+variables to give a more linear relation before performing linear data analysis.
+The simplest transformations for re-expressing data is via power transformations (y = xλ ) and logarithmic transformations (y = log x). For instance, if
+the original data x > 0, using the log transform stretches the transformed data
+to −∞ < y < ∞. However, if x is the precipitation amount, x may contain zero
+values and log(0) is undefined. A common trick is to replace the zero values in
+the data record by a very small positive value.
+The widely used Box–Cox transformations (Box and D. R. Cox, 1964) are
+simply a shifted and scaled version of the above transformations, that is,
+ λ
+(x − 1)/λ if λ 6= 0,
+(λ)
+y =
+(3.110)
+ln x
+if λ = 0,
+where ln is the natural logarithm function and λ is commonly estimated from
+maximum likelihood. The function ln x for λ = 0 can be derived from (xλ −1)/λ
+by taking the limit λ → 0.
+Data analysis is then performed on the transformed data y (λ) , and the result
+can be expressed in the original variable by the reverse transform
+
+x̃ =
+
+(λy (λ) + 1)1/λ
+exp(y (λ) )
+
+if λ 6= 0,
+if λ = 0.
+
+(3.111)
+
+The transforms y (λ) are illustrated in Fig. 3.12. If an observed data distribution is skewed to the right, a Box–Cox transform with λ < 1 will reduce the
+excessive right skewness, as seen in Fig. 3.13 for wind speed and non-zero precipitation. In contrast, for the left-skewed relative humidity, a transform with
+λ > 1 is used to reduce the left skewness.
+The Box–Cox transform is restricted to x > 0. To accommodate non-positive
+values of x, Box and D. R. Cox (1964) proposed adding an extra shift parameter
+λ2 ≥ 0, thus
+
+[(x + λ2 )λ1 − 1]/λ1 if λ1 6= 0,
+(λ)
+y =
+(3.112)
+ln(x + λ2 )
+if λ1 = 0,
+so y (λ) is defined for x > −λ2 . This approach has two disadvantages: (i) the
+value of λ2 is arbitrary and (ii) one may encounter a new data point in the future
+where x ≤ −λ2 , and y (λ) becomes undefined. For instance, the lowest value in
+a temperature record is −10◦ C. All is well with y (λ) by choosing λ2 = 15◦ C,
+until one night the temperature drops to −16◦ C.
+To overcome the limitations of the Box–Cox transform, Yeo and R. A. Johnson (2000) proposed a one-parameter transform that works for −∞ < x < ∞,
+
+https://doi.org/10.1017/9781107588493.004 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 116 | HEAD: 3.15 Student t-distribution | 95 | 3 | 2 ===
+3.15 Student t-distribution
+
+95
+3
+
+2
+
+Figure 3.12
+Box–Cox transform for various values of
+the parameter λ.
+λ = 1
+gives a straight line, while
+λ > 1 have transformed variables more positively (i.e. right)
+skewed than the original variables, and λ < 1 have transformed variables more negatively (i.e. left) skewed than the
+original.
+
+1
+
+0
+
+–1
+
+–2
+
+–3
+
+0
+
+0.5
+
+1
+
+1.5
+
+
+[(x + 1)λ − 1]/λ
+if λ 6= 0, x ≥ 0,
+
+
+
+ln(x
++
+1)
+if
+λ = 0, x ≥ 0,
+y (λ) =
+(2−λ)
+−[(−x
++
+1)
+−
+1]/(2
+−
+λ)
+if
+λ=
+6 2, x < 0,
+
+
+
+− ln(−x + 1)
+if λ = 2, x < 0.
+
+2
+
+2.5
+
+3
+
+(3.113)
+
+Also quite commonly used is a flexible system of distributions, based on three
+families of transformations, developed by N. L. Johnson (1949), which maps an
+observed, non-Gaussian variable to one conforming to the standard Gaussian
+distribution, using up to four parameters (Niermann, 2006).
+
+3.15
+
+Student t-distribution B
+
+To prepare us for the next chapter on statistical inference, we will study two
+probability distributions that are widely used in statistical inference, namely
+the Student t-distribution and the chi-squared distribution.
+The Student t-distribution (or simply the t-distribution) is a one-parameter
+continuous probability distribution developed for estimating the mean of a Gaussian population when the sample size is small and the population standard deviation is unknown. ‘Student’ was the pseudonym of William Sealy Gosset, who
+published his paper in 1908,6 though the distribution had actually been derived
+earlier by others in the late nineteenth century.
+6 Gosset worked for Guinness brewery, which forbade its employees from publishing their
+work.
+
+https://doi.org/10.1017/9781107588493.004 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 128 | HEAD: 107 | 4.2 Student t-test | The Welch t-test extended the test to two independent samples with different | popu ===
+107
+
+4.2 Student t-test
+
+The Welch t-test extended the test to two independent samples with different
+population variance (Welch, 1947; Ruxton et al., 2006). For this test,
+t= p
+
+xa − xb
+,
+2
+sa /Na + s2b /Nb
+
+(4.6)
+
+where t follows the usual t-distribution but with the number of degrees of freedom approximated by
+2  2
+−1
+ 2
+(sa /Na )2
+(s2b /Nb )2
+sa
+s2b
+.
+(4.7)
++
++
+ν≈
+Na
+Nb
+Na − 1
+Nb − 1
+
+4.2.3
+
+Dependent t-test for Paired Samples A
+
+In some situations, the data in the two samples are not independent. For instance, suppose one is to determine if the mean of some atmospheric daily data
+(e.g. temperature, pollutant concentration, etc.) at Los Angeles is different from
+the mean at San Diego. Since San Diego is only about 180 km from Los Angeles,
+many of their atmospheric variables are correlated. In such circumstances, it
+is best to study the difference of the daily data between Los Angeles and San
+Diego and apply the one-sample t-test to the mean of the difference to see if the
+null hypothesis can be rejected.
+Let xa and xb be the paired data, that is, in our example, the ith data
+point in xa was measured on the same day as the ith data point in xb , with
+i = 1, . . . , N . Let the difference variable xd = xa − xb . The paired difference
+t-statistic is
+xd − µ0
+√ ,
+t=
+(4.8)
+sd / N
+where µ0 is the population mean of xd , usually taken to be zero under the null
+hypothesis (i.e. no difference in the population means of xa and xb ), xd and
+sd are, respectively, the sample mean and standard deviation of xd , and the
+t-distribution has N − 1 degrees of freedom.
+If we had mistakenly used the independent two-sample t-test, that is, (4.4)
+and (4.5), on dependent paired samples, the sample standard deviation would
+have been over-estimated, leading to an under-estimation of the t-statistic and
+an over-estimation of the p-value, thereby making us unable to reject the null
+hypothesis even when the t-test for paired samples had rejected the null hypothesis.
+
+4.2.4
+
+Serial Correlation A
+
+The t-tests mentioned above all assumed independent data; however, environmental data often display serial correlation. For instance, if the winter weather
+pattern is typically three rainy days followed by five dry days, then on average
+there are only two events (a rain event and a dry event) over eight days. If the
+sample consists of 80 days of data, then there are only about 20 independent
+
+https://doi.org/10.1017/9781107588493.005 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 129 | HEAD: 108 | 4 Statistical Inference | events over 80 days, and simply using N = 80 in the t-tests is incorrect. In | ===
+108
+
+4 Statistical Inference
+
+events over 80 days, and simply using N = 80 in the t-tests is incorrect. In
+Section 2.11.2, we have introduced the lag-l autocorrelation ρ(l) in (2.56), the
+effective sample size Neff in (2.57) and Neff for the auto-regressive process AR(1)
+in (2.59). The question is, can we still use the t-tests on serially correlated data,
+but with N replaced by Neff from (2.59)?
+For Neff ≥ 30, one can indeed simply replace N by Neff in (4.2) for the
+one-sample t-test, and in (4.8) for the dependent t-test for paired samples, as
+confirmed by Monte Carlo experiments3 (Zwiers and von Storch, 1995). However, for Neff < 30, the t-tests using Neff did not perform well, with the true
+null hypothesis rejected far fewer times than expected. For Neff < 30, a better
+method is a ‘table look-up test’ with tables generated by Monte Carlo experiments (Zwiers and von Storch, 1995; von Storch and Zwiers, 1999).
+For the independent two-sample t-tests (Section 4.2.2) with serially correlated data, the lag-1 autocorrelation coefficient ρ(1) can be obtained from a
+pooled estimate using data from xa and xb (Zwiers and von Storch, 1995),
+XNb −1
+[(xb,i − xb )(xb,i+1 − xb )]
+[(xa,i − xa )(xa,i+1 − xa )] +
+i=1
+i=1
+.
+ρ(1) =
+XNa
+XNb
+(xa,i − xa )2 +
+(xb,i − xb )2
+i=1
+i=1
+(4.9)
+Using (2.58) and (2.59), the effective sample sizes Na,eff and Nb,eff can be
+obtained and used in place of Na and Nb in the t-tests in (4.4) and (4.6).
+This apporach worked well as confirmed by Monte Carlo experiments when
+Na,eff + Nb,eff ≥ 30. When Na,eff + Nb,eff < 30, again the true null hypothesis
+was rejected far fewer times than expected, so a ‘table look-up test’ is preferred
+for small effective sample size (Zwiers and von Storch, 1995; von Storch and
+Zwiers, 1999).
+To illustrate the difference between using N and Neff , let us use the daily
+temperature data during the winter of 2017–2018 from Vancouver, BC and
+Victoria, BC, with Victoria located 93 km SSW of Vancouver. First, perform
+the independent two-sample t-test using Na = Nb = 90 in (4.4) and (4.5).
+The sample mean temperatures are xa = 3.88◦ C for Vancouver, xb = 4.42◦ C
+for Victoria, with corresponding sample standard deviation sa = 2.88◦ C and
+sb = 2.53◦ C, yielding t = −1.35 and p = 0.090 from (4.3) for the one-tailed test
+and p = 0.179 for the two-tailed test for rejecting the null hypothesis at the 5%
+level. One could justify the use of the one-tailed test since Victoria lies to the
+south of Vancouver; thus, a higher mean temperature is expected. Both tests
+failed to reject the null hypothesis at the 5% level as p > 0.05.
+Next, perform the dependent t-test for paired samples, as the two cities are
+close together and are affected by the same weather systems. With N = 90,
+XNa −1
+
+3 To obtain numerical solutions for problems which are too complicated to solve analytically,
+Monte Carlo methods use repeated random sampling to obtain numerical results. Stanislaw
+Ulam in 1946 named this random sampling approach, based on the Monte Carlo Casino in
+Monaco where his uncle spent much time and money (Metropolis, 1987).
+
+https://doi.org/10.1017/9781107588493.005 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 130 | HEAD: 109 | 4.2 Student t-test | xd = −0.55◦ C, sd = 0.98◦ C and µ0 = 0◦ C, (4.8) gives t = −5.29 and (4.3) gives |  ===
+109
+
+4.2 Student t-test
+
+xd = −0.55◦ C, sd = 0.98◦ C and µ0 = 0◦ C, (4.8) gives t = −5.29 and (4.3) gives
+p = 4.35 × 10−7 for the one-tailed test (or p = 8.69 × 10−7 for the two-tailed
+test); therefore, the null hypothesis is easily rejected at the 5% level.
+Next, we try to take into account serial correlation in the dependent t-test
+for paired samples by replacing N by Neff from (2.59). With Neff = 37.1 for
+the paired data xd , (4.8) yields t = −3.40, corresponding to p = 8.34 × 10−4 for
+the one-tailed test (or p = 1.67 × 10−3 for the two-tailed test). The p-values are
+not as small as when N = 90, but the null hypothesis is still rejected at the 5%
+level.
+In general, when samples xa and xb are not independent, the dependent
+t-test for paired samples is better than the independent two-sample t-test in
+rejecting the null hypothesis. The independent two-sample t-test we performed
+earlier did not take into account serial correlation. Taking into account serial
+correlation would further raise the p-value, making it even harder to reject the
+null hypothesis.
+
+4.2.5
+
+Significance Test for Correlation A
+
+After computing the sample Pearson correlation ρ (2.53) for N observations of
+a pair of variables (x, y), one often wants to estimate whether the correlation
+between x and y can be considered significantly different from 0, that is, perform
+a test of the null hypothesis ρ̂ = 0, where ρ̂ is the population correlation. A
+common approach involves transforming ρ to the variable t,
+s
+N −2
+t=ρ
+,
+(4.10)
+1 − ρ2
+which in the null case of ρ̂ = 0 is distributed as the Student’s t-distribution,
+with ν = N − 2 degrees of freedom (Bickel and Doksum, 1977, p. 221). One can
+then perform either a two-sided or a one-sided t-test for statistical significance
+of the correlation.
+For example, with N = 32 data pairs, ρ was found to be 0.36. Is this
+correlation significant at the 5% level? In other words, if the true correlation
+is zero (ρ̂ = 0), is there a less than 5% chance that we could obtain ρ ≥ 0.36
+for our sample? To answer this, if we choose to perform a two-tailed t-test, we
+need to find the value t0.975 in the t-distribution, where t > t0.975 occurs less
+than 2.5% of the time and t < −t0.975 occurs less than 2.5% of the time (as the
+t-distribution is symmetrical), so altogether |t| > t0.975 occurs less than 5% of
+the time. Using suitable statistical software, we find that with ν = 32 − 2 = 30,
+t0.975 = 2.04.
+We now need to transform from t back to ρ. From (4.10), we get
+ρ= √
+
+t
+,
+N − 2 + t2
+
+(4.11)
+
+so substituting in t0.975 = 2.04 yields ρ0.05 = 0.349, that is, less than 5% of the
+sample correlation values exceeds the critical value ρ0.05 in magnitude if ρ̂ = 0.
+
+https://doi.org/10.1017/9781107588493.005 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 416 | HEAD: 395 | 11.5 Filtering | (a) Squared coherence spectrum | 0.8 ===
+395
+
+11.5 Filtering
+(a) Squared coherence spectrum
+
+0.8
+0.6
+0.4
+
+0.5
+
+0
+
+–0.5
+
+0.2
+0
+
+(b) Phase spectrum
+
+1
+
+Phase ( rad)
+
+Squared coherence
+
+1
+
+0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+–1
+
+0
+
+Angular frequency ( month –1)
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+Angular frequency ( month –1)
+
+Figure 11.10 (a) The squared coherence and (b) phase from the cross-spectrum
+between the equatorial zonal wind at the 30 hPa and at the 10 hPa levels. The
+phase is only plotted when the squared coherence value is ≥0.2. The phase
+is positive if the wind at the 30 hPa level leads that at the 10 hPa level and
+negative if vice versa. After detrending, the Welch method (with 8 blocks, 50%
+overlap and the Hamming window) was used to compute the cross-spectrum.
+
+11.5
+
+Filtering A
+
+In environmental sciences, one often encounters time series containing strong
+periodic signals, for example the seasonal cycle, the diurnal (i.e. daily) cycle
+or tidal cycles. While these periodic signals are important, it is often the nonperiodic signals that have the most impact on humans, as they produce the
+unexpected events. One usually removes the strong periodic signals from the
+time series first before analysing the non-periodic signals.
+In mathematics and statistics, a strict stationary process is a stochastic
+process where its unconditional joint probability distribution remains unchanged
+when shifted in time. Less strict definitions include first-oder stationarity where
+the means do not change over time, while second-oder stationarity (a.k.a. weak
+stationarity) have constant mean, variance and auto-covariance over time.
+Since stationarity is an assumption underlying many data methods used in
+time series analysis, non-stationary data are often transformed to become approximately stationary. Trend removal (Section 11.3.2) is commonly performed
+to alleviate a linear drift in the mean over time.
+Periodic signals can also render the data non-stationary, thereby violating
+the assumption of stationarity made by many data methods. Removing the
+periodic signals tend to make the non-stationary data closer to being stationary.
+Section 11.5.1 looks at the removal of the seasonal cycle, the diurnal cycle and
+the tidal cycles.
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 417 | HEAD: 396 | 11.5.1 | 11 Time Series ===
+396
+
+11.5.1
+
+11 Time Series
+
+Periodic Signals A
+
+Seasonal and diurnal cycles
+Suppose one has monthly data for a variable x, and one would like to extract
+the seasonal cycle. Average all x values in January to get xJan , and similarly
+for the other months. The climatological seasonal cycle is then given by
+xseasonal = [xJan , . . . , xDec ].
+
+(11.79)
+
+The filtered time series is obtained by subtracting this climatological seasonal
+cycle from the raw data – that is, all January values of x will have xJan subtracted, and similarly for the other months. With daily data, the climatological
+seasonal cycle would contain the mean of all data from 1 January, the mean of
+all data from 2 January, and so on.
+Furthermore, the variance can also be periodic, for example in mid-latitudes,
+winter storms often produce larger variance in the winter data than in the
+summer data, thereby introducing non-stationarity. One can similarly compute
+the sample standard deviation sseasonal using data separately from January,
+February, . . . , December. One can then introduce a standardized variable by
+subtracting the seasonal mean and dividing by the seasonal standard deviation.
+The diurnal cycle (daily cycle) can be removed in a similar manner, for
+example the climatological diurnal cycle can be obtained by separately averaging
+the values for each hour of the day.
+Tidal cycles
+For tidal cycles, harmonic analysis is commonly used to extract the tidal cycles
+from a record of duration T . The method was first developed by Lord Kelvin
+(William Thomson) around 1867. The tidal frequencies ωm are known from astronomy, and one assumes the tidal signals are sinusoidal functions of amplitude
+Am and phase θm . The best fit of the tidal cycle to the data is obtained by a
+least squares fit, that is, minimize
+Z Th
+0
+
+x(t) −
+
+X
+
+Am cos(ωm t + θm )
+
+i2
+
+dt
+
+(11.80)
+
+m
+
+by finding the optimal values of Am and θm for a number of tidal frequencies
+ωm . If T is short, then tidal components with closely related frequencies cannot
+be separately resolved. A time series with the tides filtered is given by
+X
+y(t) = x(t) −
+Am cos(ωm t + θm ).
+(11.81)
+m
+
+For more details on tidal harmonic analysis, see Thomson and Emery (2014,
+section 5.9). Software for tidal analysis are also available in MATLAB (Pawlowicz
+et al., 2002) and in FORTRAN (Foreman et al., 2009).
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 418 | HEAD: 397 | 11.5 Filtering | 11.5.2 ===
+397
+
+11.5 Filtering
+
+11.5.2
+
+Ideal Filters A
+
+Often, one would like to perform digital filtering on time series data. For
+instance, one may want a smoother time series, or want to concentrate on
+the low-frequency or high-frequency signals or a frequency band associated
+with a particular phenomenon (e.g. the El Niño). Consider a time series x(t),
+(−∞ < t < ∞). Assuming discrete time, t = tn = n∆t, x(tn ) ≡ xn , n being an
+integer (−∞ < n < ∞).
+From the DTFT and its inverse (Section 11.1.4),
+Z π
+1
+x̂(ω) eiωn∆t dω,
+(11.82)
+xn =
+2π −π
+where the Fourier coefficient
+x̂(ω) =
+
+∞
+X
+
+xn e−iωn∆t .
+
+(11.83)
+
+n=−∞
+
+A filtered time series is given by
+Z π
+1
+yn =
+f (ω) x̂(ω) eiωn∆t dω,
+2π −π
+
+(11.84)
+
+where f (ω) is the filter response function. Figure 11.11 illustrates several ideal
+filters for low-pass, high-pass and band-pass filtering.
+
+(a)
+
+(b)
+
+f (ω)
+
+f (ω)
+
+1
+
+1
+
+0
+
+ω
+c
+
+0
+
+(c)
+
+f (ω)
+1
+
+ω
+c
+
+0
+
+ω
+1
+
+2
+
+Figure 11.11 Ideal filters: (a) Low-pass, (b) high-pass and (c) band-pass, where
+f (ω) is the filter response function and ωN is the Nyquist frequency. In (a),
+frequencies below the cutoff frequency ωc are allowed to pass through the filter,
+while frequencies above ωc are eliminated. In (b), the situation is reversed, while
+in (c), only frequencies within a selected band (ω1 ≤ ω ≤ ω2 ) are allowed to
+pass through the filter. In these ideal filters, jump discontinuities in f (ω) give
+infinitely sharp transitions, which are not attainable in practice.
+In the real world, observed time series are of finite duration, that is, for xn ,
+n = 0, . . . , N −1. At first thought, it seems straightforward to filter a time series
+in the frequency domain by (i) performing a discrete Fourier transform (DFT)
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 419 | HEAD: 398 | 11 Time Series | on the time series, (ii) setting its Fourier coefficients to zero at frequencies where  ===
+398
+
+11 Time Series
+
+on the time series, (ii) setting its Fourier coefficients to zero at frequencies where
+the ideal filter response f (ω) is zero, then (iii) do inverse DFT to get the filtered
+time series. Unfortunately, the number of observations, N , being finite implies a
+rectangular window has been used to observe the true signal (Section 11.2). This
+introduces spurious ‘ringing’ (i.e. oscillations) in the filtered time series, especially at the two ends (Forbes, 1988; Thomson and Emery, 2014, section 6.10).
+In practice, filtering in the frequency domain is done using filters with more
+gradual transitions than the infinitely sharp transitions in the ideal filters to
+alleviate spurious oscillations (Thomson and Emery, 2014, section 6.10).
+
+11.5.3
+
+Finite Impulse Response Filters B
+
+Alternatively, one can perform digital filtering in the time domain instead of in
+the frequency domain. This second approach is actually much more commonly
+used, largely from historical heritage. In the early days of computing, performing a DFT (Section 11.1.2) was computationally very expensive. The time
+domain approach was favoured as it avoided the DFT needed in the frequency
+domain approach.
+In time domain filtering, the finite impulse response (FIR) filter approach is
+commonly used. The filtered time series
+yn =
+
+K
+X
+
+(11.85)
+
+hk xn−k
+
+k=0
+
+is the discrete convolution between hk , the impulse response of the filter, and
+the input time series xn . The Kth order FIR filter has K + 1 terms for hk . The
+filter is called a finite impulse response filter as there is only a finite number
+of terms in hk . Given the impulse response hk , how would one find the filter
+response function f (ω)?
+Comparing the the inverse DTFT (11.22) and (11.84), we obtain
+ŷ(ω) = f (ω) x̂(ω),
+
+(11.86)
+
+that is, the Fourier coefficient of the filtered time series is simply the Fourier
+coefficient of the original time series multiplied by the filter response function.
+With
+ŷ(ω)
+f (ω) =
+,
+(11.87)
+x̂(ω)
+applying the DTFT (Section 11.1.4) to (11.85) and noting that the DTFT of
+xn−k is simply the DTFT of xn multiplied by the phase factor e−iωk∆t (see
+Exercise 11.4 ), one obtains
+PK
+f (ω) =
+
+k=0 hk e
+
+−iωk∆t
+
+x̂(ω)
+
+x̂(ω)
+
+=
+
+K
+X
+
+hk e−iωk∆t .
+
+(11.88)
+
+k=0
+
+Hence, from the filter’s impulse response hk , one can derive the filter response
+f (ω). In (11.88), the filter response f (ω) can be regarded as the DTFT of the
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 420 | HEAD: 399 | 11.5 Filtering | impulse response hk , truncated to K + 1 terms from the infinite sum of the | DTFT (11. ===
+399
+
+11.5 Filtering
+
+impulse response hk , truncated to K + 1 terms from the infinite sum of the
+DTFT (11.21).
+To align the filtered time series yn and the original time series xn in time, we
+can shift yn in (11.85) back by K/2 time steps (K assumed to be even), that is,
+yn−K/2 =
+
+K
+X
+
+hk xn−k .
+
+(11.89)
+
+wl xn+l ,
+
+(11.90)
+
+k=0
+
+One can also express this centred filter as
+L
+X
+
+yn =
+
+l=−L
+
+where L = K/2 and the filter weights wl = hl+L . Similar to the derivation
+of (11.88), using the fact that the DTFT of xn+l is simply the DTFT of xn
+multiplied by the phase factor eiωl∆t gives the filter response f (ω) in terms of
+the weights wl as
+L
+X
+wl eiωl∆t .
+(11.91)
+f (ω) =
+l=−L
+
+For symmetric filters (i.e. filters with w−l = wl , l = 1, . . . , L), f (ω) is real,
+because w−l e−iωl∆t and wl eiωl∆t are pairs of complex conjugates.
+A common way to design a practical FIR filter is by using the windowing
+method or window design method (Prabhu, 2014, sections 5.5.1 and 7.6; Wanhammar and Saramäki, 2020, section 5.4): First, choose an ideal filter (Fig.
+11.11), with filter response fideal (ω). From the DTFT and its inverse, we have
+fideal (ω) =
+
+∞
+X
+
+hideal (n) e−iωn∆t ,
+
+n=−∞
+Z ∞
+
+hideal (n) =
+
+1
+2π
+
+fideal (ω) eiωn∆t dω.
+
+(11.92)
+(11.93)
+
+−∞
+
+As there is an infinite number of terms in hideal (n), we need to truncate the
+filter to only a finite number of terms by multiplying hideal with a finite-length
+window function (Section 11.2). The rectangular window is the simplest but has
+large sidelobes, so windows with smaller sidelobes are used, such as the Hann
+or Hamming window. The resulting filter impulse function hk for the FIR filter
+has a finite number of terms (with k = 0, . . . , K). Most software packages for
+digital filtering can automatically generate the FIR filter once the user specifies
+the desired ideal filter, the filter order K and the window function.
+As an example, suppose we want a band-pass filter (Fig. 11.11(c)), allowing
+transmission for 0.3π ≤ ω ≤ 0.6π. Figure 11.12 compares the filter response
+f (ω) when the filter order K = 40 and K = 200, and when the Hamming and
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 421 | HEAD: 400 | 11 Time Series | rectangular windows are used. Using a higher-order filter helps to reduce the | sidelob ===
+400
+
+11 Time Series
+
+rectangular windows are used. Using a higher-order filter helps to reduce the
+sidelobes and produce a sharper transition at ω = 0.3π and 0.6π. Compared
+to the rectangular window, the Hamming window greatly reduces the sidelobes,
+though it has a more gradual transition at ω = 0.3π and 0.6π.
+(a) Filter response (K = 40)
+
+Magnitude (dB)
+
+0
+
+Hamming
+rectangular
+
+–50
+
+–100
+
+–150
+
+0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+Angular frequency ( )
+
+(b) Filter response (K = 200)
+
+Magnitude (dB)
+
+0
+
+Hamming
+rectangular
+
+–50
+
+–100
+
+–150
+
+0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+Angular frequency ( )
+
+Figure 11.12 Magnitude of the filter response function f (ω) plotted as a function of the angular frequency ω (in units of π), using the Hamming window
+(thick line) and the rectangular window (thin line), with the filter order (a)
+K = 40 and (b) K = 200. The ideal filter has infinitely sharp transitions at
+ω1 = 0.3π and ω2 = 0.6π, as marked by the vertical dashed lines.
+
+In summary, since an ideal filter has an infinite number of terms for the impulse response hk , it is not usable in practice. A practical filter needs to truncate
+hk from the ideal filter to a finite number of terms, k = 0, . . . , K. Truncation is
+equivalent to applying a rectangular window, introducing undesirable sidelobes
+in the frequency response f (ω) and more gradual transitions than the infinitely
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 422 | HEAD: 11.6 Averaging | 401 | sharp transitions in the ideal filters. A tapered window (e.g. a Hann or Hamming window ===
+11.6 Averaging
+
+401
+
+sharp transitions in the ideal filters. A tapered window (e.g. a Hann or Hamming window) is commonly used to alleviate the sidelobes. Increasing K allows
+f (ω) to more closely approximate the filter response of the ideal filter. On the
+other hand, as the filtered time series yn contains only N − K data points compared to the original time series xn with N data points, increasing K loses data
+points for yn . The user chooses the K value by balancing the need for a good
+approximation to the ideal filter and not losing too many data points for yn .
+Let us illustrate how an FIR filter works on an observed time series. Suppose
+we would like to isolate the El Niño-Southern Oscillation (ENSO) phenomenon
+in the Niño 3.4 index, the monthly sea surface temperature anomalies in the
+Niño 3.4 region in the equatorial Pacific (Section 9.1.5). Since ENSO is usually
+considered a 2–7 year period oscillatory phenomenon, we select an ideal filter
+allowing frequencies corresponding to periods between 24 and 84 months to pass
+through, and apply a Hamming window. For the filter order K, we can try a
+few values and plot out the filter response f (ω) to ensure it is acceptable. The
+time series was detrended and band-pass filtered with K = 100. The bandpassed filtered time series allows us to see the ENSO phenomenon more clearly
+by removing oscillations from other phenomena (Fig. 11.13). The filtered time
+series is shorter than the original time series, having lost K/2 = 50 months of
+data at either end.
+
+Nino 3.4
+
+2
+1
+0
+–1
+–2
+1870 1880 1890 1900 1910 1920 1930 1940 1950 1960 1970 1980 1990 2000 2010 2020
+
+Figure 11.13 The monthly Niño 3.4 time series, unfiltered (thin line) and bandpass filtered (thick line). The grid mark for a year marks the January of that
+year.
+
+11.6
+
+Averaging A
+
+In environmental sciences, the ubiquitous time-averaging operation is performed
+on hourly data to get daily data, on daily data to get monthly data, and on
+monthly data to get seasonal and annual data. It is used to remove highfrequency noise or to reduce the amount of data when one is not interested in
+the higher frequency domain. Averaging is also performed in the spatial domain
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 423 | HEAD: 402 | 11 Time Series | to provide a smoother spatial field. An unintended consequence of averaging is | the fi ===
+402
+
+11 Time Series
+
+to provide a smoother spatial field. An unintended consequence of averaging is
+the filtering of non-linear relations in the data (Section 11.6.3). The averaging
+operation is equivalent to applying a filter to the time series, so let us examine
+its filtering effects.
+
+11.6.1
+
+Moving Average Filters A
+
+The centred moving average (MA) filter (a.k.a. running mean filter),
+L
+
+yn =
+
+X
+1
+xn+l ,
+2L + 1
+
+(11.94)
+
+l=−L
+
+is simply the average over 2L + 1 terms of the original time series. It is a rather
+crude low-pass filter and is a special case of the centred FIR filter in (11.90)
+where all the weights wl are set to 1/(2L + 1).
+The shortest MA filter (with L = 1) is the three-point moving average filter
+yn = 31 xn−1 + 13 xn + 13 xn+1 ,
+
+(11.95)
+
+that is, average over the immediate neighbours, commonly used when converting
+monthly data to seasonal data.
+The 12-month moving average converts monthly values to annual values.
+However, it is awkward to perform 12-month moving average using a centred
+MA filter, as one needs to average the central monthly value xn and 5.5 months
+of data to either side of xn . Hence, in the literature, one can find the 11-month
+centred MA filter (with L = 5) and the 13-month centred MA filter (with L = 6).
+The closest to a 12-month centred MA filter is the ‘annual symmetric moving
+average filter’ (Shumway and Stoffer, 2017, p. 212),
+5
+
+yn =
+
+
+1 X
+1
+xn+l +
+xn−6 + xn+6 ,
+12
+24
+
+(11.96)
+
+l=−5
+
+which averages the central monthly value xn and 5.5 months of data to either
+side of xn by weighting the values of xn−6 and xn+6 half as much as the other 11
+months. Figure 11.14(a) shows that this filter eliminates signals at the annual
+frequency ωannual better than the 11-month and 13-month MA filters. This filter
+is also better in filtering out signals in the domain ωannual < ω.
+
+11.6.2
+
+Grid-Scale Noise B
+
+Discretization of space and time in numerical models tend to generate grid-scale
+noise, that is, noise at the smallest scale allowed in the numerical model. Gridscale noise can be manifested in time as oscillations at the Nyquist frequency
+or in space (e.g. a 2-D anomaly field manifesting a checkerboard pattern of
+alternating +− signs at adjacent grid points). One would like to smooth out
+the grid-scale noise, and the three-point MA filter seems a handy tool.
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 424 | HEAD: 403 | 11.6 Averaging | (a) | Frequency response ===
+403
+
+11.6 Averaging
+(a)
+
+Frequency response
+
+1
+
+annual symmetric MA
+11-month MA
+13-month MA
+0.5
+
+0
+
+–0.5
+
+0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+–1
+
+Angular frequency ( month )
+(b)
+
+Frequency response
+
+1
+
+1-2-1 filter
+3-point MA
+5-point MA
+0.5
+
+0
+
+–0.5
+
+0
+
+0.2
+
+0.4
+
+0.6
+
+0.8
+
+1
+
+Angular frequency ( )
+
+Figure 11.14 Comparison of the filter response f (ω) for various filters: (a) The
+annual symmetric moving average (MA) filter and the 11-month and 13-month
+MA filters and (b) the 1-2-1 filter and the three-point and five-point MA filters.
+The angular frequency ω is in units of π and the vertical line in (a) marks the
+frequency ωannual for the annual cycle.
+
+However, a better filter to remove grid-scale noise is the three-point triangular
+filter, a.k.a. the 1-2-1 filter from the central weight being double that of its two
+neighbours, that is,
+yn = 41 xn−1 + 12 xn + 41 xn+1 .
+
+(11.97)
+
+Figure 11.14(b) shows that at the Nyquist frequency ω = π, the filter response
+is zero for the 1-2-1 filter but non-zero for the three-point and five-point MA
+filters, that is, the 1-2-1 filter eliminates the grid-scale noise but the MA filters
+can only reduce the noise (see Exercise 11.6 and Exercise 11.7 ).
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 425 | HEAD: 404 | 11.6.3 | 11 Time Series ===
+404
+
+11.6.3
+
+11 Time Series
+
+Linearization from Time-Averaging B
+
+An unintended consequence of time-averaging is the filtering of non-linear relations in the dataset. In a study of the non-linear relation between the precipitation rate (the response variable) and ten other atmospheric variables (the
+predictors) from the NCEP/NCAR Reanalysis dataset,6 Yuval and Hsieh (2002)
+analysed the daily, weekly and monthly averaged data by performing non-linear
+multiple regression using the MLP neural network model and discovered that
+the non-linear relations found in the daily data by the NN model became dramatically weakened by time-averaging to the almost linear relations found in
+the monthly data. For instance, off the west coast of British Columbia, Canada
+(50◦ N, 130◦ W), for the daily, weekly and monthly data, the ratio of the RMSE
+(root mean squared error) of the NN model to that of MLR (multiple linear
+regression) was 0.88, 0.92 and 0.96, respectively, while the correlation skill of
+NN to MLR was 1.10, 1.02 and 1.00, respectively. Similar conclusions were
+found for data in the Middle East (33◦ N, 35◦ E) and northeastern China (50◦ N,
+123◦ E).
+To explain this phenomenon, Yuval and Hsieh (2002) invoked the well-known
+central limit theorem from statistics. For simplicity, consider the relation between two variables x and y. If y = f (x) is a non-linear function, then even
+if x is a Gaussian variable, y will, in general, not have a Gaussian distribution. Now consider the effects of time-averaging on the (x, y) data. The bivariate central limit theorem (Bickel and Doksum, 1977, theorem 1.4.3) says
+that if (x1 , y1 ), . . . , (xm , ym ) are independent and identically distributed random vectors with finite second moments, then (x̃, ỹ), obtained from averaging
+(x1 , y1 ), . . . , (xm , ym ), will, as m → ∞, approach a bivariate Gaussian distribution N (µ1 , µ2 , σ12 , σ22 , ρ), where µ1 and µ2 are the mean of x̃ and ỹ, respectively,
+σ12 and σ22 are the corresponding variance, and ρ the correlation between x̃
+and ỹ.
+From the bivariate Gaussian distribution, the conditional probability distribution of ỹ (given x̃) is also a Gaussian distribution (Bickel and Doksum, 1977,
+theorem 1.4.2), with mean
+E[ ỹ | x̃ ] = µ2 + (x̃ − µ1 )ρ σ2 /σ1 .
+
+(11.98)
+
+This linear relation in x̃ explains why time-averaging tends to linearize the relationship between the two variables. With more variables, the bivariate Gaussian
+distribution readily generalizes to the multivariate Gaussian distribution.
+Figure 1.3 uses synthetic data generated from the simple quadratic relation
+(1.1) to illustrate how time-averaging transforms a non-Gaussian distribution
+to a near Gaussian distribution. With real data, there is serial correlation in
+the time series, so the monthly data will be effectively averaging over far fewer
+than 30 independent observations as done in this synthetic dataset.
+6 By incorporating observations and numerical weather prediction (NWP) model output,
+the NCEP/NCAR Reanalysis dataset is a continually updated (1948–present) globally gridded
+dataset representing the state of the Earth’s atmosphere (Kalnay, Kanamitsu, et al., 1996). It
+is a joint product from the National Centers for Environmental Prediction (NCEP) and the
+National Center for Atmospheric Research (NCAR).
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 426 | HEAD: 11.7 Singular Spectrum Analysis | 405 | If the data have strong serial correlation, so that the time scale ove ===
+11.7 Singular Spectrum Analysis
+
+405
+
+If the data have strong serial correlation, so that the time scale over which
+there is positive autocorrelation is not small compared to the time-averaging
+window, then the central limit theorem does not apply as one is not averaging
+over many independent observations. For instance, the eastern equatorial Pacific
+sea surface temperature anomalies have positive autocorrelation of almost a year
+(because the dominant ENSO phenomenon is an interannual oscillation), hence
+non-linear relations can be detected from monthly or seasonal data, as found
+by non-linear principal component analysis (Fig. 10.9) and non-linear canonical correlation analysis (Section 10.8). In contrast, the mid-latitude weather
+variables are often positively autocorrelated over 2–5 days, so monthly averaged
+data would have effectively averaged over about 6–15 independent observations,
+and seasonal data over 18–45 independent observations, so the influence of the
+central limit theorem cannot be ignored.
+While time-averaging tends to reduce the non-linear signal, it also smooths
+out the noise. Depending on the type of noise and the type of non-linear signal, it is possible that time-averaging may nevertheless enhance detection of a
+non-linear signal above the noise for some datasets. For instance, if the noise
+is autocorrelated over a short time scale and the non-linear signal over a longer
+time scale, then averaging will be effective in filtering out the noise but not
+too much of the non-linear signal. In short, researchers should be aware that
+time-averaging is a double-edged sword – it could have a major impact on their
+modelling or detection of non-linear empirical relations, and that non-linear
+machine learning methods often outperform a linear method in weather applications, but may fail to do so in climate applications.
+Time-averaging is no longer the only statistic used to convert weather data
+to climate data. In the last couple of decades, there has been growing interest
+in the climate of extreme weather events (simply called ‘climate extremes’),
+as global climate change may affect the extremes even more than the averages.
+There is now a long list of climate extreme statistics derived from daily data, for
+example the annual number of frost days, the maximum number of consecutive
+days when precipitation is < 1 mm, and so on (Peterson and coauthors, 2001;
+X. B. Zhang et al., 2011). By circumventing time-averaging and its linearization
+effect, non-linear ML methods can model/predict the non-linear relations in the
+daily data directly, then the daily results from the ML model can be compiled
+to give the indices for climate extremes (Gaitan, Hsieh, et al., 2014).
+
+11.7
+
+Singular Spectrum Analysis B
+
+If a multivariate dataset contains observations taken at various spatial locations,
+principal component analysis (PCA) applied to the dataset gives eigenvectors
+containing spatial information on the variability of the dataset (Section 9.1).
+It is possible to use the PCA method to incorporate time information into
+the eigenvectors. This approach is known as singular spectrum analysis (SSA)
+(Elsner and Tsonis, 1996; Ghil et al., 2002).
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
+

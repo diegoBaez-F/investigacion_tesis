@@ -1,0 +1,139 @@
+                                                                  Problems   45
+
+1.27 A concept used in geostatistics, see Journel and Huijbregts (1978) or
+Cressie (1993), is that of the variogram, defined for a spatial process xs ,
+s = (s1 , s2 ), for s1 , s2 = 0, ±1, ±2, ..., as
+                                       1
+                         Vx (h
+                             h) =        E[(xs+h − xs )2 ],
+                                       2
+where h = (h1 , h2 ), for h1 , h2 = 0, ±1, ±2, ... Show that, for a stationary
+process, the variogram and autocovariance functions can be related through
+
+                                 h) = γ(00) − γ(h
+                             Vx (h              h),
+
+where γ(h
+        h) is the usual lag h covariance function and 0 = (0, 0). Note the easy
+extension to any spatial dimension.
+
+The following problems require the material given in Appendix A
+1.28 Suppose xt = β0 + β1 t, where β0 and β1 are constants. Prove as n → ∞,
+ρbx (h) → 1 for fixed h, where ρbx (h) is the ACF (1.35).
+1.29 (a) Suppose xt is a weakly stationary time series with mean zero and
+   with absolutely summable autocovariance function, γ(h), such that
+                                       ∞
+                                       X
+                                                  γ(h) = 0.
+                                      h=−∞
+
+                √      p
+    Prove that n x̄ → 0, where x̄ is the sample mean (1.32).
+(b) Give an example of a process that satisfies the conditions of part (a). What
+    is special about this process?
+
+1.30 Let xt be a linear process of the form (A.43)–(A.44). If we define
+                                      n
+                                      X
+                                 −1
+                     γ̃(h) = n          (xt+h − µx )(xt − µx ),
+                                      t=1
+
+show that
+                          n1/2 γ̃(h) − γ
+                                           
+                                       b(h) = op (1).
+Hint: The Markov Inequality
+                                                      E|x|
+                                 P {|x| ≥ } <
+                                                       
+can be helpful for the cross-product terms.
+1.31 For a linear process of the form
+                                            ∞
+                                            X
+                                  xt =            φj wt−j ,
+                                            j=0
+46       1 Characteristics of Time Series
+
+where {wt } satisfies the conditions of Theorem A.7 and |φ| < 1, show that
+
+                             √ (b
+                                ρx (1) − ρx (1)) d
+                              n p                → N (0, 1),
+                                    1 − ρ2x (1)
+
+and construct a 95% confidence interval for φ when ρbx (1) = .64 and n = 100.
+
+1.32 Let {xt ; t = 0, ±1, ±2, . . .} be iid(0, σ 2 ).
+(a) For h ≥ 1 and k ≥ 1, show that xt xt+h and xs xs+k are uncorrelated for
+    all s 6= t.
+
+(b) For fixed h ≥ 1, show that the h × 1 vector
+                                n
+                                                                d
+                                X
+                      −2 −1/2
+                  σ     n         (xt xt+1 , . . . , xt xt+h )0 → (z1 , . . . , zh )0
+                                t=1
+
+     where z1 , . . . , zh are iid N(0, 1) random variables. [Note: the sequence
+     {xt xt+h ; t = 1, 2, . . .} is h-dependent and white noise (0, σ 4 ). Also, re-
+     call the Cramér-Wold device.]
+
+(c) Show, for each h ≥ 1,
+               " n            n−h
+                                                     #
+          −1/2
+                X             X                        p
+        n           xt xt+h −    (xt − x̄)(xt+h − x̄) → 0                        as n → ∞
+                  t=1                 t=1
+                  Pn
+    where x̄ = n−1 t=1 xt .
+                   Pn       p
+(d) Noting that n−1 t=1 x2t → σ 2 , conclude that
+
+                                                      0 d
+                                  ρ(1), . . . , ρb(h)] → (z1 , . . . , zh )0
+                            n1/2 [b
+
+     where ρb(h) is the sample ACF of the data x1 , . . . , xn .
+2
+Time Series Regression and Exploratory
+Data Analysis
+
+
+
+
+2.1 Introduction
+The linear model and its applications are at least as dominant in the time
+series context as in classical statistics. Regression models are important for
+time domain models discussed in Chapters 3, 5, and 6, and in the frequency
+domain models considered in Chapters 4 and 7. The primary ideas depend
+on being able to express a response series, say xt , as a linear combination
+of inputs, say zt1 , zt2 , . . . , ztq . Estimating the coefficients β1 , β2 , . . . , βq in the
+linear combinations by least squares provides a method for modeling xt in
+terms of the inputs.
+    In the time domain applications of Chapter 3, for example, we will express
+xt as a linear combination of previous values xt−1 , xt−2 , . . . , xt−p , of the cur-
+rently observed series. The outputs xt may also depend on lagged values of
+another series, say yt−1 , yt−2 , . . . , yt−q , that have influence. It is easy to see
+that forecasting becomes an option when prediction models can be formulated
+in this form. Time series smoothing and filtering can be expressed in terms
+of local regression models. Polynomials and regression splines also provide
+important techniques for smoothing.
+    If one admits sines and cosines as inputs, the frequency domain ideas that
+lead to the periodogram and spectrum of Chapter 4 follow from a regression
+model. Extensions to filters of infinite extent can be handled using regression
+in the frequency domain. In particular, many regression problems in the fre-
+quency domain can be carried out as a function of the periodic components
+of the input and output series, providing useful scientific intuition into fields
+like acoustics, oceanographics, engineering, biomedicine, and geophysics.
+    The above considerations motivate us to include a separate chapter on
+regression and some of its applications that is written on an elementary level
+and is formulated in terms of time series. The assumption of linearity, sta-
+tionarity, and homogeneity of variances over time is critical in the regression
+
+R.H. Shumway and D.S. Stoffer, Time Series Analysis and Its Applications: With R Examples,   47
+Springer Texts in Statistics, DOI 10.1007/978-1-4419-7865-3_2,
+© Springer Science+Business Media, LLC 2011
+

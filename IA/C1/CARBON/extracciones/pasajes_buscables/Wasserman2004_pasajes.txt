@@ -1,0 +1,1927 @@
+=== PDF PAGE 20 | HEAD: This is page 3 | Printer: Opaque this | 1 | Probability ===
+This is page 3
+Printer: Opaque this
+
+1
+Probability
+
+1.1 Introduction
+Probability is a mathematical language for quantifying uncertainty. In this
+Chapter we introduce the basic concepts underlying probability theory. We
+begin with the sample space, which is the set of possible outcomes.
+
+1.2 Sample Spaces and Events
+The sample space Ω is the set of possible outcomes of an experiment. Points
+ω in Ω are called sample outcomes, realizations, or elements. Subsets of
+Ω are called Events.
+1.1 Example. If we toss a coin twice then Ω = {HH, HT, T H, T T }. The event
+that the first toss is heads is A = {HH, HT }. !
+1.2 Example. Let ω be the outcome of a measurement of some physical quantity, for example, temperature. Then Ω = R = (−∞, ∞). One could argue that
+taking Ω = R is not accurate since temperature has a lower bound. But there
+is usually no harm in taking the sample space to be larger than needed. The
+event that the measurement is larger than 10 but less than or equal to 23 is
+A = (10, 23]. !
+
+
+
+=== PDF PAGE 21 | HEAD: 4 | 1. Probability | 1.3 Example. If we toss a coin forever, then the sample space is the infinite | set ===
+4
+
+1. Probability
+
+1.3 Example. If we toss a coin forever, then the sample space is the infinite
+set
+!
+"
+Ω = ω = (ω1 , ω2 , ω3 , . . . , ) : ωi ∈ {H, T } .
+Let E be the event that the first head appears on the third toss. Then
+!
+"
+E = (ω1 , ω2 , ω3 , . . . , ) : ω1 = T, ω2 = T, ω3 = H, ωi ∈ {H, T } for i > 3 . !
+
+Given an event A, let Ac = {ω ∈ Ω : ω ∈
+/ A} denote the complement of
+c
+A. Informally, A can be read as “not A.” The complement of Ω is the empty
+set ∅. The union of events A and B is defined
+#
+A B = {ω ∈ Ω : ω ∈ A or ω ∈ B or ω ∈ both}
+which can be thought of as “A or B.” If A1 , A2 , . . . is a sequence of sets then
+∞
+#
+
+i=1
+
+!
+"
+Ai = ω ∈ Ω : ω ∈ Ai for at least one i .
+
+The intersection of A and B is
+$
+A B = {ω ∈ Ω : ω ∈ A and ω ∈ B}
+%
+read “A and B.” Sometimes we write A B as AB or (A, B). If A1 , A2 , . . . is
+a sequence of sets then
+∞
+$
+
+i=1
+
+!
+"
+Ai = ω ∈ Ω : ω ∈ Ai for all i .
+
+The set difference is defined by A − B = {ω : ω ∈ A, ω ∈
+/ B}. If every element
+of A is also contained in B we write A ⊂ B or, equivalently, B ⊃ A. If A is a
+finite set, let |A| denote the number of elements in A. See the following table
+for a summary.
+Ω
+ω
+A
+Ac&
+A%B
+A B or AB
+A−B
+A⊂B
+∅
+Ω
+
+Summary of Terminology
+sample space
+outcome (point or element)
+event (subset of Ω)
+complement of A (not A)
+union (A or B)
+intersection (A and B)
+set difference (ω in A but not in B)
+set inclusion
+null event (always false)
+true event (always true)
+
+
+
+=== PDF PAGE 22 | HEAD: 1.3 Probability | 5 | % | We say that A1 , A2 , . . . are disjoint or are mutually exclusive if Ai Aj = ===
+1.3 Probability
+
+5
+
+%
+We say that A1 , A2 , . . . are disjoint or are mutually exclusive if Ai Aj =
+∅ whenever i (= j. For example, A1 = [0, 1), A2 = [1, 2), A3 = [2, 3), . . . are
+disjoint. A partition of Ω is a sequence of disjoint sets A1 , A2 , . . . such that
+&∞
+i=1 Ai = Ω. Given an event A, define the indicator function of A by
+IA (ω) = I(ω ∈ A) =
+
+'
+
+1 if ω ∈ A
+0 if ω ∈
+/ A.
+
+A sequence of sets A1 , A2 , . . . is monotone increasing if A1 ⊂ A2 ⊂
+&∞
+· · · and we define limn→∞ An = i=1 Ai . A sequence of sets A1 , A2 , . . . is
+monotone decreasing if A1 ⊃ A2 ⊃ · · · and then we define limn→∞ An =
+%∞
+i=1 Ai . In either case, we will write An → A.
+
+&∞
+1.4 Example. Let Ω = R and let Ai = [0, 1/i) for i = 1, 2, . . .. Then i=1 Ai =
+%∞
+&∞
+[0, 1) and i=1 Ai = {0}. If instead we define Ai = (0, 1/i) then i=1 Ai =
+%
+(0, 1) and ∞
+i=1 Ai = ∅. !
+
+1.3 Probability
+We will assign a real number P(A) to every event A, called the probability of
+A. 1 We also call P a probability distribution or a probability measure.
+To qualify as a probability, P must satisfy three axioms:
+1.5 Definition. A function P that assigns a real number P(A) to each
+event A is a probability distribution or a probability measure if it
+satisfies the following three axioms:
+Axiom 1: P(A) ≥ 0 for every A
+Axiom 2: P(Ω) = 1
+Axiom 3: If A1 , A2 , . . . are disjoint then
+(∞
+)
+∞
+#
+*
+Ai =
+P(Ai ).
+P
+i=1
+
+i=1
+
+1 It is not always possible to assign a probability to every event A if the sample space is large,
+
+such as the whole real line. Instead, we assign probabilities to a limited class of set called a
+σ-field. See the appendix for details.
+
+
+
+=== PDF PAGE 23 | HEAD: 6 | 1. Probability | There are many interpretations of P(A). The two common interpretations | are frequencies  ===
+6
+
+1. Probability
+
+There are many interpretations of P(A). The two common interpretations
+are frequencies and degrees of beliefs. In the frequency interpretation, P(A)
+is the long run proportion of times that A is true in repetitions. For example,
+if we say that the probability of heads is 1/2, we mean that if we flip the
+coin many times then the proportion of times we get heads tends to 1/2 as
+the number of tosses increases. An infinitely long, unpredictable sequence of
+tosses whose limiting proportion tends to a constant is an idealization, much
+like the idea of a straight line in geometry. The degree-of-belief interpretation
+is that P(A) measures an observer’s strength of belief that A is true. In either
+interpretation, we require that Axioms 1 to 3 hold. The difference in interpretation will not matter much until we deal with statistical inference. There,
+the differing interpretations lead to two schools of inference: the frequentist
+and the Bayesian schools. We defer discussion until Chapter 11.
+One can derive many properties of P from the axioms, such as:
+P(∅)
+
+=
+
+0
+
+A⊂B
+
+=⇒
+
+P(A) ≤ P(B)
+
+P(Ac )
+
+=
+
+B=∅
+
+=⇒
+
+0 ≤ P(A)
+
+A
+
+$
+
+≤1
+
+1 − P(A)
++ # ,
+P A B = P(A) + P(B).
+
+(1.1)
+
+A less obvious property is given in the following Lemma.
+
+1.6 Lemma. For any events A and B,
++ # ,
+P A B = P(A) + P(B) − P(AB).
+
+&
+&
+&
+Proof. Write A B = (AB c ) (AB) (Ac B) and note that these events
+are disjoint. Hence, making repeated use of the fact that P is additive for
+disjoint events, we see that
++ # ,
++
+,
+#
+#
+P A B
+= P (AB c ) (AB) (Ac B)
+=
+
+P(AB c ) + P(AB) + P(Ac B)
+
+=
+
+P(AB c ) + P(AB) + P(Ac B) + P(AB) − P(AB)
+,
++
+,
++
+#
+#
+P (AB c ) (AB) + P (Ac B) (AB) − P(AB)
+
+=
+=
+
+P(A) + P(B) − P(AB). !
+
+1.7 Example. Two coin tosses. Let H1 be the event that heads occurs on
+toss 1 and let H2 be the event that heads occurs on toss 2. If all outcomes are
+
+
+
+=== PDF PAGE 52 | HEAD: 2.7 Independent Random Variables | 35 | In principle, to check whether X and Y are independent we need to chec ===
+2.7 Independent Random Variables
+
+35
+
+In principle, to check whether X and Y are independent we need to check
+equation (2.7) for all subsets A and B. Fortunately, we have the following
+result which we state for continuous random variables though it is true for
+discrete random variables too.
+2.30 Theorem. Let X and Y have joint pdf fX,Y . Then X ! Y if and only
+if fX,Y (x, y) = fX (x)fY (y) for all values x and y. 5
+
+2.31 Example. Let X and Y have the following distribution:
+X=0
+X=1
+
+Y =0
+1/4
+1/4
+1/2
+
+Y =1
+1/4
+1/4
+1/2
+
+1/2
+1/2
+1
+
+Then, fX (0) = fX (1) = 1/2 and fY (0) = fY (1) = 1/2. X and Y are independent because fX (0)fY (0) = f (0, 0), fX (0)fY (1) = f (0, 1), fX (1)fY (0) =
+f (1, 0), fX (1)fY (1) = f (1, 1). Suppose instead that X and Y have the following distribution:
+X=0
+X=1
+
+Y =0
+1/2
+0
+1/2
+
+Y =1
+0
+1/2
+1/2
+
+1/2
+1/2
+1
+
+These are not independent because fX (0)fY (1) = (1/2)(1/2) = 1/4 yet
+f (0, 1) = 0. !
+
+2.32 Example. Suppose that X and Y are independent and both have the
+same density
+'
+2x if 0 ≤ x ≤ 1
+f (x) =
+0
+otherwise.
+Let us find P(X + Y ≤ 1). Using independence, the joint density is
+f (x, y) = fX (x)fY (y) =
+5 The
+
+'
+
+4xy
+0
+
+if 0 ≤ x ≤ 1, 0 ≤ y ≤ 1
+otherwise.
+
+statement is not rigorous because the density is defined only up to sets of
+measure 0.
+
+
+
+=== PDF PAGE 53 | HEAD: 36 | 2. Random Variables | Now, | P(X + Y ≤ 1) = ===
+36
+
+2. Random Variables
+
+Now,
+P(X + Y ≤ 1) =
+=
+
+9 9
+4
+
+f (x, y)dydx
+
+x+y≤1
+9 1 A9 1−x
+
+x
+
+0
+
+=
+
+4
+
+9 1
+0
+
+0
+
+x
+
+B
+
+ydy dx
+
+1
+(1 − x)2
+dx = . !
+2
+6
+
+The following result is helpful for verifying independence.
+2.33 Theorem. Suppose that the range of X and Y is a (possibly infinite)
+rectangle. If f (x, y) = g(x)h(y) for some functions g and h (not necessarily
+probability density functions) then X and Y are independent.
+2.34 Example. Let X and Y have density
+' −(x+2y)
+2e
+if x > 0 and y > 0
+f (x, y) =
+0
+otherwise.
+
+The range of X and Y is the rectangle (0, ∞)× (0, ∞). We can write f (x, y) =
+g(x)h(y) where g(x) = 2e−x and h(y) = e−2y . Thus, X ! Y . !
+
+2.8 Conditional Distributions
+If X and Y are discrete, then we can compute the conditional distribution of
+X given that we have observed Y = y. Specifically, P(X = x|Y = y) = P(X =
+x, Y = y)/P(Y = y). This leads us to define the conditional probability mass
+function as follows.
+2.35 Definition. The conditional probability mass function is
+fX|Y (x|y) = P(X = x|Y = y) =
+
+fX,Y (x, y)
+P(X = x, Y = y)
+=
+P(Y = y)
+fY (y)
+
+if fY (y) > 0.
+For continuous distributions we use the same definitions. 6 The interpretation differs: in the discrete case, fX|Y (x|y) is P(X = x|Y = y), but in the
+continuous case, we must integrate to get a probability.
+6 We are treading in deep water here. When we compute P(X
+
+∈ A|Y = y) in the
+continuous case we are conditioning on the event {Y = y} which has probability 0. We
+
+
+
+=== PDF PAGE 54 | HEAD: 2.8 Conditional Distributions | 37 | 2.36 Definition. For continuous random variables, the conditional | proba ===
+2.8 Conditional Distributions
+
+37
+
+2.36 Definition. For continuous random variables, the conditional
+probability density function is
+fX|Y (x|y) =
+
+fX,Y (x, y)
+fY (y)
+
+assuming that fY (y) > 0. Then,
+P(X ∈ A|Y = y) =
+
+9
+
+fX|Y (x|y)dx.
+
+A
+
+2.37 Example. Let X and Y have a joint uniform distribution on the unit
+square. Thus, fX|Y (x|y) = 1 for 0 ≤ x ≤ 1 and 0 otherwise. Given Y = y, X
+is Uniform(0, 1). We can write this as X|Y = y ∼ Uniform(0, 1). !
+From the definition of the conditional density, we see that fX,Y (x, y) =
+fX|Y (x|y)fY (y) = fY |X (y|x)fX (x). This can sometimes be useful as in example 2.39.
+2.38 Example. Let
+f (x, y) =
+
+'
+
+x+y
+0
+
+if 0 ≤ x ≤ 1, 0 ≤ y ≤ 1
+otherwise.
+
+Let us find P(X < 1/4|Y = 1/3). In example 2.27 we saw that fY (y) =
+y + (1/2). Hence,
+fX|Y (x|y) =
+
+x+y
+fX,Y (x, y)
+=
+.
+fY (y)
+y + 12
+
+So,
+P
+
+(
+
+C
+)
+1
+1 CC
+X< CY =
+4C
+3
+
+=
+
+9 1/4
+0
+
+=
+
+9 1/4
+0
+
+( C )
+C 1
+C
+dx
+fX|Y x C
+C 3
+
+1
+1
+x + 13
+11
+32 + 12
+1
+1 dx = 1
+1 = 80 . !
++
++
+3
+2
+3
+2
+
+2.39 Example. Suppose that X ∼ Uniform(0, 1). After obtaining a value of
+X we generate Y |X = x ∼ Uniform(x, 1). What is the marginal distribution
+avoid this problem by defining things in terms of the pdf. The fact that this leads to
+a well-defined theory is proved in more advanced courses. Here, we simply take it as a
+definition.
+
+
+
+=== PDF PAGE 55 | HEAD: 38 | 2. Random Variables | of Y ? First note that, | fX (x) = ===
+38
+
+2. Random Variables
+
+of Y ? First note that,
+fX (x) =
+and
+fY |X (y|x) =
+So,
+
+'
+
+'
+
+1 if 0 ≤ x ≤ 1
+0 otherwise
+if 0 < x < y < 1
+otherwise.
+
+1
+1−x
+
+0
+
+fX,Y (x, y) = fY |X (y|x)fX (x) =
+
+'
+
+1
+1−x
+
+0
+
+if 0 < x < y < 1
+otherwise.
+
+The marginal for Y is
+9 1−y
+9 y
+9 y
+dx
+du
+fY (y) =
+=−
+= − log(1 − y)
+fX,Y (x, y)dx =
+1
+−
+x
+u
+0
+0
+1
+for 0 < y < 1. !
+
+2.40 Example. Consider the density in Example 2.28. Let’s find fY |X (y|x).
+When X = x, y must satisfy x2 ≤ y ≤ 1. Earlier, we saw that fX (x) =
+(21/8)x2 (1 − x4 ). Hence, for x2 ≤ y ≤ 1,
+fY |X (y|x) =
+
+21 2
+x y
+f (x, y)
+2y
+= 21 24
+.
+=
+4
+fX (x)
+1
+−
+x4
+8 x (1 − x )
+
+Now let us compute P(Y ≥ 3/4|X = 1/2). This can be done by first noting
+that fY |X (y|1/2) = 32y/15. Thus,
+9 1
+9 1
+7
+32y
+dy =
+. !
+P(Y ≥ 3/4|X = 1/2) =
+f (y|1/2)dy =
+15
+3/4
+3/4 15
+
+2.9 Multivariate Distributions and iid Samples
+Let X = (X1 , . . . , Xn ) where X1 , . . . , Xn are random variables. We call X a
+random vector. Let f (x1 , . . . , xn ) denote the pdf. It is possible to define
+their marginals, conditionals etc. much the same way as in the bivariate case.
+We say that X1 , . . . , Xn are independent if, for every A1 , . . . , An ,
+P(X1 ∈ A1 , . . . , Xn ∈ An ) =
+It suffices to check that f (x1 , . . . , xn ) =
+
+Dn
+
+n
+/
+
+i=1
+
+P(Xi ∈ Ai ).
+
+i=1 fXi (xi ).
+
+(2.8)
+
+
+
+=== PDF PAGE 56 | HEAD: 2.10 Two Important Multivariate Distributions | 39 | 2.41 Definition. If X1 , . . . , Xn are independent and e ===
+2.10 Two Important Multivariate Distributions
+
+39
+
+2.41 Definition. If X1 , . . . , Xn are independent and each has the same
+marginal distribution with cdf F , we say that X1 , . . . , Xn are iid
+(independent and identically distributed) and we write
+X1 , . . . Xn ∼ F.
+If F has density f we also write X1 , . . . Xn ∼ f . We also call X1 , . . . , Xn
+a random sample of size n from F .
+
+Much of statistical theory and practice begins with iid observations and we
+shall study this case in detail when we discuss statistics.
+
+2.10 Two Important Multivariate Distributions
+Multinomial. The multivariate version of a Binomial is called a Multinomial. Consider drawing a ball from an urn which has balls with k different
+colors labeled “color 1, color 2, . . . , color k.” Let p = (p1 , . . . , pk ) where
+0k
+pj ≥ 0 and j=1 pj = 1 and suppose that pj is the probability of drawing
+a ball of color j. Draw n times (independent draws with replacement) and
+let X = (X1 , . . . , Xk ) where Xj is the number of times that color j appears.
+0k
+Hence, n = j=1 Xj . We say that X has a Multinomial (n,p) distribution
+written X ∼ Multinomial(n, p). The probability function is
+.
+n
+f (x) =
+px1 · · · pxk k
+(2.9)
+x1 . . . xk 1
+where
+
+-
+
+n
+x1 . . . xk
+
+.
+
+=
+
+n!
+.
+x1 ! · · · xk !
+
+2.42 Lemma. Suppose that X ∼ Multinomial(n, p) where X = (X1 , . . . , Xk )
+and p = (p1 , . . . , pk ). The marginal distribution of Xj is Binomial (n,pj ).
+Multivariate Normal. The univariate Normal has two parameters, µ
+and σ. In the multivariate version, µ is a vector and σ is replaced by a matrix
+Σ. To begin, let
+
+
+Z1
+
+
+Z =  ... 
+Zk
+
+
+
+=== PDF PAGE 71 | HEAD: 54 | 3. Expectation | To see this, note that the marginal distribution of any one component of the | vector Xi ===
+54
+
+3. Expectation
+
+To see this, note that the marginal distribution of any one component of the
+vector Xi ∼ Binomial(n, pi ). Thus, E(Xi ) = npi and V(Xi ) = npi (1 − pi ).
+Note also that Xi + Xj ∼ Binomial(n, pi + pj ). Thus, V(Xi + Xj ) = n(pi +
+pj )(1 − [pi + pj ]). On the other hand, using the formula for the variance
+of a sum, we have that V(Xi + Xj ) = V(Xi ) + V(Xj ) + 2Cov(Xi , Xj ) =
+npi (1 − pi ) + npj (1 − pj ) + 2Cov(Xi , Xj ). If we equate this formula with
+n(pi + pj )(1 − [pi + pj ]) and solve, we get Cov(Xi , Xj ) = −npi pj .
+Finally, here is a lemma that can be useful for finding means and variances
+of linear combinations of multivariate random vectors.
+3.21 Lemma. If a is a vector and X is a random vector with mean µ and
+variance Σ, then E(aT X) = aT µ and V(aT X) = aT Σa. If A is a matrix then
+E(AX) = Aµ and V(AX) = AΣAT .
+
+3.5 Conditional Expectation
+Suppose that X and Y are random variables. What is the mean of X among
+those times when Y = y? The answer is that we compute the mean of X as
+before but we substitute fX|Y (x|y) for fX (x) in the definition of expectation.
+3.22 Definition. The conditional expectation of X given Y = y is
+: 0
+x fX|Y (x|y) dx discrete case
+8
+E(X|Y = y) =
+x fX|Y (x|y) dx continuous case.
+
+If r(x, y) is a function of x and y then
+: 0
+r(x, y) fX|Y (x|y) dx
+8
+E(r(X, Y )|Y = y) =
+r(x, y) fX|Y (x|y) dx
+
+(3.13)
+
+discrete case
+continuous case.
+(3.14)
+
+Warning! Here is a subtle point. Whereas E(X) is a number, E(X|Y = y)
+is a function of y. Before we observe Y , we don’t know the value of E(X|Y = y)
+so it is a random variable which we denote E(X|Y ). In other words, E(X|Y )
+is the random variable whose value is E(X|Y = y) when Y = y. Similarly,
+E(r(X, Y )|Y ) is the random variable whose value is E(r(X, Y )|Y = y) when
+Y = y. This is a very confusing point so let us look at an example.
+3.23 Example. Suppose we draw X ∼ Unif(0, 1). After we observe X = x,
+we draw Y |X = x ∼ Unif(x, 1). Intuitively, we expect that E(Y |X = x) =
+
+
+
+=== PDF PAGE 72 | HEAD: 3.5 Conditional Expectation | 55 | (1 + x)/2. In fact, fY |X (y|x) = 1/(1 − x) for x < y < 1 and | E(Y |X = x) ===
+3.5 Conditional Expectation
+
+55
+
+(1 + x)/2. In fact, fY |X (y|x) = 1/(1 − x) for x < y < 1 and
+E(Y |X = x) =
+
+9 1
+x
+
+y fY |X (y|x)dy =
+
+1
+1−x
+
+9 1
+
+y dy =
+
+x
+
+1+x
+2
+
+as expected. Thus, E(Y |X) = (1 + X)/2. Notice that E(Y |X) = (1 + X)/2 is
+a random variable whose value is the number E(Y |X = x) = (1 + x)/2 once
+X = x is observed. !
+3.24 Theorem (The Rule of Iterated Expectations). For random variables X
+and Y , assuming the expectations exist, we have that
+E [E(Y |X)] = E(Y )
+
+and
+
+E [E(X|Y )] = E(X).
+
+(3.15)
+
+More generally, for any function r(x, y) we have
+E [E(r(X, Y )|X)] = E(r(X, Y )).
+
+(3.16)
+
+Proof. We’ll prove the first equation. Using the definition of conditional
+expectation and the fact that f (x, y) = f (x)f (y|x),
+9
+9 9
+E [E(Y |X)] =
+E(Y |X = x)fX (x)dx =
+yf (y|x)dyf (x)dx
+9 9
+9 9
+=
+yf (y|x)f (x)dxdy =
+yf (x, y)dxdy = E(Y ). !
+3.25 Example. Consider example 3.23. How can we compute E(Y )? One
+88
+method is to find the joint density f (x, y) and then compute E(Y ) =
+yf (x, y)dxdy.
+An easier way is to do this in two steps. First, we already know that E(Y |X) =
+(1 + X)/2. Thus,
+.
+(1 + X)
+E(Y ) = EE(Y |X) = E
+2
+(1 + (1/2))
+(1 + E(X))
+=
+= 3/4. !
+=
+2
+2
+3.26 Definition. The conditional variance is defined as
+9
+V(Y |X = x) = (y − µ(x))2 f (y|x)dy
+where µ(x) = E(Y |X = x).
+3.27 Theorem. For random variables X and Y ,
+V(Y ) = EV(Y |X) + VE(Y |X).
+
+(3.17)
+
+
+
+=== PDF PAGE 73 | HEAD: 56 | 3. Expectation | 3.28 Example. Draw a county at random from the United States. Then draw | n people at ra ===
+56
+
+3. Expectation
+
+3.28 Example. Draw a county at random from the United States. Then draw
+n people at random from the county. Let X be the number of those people
+who have a certain disease. If Q denotes the proportion of people in that
+county with the disease, then Q is also a random variable since it varies from
+county to county. Given Q = q, we have that X ∼ Binomial(n, q). Thus,
+E(X|Q = q) = nq and V(X|Q = q) = nq(1 − q). Suppose that the random
+variable Q has a Uniform (0,1) distribution. A distribution that is constructed
+in stages like this is called a hierarchical model and can be written as
+Q ∼
+
+X|Q = q
+
+∼
+
+Uniform(0, 1)
+Binomial(n, q).
+
+Now, E(X) = EE(X|Q) = E(nQ) = nE(Q) = n/2. Let us compute the
+variance of X. Now, V(X) = EV(X|Q) + VE(X|Q). Let’s compute these
+8
+two terms. First, EV(X|Q) = E[nQ(1 − Q)] = nE(Q(1 − Q)) = n q(1 −
+81
+q)f (q)dq = n 0 q(1 − q)dq = n/6. Next, VE(X|Q) = V(nQ) = n2 V(Q) =
+8
+n2 (q − (1/2))2 dq = n2 /12. Hence, V(X) = (n/6) + (n2 /12). !
+
+3.6 Moment Generating Functions
+Now we will define the moment generating function which is used for finding
+moments, for finding the distribution of sums of random variables and which
+is also used in the proofs of some theorems.
+3.29 Definition. The moment generating function mgf, or Laplace
+transform, of X is defined by
+9
+ψX (t) = E(etX ) = etx dF (x)
+where t varies over the real numbers.
+In what follows, we assume that the mgf is well defined for all t in some
+open interval around t = 0. 2
+When the mgf is well defined, it can be shown that we can interchange the
+operations of differentiation and “taking expectation.” This leads to
+A
+A
+B
+B
+>
+=
+d tX
+d tX
+&
+Ee
+e
+ψ (0) =
+=E
+= E XetX t=0 = E(X).
+dt
+dt
+t=0
+t=0
+2 A related function is the characteristic function, defined by E(eitX ) where i =
+
+function is always well defined for all t.
+
+√
+
+−1. This
+
+
+
+=== PDF PAGE 248 | HEAD: This is page 231 | Printer: Opaque this | 14 | Multivariate Models ===
+This is page 231
+Printer: Opaque this
+
+14
+Multivariate Models
+
+In this chapter we revisit the Multinomial model and the multivariate Normal.
+Let us first review some notation from linear algebra. In what follows, x and
+y are vectors and A is a matrix.
+
+Linear Algebra Notation
+
+xT y
+|A|
+AT
+A−1
+I
+tr(A)
+A1/2
+
+0
+inner product j xj yj
+determinant
+transpose of A
+inverse of A
+the identity matrix
+trace of a square matrix; sum of its diagonal elements
+square root matrix
+
+The trace satisfies tr(AB) = tr(BA) and tr(A) + tr(B). Also, tr(a) = a if a
+is a scalar. A matrix is positive definite if xT Σx > 0 for all nonzero vectors
+x. If a matrix A is symmetric and positive definite, its square root A1/2 exists
+and has the following properties: (1) A1/2 is symmetric; (2) A = A1/2 A1/2 ;
+(3) A1/2 A−1/2 = A−1/2 A1/2 = I where A−1/2 = (A1/2 )−1 .
+
+
+
+=== PDF PAGE 249 | HEAD: 232 | 14. Multivariate Models | 14.1 Random Vectors | Multivariate models involve a random vector X of the for ===
+232
+
+14. Multivariate Models
+
+14.1 Random Vectors
+Multivariate models involve a random vector X of the form
+
+
+X1
+
+
+X =  ...  .
+Xk
+
+The mean of a random vector X is defined by
+
+
+ 
+
+µ1
+E(X1 )
+
+ 
+
+..
+µ =  ...  = 
+.
+.
+
+(14.1)
+
+E(Xk )
+
+µk
+
+The covariance matrix Σ, also written V(X), is defined to be
+
+
+V(X1 )
+ Cov(X2 , X1 )
+
+Σ= .
+ ..
+
+Cov(X1 , X2 )
+V(X2 )
+..
+.
+
+···
+···
+..
+.
+
+
+Cov(X1 , Xk )
+Cov(X2 , Xk ) 
+
+.
+..
+
+.
+
+(14.2)
+
+Cov(Xk , X1 ) Cov(Xk , X2 ) · · · V(Xk )
+
+This is also called the variance matrix or the variance–covariance matrix. The
+inverse Σ−1 is called the precision matrix.
+14.1 Theorem. Let a be a vector of length k and let X be a random vector
+of the same length with mean µ and variance Σ. Then E(aT X) = aT µ and
+V(aT X) = aT Σa. If A is a matrix with k columns, then E(AX) = Aµ and
+V(AX) = AΣAT .
+Now suppose we have a random sample of n vectors:
+
+ 
+
+
+X12
+X1n
+X11
+ X2n 
+ X21   X22 
+
+
+ 
+
+
+ ..  ,  ..  , . . . ,  ..  .
+ . 
+ .   . 
+
+
+Xk1
+
+Xk2
+
+Xkn
+
+The sample mean X is a vector defined by
+
+X1
+
+
+X =  ... 
+
+
+Xk
+
+(14.3)
+
+
+
+=== PDF PAGE 250 | HEAD: 14.2 Estimating the Correlation | 233 | 0n | where X i = n−1 j=1 Xij . The sample variance matrix, also called ===
+14.2 Estimating the Correlation
+
+233
+
+0n
+where X i = n−1 j=1 Xij . The sample variance matrix, also called the covariance matrix or the variance–covariance matrix, is
+
+
+s11
+ s12
+
+S= .
+ ..
+
+s1k
+
+where
+
+sab =
+
+
+s1k
+s2k 
+
+
+..
+
+.
+
+s12
+s22
+..
+.
+
+···
+···
+..
+.
+
+s2k
+
+· · · skk
+
+(14.4)
+
+n
+1 *
+(Xaj − X a )(Xbj − X b ).
+n − 1 j=1
+
+It follows that E(X) = µ. and E(S) = Σ.
+
+14.2 Estimating the Correlation
+Consider n data points from a bivariate distribution:
+. .
+.
+X12
+X1n
+X11
+,
+,···,
+.
+X21
+X22
+X2n
+Recall that the correlation between X1 and X2 is
+ρ=
+
+E((X1 − µ1 )(X2 − µ2 ))
+σ1 σ2
+
+(14.5)
+
+where σj2 = V(Xji ), j = 1, 2. The nonparametric plug-in estimator is the
+sample correlation 1
+
+where
+
+ρ1 =
+
+0n
+
+i=1 (X1i − X 1 )(X2i − X 2 )
+
+s2j =
+
+s1 s2
+
+(14.6)
+
+n
+1 *
+(Xji − X j )2 .
+n − 1 i=1
+
+We can construct a confidence interval for ρ by applying the delta method.
+However, it turns out that we get a more accurate confidence interval by first
+constructing a confidence interval for a function θ = f (ρ) and then applying
+1 More precisely, the plug-in estimator has n rather than n − 1 in the formula for s but this
+j
+difference is small.
+
+
+
+=== PDF PAGE 251 | HEAD: 234 | 14. Multivariate Models | the inverse function f −1 . The method, due to Fisher, is as follows: Define f ===
+234
+
+14. Multivariate Models
+
+the inverse function f −1 . The method, due to Fisher, is as follows: Define f
+and its inverse by
+.
+1
+f (r) =
+log(1 + r) − log(1 − r)
+2
+2z
+−1
+e
+.
+f −1 (z) =
+2z
+e +1
+
+Approximate Confidence Interval for The Correlation
+1. Compute
+
+.
+1
+θ1 = f (1
+ρ) =
+log(1 + ρ1) − log(1 − ρ1) .
+2
+
+2. Compute the approximate standard error of θ1 which can be shown to
+be
+1 =√ 1 .
+1 θ)
+se(
+n−3
+3. An approximate 1 − α confidence interval for θ = f (ρ) is
+.
+zα/2 1
+zα/2
+1
+(a, b) ≡ θ − √
+,θ + √
+.
+n−3
+n−3
+
+4. Apply the inverse transformation f −1 (z) to get a confidence interval
+for ρ:
+- 2a
+.
+e − 1 e2b − 1
+,
+.
+e2a + 1 e2b + 1
+
+Yet another method for getting a confidence interval for ρ is to use the
+bootstrap.
+
+14.3 Multivariate Normal
+Recall that a vector X has a multivariate Normal distribution, denoted by
+X ∼ N (µ, Σ), if its density is
+'
+2
+1
+1
+T −1
+f (x; µ, Σ) =
+exp − (x − µ) Σ (x − µ)
+(14.7)
+2
+(2π)k/2 |Σ|1/2
+where µ is a vector of length k and Σ is a k × k symmetric, positive definite
+matrix. Then E(X) = µ and V(X) = Σ.
+
+
+
+=== PDF PAGE 252 | HEAD: 14.4 Multinomial | 235 | 14.2 Theorem. The following properties hold: | 1. If Z ∼ N (0, 1) and X = µ + Σ1/2 Z, ===
+14.4 Multinomial
+
+235
+
+14.2 Theorem. The following properties hold:
+1. If Z ∼ N (0, 1) and X = µ + Σ1/2 Z, then X ∼ N (µ, Σ).
+2. If X ∼ N (µ, Σ), then Σ−1/2 (X − µ) ∼ N (0, 1).
+3. If X ∼ N (µ, Σ) a is a vector of the same length as X, then aT X ∼
+N (aT µ, aT Σa).
+4. Let
+V = (X − µ)T Σ−1 (X − µ).
+
+Then V ∼ χ2k .
+
+14.3 Theorem. Given a random sample of size n from a N (µ, Σ), the loglikelihood is (up to a constant not depending on µ or Σ) given by
+n
+n
+n
+4(µ, Σ) = − (X − µ)T Σ−1 (X − µ) − tr(Σ−1 S) − log |Σ|.
+2
+2
+2
+The mle is
+µ
+1=X
+
+and
+
+1=
+Σ
+
+-
+
+n−1
+n
+
+.
+
+S.
+
+(14.8)
+
+14.4 Multinomial
+Let us now review the Multinomial distribution. The data take the form
+X = (X1 , . . . , Xk ) where each Xj is a count. Think of drawing n balls (with
+replacement) from an urn which has balls with k different colors. In this case,
+Xj is the number of balls of the k th color. Let p = (p1 , . . . , pk ) where pj ≥ 0
+0k
+and j=1 pj = 1 and suppose that pj is the probability of drawing a ball of
+color j.
+14.4 Theorem. Let X ∼ Multinomial(n, p). Then the marginal distribution
+of Xj is Xj ∼ Binomial(n, pj ). The mean and variance of X are
+
+
+np1
+
+
+E(X) =  ... 
+npk
+
+and
+
+
+
+
+np1 (1 − p1 )
+−np1 p2
+···
+−np1 pk
+ −np1 p2
+np2 (1 − p2 ) · · ·
+−np2 pk 
+
+
+V(X) = 
+.
+..
+..
+..
+..
+
+
+.
+.
+.
+.
+−np2 pk
+· · · npk (1 − pk )
+−np1 pk
+
+
+
+=== PDF PAGE 253 | HEAD: 236 | 14. Multivariate Models | Proof. That Xj ∼ Binomial(n, pj ) follows easily. Hence, E(Xj ) = npj and | V( ===
+236
+
+14. Multivariate Models
+
+Proof. That Xj ∼ Binomial(n, pj ) follows easily. Hence, E(Xj ) = npj and
+V(Xj ) = npj (1 − pj ). To compute Cov(Xi , Xj ) we proceed as follows: Notice
+that Xi +Xj ∼ Binomial(n, pi +pj ) and so V(Xi +Xj ) = n(pi +pj )(1−pi −pj ).
+On the other hand,
+V(Xi + Xj ) =
+=
+
+V(Xi ) + V(Xj ) + 2Cov(Xi , Xj )
+npi (1 − pi ) + npj (1 − pj ) + 2Cov(Xi , Xj ).
+
+Equating this last expression with n(pi +pj )(1−pi −pj ) implies that Cov(Xi , Xj ) =
+−npi pj . !
+14.5 Theorem. The maximum likelihood estimator of p is
+  X1 
+p11
+n
+ 
+ X
+
+p1 =  ...  =  ...  = .
+n
+Xk
+p1k
+n
+
+
+Proof. The log-likelihood (ignoring a constant) is
+4(p) =
+
+k
+*
+
+Xj log pj .
+
+j=1
+
+When we maximize 4 we have to be careful since we must enforce the con0
+straint that j pj = 1. We use the method of Lagrange multipliers and instead
+maximize
+-*
+.
+k
+*
+A(p) =
+Xj log pj + λ
+pj − 1 .
+j=1
+
+j
+
+Now
+
+∂A(p)
+Xj
+=
++ λ.
+∂pj
+pj
+0
+Setting ∂A(p)
+1j = −Xj /λ. Since j p1j = 1 we see that λ = −n
+∂pj = 0 yields p
+and hence p1j = Xj /n as claimed. !
+Next we would like to know the variability of the mle. We can either
+compute the variance matrix of p1 directly or we can approximate the variability of the mle by computing the Fisher information matrix. These two
+approaches give the same answer in this case. The direct approach is easy:
+V(1
+p) = V(X/n) = n−2 V(X), and so
+V(1
+p) =
+
+1
+Σ
+n
+
+
+
+=== PDF PAGE 398 | HEAD: This is page 381 | Printer: Opaque this | 23 | Probability Redux: Stochastic Processes ===
+This is page 381
+Printer: Opaque this
+
+23
+Probability Redux: Stochastic Processes
+
+23.1 Introduction
+Most of this book has focused on iid sequences of random variables. Now we
+consider sequences of dependent random variables. For example, daily temperatures will form a sequence of time-ordered random variables and clearly
+the temperature on one day is not independent of the temperature on the
+previous day.
+A stochastic process {Xt : t ∈ T } is a collection of random variables.
+We shall sometimes write X(t) instead of Xt . The variables Xt take values in
+some set X called the state space. The set T is called the index set and
+for our purposes can be thought of as time. The index set can be discrete
+T = {0, 1, 2, . . .} or continuous T = [0, ∞) depending on the application.
+23.1 Example (iid observations). A sequence of iid random variables can be
+written as {Xt : t ∈ T } where T = {1, 2, 3, . . . , }. Thus, a sequence of iid
+random variables is an example of a stochastic process. !
+23.2 Example (The Weather). Let X = {sunny, cloudy}. A typical sequence
+(depending on where you live) might be
+sunny, sunny, cloudy, sunny, cloudy, cloudy, · · ·
+This process has a discrete state space and a discrete index set. !
+
+
+
+=== PDF PAGE 399 | HEAD: 382 | 23. Probability Redux: Stochastic Processes | price ===
+382
+
+23. Probability Redux: Stochastic Processes
+
+price
+
+time
+FIGURE 23.1. Stock price over ten week period.
+
+23.3 Example (Stock Prices). Figure 23.1 shows the price of a fictitious stock
+over time. The price is monitored continuously so the index set T is continuous.
+Price is discrete but for all practical purposes we can treat it as a continuous
+variable. !
+23.4 Example (Empirical Distribution Function). Let X1 , . . . , Xn ∼ F where
+F is some cdf on [0,1]. Let
+n
+1*
+F1n (t) =
+I(Xi ≤ t)
+n i=1
+
+be the empirical cdf. For any fixed value t, F1n (t) is a random variable. But
+the whole empirical cdf
+2
+'
+1
+Fn (t) : t ∈ [0, 1]
+
+is a stochastic process with a continuous state space and a continuous index
+set. !
+
+We end this section by recalling a basic fact. If X1 , . . . , Xn are random
+variables, then we can write the joint density as
+f (x1 , . . . , xn ) =
+=
+
+f (x1 )f (x2 |x1 ) · · · f (xn |x1 , . . . , xn−1 )
+n
+/
+f (xi |pasti )
+i=1
+
+(23.1)
+
+
+
+=== PDF PAGE 400 | HEAD: 23.2 Markov Chains | 383 | where pasti = (X1 , . . . , Xi−1 ). ===
+23.2 Markov Chains
+
+383
+
+where pasti = (X1 , . . . , Xi−1 ).
+
+23.2 Markov Chains
+A Markov chain is a stochastic process for which the distribution of Xt depends only on Xt−1 . In this section we assume that the state space is discrete, either X = {1, . . . , N } or X = {1, 2, . . . , } and that the index set is
+T = {0, 1, 2, . . .}. Typically, most authors write Xn instead of Xt when discussing Markov chains and I will do so as well.
+23.5 Definition. The process {Xn : n ∈ T } is a Markov chain if
+P(Xn = x | X0 , . . . , Xn−1 ) = P(Xn = x | Xn−1 )
+
+(23.2)
+
+for all n and for all x ∈ X .
+For a Markov chain, equation (23.1) simplifies to
+f (x1 , . . . , xn ) = f (x1 )f (x2 |x1 )f (x3 |x2 ) · · · f (xn |xn−1 ).
+A Markov chain can be represented by the following DAG:
+X0
+
+X1
+
+X2
+
+···
+
+Xn
+
+···
+
+Each variable has a single parent, namely, the previous observation.
+The theory of Markov chains is a very rich and complex. We have to get
+through many definitions before we can do anything interesting. Our goal is
+to answer the following questions:
+1. When does a Markov chain “settle down” into some sort of equilibrium?
+2. How do we estimate the parameters of a Markov chain?
+3. How can we construct Markov chains that converge to a given equilibrium distribution and why would we want to do that?
+We will answer questions 1 and 2 in this chapter. We will answer question
+3 in the next chapter. To understand question 1, look at the two chains in
+Figure 23.2. The first chain oscillates all over the place and will continue to
+do so forever. The second chain eventually settles into an equilibrium. If we
+constructed a histogram of the first process, it would keep changing as we got
+
+
+
+=== PDF PAGE 401 | HEAD: 384 | 23. Probability Redux: Stochastic Processes | more and more observations. But a histogram from the secon ===
+384
+
+23. Probability Redux: Stochastic Processes
+
+more and more observations. But a histogram from the second chain would
+eventually converge to some fixed distribution.
+
+time
+
+time
+
+FIGURE 23.2. Two Markov chains. The first chain does not settle down into an
+equilibrium. The second does.
+
+Transition Probabilities. The key quantities of a Markov chain are the
+probabilities of jumping from one state into another state. A Markov chain is
+homogeneous if P(Xn+1 = j|Xn = i) does not change with time. Thus, for
+a homogeneous Markov chain, P(Xn+1 = j|Xn = i) = P(X1 = j|X0 = i). We
+shall only deal with homogeneous Markov chains.
+23.6 Definition. We call
+pij ≡ P(Xn+1 = j|Xn = i)
+
+(23.3)
+
+the transition probabilities. The matrix P whose (i, j) element is pij
+is called the transition matrix.
+We will only consider homogeneous chains. Notice that P has two proper0
+ties: (i) pij ≥ 0 and (ii) i pij = 1. Each row can be regarded as a probability
+mass function.
+23.7 Example (Random Walk With Absorbing Barriers). Let X = {1, . . . , N }.
+Suppose you are standing at one of these points. Flip a coin with P(Heads) = p
+and P(Tails) = q = 1 − p. If it is heads, take one step to the right. If it is
+tails, take one step to the left. If you hit one of the endpoints, stay there. The
+
+
+
+=== PDF PAGE 402 | HEAD: 23.2 Markov Chains | 385 | transition matrix is |  ===
+23.2 Markov Chains
+
+385
+
+transition matrix is
+
+
+1
+ q
+
+ 0
+P=
+ ···
+
+ 0
+0
+
+0
+0
+q
+···
+0
+0
+
+0
+p
+0
+···
+0
+0
+
+0
+0
+p
+···
+0
+0
+
+···
+···
+···
+···
+q
+0
+
+0
+0
+0
+···
+0
+0
+
+
+0
+0 
+
+0 
+.
+··· 
+
+p 
+1
+
+!
+
+23.8 Example. Suppose the state space is X = {sunny, cloudy}. Then X1 ,
+X2 , . . . represents the weather for a sequence of days. The weather today
+clearly depends on yesterday’s weather. It might also depend on the weather
+two days ago but as a first approximation we might assume that the dependence is only one day back. In that case the weather is a Markov chain and a
+typical transition matrix might be
+Sunny
+Cloudy
+
+Sunny
+0.4
+0.8
+
+Cloudy
+0.6
+0.2
+
+For example, if it is sunny today, there is a 60 per cent chance it will be cloudy
+tomorrow. !
+Let
+pij (n) = P(Xm+n = j|Xm = i)
+
+(23.4)
+
+be the probability of of going from state i to state j in n steps. Let Pn be the
+matrix whose (i, j) element is pij (n). These are called the n-step transition
+probabilities.
+23.9 Theorem (The Chapman-Kolmogorov equations). The n-step probabilities
+satisfy
+*
+pik (m)pkj (n).
+(23.5)
+pij (m + n) =
+k
+
+Proof. Recall that, in general,
+
+P(X = x, Y = y) = P(X = x)P(Y = y|X = x).
+This fact is true in the more general form
+P(X = x, Y = y|Z = z) = P(X = x|Z = z)P(Y = y|X = x, Z = z).
+Also, recall the law of total probability:
+*
+P(X = x) =
+P(X = x, Y = y).
+y
+
+
+
+=== PDF PAGE 403 | HEAD: 386 | 23. Probability Redux: Stochastic Processes | Using these facts and the Markov property we have | pij (m ===
+386
+
+23. Probability Redux: Stochastic Processes
+
+Using these facts and the Markov property we have
+pij (m + n) = P(Xm+n = j|X0 = i)
+*
+=
+P(Xm+n = j, Xm = k|X0 = i)
+k
+
+=
+
+*
+
+P(Xm+n = j|Xm = k, X0 = i)P(Xm = k|X0 = i)
+
+k
+
+=
+
+*
+
+P(Xm+n = j|Xm = k)P(Xm = k|X0 = i)
+
+k
+
+=
+
+*
+
+pik (m)pkj (n).
+
+!
+
+k
+
+Look closely at equation (23.5). This is nothing more than the equation for
+matrix multiplication. Hence we have shown that
+Pm+n = Pm Pn .
+
+(23.6)
+
+By definition, P1 = P. Using the above theorem, P2 = P1+1 = P1 P1 =
+PP = P2 . Continuing this way, we see that
+Pn = Pn ≡
+
+P× P× ··· × P
+b_
+`
+a
+
+.
+
+(23.7)
+
+multiply the matrix n times
+
+Let µn = (µn (1), . . . , µn (N )) be a row vector where
+µn (i) = P(Xn = i)
+
+(23.8)
+
+is the marginal probability that the chain is in state i at time n. In particular,
+µ0 is called the initial distribution. To simulate a Markov chain, all you
+need to know is µ0 and P. The simulation would look like this:
+Step 1: Draw X0 ∼ µ0 . Thus, P(X0 = i) = µ0 (i).
+Step 2: Denote the outcome of step 1 by i. Draw X1 ∼ P. In other words,
+P(X1 = j|X0 = i) = pij .
+Step 3: Suppose the outcome of step 2 is j. Draw X2 ∼ P. In other words,
+P(X2 = k|X1 = j) = pjk .
+And so on.
+It might be difficult to understand the meaning of µn . Imagine simulating
+the chain many times. Collect all the outcomes at time n from all the chains.
+This histogram would look approximately like µn . A consequence of theorem
+23.9 is the following:
+
+
+
+=== PDF PAGE 404 | HEAD: 23.2 Markov Chains | 387 | 23.10 Lemma. The marginal probabilities are given by | µn = µ0 Pn . ===
+23.2 Markov Chains
+
+387
+
+23.10 Lemma. The marginal probabilities are given by
+µn = µ0 Pn .
+Proof.
+µn (j) =
+=
+
+P(Xn = j)
+*
+P(Xn = j|X0 = i)P (X0 = i)
+i
+
+=
+
+*
+
+µ0 (i)pij (n) = µ0 Pn .
+
+!
+
+i
+
+Summary of Terminology
+1. Transition matrix: P(i, j) = P(Xn+1 = j|Xn = i) = pij .
+2. n-step matrix: Pn (i, j) = P(Xn+m = j|Xm = i).
+3. Pn = Pn .
+4. Marginal: µn (i) = P(Xn = i).
+5. µn = µ0 Pn .
+States. The states of a Markov chain can be classified according to various
+properties.
+23.11 Definition. We say that i reaches j (or j is accessible from i) if
+pij (n) > 0 for some n, and we write i → j. If i → j and j → i then we
+write i ↔ j and we say that i and j communicate.
+23.12 Theorem. The communication relation satisfies the following properties:
+1. i ↔ i.
+2. If i ↔ j then j ↔ i.
+3. If i ↔ j and j ↔ k then i ↔ k.
+4. The set of states X can be written as a disjoint union of classes X =
+&
+&
+X1 X2 · · · where two states i and j communicate with each other if
+and only if they are in the same class.
+
+
+
+=== PDF PAGE 405 | HEAD: 388 | 23. Probability Redux: Stochastic Processes | If all states communicate with each other, then the chain  ===
+388
+
+23. Probability Redux: Stochastic Processes
+
+If all states communicate with each other, then the chain is called irreducible. A set of states is closed if, once you enter that set of states you
+never leave. A closed set consisting of a single state is called an absorbing
+state.
+23.13 Example. Let X = {1, 2, 3, 4} and
+ 1 2
+
+
+P=
+
+
+
+3
+2
+3
+1
+4
+
+3
+1
+3
+1
+4
+
+0
+
+0
+
+0
+0
+1
+4
+
+0
+
+0
+
+
+
+
+0 
+
+1 
+4 
+1
+
+The classes are {1, 2}, {3} and {4}. State 4 is an absorbing state. !
+Suppose we start a chain in state i. Will the chain ever return to state i?
+If so, that state is called persistent or recurrent.
+23.14 Definition. State i is recurrent or persistent if
+P(Xn = i for some n ≥ 1 | X0 = i) = 1.
+Otherwise, state i is transient.
+23.15 Theorem. A state i is recurrent if and only if
+*
+pii (n) = ∞.
+
+(23.9)
+
+n
+
+A state i is transient if and only if
+*
+pii (n) < ∞.
+
+(23.10)
+
+n
+
+Proof. Define
+
+In =
+
+'
+
+1
+0
+
+if Xn = i
+if Xn (= i.
+
+The number of times that the chain is in state i is Y =
+of Y , given that the chain starts in state i, is
+E(Y |X0 = i) =
+
+∞
+*
+
+n=0
+
+E(In |X0 = i) =
+
+∞
+*
+
+n=0
+
+0∞
+
+n=0 In . The mean
+
+P(Xn = i|X0 = i) =
+
+∞
+*
+
+pii (n).
+
+n=0
+
+Define ai = P(Xn = i for some n ≥ 1 | X0 = i). If i is recurrent, ai = 1. Thus,
+the chain will eventually return to i. Once it does return to i, we argue again
+
+

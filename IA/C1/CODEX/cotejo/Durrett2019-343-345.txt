@@ -1,0 +1,153 @@
+6.2. BIRKHOFF’S ERGODIC THEOREM                                             335
+
+6.2    Birkhoff ’s Ergodic Theorem
+Throughout this section, ϕ is a measure-preserving transformation on
+(Ω, F, P ). See Example 6.1.4 for details. We begin by proving a result
+that is usually referred to as:
+
+Theorem 6.2.1. The ergodic theorem. For any X ∈ L1 ,
+                   n−1
+                1X
+                      X(ϕm ω) → E(X|I) a.s. and in L1
+                n m=0
+
+This result due to Birkhoff (1931) is sometimes called the pointwise or
+individual ergodic theorem because of the a.s. convergence in the conclu-
+sion. When the sequence is ergodic, the limit is the mean EX. In this
+case, if we take X = 1A , it follows that the asymptotic fraction of time
+ϕm ∈ A is P (A).
+   The proof we give is based on an odd integration inequality due to
+Yosida and Kakutani (1939). We follow Garsia (1965). The proof is not
+intuitive, but none of the steps are difficult.
+
+Lemma 6.2.2. Maximal ergodic lemma. Let Xj (ω) = X(ϕj ω),
+Sk (ω) = X0 (ω) + . . . + Xk−1 (ω), and Mk (ω) = max(0, S1 (ω), . . . , Sk (ω)).
+Then E(X; Mk > 0) ≥ 0.
+
+Proof. If j ≤ k then Mk (ϕω) ≥ Sj (ϕω), so adding X(ω) gives
+
+              X(ω) + Mk (ϕω) ≥ X(ω) + Sj (ϕω) = Sj+1 (ω)
+
+and rearranging we have
+
+                X(ω) ≥ Sj+1 (ω) − Mk (ϕω) for j = 1, . . . , k
+
+Trivially, X(ω) ≥ S1 (ω)−Mk (ϕω), since S1 (ω) = X(ω) and Mk (ϕω) ≥ 0.
+Therefore
+                        Z
+   E(X(ω); Mk > 0) ≥              max(S1 (ω), . . . , Sk (ω)) − Mk (ϕω) dP
+                          {Mk >0}
+                        Z
+                      =           Mk (ω) − Mk (ϕω) dP
+                           {Mk >0}
+
+Now Mk (ω) = 0 and Mk (ϕω) ≥ 0 on {Mk > 0}c , so the last expression is
+                    Z
+                   ≥ Mk (ω) − Mk (ϕω) dP = 0
+
+since ϕ is measure preserving.
+336                                          CHAPTER 6. ERGODIC THEOREMS
+
+Proof of Theorem 6.2.1. E(X|I) is invariant under ϕ (see Exercise 6.1.1),
+so letting X 0 = X − E(X|I) we can assume without loss of generality
+that E(X|I) = 0. Let X̄ = lim sup Sn /n, let  > 0, and let D = {ω :
+X̄(ω) > }. Our goal is to prove that P (D) = 0. X̄(ϕω) = X̄(ω), so
+D ∈ I . Let
+      X ∗ (ω) = (X(ω) − )1D (ω)           Sn∗ (ω) = X ∗ (ω) + . . . + X ∗ (ϕn−1 ω)
+          Mn∗ (ω) = max(0, S1∗ (ω), . . . ,Sn∗ (ω))    Fn = {Mn∗ > 0}
+                                                           
+                                                    ∗
+                        F = ∪n Fn = sup Sk /k > 0
+                                             k≥1
+
+Since X ∗ (ω) = (X(ω) − )1D (ω) and D = {lim sup Sk /k > }, it follows
+that                                  
+                           F =     sup Sk /k >  ∩ D = D
+                                   k≥1
+
+Lemma 6.2.2 implies that E(X ∗ ; Fn ) ≥ 0. Since E|X ∗ | ≤ E|X| +  < ∞,
+the dominated convergence theorem implies E(X ∗ ; Fn ) → E(X ∗ ; F ), and
+it follows that E(X ∗ ; F ) ≥ 0. The last conclusion looks innocent, but
+F = D ∈ I, so it implies
+  0 ≤ E(X ∗ ; D) = E(X − ; D) = E(E(X|I); D) − P (D) = −P (D)
+since E(X|I) = 0. The last inequality implies that
+                          0 = P (D) = P (lim sup Sn /n > )
+and since  > 0 is arbitrary, it follows that lim sup Sn /n ≤ 0. Applying
+the last result to −X shows that Sn /n → 0 a.s.
+   The clever part of the proof is over and the rest is routine. To prove
+that convergence occurs in L1 , let
+          0                                    00               0
+         XM (ω) = X(ω)1(|X(ω)|≤M )        and XM  (ω) = X(ω) − XM (ω)
+The part of the ergodic theorem we have proved implies
+                           n−1
+                        1X 0               0
+                             X (ϕm ω) → E(XM |I) a.s.
+                        n m=0 M
+       0
+Since XM is bounded, the bounded convergence theorem implies
+                             n−1
+                           1X 0               0
+                      E         X (ϕm ω) − E(XM |I) → 0
+                           n m=0 M
+           00
+To handle XM  , we observe
+                 n−1             n−1
+               1 X 00 m        1X       00              00
+             E       X (ϕ ω) ≤       E|XM  (ϕm ω)| = E|XM  |
+               n m=0 M         n m=0
+6.2. BIRKHOFF’S ERGODIC THEOREM                                         337
+
+         00             00           00
+and E|E(XM  |I)| ≤ EE(|XM  ||I) = E|XM  |. So
+                      n−1
+                1 X 00 m          00           00
+              E      X (ϕ ω) − E(XM  |I) ≤ 2E|XM  |
+                n m=0 M
+
+and it follows that
+                              n−1
+                            1X                           00
+            lim sup E             X(ϕm ω) − E(X|I) ≤ 2E|XM  |
+              n→∞           n m=0
+                 00
+As M → ∞, E|XM      | → 0 by the dominated convergence theorem, which
+completes the proof.
+  Our next step is to see what Theorem 6.2.2 says about our examples.
+Example 6.2.3. i.i.d. sequences. Since I is trivial, the ergodic theo-
+rem implies that
+                        n−1
+                      1X
+                            Xm → EX0      a.s. and in L1
+                      n m=0
+
+The a.s. convergence is the strong law of large numbers.
+
+Remark. We can prove the L1 convergence in the law of large numbers
+without invoking the ergodic theorem. To do this, note that
+             n                              n
+                                                   !
+          1X +                           1 X
+               X → EX + a.s.         E         X + = EX +
+          n m=1 m                        n m=1 m
+
+and use Theorem 4.6.3 to conclude that n1 nm=1 Xm    +
+                                                        → EX + in L1 . A
+                                            P
+similar result for the negative part and the triangle inequality now give
+the desired result.
+Example 6.2.4. Markov chains. Let Xn be an irreducible Markov
+chain on a countable state space that has a stationary distribution π.
+Let f be a function with
+                         X
+                             |f (x)|π(x) < ∞
+                                x
+
+In Example 6.1.6, we showed that I is trivial, so applying the ergodic
+theorem to f (X0 (ω)) gives
+                n−1
+              1X              X
+                    f (Xm ) →   f (x)π(x) a.s. and in L1
+              n m=0           x
+
+For another proof of the almost sure convergence, see Exercise 5.6.5.
+

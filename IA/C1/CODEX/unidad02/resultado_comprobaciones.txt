@@ -1,0 +1,10 @@
+C1-U02-03 | Cotas y paridad sin admisibilidad: forma cuadrática = -1/5 con n=7.
+C1-U02-04 | Gamma(+1)=[[0, 0], [1, 0]], Gamma(-1)=[[0, 1], [0, 0]]; forma en (1,-1)=-1.
+C1-U02-05/07 | Promedios disjuntos: cov=0, probabilidad conjunta=1/8, producto=1/16.
+C1-U02-06 | En (-1,0,1), ACF muestral en h=2: -1/2 con N y -3/2 con N-h.
+C1-U02-07 | M=5, d=2: varianza=3/5, rho(1)=3/5, rho(2)=1/5.
+C1-U02-07 | M=5, d=3: varianza=3/5, rho(1)=2/5, rho(2)=0.
+C1-U02-07 | M=5, d=5: varianza=3/5, rho(1)=0, rho(2)=0.
+C1-U02-07 | M=5, d=6: varianza=3/5, rho(1)=0, rho(2)=0.
+C1-U02-07 | Con entrada dependiente, submuestreo de paso 2: cov=0; medias disjuntas de longitud 2: cov=1/4.
+C1-U02-08 | Media 0 y varianza 1 tras estandarizar; covarianza adyacente por fase: [1, 0, 1, 0, 1, 0, 1, 0].

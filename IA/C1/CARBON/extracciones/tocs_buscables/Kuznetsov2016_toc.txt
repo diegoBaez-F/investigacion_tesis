@@ -1,0 +1,423 @@
+=== PDF PAGE 1 | HEAD: JMLR: Workshop and Conference Proceedings vol 49:1–24, 2016 | Time Series Prediction and Online Learning | Vit ===
+JMLR: Workshop and Conference Proceedings vol 49:1–24, 2016
+
+Time Series Prediction and Online Learning
+Vitaly Kuznetsov
+
+VITALY @ CIMS . NYU . EDU
+
+Courant Institute, New York
+
+Mehryar Mohri
+
+MOHRI @ CS . NYU . EDU
+
+Courant Institute and Google Research, New York
+
+Abstract
+We present a series of theoretical and algorithmic results for time series prediction leveraging recent
+advances in the statistical learning analysis of this problem and on-line learning. We prove the first
+generalization bounds for a hypothesis derived by online-to-batch conversion of the sequence of
+hypotheses output by an online algorithm, in the general setting of a non-stationary non-mixing
+stochastic process. Our learning guarantees hold for adapted sequences of hypotheses both for
+convex and non-convex losses. We further give generalization bounds for sequences of hypotheses
+that may not be adapted but that admit a stability property. Our learning bounds are given in
+terms of a discrepancy measure, which we show can be accurately estimated from data under a
+mild assumption. Our theory enables us to devise a principled solution for the notoriously difficult
+problem of model section in the time series scenario. It also helps us devise new ensemble methods
+with favorable theoretical guarantees for forecasting non-stationary time series.
+Keywords: time series prediction, on-line learning, generalization bounds, regret minimization,
+validation, model selection, ensembles, stability, non-stationary, non-mixing.
+
+1. Introduction
+Time series appear in a variety of key real-world applications such as signal processing, including audio and video processing; the analysis of natural phenomena such as local weather, global
+temperature, and earthquakes; the study of economic or financial variables such as stock values,
+sales amounts, energy demand; and many other similar areas. One of the central problems related
+to time series analysis is that of forecasting, that is that of predicting the value YT +1 , given past
+observations Y1 , . . . , YT .
+Two distinct learning scenarios have been adopted in the past to study the problem of sequential
+prediction, each leading to a different family of theoretical and algorithmic studies: the statistical
+learning and the on-line learning scenarios.
+The statistical learning scenario assumes that the observations are drawn from some unknown distribution. Within this scenario, early methods to derive a theoretical analysis of the problem have
+focused on autoregressive generative models, such as the celebrated ARIMA model (Box and Jenkins, 1990) and its many variants. These methods typically require strong distributional assumptions
+and their guarantees are often only asymptotic. Many of the recent efforts in learning theory focus
+on generalizing the classical analysis and learning bounds of the i.i.d. setting to scenarios with less
+c 2016 V. Kuznetsov & M. Mohri.
+
+
+
+=== PDF PAGE 2 | HEAD: K UZNETSOV M OHRI | restrictive distributional assumptions. Drifting or tracking scenarios extend the classica ===
+K UZNETSOV M OHRI
+
+restrictive distributional assumptions. Drifting or tracking scenarios extend the classical setting to
+non-stationary sequences of independent random variables (Ben-David et al., 1989; Bartlett, 1992;
+Barve and Long, 1997; Even-Dar et al., 2010; Mohri and Muñoz Medina, 2012). The scenario
+of learning with dependent variables is another extension of the standard i.i.d. scenario that has
+been the subject of several recent publications (Yu, 1994; Vidyasagar, 1997; Berti and Rigo, 1997;
+Modha and Masry, 1998; Meir, 2000; Steinwart and Christmann, 2009; Mohri and Rostamizadeh,
+2009; Alquier and Wintenberger, 2010; Pestov, 2010; Mohri and Rostamizadeh, 2010; Shalizi and
+Kontorovitch, 2013; Alquier et al., 2014; Kuznetsov and Mohri, 2014). In most of this past literature, the underlying stochastic process is assumed to be stationary and mixing. To the best of
+our knowledge, the only exception is the recent work of Kuznetsov and Mohri (2015), who analyzed the general non-stationary and non-mixing scenario and gave high-probability generalization
+bounds for this framework.
+The on-line learning scenario requires no distributional assumption. In on-line learning, the sequence is revealed one observation at a time and it is often assumed to be generated in an adversarial
+fashion. The goal of the learner in this scenario is to achieve a regret, that is the difference between
+the cumulative loss suffered and that of the best expert in hindsight, that grows sub-linearly with
+time. There is a large body of literature devoted to the study of such problems and the design of
+algorithms for different variants of this general scenario (Cesa-Bianchi and Lugosi, 2006).
+Can we leverage the theory and algorithms developed for these two distinct scenarios to design
+more accurate solutions for time series prediction? Can we derive generalization guarantees for
+a hypothesis derived by application of an online-to-batch conversion technique to the sequence of
+hypotheses output by an online algorithm, in the general setting of a non-stationary non-mixing
+process? What other benefits can such combinations of the statistical learning and on-line learning
+tools offer? This paper precisely addresses several of these questions. We present a series of theoretical and algorithmic results combining the benefits of the statistical learning approach to time
+series prediction with that of on-line learning.
+We prove generalization guarantees for predictors derived from regret minimization algorithms in
+the general scenario of non-stationary non-mixing processes. We are not aware of any prior work
+that provides a connection between regret minimization and generalization in this general setting.
+Our results are expressed in terms of a generalization of the discrepancy measure that was introduced
+in (Kuznetsov and Mohri, 2015), which can be viewed as a natural measure of the degree of nonstationarity of a stochastic process taking into account the loss function and the hypothesis set used.
+We show that, under some additional mild assumptions, this discrepancy measure can be estimated
+from data, thereby resulting in fully data-dependent learning guarantees. Our results generalize the
+previous work of Littlestone (1989) and Cesa-Bianchi et al. (2004) who designed on-line-to-batch
+conversion techniques that use the hypotheses returned by a regret minimization algorithm to derive
+a predictor benefitting from generalization guarantees in the setting of i.i.d. samples. Agarwal and
+Duchi (2013) extended these results to the setting of asymptotically stationary mixing processes
+for stable on-line learning algorithms under some additional assumptions on the regularity of both
+the distribution and the loss function. However, stationarity and mixing assumptions often do not
+hold for the task of time series prediction. For instance, processes that admit a trend or a seasonal
+component are not stationary. Markov chains are not stationary unless started with an equilibrium
+
+2
+
+
+
+=== PDF PAGE 3 | HEAD: T IME S ERIES P REDICTION AND O NLINE L EARNING | distribution. Stochastic processes exhibiting long memory ef ===
+T IME S ERIES P REDICTION AND O NLINE L EARNING
+
+distribution. Stochastic processes exhibiting long memory effects, such as fractional Brownian
+motion, are often slowly or not mixing.
+We also highlight the application of our results to two related problems: model selection in time
+series prediction, and the design of accurate ensembles of time series predictors. Model selection
+for time series prediction appears to be a difficult task: in contrast with the familiar i.i.d. scenario,
+in time series analysis, there is no straightforward method for splitting a sample into a training
+and validation sets. Using the most recent data for validation may result in models that ignore the
+most recent information. Validating over the most distant past may lead to selecting sub-optimal
+parameters. Any other split of the sample may result in the destruction of important statistical
+patterns and correlations across time that may be present in the data. We show that, remarkably,
+our on-line-to-batch conversions enable us to use the same time series for both training and model
+selection.
+Next, we show that our theory can guide the design of algorithms for learning ensembles of time
+series predictors via on-line-to-batch conversions. One benefit of this approach is that a battery
+of existing on-line learning algorithms can be used including those specifically designed for time
+series prediction (Anava et al., 2013, 2015; Koolen et al., 2015) as well as others capable of dealing
+with non-stationary sequences (Bousquet and Warmuth, 2001; Cesa-Bianchi et al., 2012; Chaudhuri
+et al., 2010; Crammer et al., 2010; Herbster and Warmuth, 1998, 2001; Moroshko and Crammer,
+2012, 2013; Moroshko et al., 2015).
+The rest of this paper is organized as follows. In Section 2, we describe the learning scenario of
+time series prediction that we consider and introduce some key notation, definitions, and concepts,
+including a discrepancy measure that plays a central role in our analysis. Section 3 presents our
+on-line-to-batch conversion techniques and a series of generalization guarantees. We prove the first
+generalization bounds for a hypothesis derived by online-to-batch conversion of the sequence of
+hypotheses output by an online algorithm, in the general setting of a non-stationary non-mixing
+stochastic process. Our learning guarantees hold for adapted sequences of hypotheses both for
+convex and non-convex losses. We also give generalization bounds for sequences of hypotheses
+that may not be adapted but that admit a stability property. Our learning bounds are given in terms
+of the discrepancy measure introduced, which we show can be accurately estimated from data under
+a mild assumption. In Section 4, we show how our theory can be used to derive principled solutions
+for model selection and for ensemble learning in the setting of non-stationary non-mixing time
+series.
+
+2. Learning scenario
+Here, we describe the learning scenario we consider and introduce some preliminary definitions and
+tools.
+Let X denote the input space and Y the output space. We consider a scenario where the learner
+receives a sequence (X1 , Y1 ), . . . , (XT , YT ) that is the realization of some stochastic process, with
+Zt = (Xt , Yt ) ∈ Z = X × Y. Note that, quite often in time series prediction, the feature vector at
+that time t is the collection of the past d output observations, that is Xt = (Yt−1 , . . . , Yt−d ) for some
+d. To simplify the notation, we will use the shorthand zba to denote a sequence za , za+1 , . . . , zb .
+3
+
+
+
+=== PDF PAGE 4 | HEAD: K UZNETSOV M OHRI | The goal of the learner is to select, out of a specified family H, a hypothesis h : X → Y  ===
+K UZNETSOV M OHRI
+
+The goal of the learner is to select, out of a specified family H, a hypothesis h : X → Y that
+achieves a small path-dependent generalization error
+
+
+LT +1 (h, ZT1 ) = E L(h(XT +1 ), YT +1 ) | ZT1 ,
+(1)
+where L : Y × Y → [0, M ] is a loss function bounded by M > 0. To abbreviate the notation, we
+will often write L(h, z) = L(h(x), y), for any z = (x, y) ∈ Z. Note that another performance
+measure commonly used in the time series prediction literature is the averaged generalization error
+E[LT +1 (h, ZT1 )]. The path-dependent error that we consider is a finer measure of the generalization
+ability than the averaged error since it takes into consideration the specific history realized, unlike
+the averaged error, which is based on all possible trajectories of the stochastic process. Our results
+can be easily extended to hold for non-integer times t and arbitrary prediction lag l ≥ 0.
+A related learning scenario is that of on-line learning where time series are revealed to the learner
+one observation at a time and where the goal of the on-line learner is to minimize regret after T
+rounds. In this work, we consider the following general notion of regret for an on-line algorithm A
+playing a sequence of hypotheses h = (h1 , . . . , hT )
+( T
+)
+T
+X
+X
+L(ht , Zt ) − inf∗
+Lt (h∗ , Zt ) + R(h∗ ) ,
+(2)
+RegT =
+h
+
+t=1
+
+t=1
+
+where the infimum is taken over sequences in a (possibly random) subset H ∗ ⊆ H T and where R is
+a regularization term that controls the complexity of the competitor class H ∗ . This notion of regret
+generalizes a number of other existing definitions. For instance, taking R = 0 and H ∗ to be the
+set of constant sequences recovers the standard notion of regret. The dynamic competitor or expert
+∗
+T
+∗
+T
+n
+tracking
+PT setting correspond to R = 0 and H = H . If we let H = H with H ⊆ R and R(h) =
+λT s,t=1 hs Ks,t ht where K is a positive definite matrix and λT ≥ 0 is a regularization parameter,
+then we retrieve the notion of regret studied in (Herbster and Warmuth,
+PT 2001; Koolen et al., 2015).
+Alternatively, we may require H ∗ = {h = (h1 , . . . , hT ) ∈ H T :
+s,t=1 hs Ks,t ht ≤ C} for some
+C > 0 and set λT = 0. More generally, let c ∈ C be a (possibly random) constraints function,
+then we can define H ∗ = {h ∈ H T : c(h1 (X1 ), . . . , hT (XT )) < C}, which is a generalization of a
+data-dependent competitor set studied by Rakhlin and Sridharan (2015).
+In this work, we give learning guarantees for regret minimization algorithms for forecasting nonstationary non-mixing time series. The key technical tool that we will need for our analysis is the
+discrepancy measure that quantifies the divergence of the target and sample distributions defined
+by
+disc(q) = sup
+h∈HA
+
+T
+
+
+X
+qt LT +1 (ht , ZT1 ) − Lt+1 (ht , Zt1 ) ,
+
+(3)
+
+t=1
+
+where q = (q1 , . . . , qT ) is an arbitrary weight vector and where HA is a set of sequences of hypotheses that the on-line algorithm A can pick. One possible choice is, for instance, HA = {h : R(h) ≤
+C} for some C. In fact, HA can be even chosen in data-dependent fashion so long as each h ∈ HA
+is adapted to the filtration of ZT1 . The notion of discrepancy that we consider here is a generalization
+of the definition given by Kuznetsov and Mohri (2015) where the supremum is taken over constant
+
+4
+
+
+
+=== PDF PAGE 5 | HEAD: T IME S ERIES P REDICTION AND O NLINE L EARNING | sequences h. The crucial property of the discrepancy conside ===
+T IME S ERIES P REDICTION AND O NLINE L EARNING
+
+sequences h. The crucial property of the discrepancy considered in that work is that it can be estimated from data. Our generalization also admits this property, as well as a number of other favorable
+ones. In particular, it can be bounded in terms of other familiar divergences between distributions
+such as total variation and relative entropy. We provide further details in Appendix B.
+
+3. Theory
+In this section, we prove generalization bounds for a hypothesis derived by application of some
+online-to-batch conversion techniques to the sequence of hypotheses output by an online algorithm,
+in the general setting of a non-stationary non-mixing stochastic process. We first present learning guarantees for adapted sequences of hypotheses both for convex and non-convex losses (Section 3.1). Next, in Section 3.2, we present generalization bounds for sequences of hypotheses that
+may not be adapted but that admit a stability property. Our learning bounds are given in terms of
+the discrepancy measure defined by (3). In Section 3.3, we show that, under a mild assumption, the
+discrepancy term can be accurately estimated from data.
+3.1. Adapted hypothesis sequences
+Here, we consider sequences of hypotheses h = (h1 , . . . , hT ) adapted to the filtration of ZT1 , that
+is, such that ht is Zt1 -measurable. This is a natural assumption since the hypothesis output by an
+on-line algorithm at time t is based on data observed up to time t.
+The proof techniques for the first results of this section can be viewed as extensions of those used
+by Mohri and Muñoz Medina (2012) for the analysis of drifting. The next result is a key lemma
+used in the proof of our generalization bounds.
+Lemma 1 Let ZT1 be any sequence of random variables and let h = (h1 , . . . .hT ) be any sequence
+of hypotheses adapted to the filtration of ZT1 . Let q = (q1 , . . . , qT ) be any weight vector. For any
+δ > 0, each of the following inequalities holds with probability at least 1 − δ:
+r
+T
+T
+X
+X
+1
+T
+qt LT +1 (ht , Z1 ) ≤
+qt L(ht , Zt+1 ) + disc(q) + M kqk2 2 log ,
+δ
+t=1
+t=1
+r
+T
+T
+X
+X
+1
+qt L(ht , Zt+1 ) ≤
+qt LT +1 (ht , ZT1 ) + disc(q) + M kqk2 2 log .
+δ
+t=1
+
+t=1
+
+Proof By definition of the path-dependent error, for any t ∈ [T ], At = qt Lt+1 (ht , Zt1 ) −
+L(ht , Zt+1 ) is a martingale difference:
+ h
+i
+h
+i
+
+
+E At |ZT1 = qt E L(ht , Zt+1 )|Zt1 − E L(ht , Zt+1 )|Zt1 = 0,
+since h is an adapted sequence. Furthermore, since |At | ≤ M |qt |, by Azuma’s inequality, for any
+δ > 0, the following inequality holds with probability at least 1 − δ:
+r
+T
+T
+X
+X
+1
+t
+qt Lt+1 (ht , Z1 ) ≤
+qt L(ht , Zt+1 ) + M kqk2 2 log .
+δ
+t=1
+
+t=1
+
+5
+
+
+
+=== PDF PAGE 6 | HEAD: K UZNETSOV M OHRI | The proof of the first statement can be completed by observing that, by definition of the  ===
+K UZNETSOV M OHRI
+
+The proof of the first statement can be completed by observing that, by definition of the discrepancy,
+we can write
+T
+X
+
+qt LT +1 (ht , ZT1 ) ≤
+
+t=1
+
+T
+X
+
+qt Lt+1 (ht , Zt1 ) + disc(q).
+
+t=1
+
+The second statement follows by symmetry.
+The next theorem is our main generalization guarantee for on-line-to-batch conversion with bounded
+convex loss functions.
+Theorem 2 Assume that L is convex and bounded by M . Let ZT1 be any sequence of random
+variables. Let H ∗ be a set of sequences of hypotheses that are adapted to ZT1 and let h1 , . . . , hT
+T
+be a sequence of hypotheses
+PT adapted to Z1 . Fix a weight vector q = (q1 , . . . , qT ) in the simplex
+and let h denote h = t=1 qt ht . Then, for any δ > 0, each of the following bounds holds with
+probability at least 1 − δ:
+LT +1 (h, ZT1 ) ≤
+
+T
+X
+
+qt Lt+1 (ht , Zt1 ) ≤
+
+t=1
+
+T
+X
+
+r
+qt L(ht , Zt+1 ) + disc(q) + M kqk2
+
+t=1
+
+LT +1 (h, ZT1 ) ≤ ∗inf ∗
+
+( T
+X
+
+h ∈H
+
+1
+2 log ,
+δ
+
+)
+qt LT +1 (h∗t , ZT1 ) + R(h∗ )
+
+t=1
+
+r
++ 2 disc(q) + RegT +M kq − uk1 + 2M kqk2
+
+1
+2 log ,
+δ
+
+where u = ( T1 , . . . , T1 ) ∈ RT .
+P
+Proof By the convexity of L, we can write LT +1 (h, ZT1 ) ≤ Tt=1 qt LT +1 (ht , ZT1 ). In view of that,
+by Lemma 1, for any δ > 0, with probability at least 1 − δ, the following inequality holds:
+LT +1 (h, ZT1 ) ≤
+
+T
+X
+
+r
+qt L(ht , Zt+1 ) + disc(q) + M kqk2
+
+t=1
+
+1
+2 log .
+δ
+
+This proves the first statement of the theorem. To prove the second statement, first observe that,
+since L is bounded by M , for any h∗ ∈ H ∗ , the following holds:
+T
+X
+
+qt L(ht , Zt+1 ) −
+
+t=1
+
+≤
+
+T
+X
+
+qt L(h∗t , Zt+1 ) − R(h∗ )
+
+t=1
+
+T 
+X
+t=1
+
+T
+
+1X
+1
+(L(ht , Zt+1 ) − L(h∗t , Zt+1 )) +
+(L(ht , Zt+1 ) − L(h∗t , Zt+1 )) − R(h∗ )
+qt −
+T
+T
+t=1
+
+≤ M kq − uk1 + RegT .
+
+6
+
+

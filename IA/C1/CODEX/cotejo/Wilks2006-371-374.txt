@@ -1,0 +1,229 @@
+352   C H A P T E R o 8 Time Series
+
+
+      Markov model provide more flexibility for a closer fit to the data at hand. The statistical
+      significance of the difference in log-likelihoods can be assessed knowing that the null
+      distribution of  = 2L1 − L0  = 483 is 2 , with = smHA  − smH0  s − 1 degrees of
+      freedom. Since the time series being tested in binary, s = 2. The null hypothesis is that the
+      time dependence is zero-order, so mH0  = 0, and the alternative hypothesis is first-order
+      serial dependence, or mHA  = 1. Thus, = 21 − 20 2 − 1 = 1 degree of freedom.
+      In general the appropriate degrees-of-freedom will be the difference in dimensionality
+      between the competing models. This likelihood test result is consistent with the 2
+      goodness-of-fit test conducted in Example 8.1, which is not surprising because the 2
+      test conducted there is an approximation to the likelihood ratio test. ♦
+
+          Both the AIC and BIC criteria attempt to find the most appropriate model order by
+      striking a balance between goodness of fit, as reflected in log-likelihoods, and a penalty
+      that increases with the number of fitted parameters. The two approaches differ only in
+      the form of the penalty function. The AIC and BIC statistics are computed for each trial
+      order m, using
+
+                                   AICm = −2 Lm + 2 sm s − 1                           (8.14)
+
+      or
+
+                                      BICm = −2 Lm + sm ln n                           (8.15)
+
+      respectively. The order m is chosen as appropriate that minimizes either Equation 8.14
+      or 8.15. The BIC criterion tends to be more conservative, generally picking lower orders
+      than the AIC criterion when results of the two approaches differ. Use of the BIC statistic
+      may be preferable for sufficiently long time series, although “sufficiently long” may range
+      from around n = 100 to over n = 1000, depending on the nature of the serial correlation
+      (Katz 1981).
+
+
+8.3 Time Domain—II. Continuous Data
+8.3.1 First-Order Autoregression
+      The Markov chain models described in the previous section are not suitable for describing
+      time series of data that are continuous, in the sense of the data being able to take
+      on infinitely many values on all or part of the real line. As discussed in Chapter 4,
+      atmospheric variables such as temperature, wind speed, geopotential height, and so on,
+      are continuous variables in this sense. The correlation structure of such time series often
+      can be represented successfully using a class of time series models known as Box-Jenkins
+      models, after the classic text by Box and Jenkins (1994).
+          The simplest Box-Jenkins model is the first-order autoregression, or AR(1) model. It
+      is the continuous analog of the first-order Markov chain. As the name suggests, one way
+      of viewing the AR(1) model is as a simple linear regression (see Section 6.2.1), where
+      the predictand is the value of the time series at time t + 1 xt+1 , and the predictor is the
+      current value of the time series, xt . The AR(1) model can be written as
+
+                                       xt+1 −  = xt −  + t+1                         (8.16)
+TIME DOMAIN—II. CONTINUOUS DATA                                                                   353
+
+where  is the mean of the time series,  is the autoregressive parameter, and t+1 is
+a random quantity corresponding to the residual in ordinary regression. The right-hand
+side of Equation 8.16 consists of a deterministic part in the first term, and a random part
+in the second term. That is, the next value of the time series xt+1 is given by the function
+of xt in the first term, plus the random shock or innovation t+1 .
+    The time series of x is assumed to be stationary, so that its mean  is the same for
+each interval of time. The data series also exhibits a variance, x2 , the sample counterpart
+of which is just the ordinary sample variance computed from the values of the time series
+by squaring Equation 3.6. The ’s are mutually independent random quantities having
+mean  = 0 and variance 2 . Very often it is further assumed that the ’s follow a
+Gaussian distribution.
+    As illustrated in Figure 8.5, the autoregressive model in Equation 8.16 can represent
+the serial correlation of a time series. This is a scatterplot of minimum temperatures at
+Canandaigua, New York, during January 1987, from Table A.1. Plotted on the horizontal
+axis are the first 30 data values, for 1–30 January. The corresponding temperatures for
+the following days, 2–31 January, are plotted on the vertical axis. The serial correlation,
+or persistence, is evident from the appearance of the point cloud, and from the positive
+slope of the regression line. Equation 8.16 can be viewed as a prediction equation for
+xt+1 using xt as the predictor. Rearranging Equation 8.16 to more closely resemble the
+simple linear regression Equation 6.3 yields the intercept a = 1 − , and slope b = .
+    Another way to look at Equation 8.16 is as an algorithm for generating synthetic time
+series of values of x, in the same sense as Section 4.7. Beginning with an initial value, x0 ,
+we would subtract the mean value (i.e., construct the corresponding anomaly), multiply
+by the autoregressive parameter , and then add a randomly generated variable 1 drawn
+from a Gaussian distribution (see Section 4.7.4) with mean zero and variance 2 . The
+first value of the time series, x1 , would then be produced by adding back the mean .
+The next time series value x2 , would then be produced in a similar way, by operating on
+
+
+                            40
+
+
+
+
+                            30
+
+
+
+
+                       x t+1 20
+
+
+
+
+                            10
+
+
+
+
+                             0
+                                  0       10          20         30          40
+                                                      xt
+
+
+FIGURE 8.5 Scatterplot of January 1–30, 1987 minimum temperatures  F at Canandaigua, New
+York (Xt , horizontal) paired with minimum temperatures for the following days, January 2–31 (xt+1 ,
+vertical). The data are from Table A.1. The regression line corresponding to the first term of the AR(1)
+time series model (Equation 8.16) is also shown.
+354   C H A P T E R o 8 Time Series
+
+
+      x1 and adding a new random Gaussian quantity 2 . For positive values of the parameter
+      , synthetic time series constructed in this way will exhibit positive serial correlation
+      because each newly generated data value xt+1 includes some information carried forward
+      from the preceding value xt . Since xt was in turn generated in part from xt−1 , and so
+      on, members of the time series separated by more than one time unit will be correlated,
+      although this correlation becomes progressively weaker as the time separation increases.
+          The first-order autoregression is sometimes called the Markov process, or Markov
+      scheme. It shares with the first-order Markov chain the property that the full history of
+      the time series prior to xt provides no additional information regarding xt+1 , once xt is
+      known. This property can be expressed formally as
+
+         PrXt+1 ≤ xt+1 Xt ≤ xt  Xt−1 ≤ xt−1      X1 ≤ x1  = PrXt+1 ≤ xt+1 Xt ≤ xt    (8.17)
+
+      Here the notation for continuous random variables has been used to express essentially
+      the same idea as in Equation 8.1 for a series of discrete events. Again, Equation 8.17
+      does not imply that values of the time series separated by more than one time step are
+      independent, but only that the influence of the prior history of the time series on its future
+      values is fully contained in the current value xt , regardless of the particular path by which
+      the time series arrived at xt .
+          Equation 8.16 is also sometimes known as a red noise process, because a positive
+      value of the parameter  averages or smoothes out short-term fluctuations in the serially
+      independent series of innovations, , while affecting the slower random variations much
+      less strongly. The resulting time series is called red noise by analogy to visible light
+      depleted in the shorter wavelengths, which appears reddish. This topic will be discussed
+      further in Section 8.5, but the effect can be appreciated by looking at Figure 5.4. This figure
+      compares a series of uncorrelated Gaussian values, t (panel a), with an autocorrelated
+      series generated from them using Equation 8.16 and the value  = 06 (panel b). It is
+      evident that the most erratic point-to-point variations in the uncorrelated series have been
+      smoothed out, but the slower random variations are essentially preserved. In the time
+      domain this smoothing is expressed as serial correlation. From a frequency perspective,
+      the resulting series is “reddened.”
+          Parameter estimation for the first-order autoregressive model is straightforward. The
+      estimated mean of the time series, , is simply the usual sample average (Equation 3.2)
+      of the data set, provided that the series can be considered to be stationary. Nonstationary
+      series must first be dealt with in one of the ways sketched in Section 8.1.1.
+          The estimated autoregressive parameter is simply equal to the sample lag-1 autocor-
+      relation coefficient, Equation 3.30:
+
+                                                   ˆ = r1 
+                                                                                                 (8.18)
+
+      For the resulting probability model to be stationary, it is required that −1 <  < 1. As
+      a practical matter this presents no problem for the first-order autoregression, because the
+      correlation coefficient also is bounded by the same limits. For most atmospheric time
+      series the parameter  will be positive, reflecting persistence. Negative values of  are
+      possible, but correspond to very jagged (anti-correlated) time series with a tendency for
+      alternating values above and below the mean. Because of the Markovian property, the full
+      (theoretical, or population) autocorrelation function for a time series governed by a first-
+      order autoregressive process can be written in terms of the autoregressive parameter as
+
+                                                  k = k                                        (8.19)
+TIME DOMAIN—II. CONTINUOUS DATA                                                         355
+
+Thus, the autocorrelation function for an AR(1) process decays exponentially from 0 = 1,
+approaching zero as k → .
+    A series of truly independent data would have  = 0. However, a finite sample of
+independent data generally will exhibit a nonzero sample estimate of the autoregressive
+                                                                            ˆ is approxi-
+parameter. For a sufficiently long data series the sampling distribution of 
+                               ˆ
+mately Gaussian, with  =  and variance  = 1 −  /n. Therefore, a test for the
+                                                2          2
+
+sample estimate of the autoregressive parameter, corresponding to Equation 5.3 with the
+null hypothesis that  = 0, can be carried out using the test statistic
+
+                                        ˆ −0         ˆ
+                                                      
+                                 z=              =                                   (8.20)
+                                           ˆ 1/2
+                                      Var     1/n1/2
+
+because  = 0 under the null hypothesis. Statistical significance would be assessed
+approximately using standard Gaussian probabilities. This test is virtually identical to the
+t test for the slope of a regression line.
+    The final parameter of the statistical model in Equation 8.16 is the residual variance,
+or innovation variance, 2 . This quantity is sometimes also known as the white-noise
+variance, for reasons that are explained in Section 8.5. This parameter expresses the
+variability or uncertainty in the time series not accounted for by the serial correlation or,
+put another way, the uncertainty in xt+1 given that xt is known. The brute-force approach
+to estimating 2 is to estimate  using Equation 8.18, compute the time series t+1 from
+the data using a rearrangement of Equation 8.16, and then to compute the ordinary sample
+variance of these  values. Since the variance of the data is often computed as a matter
+of course, another way to estimate the white-noise variance is to use the relationship
+between the variances of the data series and the innovation series in the AR(1) model,
+
+                                       2 = 1 − 2 x2                            (8.21)
+
+Equation 8.21 implies 2 ≤ x2 , with equality only for independent data, for which  = 0.
+Equation 8.21 implies that knowing the current value of an autocorrelated time series
+decreases uncertainty about the next value of the time series. In practical settings we
+work with sample estimates of the autoregressive parameter and of the variance of the
+data series, so that the corresponding sample estimate of the white-noise variance is
+
+                               1−ˆ2 n
+                                                      n−1
+                       s2 =             xt − x̄2 =          ˆ 2  s2 
+                                                          1 −                       (8.22)
+                               n − 2 t=1              n−2             x
+
+
+
+The difference between Equations 8.22 and 8.21 is appreciable only if the data series is
+relatively short.
+
+EXAMPLE 8.3 A First-Order Autoregression
+Consider fitting an AR(1) process to the series of January 1987 minimum temperatures
+from Canandaigua, New York, in Table A.1. As indicated in the table, the average of these
+31 values is 2023 F, and this would be adopted as the estimated mean of the time series,
+assuming stationarity. The sample lag-1 autocorrelation coefficient, from Equation 3.23,
+is r1 = 067, and this value would be adopted as the estimated autoregressive parameter
+according to Equation 8.18.
+    The scatterplot of this data against itself lagged by one time unit in Figure 8.5
+suggests the positive serial correlation typical of daily temperature data. A formal test
+of the estimated autoregressive parameter versus the null hypothesis that it is really zero
+

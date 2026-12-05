@@ -1,0 +1,156 @@
+6          Chapter 1   Introduction
+
+
+1.3 Some Simple Time Series Models
+                       An important part of the analysis of a time series is the selection of a suitable proba-
+                       bility model (or class of models) for the data. To allow for the possibly unpredictable
+                       nature of future observations it is natural to suppose that each observation xt is a
+                       realized value of a certain random variable Xt .
+
+
+    Definition 1.3.1    A time series model for the observed data {xt } is a specification of the joint
+                        distributions (or possibly only the means and covariances) of a sequence of random
+                        variables {Xt } of which {xt } is postulated to be a realization.
+
+
+                       Remark . We shall frequently use the term time series to mean both the data and the
+                       process of which it is a realization.                                            
+
+                            A complete probabilistic time series model for the sequence of random variables
+                       {X1 , X2 , . . .} would specify all of the joint distributions of the random vectors
+                       (X1 , . . . , Xn )′ , n = 1, 2, . . ., or equivalently all of the probabilities
+                                P[X1 ≤ x1 , . . . , Xn ≤ xn ],   −∞ < x1 , . . . , xn < ∞,   n = 1, 2, . . . .
+                       Such a specification is rarely used in time series analysis (unless the data are generated
+                       by some well-understood simple mechanism), since in general it will contain far too
+                       many parameters to be estimated from the available data. Instead we specify only the
+                       first- and second-order moments of the joint distributions, i.e., the expected values
+                       EXt and the expected products E(Xt+h Xt ), t = 1, 2, . . ., h = 0, 1, 2, . . ., focusing
+                       on properties of the sequence {Xt } that depend only on these. Such properties of {Xt }
+                       are referred to as second-order properties. In the particular case where all the joint
+                       distributions are multivariate normal, the second-order properties of {Xt } completely
+                       determine the joint distributions and hence give a complete probabilistic characteri-
+                       zation of the sequence. In general we shall lose a certain amount of information by
+                       looking at time series “through second-order spectacles”; however, as we shall see
+                       in Chapter 2, the theory of minimum mean squared error linear prediction depends
+                       only on the second-order properties, thus providing further justification for the use
+                       of the second-order characterization of time series models.
+                            Figure 1-7 shows one of many possible realizations of {St , t = 1, . . . , 200}, where
+                       {St } is a sequence of random variables specified in Example 1.3.3 below. In most
+                       practical problems involving time series we see only one realization. For example,
+                       there is only one available realization of Fort Collins’s annual rainfall for the years
+                       1900–1996, but we imagine it to be one of the many sequences that might have
+                       occurred. In the following examples we introduce some simple time series models.
+                       One of our goals will be to expand this repertoire so as to have at our disposal a broad
+                       range of models with which to try to match the observed behavior of given data sets.
+
+
+                       1.3.1 Some Zero-Mean Models
+      Example 1.3.1    iid Noise
+                       Perhaps the simplest model for a time series is one in which there is no trend or seasonal
+                       component and in which the observations are simply independent and identically
+                       distributed (iid) random variables with zero mean. We refer to such a sequence
+          1.3   Some Simple Time Series Models                                                                 7
+
+
+                of random variables X1 , X2 , . . . as iid noise. By definition we can write, for any
+                positive integer n and real numbers x1 , . . . , xn ,
+                        P[X1 ≤ x1 , . . . , Xn ≤ xn ] = P[X1 ≤ x1 ] · · · P[Xn ≤ xn ] = F(x1 ) · · · F(xn ),
+                where F(·) is the cumulative distribution function (see Section A.1) of each of
+                the identically distributed random variables X1 , X2 , . . . . In this model there is no
+                dependence between observations. In particular, for all h ≥ 1 and all x, x1 , . . . , xn ,
+                        P[Xn+h ≤ x|X1 = x1 , . . . , Xn = xn ] = P[Xn+h ≤ x],
+                showing that knowledge of X1 , . . . , Xn is of no value for predicting the behavior of
+                Xn+h . Given
+                            the values of X1 , . .. , Xn , the function f that minimizes the mean squared
+                error E (Xn+h −f (X1 , . . . , Xn ))2 is in fact identically zero (see Problem 1.2). Although
+                this means that iid noise is a rather uninteresting process for forecasters, it plays an
+                important role as a building block for more complicated time series models.
+                                                                                                           
+
+Example 1.3.2   A Binary Process
+                As an example of iid noise, consider the sequence of iid random variables {Xt , t =
+                1, 2, . . . , } with
+                        P[Xt = 1] = p,       P[Xt = −1] = 1 − p,
+                where p = 21 . The time series obtained by tossing a penny repeatedly and scoring +1
+                for each head and −1 for each tail is usually modeled as a realization of this process.
+                A priori we might well consider the same process as a model for the all-star baseball
+                games in Example 1.1.2. However, even a cursory inspection of the results from 1963–
+                1982, which show the National League winning 19 of 20 games, casts serious doubt
+                on the hypothesis P[Xt = 1] = 12 .
+                                                                                                     
+
+Example 1.3.3   Random Walk
+                The random walk {St , t = 0, 1, 2, . . .} (starting at zero) is obtained by cumulatively
+                summing (or “integrating”) iid random variables. Thus a random walk with zero mean
+                is obtained by defining S0 = 0 and
+                        St = X1 + X2 + · · · + Xt ,     for t = 1, 2, . . . ,
+                where {Xt } is iid noise. If {Xt } is the binary process of Example 1.3.2, then {St , t =
+                0, 1, 2, . . . , } is called a simple symmetric random walk. This walk can be viewed
+                as the location of a pedestrian who starts at position zero at time zero and at each
+                integer time tosses a fair coin, stepping one unit to the right each time a head appears
+                and one unit to the left for each tail. A realization of length 200 of a simple symmetric
+                random walk is shown in Figure 1-7. Notice that the outcomes of the coin tosses can
+                be recovered from {St , t = 0, 1, . . .} by differencing. Thus the result of the tth toss can
+                be found from St − St−1 = Xt .
+                                                                                                           
+
+
+                1.3.2 Models with Trend and Seasonality
+                In several of the time series examples of Section 1.1 there is a clear trend in the data.
+                An increasing trend is apparent in both the Australian red wine sales (Figure 1-1) and
+8                     Chapter 1      Introduction
+
+
+
+
+                                     12
+                                     10
+                                     8
+                                     6
+                                     4
+                                     2
+                                     0
+
+
+
+
+                   Figure 1-7
+    One realization of a sim-
+                                     −2
+
+
+
+
+    ple random walk {St , t =
+             0, 1, 2, . . . , 200}         0              50                100               150               200
+
+
+
+                                     the population of the U.S.A. (Figure 1-5). In both cases a zero-mean model for the data
+                                     is clearly inappropriate. The graph of the population data, which contains no apparent
+                                     periodic component, suggests trying a model of the form
+                                               Xt = mt + Yt ,
+                                     where mt is a slowly changing function known as the trend component and Yt has
+                                     zero mean. A useful technique for estimating mt is the method of least squares (some
+                                     other methods are considered in Section 1.5).
+                                          In the least squares procedure we attempt to fit a parametric family of functions,
+                                     e.g.,
+                                               mt = a0 + a1 t + a2 t2 ,                                                          (1.3.1)
+                                     to the data {x1 , . . . , xn } by choosing the parameters, in this illustration a0 , a1 , and a2 , to
+                                     minimize nt=1 (xt − mt )2 . This method of curve fitting is called least squares regres-
+                                     sion and can be carried out using the program ITSM and selecting the Regression
+                                     option.
+
+             Example 1.3.4           Population of the U.S.A., 1790–1990
+                                     To fit a function of the form (1.3.1) to the population data shown in Figure 1-5 we
+                                     relabel the time axis so that t = 1 corresponds to 1790 and t = 21 corresponds
+                                     to 1990. Run ITSM, select File>Project>Open>Univariate, and open the
+                                     file USPOP.TSM. Then select Regression>Specify, choose Polynomial
+                                     Regression with order equal to 2, and click OK. Finally, selecting the option
+                                     Regression>Estimation>Least Squares, gives the following estimated
+                                     parameter values in the model (1.3.1):
+                                               â0 = 6.9579 × 106 ,
+                                               â1 = −2.1599 × 106 ,
+                                     and
+                                               â2 = 6.5063 × 105 .
+

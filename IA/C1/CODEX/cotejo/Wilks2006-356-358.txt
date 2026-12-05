@@ -1,0 +1,140 @@
+CHAPTER o 8
+
+Time Series
+
+8.1 Background
+     This chapter presents methods for characterizing and analyzing the time variations of data
+     series. Often we encounter data sets consisting of consecutive measurements of atmo-
+     spheric variables. When the ordering of the data in time is important to their information
+     content, summarization and analysis using time series methods are appropriate.
+         As has been illustrated earlier, atmospheric observations separated by relatively short
+     times tend to be similar, or correlated. Analyzing and characterizing the nature of these
+     temporal correlations, or relationships through time, can be useful both for understanding
+     atmospheric processes and for forecasting future atmospheric events. Accounting for these
+     correlations is also necessary if valid statistical inferences about time-series data are to
+     be made (see Chapter 5).
+
+
+
+8.1.1 Stationarity
+     Of course, we do not expect the future values of a data series to be identical to some past
+     series of existing observations. However, in many instances it may be very reasonable to
+     assume that their statistical properties will be the same. The idea that past and future values
+     of a time series will be similar statistically is an informal expression of what is called
+     stationarity. Usually, the term stationarity is understood to mean weak stationarity, or
+     covariance stationarity. In this sense, stationarity implies that the mean and autocovariance
+     function (Equation 3.33) of the data series do not change through time. Different time
+     slices of a stationary data series (for example, the data observed to date and the data to be
+     observed in the future) can be regarded as having the same underlying mean, variance,
+     and covariances. Furthermore, the correlations between variables in a stationary series
+     are determined only by their separation in time (i.e., their lag, k, in Equation 3.31),
+     and not their absolute positions in time. Qualitatively, different portions of a stationary
+     time series look alike statistically, even though the individual data values may be very
+     different. Covariance stationarity is a less restrictive assumption than strict stationarity,
+     which implies that the full joint distribution of the variables in the series does not change
+     through time. More technical expositions of the concept of stationarity can be found in,
+     for example, Fuller (1996) or Kendall and Ord (1990).
+
+                                                                                               337
+338   C H A P T E R o 8 Time Series
+
+
+          Most methods for analyzing time series assume stationarity of the data. However, many
+      atmospheric processes are distinctly not stationary. Obvious examples of nonstationary
+      atmospheric data series are those exhibiting annual or diurnal cycles. For example,
+      temperatures typically exhibit very strong annual cycles in mid- and high-latitude climates,
+      and we expect the average of the distribution of January temperature to be very different
+      from that for July temperature. Similarly, time series of wind speeds often exhibit a
+      diurnal cycle, which derives physically from the tendency for diurnal changes in static
+      stability, imposing a diurnal cycle on downward momentum transport.
+          There are two approaches to dealing with nonstationary series. Both aim to process
+      the data in a way that will subsequently allow stationarity to be reasonably assumed.
+      The first approach is to mathematically transform the nonstationary data to approximate
+      stationarity. For example, subtracting a periodic mean function from data subject to an
+      annual cycle would produce a transformed data series with constant (zero) mean. In
+      order to produce a series with both constant mean and variance, it might be necessary to
+      further transform these anomalies to standardized anomalies (Equation 3.21)—that is, to
+      divide the values in the anomaly series by standard deviations that also vary through an
+      annual cycle. Not only do temperatures tend to be colder in winter, but the variability of
+      temperature tends to be higher. Data that become stationary after such annual cycles have
+      been removed are said to exhibit cyclostationarity. A possible approach to transforming
+      a monthly cyclostationary temperature series to (at least approximate) stationarity could
+      be to compute the 12 monthly mean values and 12 monthly standard deviation values,
+      and then to apply Equation 3.21 using the different means and standard deviations for
+      the appropriate calendar month. This was the first step used to construct the time series
+      of SOI values in Figure 3.14.
+          The alternative to data transformation is to stratify the data. That is, we can conduct
+      separate analyses of subsets of the data record that are short enough to be regarded as
+      nearly stationary. We might analyze daily observations for all available January records
+      at a given location, assuming that each 31-day data record is a sample from the same
+      physical process, but not necessarily assuming that process to be the same as for July, or
+      even for February, data.
+
+
+8.1.2 Time-Series Models
+      Characterization of the properties of a time series often is achieved by invoking mathemat-
+      ical models for the observed data variations. Having obtained a time-series model for an
+      observed data set, that model might then be viewed as a generating process, or algorithm,
+      that could have produced the data. A mathematical model for the time variations of a data
+      set can allow compact representation of the characteristics of that data in terms of a few
+      parameters. This approach is entirely analogous to the fitting of parametric probability
+      distributions, which constitute another kind of probability model, in Chapter 4. The dis-
+      tinction is that the distributions in Chapter 4 are used without regard to the ordering of the
+      data, whereas the motivation for using time-series models is specifically to characterize
+      the nature of the ordering. Time-series methods are thus appropriate when the ordering
+      of the data values in time is important to a given application.
+          Regarding an observed time series as having been generated by a theoretical (model)
+      process is convenient because it allows characteristics of future, yet unobserved, values of
+      a time series to be inferred from the inevitably limited data in hand. That is, characteristics
+      of an observed time series are summarized by the parameters of a time-series model.
+      Invoking the assumption of stationarity, future values of the time series should then also
+    TIME DOMAIN—I. DISCRETE DATA                                                             339
+
+    exhibit the statistical properties implied by the model, so that the properties of the model
+    generating process can be used to infer characteristics of yet unobserved values of the
+    series.
+
+
+8.1.3 Time-Domain vs. Frequency-Domain Approaches
+    There are two fundamental approaches to time series analysis: time domain analysis
+    and frequency domain analysis. Although these two approaches proceed very differently
+    and may seem quite distinct, they are not independent. Rather, they are complementary
+    methods that are linked mathematically.
+        Time-domain methods seek to characterize data series in the same terms in which they
+    are observed and reported. A primary tool for characterization of relationships between
+    data values in the time-domain approach is the autocorrelation function. Mathematically,
+    time-domain analyses operate in the same space as the data values. Separate sections in
+    this chapter describes different time-domain methods for use with discrete and continuous
+    data. Here discrete and continuous are used in the same sense as in Chapter 4: discrete
+    random variables are allowed to take on only a finite (or possibly countably infinite)
+    number of values, and continuous random variables may take on any of the infinitely
+    many real values within their range.
+        Frequency-domain analysis represents data series in terms of contributions occurring
+    at different time scales, or characteristic frequencies. Each time scale is represented by a
+    pair of sine and cosine functions. The overall time series is regarded as having arisen from
+    the combined effects of a collection of sine and cosine waves oscillating at different rates.
+    The sum of these waves reproduces the original data, but it is often the relative strengths of
+    the individual component waves that are of primary interest. Frequency-domain analyses
+    take place in the mathematical space defined by this collection of sine and cosine waves.
+    That is, frequency-domain analysis involves transformation of the n original data values
+    into coefficients that multiply an equal number of periodic (the sine and cosine) functions.
+    At first exposure this process can seem very strange, and is sometimes difficult to grasp.
+    However, frequency-domain methods very commonly are applied to atmospheric time
+    series, and important insights can be gained from frequency-domain analyses.
+
+
+8.2 Time Domain—I. Discrete Data
+8.2.1 Markov Chains
+    Recall that a discrete random variable is one that can take on only values from among a
+    defined, finite or countably infinite set. The most common class of model, or stochastic
+    process, used to represent time series of discrete variables is known as the Markov chain.
+    A Markov chain can be imagined as being based on collection of states of a model system.
+    Each state corresponds to one of the elements of the MECE partition of the sample space
+    describing the random variable in question.
+        For each time period, the length of which is equal to the time separation between
+    observations in the time series, the Markov chain can either remain in the same state
+    or change to one of the other states. Remaining in the same state corresponds to two
+    successive observations of the same value of the discrete random variable in the time
+    series, and a change of state implies two successive values of the time series that are
+    different.
+

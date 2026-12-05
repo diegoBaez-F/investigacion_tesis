@@ -1,0 +1,134 @@
+Chapter 4
+
+Martingales
+
+A martingale Xn can be thought of as the fortune at time n of a player
+who is betting on a fair game; submartingales (supermartingales) as the
+outcome of betting on a favorable (unfavorable) game. There are two
+basic facts about martingales. The first is that you cannot make money
+betting on them (see Theorem 4.2.8), and in particular if you choose to
+stop playing at some bounded time N then your expected winnings EXN
+are equal to your initial fortune X0 . (We are supposing for the moment
+that X0 is not random.) Our second fact, Theorem 4.2.11, concerns
+submartingales. To use a heuristic we learned from Mike Brennan, “They
+are the stochastic analogues of nondecreasing sequences and so if they
+are bounded above (to be precise, supn EXn+ < ∞) they converge almost
+surely.” As the material in Section 4.3 shows, this result has diverse
+applications. Later sections give sufficient conditions for martingales to
+converge in Lp , p > 1 (Section 4.4) and in L1 (Section 4.6); study the
+special case of square integrable martingales (Section 4.5); and consider
+martingales indexed by n ≤ 0 (Section 4.7). We give sufficient conditions
+for EXN = EX0 to hold for unbounded stopping times (Section 4.8).
+These results are quite useful for studying the behavior of random walks.
+Section 4.9 complements the random walk results derived from martingale
+arguments in Section 4.8.1 by giving combinatorial arguments.
+
+
+4.1    Conditional Expectation
+We begin with a definition that is important for this chapter and the
+next one. After giving the definition, we will consider several examples to
+explain it. Given are a probability space (Ω, Fo , P ), a σ-field F ⊂ Fo , and
+a random variable X ∈ Fo with E|X| < ∞. We define the conditional
+expectation of X given F, E(X|F), to be any random variable Y that
+has
+(i) Y ∈ F, i.e., is F measurable
+
+                                     205
+206                                                       CHAPTER 4. MARTINGALES
+                      R                R
+(ii) for all A ∈ F,       A
+                              X dP =       A
+                                               Y dP
+Any Y satisfying (i) and (ii) is said to be a version of E(X|F). The
+first thing to be settled is that the conditional expectation exists and is
+unique. We tackle the second claim first but start with a technical point.
+Lemma 4.1.1. If Y satisfies (i) and (ii), then it is integrable.
+Proof. Letting A = {Y > 0} ∈ F, using (ii) twice, and then adding
+                Z         Z          Z
+                   Y dP =    X dP ≤      |X| dP
+                 A         A           A
+                Z            Z              Z
+                    −Y dP =     −X dP ≤        |X| dP
+                      Ac                       Ac          Ac
+
+So we have E|Y | ≤ E|X|.
+
+Uniqueness. If Y 0 also satisfies (i) and (ii) then
+                Z             Z
+                    Y dP =       Y 0 dP for all A ∈ F
+                          A                A
+
+Taking A = {Y − Y 0 ≥  > 0}, we see
+                Z                Z
+             0=     X − X dP =       Y − Y 0 dP ≥ P (A)
+                          A                         A
+
+so P (A) = 0. Since this holds for all  we have Y ≤ Y 0 a.s., and in-
+terchanging the roles of Y and Y 0 , we have Y = Y 0 a.s. Technically, all
+equalities such as Y = E(X|F) should be written as Y = E(X|F) a.s.,
+but we have ignored this point in previous chapters and will continue to
+do so.
+   Repeating the last argument gives
+Theorem 4.1.2. If X1 = X2 on B ∈ F then E(X1 |F) = E(X2 |F)
+a.s. on B.
+Proof. Let Y1 = E(X1 |F) and Y2 = E(X2 |F). Taking A = {Y1 − Y2 ≥
+ > 0}, we see
+               Z                 Z
+           0=      X1 − X2 dP =      Y1 − Y2 dP ≥ P (A)
+                 A∩B                                A∩B
+
+so P (A) = 0, and the conclusion follows as before.
+
+Existence. To start, we recall ν is said to be absolutely continuous
+with respect to µ (abbreviated ν << µ) if µ(A) = 0 implies ν(A) = 0,
+and we use Theorem A.4.8:
+4.1. CONDITIONAL EXPECTATION                                           207
+
+Radon-Nikodym Theorem. Let µ and ν be σ-finite measures on
+(Ω, F). If ν << µ, there is a function f ∈ F so that for all A ∈ F
+                              Z
+                                 f dµ = ν(A)
+                              A
+
+f is usually denoted dν/dµ and called the Radon-Nikodym derivative.
+  The last theorem easily gives the existence of conditional expectation.
+Suppose first that X ≥ 0. Let µ = P and
+                             Z
+                     ν(A) =     X dP for A ∈ F
+                                A
+
+The dominated convergence theorem implies ν is a measure (see Exercise
+1.5.4) and the definition of the integral implies ν << µ. The Radon-
+Nikodym derivative dν/dµ ∈ F and for any A ∈ F has
+                      Z                  Z
+                                             dν
+                         X dP = ν(A) =          dP
+                       A                   A dµ
+
+Taking A = Ω, we see that dν/dµ ≥ 0 is integrable, and we have shown
+that dν/dµ is a version of E(X|F).
+   To treat the general case now, write X = X + −X − , let Y1 = E(X + |F)
+and Y2 = E(X − |F). Now Y1 − Y2 ∈ F is integrable, and for all A ∈ F
+we have
+           Z           Z            Z
+               X dP =        +
+                           X dP −       X − dP
+             A
+                       ZA          Z A         Z
+                     =     Y1 dP −    Y2 dP = (Y1 − Y2 ) dP
+                        A           A            A
+
+This shows Y1 − Y2 is a version of E(X|F) and completes the proof.
+
+4.1.1   Examples
+Intuitively, we think of F as describing the information we have at our
+disposal - for each A ∈ F, we know whether or not A has occurred.
+E(X|F) is then our “best guess” of the value of X given the information
+we have. Some examples should help to clarify this and connect E(X|F)
+with other definitions of conditional expectation.
+
+Example 4.1.3. If X ∈ F, then E(X|F) = X; i.e., if we know X then
+our “best guess” is X itself. Since X always satisfies (ii), the only thing
+that can keep X from being E(X|F) is condition (i). A special case of
+this example is X = c, where c is a constant.
+

@@ -1,0 +1,234 @@
+232                   Chapter 8       Multivariate Time Series
+
+
+                                                                  Series 1                                             Series 1 × Series 2
+                                       1.00                                                     1.00
+                                        .80                                                      .80
+                                        .60                                                      .60
+                                        .40                                                      .40
+                                        .20                                                      .20
+
+                                        .00                                                      .00
+                                       −.20                                                     −.20
+                                       −.40                                                     −.40
+                                       −.60                                                     −.60
+                                       −.80                                                     −.80
+                                      −1.00                                                    −1.00
+                                              0   2   4   6   8    10 12     14   16 18   20           0   2   4   6     8    10 12     14   16 18   20
+
+                                                          Series 2 × Series 1                                                Series 2
+                                       1.00                                                     1.00
+                                        .80                                                      .80
+                                        .60                                                      .60
+                                        .40                                                      .40
+                                        .20                                                      .20
+                   Figure 8-6           .00                                                      .00
+       The sample correlations
+                                       −.20                                                     −.20
+ρ̂ij (h) of the series {Dt1 } and
+       {Dt2 } of Example 8.1.2,        −.40                                                     −.40
+
+           showing the bounds          −.60                                                     −.60
+          ±1.96n−1/2. (ρ̂ij (h) is     −.80                                                     −.80
+     plotted as the jth graph in      −1.00                                                    −1.00
+         the ith row, i, j = 1, 2.)           0   2   4   6   8    10 12     14   16 18   20           0   2   4   6     8    10 12     14   16 18   20
+
+
+
+
+                                      the bivariate differenced series {(Dt1, Dt2 )}, and the correlation functions are then
+                                      obtained as in Example 8.1.1 by clicking on the middle yellow button at the top of the
+                                      ITSM screen. The sample auto- and cross-correlations ρ̂ij (h), i, j = 1, 2, are shown
+                                      in Figure 8-6. As we shall see in Section 8.3, care must be taken in interpreting the
+                                      cross-correlations without first taking into account the autocorrelations of {Dt1} and
+                                      {Dt2 }.
+                                                                                                                          
+8.2 Second-Order Properties of Multivariate Time Series
+                                      Consider m time series {Xti , t = 0, ±1, . . . , }, i = 1, . . . , m, with EXti2 < ∞ for all
+                                      t and i. If all the finite-dimensional distributions of the random variables {Xti} were
+                                      multivariate normal, then the distributional properties of {Xti} would be completely
+                                      determined by the means
+                                                  μti := EXti                                                                                        (8.2.1)
+                                      and the covariances
+                                                  γij (t + h, t) := E[(Xt+h,i − μti )(Xtj − μtj )].                                                  (8.2.2)
+                                      Even when the observations {Xti } do not have joint normal distributions, the quantities
+                                      μti and γij (t + h, t) specify the second-order properties, the covariances providing us
+                                      with a measure of the dependence, not only between observations in the same series,
+                                      but also between the observations in different series.
+                                           It is more convenient in dealing with m interrelated series to use vector notation.
+                                      Thus we define
+             8.2   Second-Order Properties of Multivariate Time Series                                        233
+
+                                     ⎡   ⎤
+                                    Xt1
+                                   ⎢ ⎥
+                             Xt := ⎣ ... ⎦ ,     t = 0, ±1, . . . .                                       (8.2.3)
+                                      Xtm
+                   The second-order properties of the multivariate time series {Xt } are then specified by
+                   the mean vectors
+                                       ⎡ ⎤
+                                         μt1
+                                       ⎢ .. ⎥
+                          μt := EXt = ⎣ . ⎦                                                         (8.2.4)
+                                          μtm
+                   and covariance matrices
+                                         ⎡                                     ⎤
+                                           γ11 (t + h, t) · · · γ1m (t + h, t)
+                                         ⎢        ..      ..           ..      ⎥
+                          Ŵ(t + h, t) := ⎣         .          .         .      ⎦,                         (8.2.5)
+                                                γm1 (t + h, t) · · · γmm (t + h, t)
+                   where
+                             γij (t + h, t) := Cov(Xt+h,i, Xt, j ).
+
+                   Remark 1. The matrix Ŵ(t + h, t) can also be expressed as
+                             Ŵ(t + h, t) := E[(Xt+h − μt+h )(Xt − μt )′ ],
+                   where as usual, the expected value of a random matrix A is the matrix whose
+                   components are the expected values of the components of A.               
+
+                      As in the univariate case, a particularly important role is played by the class of
+                   multivariate stationary time series, defined as follows.
+
+
+
+Definition 8.2.1    The m-variate series {Xt } is (weakly) stationary if
+                              (i)    μX (t) is independent of t
+                    and
+                              (ii)   ŴX (t + h, t) is independent of t for each h.
+
+
+
+                         For a stationary time series we shall use the notation
+                                           ⎡ ⎤
+                                             μ1
+                                           ⎢ .. ⎥
+                             μ := EXt = ⎣ . ⎦                                                             (8.2.6)
+                                               μm
+                   and
+                                                                       ⎡                            ⎤
+                                                               γ11 (h)                ···    γ1m(h)
+                                                         ′    ⎢ ..                    ..        .. ⎥ .
+                             Ŵ(h) := E[(Xt+h − μ)(Xt − μ) ] = ⎣ .                        .       . ⎦      (8.2.7)
+                                                                           γm1 (h)    ···    γmm(h)
+                   We shall refer to μ as the mean of the series and to Ŵ(h) as the covariance matrix at
+                   lag h. Notice that if {Xt } is stationary with covariance matrix function Ŵ(·), then for
+                   each i, {Xti } is stationary with covariance function γii (·). The function γij (·), i = j, is
+                   called the cross-covariance function of the two series {Xti} and {Xtj}. It should be noted
+234        Chapter 8   Multivariate Time Series
+
+
+                       that γij (·) is not in general the same as γji(·). The correlation matrix function R(·) is
+                       defined by
+                                            ⎡                       ⎤
+                                              ρ11 (h) · · · ρ1m (h)
+                                            ⎢                  .. ⎥ ,
+                                  R(h) := ⎣ ...        ..
+                                                          .     . ⎦                                       (8.2.8)
+                                              ρm1 (h)   ···   ρmm (h)
+                       where ρij (h) = γij (h)/[γii (0)γjj (0)]1/2 . The function R(·) is the covariance matrix
+                       function of the normalized series obtained by subtracting μ from Xt and then dividing
+                       each component by its standard deviation.
+
+      Example 8.2.1    Consider the bivariate stationary process {Xt } defined by
+                                Xt1 = Zt ,
+                                Xt2 = Zt + 0.75Zt−10 ,
+                       where {Zt } ∼ WN(0, 1). Elementary calculations yield μ = 0,
+                                        !         "            !           "           !           "
+                                         0 0.75                 1      1                   0    0
+                              Ŵ(−10) =              , Ŵ(0) =                 , Ŵ(10) =               ,
+                                         0 0.75                 1 1.5625                 0.75 0.75
+                       and Ŵ( j) = 0 otherwise. The correlation matrix function is given by
+                                                                                     
+                                         0 0.60                 1 0.8                     0    0
+                            R(−10) =              , R(0) =               , R(10) =                ,
+                                         0 0.48                0.8 1                    0.60 0.48
+                       and R( j) = 0 otherwise.
+                                                                                                                      
+
+                         Basic Properties of Ŵ(·):
+
+                           1. Ŵ(h) = Ŵ ′ (−h),
+                           2. |γij (h)| ≤ [γii (0)γjj (0)]1/2 , i, j, = 1, . . . , m,
+                           3. γii (·) is an autocovariance function, i = 1, . . . , m, and
+                                  n                                                                         m
+                                  j,k=1 aj Ŵ( j − k)ak ≥ 0 for all n ∈ {1, 2, . . .} and a1 , . . . , an ∈ R .
+                                          ′
+                           4.
+
+
+
+              Proof    The first property follows at once from the definition, the second from the fact that
+                       correlations cannot be greater than one in absolute value, and the third from the
+                       observation that γii (·) is the autocovariance function of the stationary series {Xti , t =
+                       0, ±1, . . .}. Property 4 is a statement of the obvious fact that
+                                    n               2
+                                          ′
+                                E        aj (Xj − μ) ≥ 0.                                                        
+                                    j=1
+
+
+                       Remark 2. The basic properties of the matrices Ŵ(h) are shared also by the cor-
+                       responding matrices of correlations R(h) = [ρij (h)]m
+                                                                           i, j=1 , which have the additional
+                       property
+                                ρii (0) = 1    for all i.
+                       The correlation ρij (0) is the correlation between Xti and Xtj , which is generally not
+                       equal to 1 if i = j (see Example 8.2.1). It is also possible that |γij (h)| > |γij (0)| if i = j
+                       (see Problem 7.1).                                                                              
+              8.2   Second-Order Properties of Multivariate Time Series                                  235
+
+
+                       The simplest multivariate time series is multivariate white noise, the definition of
+                    which is quite analogous to that of univariate white noise.
+
+
+
+Definition 8.2.2.    The m-variate series {Zt } is called white noise with mean 0 and covariance
+                     matrix | , written
+                           {Zt } ∼ WN(0, | ),                                                      (8.2.9)
+                     if {Zt } is stationary with mean vector 0 and covariance matrix function
+                                             (
+                                               | , if h = 0,
+                                      Ŵ(h) =                                                       (8.2.10)
+                                               0, otherwise.
+
+
+
+
+Definition 8.2.3.    The m-variate series {Zt } is called iid noise with mean 0 and covariance matrix
+                     | , written
+                           {Zt } ∼ iid(0, | ),                                                    (8.2.11)
+                     if the random vectors {Zt } are independent and identically distributed with mean 0
+                     and covariance matrix | .
+
+
+                        Multivariate white noise {Zt } is used as a building block from which can be
+                    constructed an enormous variety of multivariate time series. The linear processes are
+                    generated as follows.
+
+
+
+Definition 8.2.4.    The m-variate series {Xt } is a linear process if it has the representation
+                                          ∞
+                              Xt =            Cj Zt−j ,    {Zt } ∼ WN(0, | ),                     (8.2.12)
+                                     j=−∞
+
+                     where {Cj } is a sequence of m × m matrices whose components are absolutely
+                     summable.
+
+
+                        The linear process (8.2.12) is stationary (Problem 7.2) with mean 0 and covariance
+                    function
+                                          ∞
+                             Ŵ(h) =           Cj+h | Cj ′ ,   h = 0, ±1, . . . .                   (8.2.13)
+                                      j=−∞
+
+                        An MA(∞) process is a linear process with Cj = 0 for j < 0. Thus {Xt } is an
+                    MA(∞) process if and only if there exists a white noise sequence {Zt } and a sequence
+                    of matrices Cj with absolutely summable components such that
+                                     ∞
+                             Xt =         Cj Zt−j .
+                                    j=0
+
+                    Multivariate ARMA processes will be discussed in Section 8.4, where it will be shown
+                    in particular that any causal ARMA( p, q) process can be expressed as an MA(∞)
+

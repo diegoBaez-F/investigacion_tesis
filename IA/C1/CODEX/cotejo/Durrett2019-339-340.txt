@@ -1,0 +1,81 @@
+Chapter 6
+
+Ergodic Theorems
+
+Xn , n ≥ 0, is said to be a stationary sequence if for each k ≥ 1 it
+has the same distribution as the shifted sequence Xn+k , n ≥ 0. The
+basic fact about these sequences, called the ergodic theorem, is that if
+E|f (X0 )| < ∞ then
+                               n−1
+                           1X
+                        lim      f (Xm ) exists a.s.
+                       n→∞ n
+                             m=0
+
+If Xn is ergodic (a generalization of the notion of irreducibility for Markov
+chains) then the limit is Ef (X0 ). Sections 7.1 and 7.2 develop the theory
+needed to prove the ergodic theorem. In Section 7.3, we apply the er-
+godic theorem to study the recurrence of random walks with increments
+that are stationary sequences finding remarkable generalizations of the
+i.i.d. case. In Section 7.4, we prove a subadditive ergodic theorem. As
+the examples in Sections 7.4 and 7.5 should indicate, this is a useful
+generalization of the ergodic theorem.
+
+
+6.1    Definitions and Examples
+X0 , X1 , . . . is said to be a stationary sequence if for every k, the shifted
+sequence {Xk+n , n ≥ 0} has the same distribution, i.e., for each m,
+(X0 , . . . , Xm ) and (Xk , . . . , Xk+m ) have the same distribution. We be-
+gin by giving four examples that will be our constant companions.
+Example 6.1.1. X0 , X1 , . . . are i.i.d.
+Example 6.1.2. Let Xn be a Markov chain with Rtransition probability
+p(x, A) and stationary distribution π, i.e., π(A) = π(dx) p(x, A). If X0
+has distribution π then X0 , X1 , . . . is a stationary sequence. A special
+case to keep in mind for counterexamples is the chain with state space
+S = {0, 1} and transition probability p(x, {1 − x}) = 1. In this case,
+
+                                     331
+332                                          CHAPTER 6. ERGODIC THEOREMS
+
+the stationary distribution has π(0) = π(1) = 1/2 and (X0 , X1 , . . .) =
+(0, 1, 0, 1, . . .) or (1, 0, 1, 0, . . .) with probability 1/2 each.
+Example 6.1.3. Rotation of the circle. Let Ω = [0, 1), F = Borel
+subsets, P = Lebesgue measure. Let θ ∈ (0, 1), and for n ≥ 0, let
+Xn (ω) = (ω + nθ) mod 1, where x mod 1 = x − [x], [x] being the
+greatest integer ≤ x. To see the reason for the name, map [0, 1) into C
+by x → exp(2πix). This example is a special case of the last one. Let
+p(x, {y}) = 1 if y = (x + θ) mod 1.
+      Our last “example” contains all other examples as a special case,
+Example 6.1.4. Let (Ω, F, P ) be a probability space. A measurable
+map ϕ : Ω → Ω is said to be measure preserving if P (ϕ−1 A) = P (A)
+for all A ∈ F. Let ϕn be the nth iterate of ϕ defined inductively by
+ϕn = ϕ(ϕn−1 ) for n ≥ 1, where ϕ0 (ω) = ω. We claim that if X ∈ F,
+then Xn (ω) = X(ϕn ω) defines a stationary sequence. To check this, let
+B ∈ Rn+1 and A = {ω : (X0 (ω), . . . , Xn (ω)) ∈ B}. Then
+
+P ((Xk , . . . , Xk+n ) ∈ B) = P (ϕk ω ∈ A) = P (ω ∈ A) = P ((X0 , . . . , Xn ) ∈ B)
+
+The last example is more than an important example. In fact, it is
+the only example! If Y0 , Y1 , . . . is a stationary sequence taking values in a
+nice space, Kolmogorov’s extension theorem, Theorem A.3.1, allows us to
+construct a measure P on sequence space (S {0,1,...} , S {0,1,...} ), so that the
+sequence Xn (ω) = ωn has the same distribution as that of {Yn , n ≥ 0}.
+If we let ϕ be the shift operator, i.e., ϕ(ω0 , ω1 , . . .) = (ω1 , ω2 , . . .), and let
+X(ω) = ω0 , then ϕ is measure preserving and Xn (ω) = X(ϕn ω).
+   In view of the observations above, it suffices to give our definitions
+and prove our results in the setting of Example 6.1.4. Thus, our basic
+set up consists of
+                  (Ω, F, P )   a probability space
+                      ϕ        a map that preserves P
+              Xn (ω) = X(ϕn ω) where X is a random variable
+We will now give some important definitions. Here and in what follows
+we assume ϕ is measure-preserving. A set A ∈ F is said to be invariant
+if ϕ−1 A = A. (Here, as usual, two sets are considered to be equal if
+their symmetric difference has probability 0.) Let I be the collection of
+invariant events. In Exercise 6.1.1 you will prove that I is a σ-field.
+   A measure-preserving transformation on (Ω, F, P ) is said to be er-
+godic if I is trivial, i.e., for every A ∈ I, P (A) ∈ {0, 1}. If ϕ is not
+ergodic then the space can be split into two sets A and Ac , each having
+positive measure so that ϕ(A) = A and ϕ(Ac ) = Ac . In words, ϕ is not
+irreducible.
+

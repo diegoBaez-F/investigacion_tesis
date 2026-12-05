@@ -1,0 +1,404 @@
+20        2. Random Variables
+                    '                 2
+2.3 Example. Let Ω = (x, y); x + y ≤ 1 be the unit disk. Consider
+                              2   2
+
+
+drawing a point at random from Ω. (We will make this idea more precise
+later.) A typical outcome is of the form ω = (x, y). Some examples of random
+                                                               3
+variables are X(ω) = x, Y (ω) = y, Z(ω) = x + y, and W (ω) = x2 + y 2 . !
+
+  Given a random variable X and a subset A of the real line, define X −1 (A) =
+{ω ∈ Ω : X(ω) ∈ A} and let
+
+              P(X ∈ A)     = P(X −1 (A)) = P({ω ∈ Ω; X(ω) ∈ A})
+               P(X = x)    = P(X −1 (x)) = P({ω ∈ Ω; X(ω) = x}).
+
+Notice that X denotes the random variable and x denotes a particular value
+of X.
+
+2.4 Example. Flip a coin twice and let X be the number of heads. Then,
+P(X = 0) = P({T T }) = 1/4, P(X = 1) = P({HT, T H}) = 1/2 and
+P(X = 2) = P({HH}) = 1/4. The random variable and its distribution
+can be summarized as follows:
+
+                    ω     P({ω})    X(ω)
+                                                               x   P(X = x)
+                    TT    1/4       0
+                                                               0   1/4
+                    TH    1/4       1
+                                                               1   1/2
+                    HT    1/4       1
+                                                               2   1/4
+                    HH    1/4       2
+
+
+     Try generalizing this to n flips. !
+
+
+
+2.2 Distribution Functions and Probability Functions
+Given a random variable X, we define the cumulative distribution function
+(or distribution function) as follows.
+
+ 2.5 Definition. The cumulative distribution function, or cdf, is the
+ function FX : R → [0, 1] defined by
+
+                                FX (x) = P(X ≤ x).                     (2.1)
+                        2.2 Distribution Functions and Probability Functions             21
+
+
+
+                         FX (x)
+
+                                 1
+                                .75
+                                .50
+                                .25
+
+                                      0              1               2              x
+            FIGURE 2.1. cdf for flipping a coin twice (Example 2.6.)
+
+
+  We will see later that the cdf effectively contains all the information about
+the random variable. Sometimes we write the cdf as F instead of FX .
+
+2.6 Example. Flip a fair coin twice and let X be the number of heads. Then
+P(X = 0) = P(X = 2) = 1/4 and P(X = 1) = 1/2. The distribution function
+is                              
+                                
+                                   0     x<0
+                                
+                                    1/4 0 ≤ x < 1
+                       FX (x) =
+                                
+                                   3/4 1 ≤ x < 2
+                                
+                                    1     x ≥ 2.
+The cdf is shown in Figure 2.1. Although this example is simple, study it
+carefully. cdf’s can be very confusing. Notice that the function is right contin-
+uous, non-decreasing, and that it is defined for all x, even though the random
+variable only takes values 0, 1, and 2. Do you see why FX (1.4) = .75? !
+
+  The following result shows that the cdf completely determines the distri-
+bution of a random variable.
+
+2.7 Theorem. Let X have cdf F and let Y have cdf G. If F (x) = G(x) for
+all x, then P(X ∈ A) = P(Y ∈ A) for all A. 2
+
+2.8 Theorem. A function F mapping the real line to [0, 1] is a cdf for some
+probability P if and only if F satisfies the following three conditions:
+  (i) F is non-decreasing: x1 < x2 implies that F (x1 ) ≤ F (x2 ).
+  (ii) F is normalized:
+                                      lim F (x) = 0
+                                   x→−∞
+
+
+  2 Technically, we only have that P(X ∈ A) = P(Y   ∈ A) for every measurable event A.
+22        2. Random Variables
+
+and
+                                           lim F (x) = 1.
+                                           x→∞
+
+     (iii) F is right-continuous: F (x) = F (x+ ) for all x, where
+
+                                         F (x+ ) = y→x
+                                                   lim F (y).
+                                                   y>x
+
+  Proof. Suppose that F is a cdf. Let us show that (iii) holds. Let x be
+a real number and let y1 , y2 , . . . be a sequence of real numbers such that
+y1 > y2 > · · · and limi yi = x. Let Ai = (−∞, yi ] and let A = (−∞, x]. Note
+          %∞
+that A = i=1 Ai and also note that A1 ⊃ A2 ⊃ · · ·. Because the events are
+                             %
+monotone, limi P(Ai ) = P( i Ai ). Thus,
+                            (       )
+                              $
+        F (x) = P(A) = P        Ai = lim P(Ai ) = lim F (yi ) = F (x+ ).
+                                                   i             i
+                                     i
+
+Showing (i) and (ii) is similar. Proving the other direction — namely, that if
+F satisfies (i), (ii), and (iii) then it is a cdf for some random variable — uses
+some deep tools in analysis. !
+
+ 2.9 Definition. X is discrete if it takes countably3 many values
+ {x1 , x2 , . . .}. We define the probability function or probability mass
+ function for X by fX (x) = P(X = x).
+                                       0
+  Thus, fX (x) ≥ 0 for all x ∈ R and i fX (xi ) = 1. Sometimes we write f
+instead of fX . The cdf of X is related to fX by
+                                            *
+                     FX (x) = P(X ≤ x) =        fX (xi ).
+                                                         xi ≤x
+
+2.10 Example. The probability function for Example 2.6 is
+                              
+                              
+                                1/4 x = 0
+                              
+                                 1/2 x = 1
+                     fX (x) =
+                              
+                                1/4 x = 2
+                              
+                                 0     otherwise.
+
+See Figure 2.2. !
+
+
+
+     3 A set is countable if it is finite or it can be put in a one-to-one correspondence with the
+
+integers. The even numbers, the odd numbers, and the rationals are countable; the set of real
+numbers between 0 and 1 is not countable.
+                      2.2 Distribution Functions and Probability Functions       23
+
+
+
+                        fX (x)
+
+                                 1
+                               .75
+                                .5
+                               .25
+
+                                     0                1                2     x
+    FIGURE 2.2. Probability function for flipping a coin twice (Example 2.6).
+
+
+ 2.11 Definition. A random variable X is continuous if there exists a
+                                             8∞
+ function fX such that fX (x) ≥ 0 for all x, −∞ fX (x)dx = 1 and for
+ every a ≤ b,
+                                        9 b
+                       P(a < X < b) =       fX (x)dx.                (2.2)
+                                                  a
+
+ The function fX is called the probability density function (pdf). We
+ have that                         9 x
+                              FX (x) =            fX (t)dt
+                                             −∞
+
+ and fX (x) = FX
+               &
+                 (x) at all points x at which FX is differentiable.
+
+
+
+                        8                8                8∞
+  Sometimes we write        f (x)dx or       f to mean       −∞
+                                                                  f (x)dx.
+
+2.12 Example. Suppose that X has pdf
+                                  '
+                                     1 for 0 ≤ x ≤ 1
+                        fX (x) =
+                                     0 otherwise.
+                         8
+Clearly, fX (x) ≥ 0 and fX (x)dx = 1. A random variable with this density
+is said to have a Uniform (0,1) distribution. This is meant to capture the idea
+of choosing a point at random between 0 and 1. The cdf is given by
+                                    
+                                     0 x<0
+                          FX (x) =     x 0≤x≤1
+                                    
+                                       1 x > 1.
+
+See Figure 2.3. !
+24       2. Random Variables
+
+
+
+                           FX (x)
+
+                                    1
+
+
+
+
+                                        0                1               x
+                          FIGURE 2.3. cdf for Uniform (0,1).
+
+
+2.13 Example. Suppose that X has pdf
+                            '
+                              0       for x < 0
+                    f (x) =      1
+                              (1+x) 2 otherwise.
+        8
+Since       f (x)dx = 1, this is a well-defined pdf. !
+
+   Warning! Continuous random variables can lead to confusion. First, note
+that if X is continuous then P(X = x) = 0 for every x. Don’t try to think
+of f (x) as P(X = x). This only holds for discrete random variables. We get
+probabilities from a pdf by integrating. A pdf can be bigger than 1 (unlike
+a mass function). For example, if f (x) = 5 for x ∈ [0, 1/5] and 0 otherwise,
+                    8
+then f (x) ≥ 0 and f (x)dx = 1 so this is a well-defined pdf even though
+f (x) = 5 in some places. In fact, a pdf can be unbounded. For example, if
+                                                                8
+f (x) = (2/3)x−1/3 for 0 < x < 1 and f (x) = 0 otherwise, then f (x)dx = 1
+even though f is not bounded.
+
+
+2.14 Example. Let
+                                        '
+                                            0         for x < 0
+                            f (x) =           1
+                                            (1+x)     otherwise.
+                           8                8∞                     8∞
+This is not a pdf since        f (x)dx =        0   dx/(1 + x) =   1    du/u = log(∞) = ∞.
+!
+
+
+
+
+2.15 Lemma. Let F be the cdf for a random variable X. Then:
+
+     1. P(X = x) = F (x) − F (x− ) where F (x− ) = limy↑x F (y);
+                               2.3 Some Important Discrete Random Variables    25
+
+  2. P(x < X ≤ y) = F (y) − F (x);
+
+  3. P(X > x) = 1 − F (x);
+
+  4. If X is continuous then
+
+                   F (b) − F (a) =         P(a < X < b) = P(a ≤ X < b)
+                                      =    P(a < X ≤ b) = P(a ≤ X ≤ b).
+
+
+  It is also useful to define the inverse cdf (or quantile function).
+
+ 2.16 Definition. Let X be a random variable with cdf F . The inverse
+ CDF or quantile function is defined by4
+                                     !              "
+                       F −1 (q) = inf x : F (x) > q
+
+ for q ∈ [0, 1]. If F is strictly increasing and continuous then F −1 (q) is the
+ unique real number x such that F (x) = q.
+
+  We call F −1 (1/4) the first quartile, F −1 (1/2) the median (or second
+quartile), and F −1 (3/4) the third quartile.
+  Two random variables X and Y are equal in distribution — written
+   d
+X = Y — if FX (x) = FY (x) for all x. This does not mean that X and Y are
+equal. Rather, it means that all probability statements about X and Y will
+be the same. For example, suppose that P(X = 1) = P(X = −1) = 1/2. Let
+                                                                         d
+Y = −X. Then P(Y = 1) = P(Y = −1) = 1/2 and so X = Y . But X and Y
+are not equal. In fact, P(X = Y ) = 0.
+
+
+
+2.3 Some Important Discrete Random Variables
+Warning About Notation! It is traditional to write X ∼ F to indicate
+that X has distribution F . This is unfortunate notation since the symbol ∼
+is also used to denote an approximation. The notation X ∼ F is so pervasive
+that we are stuck with it. Read X ∼ F as “X has distribution F ” not as “X
+is approximately F ”.
+
+  4 If you are unfamiliar with “inf”, just think of it as the minimum.
+26     2. Random Variables
+
+  The Point Mass Distribution. X has a point mass distribution at a,
+written X ∼ δa , if P(X = a) = 1 in which case
+                                   '
+                                      0 x<a
+                           F (x) =
+                                      1 x ≥ a.
+The probability mass function is f (x) = 1 for x = a and 0 otherwise.
+
+  The Discrete Uniform Distribution. Let k > 1 be a given integer.
+Suppose that X has probability mass function given by
+                            '
+                               1/k for x = 1, . . . , k
+                    f (x) =
+                               0    otherwise.
+We say that X has a uniform distribution on {1, . . . , k}.
+
+   The Bernoulli Distribution. Let X represent a binary coin flip. Then
+P(X = 1) = p and P(X = 0) = 1 − p for some p ∈ [0, 1]. We say that X has a
+Bernoulli distribution written X ∼ Bernoulli(p). The probability function is
+f (x) = px (1 − p)1−x for x ∈ {0, 1}.
+
+   The Binomial Distribution. Suppose we have a coin which falls heads
+up with probability p for some 0 ≤ p ≤ 1. Flip the coin n times and let
+X be the number of heads. Assume that the tosses are independent. Let
+f (x) = P(X = x) be the mass function. It can be shown that
+                      : ;n<
+                          x p (1 − p)       for x = 0, . . . , n
+                             x       n−x
+              f (x) =
+                         0                  otherwise.
+A random variable with this mass function is called a Binomial random
+variable and we write X ∼ Binomial(n, p). If X1 ∼ Binomial(n1 , p) and
+X2 ∼ Binomial(n2 , p) then X1 + X2 ∼ Binomial(n1 + n2 , p).
+
+  Warning! Let us take this opportunity to prevent some confusion. X is a
+random variable; x denotes a particular value of the random variable; n and p
+are parameters, that is, fixed real numbers. The parameter p is usually un-
+known and must be estimated from data; that’s what statistical inference is all
+about. In most statistical models, there are random variables and parameters:
+don’t confuse them.
+
+  The Geometric Distribution. X has a geometric distribution with
+parameter p ∈ (0, 1), written X ∼ Geom(p), if
+                      P(X = k) = p(1 − p)k−1 ,     k ≥ 1.
+                         2.4 Some Important Continuous Random Variables      27
+
+We have that
+               ∞
+               *                    ∞
+                                    *                        p
+                     P(X = k) = p          (1 − p)k =               = 1.
+                                                        1 − (1 − p)
+               k=1                  k=1
+
+Think of X as the number of flips needed until the first head when flipping a
+coin.
+
+  The Poisson Distribution. X has a Poisson distribution with parameter
+λ, written X ∼ Poisson(λ) if
+                                              λx
+                               f (x) = e−λ          x ≥ 0.
+                                              x!
+Note that
+                       ∞
+                       *                   ∞
+                                           * λx
+                             f (x) = e−λ            = e−λ eλ = 1.
+                       x=0                 x=0
+                                               x!
+The Poisson is often used as a model for counts of rare events like radioactive
+decay and traffic accidents. If X1 ∼ Poisson(λ1 ) and X2 ∼ Poisson(λ2 ) then
+X1 + X2 ∼ Poisson(λ1 + λ2 ).
+
+   Warning! We defined random variables to be mappings from a sample
+space Ω to R but we did not mention the sample space in any of the distri-
+butions above. As I mentioned earlier, the sample space often “disappears”
+but it is really there in the background. Let’s construct a sample space ex-
+plicitly for a Bernoulli random variable. Let Ω = [0, 1] and define P to satisfy
+P([a, b]) = b − a for 0 ≤ a ≤ b ≤ 1. Fix p ∈ [0, 1] and define
+                                     '
+                                        1 ω≤p
+                             X(ω) =
+                                        0 ω > p.
+Then P(X = 1) = P(ω ≤ p) = P([0, p]) = p and P(X = 0) = 1 − p. Thus,
+X ∼ Bernoulli(p). We could do this for all the distributions defined above. In
+practice, we think of a random variable like a random number but formally it
+is a mapping defined on some sample space.
+
+
+2.4 Some Important Continuous Random Variables
+The Uniform Distribution. X has a Uniform(a, b) distribution, written
+X ∼ Uniform(a, b), if
+                              ' 1
+                                    for x ∈ [a, b]
+                      f (x) =   b−a
+                               0    otherwise
+

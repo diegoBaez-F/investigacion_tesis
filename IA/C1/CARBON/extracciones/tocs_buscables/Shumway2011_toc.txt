@@ -1,0 +1,374 @@
+=== PDF PAGE 4 | HEAD: Robert H. Shumway • David S. Stoffer | Time Series Analysis and | Its Applications | With R Examples | Third e ===
+Robert H. Shumway • David S. Stoffer
+
+Time Series Analysis and
+Its Applications
+With R Examples
+Third edition
+
+
+
+=== PDF PAGE 5 | HEAD: Prof. Robert H. Shumway | Department of Statistics | University of California | Davis, California | USA ===
+Prof. Robert H. Shumway
+Department of Statistics
+University of California
+Davis, California
+USA
+
+Prof. David S. Stoffer
+Department of Statistics
+University of Pittsburgh
+Pittsburgh, Pennsylvania
+USA
+
+ISSN 1431-875X
+ISBN 978-1-4419-7864-6
+e-ISBN 978-1-4419-7865-3
+DOI 10.1007/978-1-4419-7865-3
+Springer New York Dordrecht Heidelberg London
+© Springer Science+Business Media, LLC 2011
+All rights reserved. This work may not be translated or copied in whole or in part without the written
+permission of the publisher (Springer Science+Business Media, LLC, 233 Spring Street, New York,
+NY 10013, USA), except for brief excerpts in connection with reviews or scholarly analysis. Use in
+connection with any form of information storage and retrieval, electronic adaptation, computer
+software, or by similar or dissimilar methodology now known or hereafter developed is forbidden.
+The use in this publication of trade names, trademarks, service marks, and similar terms, even if they
+are not identified as such, is not to be taken as an expression of opinion as to whether or not they are
+subject to proprietary rights.
+Printed on acid-free paper
+
+Springer is part of Springer Science+Business Media (www.springer.com)
+
+
+
+=== PDF PAGE 6 | HEAD: To my wife, Ruth, for her support and joie de vivre, and to the | memory of my thesis adviser, Solomon Kullbac ===
+To my wife, Ruth, for her support and joie de vivre, and to the
+memory of my thesis adviser, Solomon Kullback.
+R.H.S.
+To my family and friends, who constantly remind me what is
+important.
+D.S.S.
+
+
+
+=== PDF PAGE 7 | HEAD:  ===
+
+
+=== PDF PAGE 8 | HEAD: Preface to the Third Edition | The goals of this book are to develop an appreciation for the richness and | ve ===
+Preface to the Third Edition
+
+The goals of this book are to develop an appreciation for the richness and
+versatility of modern time series analysis as a tool for analyzing data, and still
+maintain a commitment to theoretical integrity, as exemplified by the seminal
+works of Brillinger (1975) and Hannan (1970) and the texts by Brockwell and
+Davis (1991) and Fuller (1995). The advent of inexpensive powerful computing
+has provided both real data and new software that can take one considerably
+beyond the fitting of simple time domain models, such as have been elegantly
+described in the landmark work of Box and Jenkins (1970). This book is
+designed to be useful as a text for courses in time series on several different
+levels and as a reference work for practitioners facing the analysis of timecorrelated data in the physical, biological, and social sciences.
+We have used earlier versions of the text at both the undergraduate and
+graduate levels over the past decade. Our experience is that an undergraduate
+course can be accessible to students with a background in regression analysis
+and may include §1.1–§1.6, §2.1–§2.3, the results and numerical parts of §3.1–
+§3.9, and briefly the results and numerical parts of §4.1–§4.6. At the advanced
+undergraduate or master’s level, where the students have some mathematical
+statistics background, more detailed coverage of the same sections, with the
+inclusion of §2.4 and extra topics from Chapter 5 or Chapter 6 can be used as
+a one-semester course. Often, the extra topics are chosen by the students according to their interests. Finally, a two-semester upper-level graduate course
+for mathematics, statistics, and engineering graduate students can be crafted
+by adding selected theoretical appendices. For the upper-level graduate course,
+we should mention that we are striving for a broader but less rigorous level
+of coverage than that which is attained by Brockwell and Davis (1991), the
+classic entry at this level.
+The major difference between this third edition of the text and the second
+edition is that we provide R code for almost all of the numerical examples. In
+addition, we provide an R supplement for the text that contains the data and
+scripts in a compressed file called tsa3.rda; the supplement is available on the
+website for the third edition, http://www.stat.pitt.edu/stoffer/tsa3/,
+
+
+
+=== PDF PAGE 9 | HEAD: viii | Preface to the Third Edition | or one of its mirrors. On the website, we also provide the code used in  ===
+viii
+
+Preface to the Third Edition
+
+or one of its mirrors. On the website, we also provide the code used in each
+example so that the reader may simply copy-and-paste code directly into R.
+Specific details are given in Appendix R and on the website for the text.
+Appendix R is new to this edition, and it includes a small R tutorial as well
+as providing a reference for the data sets and scripts included in tsa3.rda. So
+there is no misunderstanding, we emphasize the fact that this text is about
+time series analysis, not about R. R code is provided simply to enhance the
+exposition by making the numerical examples reproducible.
+We have tried, where possible, to keep the problem sets in order so that an
+instructor may have an easy time moving from the second edition to the third
+edition. However, some of the old problems have been revised and there are
+some new problems. Also, some of the data sets have been updated. We added
+one section in Chapter 5 on unit roots and enhanced some of the presentations throughout the text. The exposition on state-space modeling, ARMAX
+models, and (multivariate) regression with autocorrelated errors in Chapter 6
+have been expanded. In this edition, we use standard R functions as much as
+possible, but we use our own scripts (included in tsa3.rda) when we feel it
+is necessary to avoid problems with a particular R function; these problems
+are discussed in detail on the website for the text under R Issues.
+We thank John Kimmel, Executive Editor, Springer Statistics, for his guidance in the preparation and production of this edition of the text. We are
+grateful to Don Percival, University of Washington, for numerous suggestions
+that led to substantial improvement to the presentation in the second edition,
+and consequently in this edition. We thank Doug Wiens, University of Alberta,
+for help with some of the R code in Chapters 4 and 7, and for his many suggestions for improvement of the exposition. We are grateful for the continued
+help and advice of Pierre Duchesne, University of Montreal, and Alexander
+Aue, University of California, Davis. We also thank the many students and
+other readers who took the time to mention typographical errors and other
+corrections to the first and second editions. Finally, work on the this edition
+was supported by the National Science Foundation while one of us (D.S.S.)
+was working at the Foundation under the Intergovernmental Personnel Act.
+
+Davis, CA
+Pittsburgh, PA
+September 2010
+
+Robert H. Shumway
+David S. Stoffer
+
+
+
+=== PDF PAGE 10 | HEAD: Contents | Preface to the Third Edition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  ===
+Contents
+
+Preface to the Third Edition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . vii
+1
+
+Characteristics of Time Series . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.2 The Nature of Time Series Data . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.3 Time Series Statistical Models . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.4 Measures of Dependence: Autocorrelation and
+Cross-Correlation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.5 Stationary Time Series . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.6 Estimation of Correlation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.7 Vector-Valued and Multidimensional Series . . . . . . . . . . . . . . . . .
+Problems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+1
+1
+3
+11
+17
+22
+28
+33
+39
+
+2
+
+Time Series Regression and Exploratory Data Analysis . . . .
+2.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2.2 Classical Regression in the Time Series Context . . . . . . . . . . . . .
+2.3 Exploratory Data Analysis . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+2.4 Smoothing in the Time Series Context . . . . . . . . . . . . . . . . . . . . .
+Problems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+47
+47
+48
+57
+70
+78
+
+3
+
+ARIMA Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 83
+3.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 83
+3.2 Autoregressive Moving Average Models . . . . . . . . . . . . . . . . . . . . 84
+3.3 Difference Equations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 97
+3.4 Autocorrelation and Partial Autocorrelation . . . . . . . . . . . . . . . . 102
+3.5 Forecasting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 108
+3.6 Estimation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 121
+3.7 Integrated Models for Nonstationary Data . . . . . . . . . . . . . . . . . 141
+3.8 Building ARIMA Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 144
+3.9 Multiplicative Seasonal ARIMA Models . . . . . . . . . . . . . . . . . . . . 154
+Problems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 162
+
+
+
+=== PDF PAGE 11 | HEAD: x | Contents | 4 ===
+x
+
+Contents
+
+4
+
+Spectral Analysis and Filtering . . . . . . . . . . . . . . . . . . . . . . . . . . . . 173
+4.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 173
+4.2 Cyclical Behavior and Periodicity . . . . . . . . . . . . . . . . . . . . . . . . . . 175
+4.3 The Spectral Density . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 180
+4.4 Periodogram and Discrete Fourier Transform . . . . . . . . . . . . . . . 187
+4.5 Nonparametric Spectral Estimation . . . . . . . . . . . . . . . . . . . . . . . . 196
+4.6 Parametric Spectral Estimation . . . . . . . . . . . . . . . . . . . . . . . . . . . 212
+4.7 Multiple Series and Cross-Spectra . . . . . . . . . . . . . . . . . . . . . . . . . 216
+4.8 Linear Filters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 221
+4.9 Dynamic Fourier Analysis and Wavelets . . . . . . . . . . . . . . . . . . . . 228
+4.10 Lagged Regression Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 242
+4.11 Signal Extraction and Optimum Filtering . . . . . . . . . . . . . . . . . . . 247
+4.12 Spectral Analysis of Multidimensional Series . . . . . . . . . . . . . . . . 252
+Problems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 255
+
+5
+
+Additional Time Domain Topics . . . . . . . . . . . . . . . . . . . . . . . . . . . 267
+5.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 267
+5.2 Long Memory ARMA and Fractional Differencing . . . . . . . . . . . 267
+5.3 Unit Root Testing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 277
+5.4 GARCH Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 280
+5.5 Threshold Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 289
+5.6 Regression with Autocorrelated Errors . . . . . . . . . . . . . . . . . . . . . 293
+5.7 Lagged Regression: Transfer Function Modeling . . . . . . . . . . . . . 296
+5.8 Multivariate ARMAX Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 301
+Problems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 315
+
+6
+
+State-Space Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 319
+6.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 319
+6.2 Filtering, Smoothing, and Forecasting . . . . . . . . . . . . . . . . . . . . . 325
+6.3 Maximum Likelihood Estimation . . . . . . . . . . . . . . . . . . . . . . . . . 335
+6.4 Missing Data Modifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 344
+6.5 Structural Models: Signal Extraction and Forecasting . . . . . . . . 350
+6.6 State-Space Models with Correlated Errors . . . . . . . . . . . . . . . . . 354
+6.6.1 ARMAX Models . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 355
+6.6.2 Multivariate Regression with Autocorrelated Errors . . . . 356
+6.7 Bootstrapping State-Space Models . . . . . . . . . . . . . . . . . . . . . . . . 359
+6.8 Dynamic Linear Models with Switching . . . . . . . . . . . . . . . . . . . . 365
+6.9 Stochastic Volatility . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 378
+6.10 Nonlinear and Non-normal State-Space Models Using Monte
+Carlo Methods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 387
+Problems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 398
+
+
+
+=== PDF PAGE 12 | HEAD: Contents | 7 | xi ===
+Contents
+
+7
+
+xi
+
+Statistical Methods in the Frequency Domain . . . . . . . . . . . . . 405
+7.1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 405
+7.2 Spectral Matrices and Likelihood Functions . . . . . . . . . . . . . . . . . 409
+7.3 Regression for Jointly Stationary Series . . . . . . . . . . . . . . . . . . . . 410
+7.4 Regression with Deterministic Inputs . . . . . . . . . . . . . . . . . . . . . . 420
+7.5 Random Coefficient Regression . . . . . . . . . . . . . . . . . . . . . . . . . . . 429
+7.6 Analysis of Designed Experiments . . . . . . . . . . . . . . . . . . . . . . . . . 434
+7.7 Discrimination and Cluster Analysis . . . . . . . . . . . . . . . . . . . . . . . 450
+7.8 Principal Components and Factor Analysis . . . . . . . . . . . . . . . . . 468
+7.9 The Spectral Envelope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 485
+Problems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501
+
+Appendix A: Large Sample Theory . . . . . . . . . . . . . . . . . . . . . . . . . . . . 507
+A.1 Convergence Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 507
+A.2 Central Limit Theorems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 515
+A.3 The Mean and Autocorrelation Functions . . . . . . . . . . . . . . . . . . . 518
+Appendix B: Time Domain Theory . . . . . . . . . . . . . . . . . . . . . . . . . . . . 527
+B.1 Hilbert Spaces and the Projection Theorem . . . . . . . . . . . . . . . . . 527
+B.2 Causal Conditions for ARMA Models . . . . . . . . . . . . . . . . . . . . . . 531
+B.3 Large Sample Distribution of the AR(p) Conditional Least
+Squares Estimators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 533
+B.4 The Wold Decomposition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 537
+Appendix C: Spectral Domain Theory . . . . . . . . . . . . . . . . . . . . . . . . . 539
+C.1 Spectral Representation Theorem . . . . . . . . . . . . . . . . . . . . . . . . . . 539
+C.2 Large Sample Distribution of the DFT and Smoothed
+Periodogram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 543
+C.3 The Complex Multivariate Normal Distribution . . . . . . . . . . . . . 554
+Appendix R: R Supplement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 559
+R.1 First Things First . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 559
+R.1.1 Included Data Sets . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 560
+R.1.2 Included Scripts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 562
+R.2 Getting Started . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 567
+R.3 Time Series Primer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 571
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 577
+Index . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 591
+
+
+
+=== PDF PAGE 13 | HEAD:  ===
+
+
+=== PDF PAGE 14 | HEAD: 1 | Characteristics of Time Series | 1.1 Introduction | The analysis of experimental data that have been obser ===
+1
+Characteristics of Time Series
+
+1.1 Introduction
+The analysis of experimental data that have been observed at different points
+in time leads to new and unique problems in statistical modeling and inference. The obvious correlation introduced by the sampling of adjacent points
+in time can severely restrict the applicability of the many conventional statistical methods traditionally dependent on the assumption that these adjacent
+observations are independent and identically distributed. The systematic approach by which one goes about answering the mathematical and statistical
+questions posed by these time correlations is commonly referred to as time
+series analysis.
+The impact of time series analysis on scientific applications can be partially documented by producing an abbreviated listing of the diverse fields
+in which important time series problems may arise. For example, many familiar time series occur in the field of economics, where we are continually
+exposed to daily stock market quotations or monthly unemployment figures.
+Social scientists follow population series, such as birthrates or school enrollments. An epidemiologist might be interested in the number of influenza cases
+observed over some time period. In medicine, blood pressure measurements
+traced over time could be useful for evaluating drugs used in treating hypertension. Functional magnetic resonance imaging of brain-wave time series
+patterns might be used to study how the brain reacts to certain stimuli under
+various experimental conditions.
+Many of the most intensive and sophisticated applications of time series
+methods have been to problems in the physical and environmental sciences.
+This fact accounts for the basic engineering flavor permeating the language of
+time series analysis. One of the earliest recorded series is the monthly sunspot
+numbers studied by Schuster (1906). More modern investigations may center on whether a warming is present in global temperature measurements
+R.H. Shumway and D.S. Stoffer, Time Series Analysis and Its Applications: With R Examples,
+Springer Texts in Statistics, DOI 10.1007/978-1-4419-7865-3_1,
+© Springer Science+Business Media, LLC 2011
+
+1
+
+
+
+=== PDF PAGE 15 | HEAD: 2 | 1 Characteristics of Time Series | or whether levels of pollution may influence daily mortality in Los Ang ===
+2
+
+1 Characteristics of Time Series
+
+or whether levels of pollution may influence daily mortality in Los Angeles.
+The modeling of speech series is an important problem related to the efficient
+transmission of voice recordings. Common features in a time series characteristic known as the power spectrum are used to help computers recognize and
+translate speech. Geophysical time series such as those produced by yearly depositions of various kinds can provide long-range proxies for temperature and
+rainfall. Seismic recordings can aid in mapping fault lines or in distinguishing
+between earthquakes and nuclear explosions.
+The above series are only examples of experimental databases that can
+be used to illustrate the process by which classical statistical methodology
+can be applied in the correlated time series framework. In our view, the first
+step in any time series investigation always involves careful scrutiny of the
+recorded data plotted over time. This scrutiny often suggests the method of
+analysis as well as statistics that will be of use in summarizing the information
+in the data. Before looking more closely at the particular statistical methods,
+it is appropriate to mention that two separate, but not necessarily mutually
+exclusive, approaches to time series analysis exist, commonly identified as the
+time domain approach and the frequency domain approach.
+The time domain approach is generally motivated by the presumption
+that correlation between adjacent points in time is best explained in terms
+of a dependence of the current value on past values. The time domain approach focuses on modeling some future value of a time series as a parametric
+function of the current and past values. In this scenario, we begin with linear
+regressions of the present value of a time series on its own past values and
+on the past values of other series. This modeling leads one to use the results
+of the time domain approach as a forecasting tool and is particularly popular
+with economists for this reason.
+One approach, advocated in the landmark work of Box and Jenkins (1970;
+see also Box et al., 1994), develops a systematic class of models called autoregressive integrated moving average (ARIMA) models to handle timecorrelated modeling and forecasting. The approach includes a provision for
+treating more than one input series through multivariate ARIMA or through
+transfer function modeling. The defining feature of these models is that they
+are multiplicative models, meaning that the observed data are assumed to
+result from products of factors involving differential or difference equation
+operators responding to a white noise input.
+A more recent approach to the same problem uses additive models more
+familiar to statisticians. In this approach, the observed data are assumed to
+result from sums of series, each with a specified time series structure; for example, in economics, assume a series is generated as the sum of trend, a seasonal
+effect, and error. The state-space model that results is then treated by making
+judicious use of the celebrated Kalman filters and smoothers, developed originally for estimation and control in space applications. Two relatively complete
+presentations from this point of view are in Harvey (1991) and Kitagawa and
+Gersch (1996). Time series regression is introduced in Chapter 2, and ARIMA
+
+

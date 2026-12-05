@@ -1,0 +1,799 @@
+=== PDF PAGE 4 | HEAD: Peter J. Brockwell • Richard A. Davis | Introduction to Time Series and Forecasting | Third Edition | 123 ===
+Peter J. Brockwell • Richard A. Davis
+
+Introduction to Time Series and Forecasting
+Third Edition
+
+123
+
+
+
+=== PDF PAGE 5 | HEAD: Richard A. Davis | Department of Statistics | Columbia University | New York, NY, USA | Peter J. Brockwell ===
+Richard A. Davis
+Department of Statistics
+Columbia University
+New York, NY, USA
+
+Peter J. Brockwell
+Department of Statistics
+Colorado State University
+Fort Collins, CO, USA
+
+Additional material to this book can be downloaded from http://extras.springer.com.
+ISSN 1431-875X
+Springer Texts in Statistics
+ISBN 978-3-319-29852-8
+DOI 10.1007/978-3-319-29854-2
+
+ISSN 2197-4136 (electronic)
+ISBN 978-3-319-29854-2 (eBook)
+
+Library of Congress Control Number: 2016939116
+© Springer International Publishing Switzerland 1996, 2002, 2016
+This work is subject to copyright. All rights are reserved by the Publisher, whether the whole or part of the material is concerned, specifically
+the rights of translation, reprinting, reuse of illustrations, recitation, broadcasting, reproduction on microfilms or in any other physical way,
+and transmission or information storage and retrieval, electronic adaptation, computer software, or by similar or dissimilar methodology
+now known or hereafter developed.
+The use of general descriptive names, registered names, trademarks, service marks, etc. in this publication does not imply, even in the
+absence of a specific statement, that such names are exempt from the relevant protective laws and regulations and therefore free for general
+use.
+The publisher, the authors and the editors are safe to assume that the advice and information in this book are believed to be true and accurate
+at the date of publication. Neither the publisher nor the authors or the editors give a warranty, express or implied, with respect to the material
+contained herein or for any errors or omissions that may have been made.
+Printed on acid-free paper
+This Springer imprint is published by Springer Nature
+The registered company is Springer International Publishing AG Switzerland
+
+
+
+=== PDF PAGE 6 | HEAD: To Pam and Patti ===
+To Pam and Patti
+
+
+
+=== PDF PAGE 7 | HEAD:  ===
+
+
+=== PDF PAGE 8 | HEAD: Preface | This book is aimed at the reader who wishes to gain a working knowledge of time series | and forecas ===
+Preface
+
+This book is aimed at the reader who wishes to gain a working knowledge of time series
+and forecasting methods as applied in economics, engineering, and the natural and
+social sciences. Unlike our more advanced book, Time Series: Theory and Methods,
+Brockwell and Davis (1991), this one requires only a knowledge of basic calculus,
+matrix algebra and elementary statistics at the level, for example, of Mendenhall et al.
+(1990). It is intended for upper-level undergraduate students and beginning graduate
+students.
+The emphasis is on methods and the analysis of data sets. The professional version
+of the time series package ITSM2000, for Windows-based PC, enables the reader to
+reproduce most of the calculations in the text (and to analyze further data sets of the
+reader’s own choosing). It is available for download, together with most of the data
+sets used in the book, from http://extras.springer.com. Appendix E contains a detailed
+introduction to the package.
+Very little prior familiarity with computing is required in order to use the computer
+package. The book can also be used in conjunction with other computer packages for
+handling time series. Chapter 14 of the book by Venables and Ripley (2003) describes
+how to perform many of the calculations using S and R. The package ITSMR of Weigt
+(2015) can be used in R to reproduce many of the features of ITSM2000. The package
+Yuima, also for R, can be used for simulation and estimation of the Lévy-driven
+CARMA processes discussed in Section 11.5 (see Iacus and Mercuri (2015)). Both
+of these packages can be downloaded from https://cran.rproject.org/web/packages.
+There are numerous problems at the end of each chapter, many of which involve
+use of the programs to study the data sets provided.
+To make the underlying theory accessible to a wider audience, we have stated some
+of the key mathematical results without proof, but have attempted to ensure that the
+logical structure of the development is otherwise complete. (References to proofs are
+provided for the interested reader.)
+There is sufficient material here for a full-year introduction to univariate and
+multivariate time series and forecasting. Chapters 1 through 6 have been used for several years in introductory one-semester courses in univariate time series at Columbia
+University, Colorado State University, and Royal Melbourne Institute of Technology.
+The chapter on spectral analysis can be excluded without loss of continuity by readers
+who are so inclined.
+In view of the explosion of interest in financial time series in recent decades, the
+third edition includes a new chapter (Chapter 7) specifically devoted to this topic. Some
+of the basic tools required for an understanding of continuous-time financial time series
+models (Brownian motion, Lévy processes, and Itô calculus) have also been added as
+vii
+
+
+
+=== PDF PAGE 9 | HEAD: viii | Preface | Appendix D, and a new Section 11.5 provides an introduction to continuous parameter | ARMA (o ===
+viii
+
+Preface
+
+Appendix D, and a new Section 11.5 provides an introduction to continuous parameter
+ARMA (or CARMA) processes.
+The diskette containing the student version of the package ITSM2000 is no longer
+included with the book since the professional version (which places no limit on the
+length of the series to be studied) can now be downloaded from http://extras.springer.
+com as indicated above. A tutorial for the use of the package is provided as Appendix E
+and a searchable file, ITSM_HELP.pdf, giving more detailed instructions, is included
+with the package.
+We are greatly indebted to the readers of the first and second editions of the book
+and especially to Matthew Calder, coauthor of the computer package ITSM2000 and
+to Anthony Brockwell, both of whom made many valuable comments and suggestions.
+We also wish to thank Colorado State University, Columbia University, the National
+Science Foundation, Springer-Verlag, and our families for their continuing support
+during the preparation of this third edition.
+Fort Collins, CO, USA
+New York, NY, USA
+April, 2016
+
+Peter J. Brockwell
+Richard A. Davis
+
+
+
+=== PDF PAGE 10 | HEAD: Contents | Preface | vii ===
+Contents
+
+Preface
+
+vii
+
+1. Introduction
+
+1
+
+1.1. Examples of Time Series
+1.2. Objectives of Time Series Analysis
+1.3. Some Simple Time Series Models
+1.3.1. Some Zero-Mean Models
+1.3.2. Models with Trend and Seasonality
+1.3.3. A General Approach to Time Series Modeling
+1.4. Stationary Models and the Autocorrelation Function
+1.4.1. The Sample Autocorrelation Function
+1.4.2. A Model for the Lake Huron Data
+1.5. Estimation and Elimination of Trend and Seasonal
+Components
+1.5.1. Estimation and Elimination of Trend in the Absence
+of Seasonality
+1.5.2. Estimation and Elimination of Both Trend and
+Seasonality
+1.6. Testing the Estimated Noise Sequence
+Problems
+
+2. Stationary Processes
+2.1. Basic Properties
+2.2. Linear Processes
+2.3. Introduction to ARMA Processes
+2.4. Properties of the Sample Mean and Autocorrelation Function
+2.4.1. Estimation of μ
+2.4.2. Estimation of γ(·) and ρ(·)
+2.5. Forecasting Stationary Time Series
+2.5.1. Prediction of Second-Order Random Variables
+2.5.2. The Prediction Operator P(·|W)
+2.5.3. The Durbin–Levinson Algorithm
+2.5.4. The Innovations Algorithm
+2.5.5. Recursive Calculation of the h-Step Predictors
+
+1
+5
+6
+6
+7
+12
+13
+16
+18
+20
+21
+26
+30
+34
+
+39
+39
+44
+47
+50
+50
+51
+55
+57
+58
+60
+62
+65
+ix
+
+
+
+=== PDF PAGE 11 | HEAD: x | Contents | 2.5.6. Prediction of a Stationary Process in Terms of | Infinitely Many Past Values ===
+x
+
+Contents
+
+2.5.6. Prediction of a Stationary Process in Terms of
+Infinitely Many Past Values
+2.5.7. Determination of P̃n Xn+h
+2.6. The Wold Decomposition
+Problems
+
+3. ARMA Models
+3.1. ARMA( p, q) Processes
+3.2. The ACF and PACF of an ARMA( p, q) Process
+3.2.1. Calculation of the ACVF
+3.2.2. The Autocorrelation Function
+3.2.3. The Partial Autocorrelation Function
+3.2.4. Examples
+3.3. Forecasting ARMA Processes
+3.3.1. h-Step Prediction of an ARMA(p, q) Process
+Problems
+
+4. Spectral Analysis
+4.1. Spectral Densities
+4.2. The Periodogram
+4.3. Time-Invariant Linear Filters
+4.4. The Spectral Density of an ARMA Process
+4.4.1. Rational Spectral Density Estimation
+Problems
+
+65
+66
+67
+68
+
+73
+73
+77
+78
+82
+83
+84
+87
+91
+94
+
+97
+98
+106
+111
+115
+117
+117
+
+5. Modeling and Forecasting with ARMA Processes
+
+121
+
+5.1. Preliminary Estimation
+5.1.1. Yule–Walker Estimation
+5.1.2. Burg’s Algorithm
+5.1.3. The Innovations Algorithm
+5.1.4. The Hannan–Rissanen Algorithm
+5.2. Maximum Likelihood Estimation
+5.3. Diagnostic Checking
+5.3.1. The Graph of {R̂t , t = 1, . . . , n}
+5.3.2. The Sample ACF of the Residuals
+5.3.3. Tests for Randomness of the Residuals
+5.4. Forecasting
+5.5. Order Selection
+5.5.1. The FPE Criterion
+5.5.2. The AICC Criterion
+Problems
+
+122
+123
+129
+132
+137
+139
+144
+145
+146
+146
+147
+149
+149
+151
+153
+
+6. Nonstationary and Seasonal Time Series Models
+
+157
+
+6.1. ARIMA Models for Nonstationary Time Series
+6.2. Identification Techniques
+6.3. Unit Roots in Time Series Models
+6.3.1. Unit Roots in Autoregressions
+6.3.2. Unit Roots in Moving Averages
+
+158
+164
+169
+169
+171
+
+
+
+=== PDF PAGE 12 | HEAD: Contents | xi | 6.4. Forecasting ARIMA Models | 6.4.1. The Forecast Function ===
+Contents
+
+xi
+
+6.4. Forecasting ARIMA Models
+6.4.1. The Forecast Function
+6.5. Seasonal ARIMA Models
+6.5.1. Forecasting SARIMA Processes
+6.6. Regression with ARMA Errors
+6.6.1. OLS and GLS Estimation
+6.6.2. ML Estimation
+Problems
+
+173
+175
+177
+182
+184
+184
+186
+191
+
+7. Time Series Models for Financial Data
+
+195
+
+7.1. Historical Overview
+7.2. GARCH Models
+7.3. Modified GARCH Processes
+7.3.1. EGARCH Models
+7.3.2. FIGARCH and IGARCH Models
+7.4. Stochastic Volatility Models
+7.5. Continuous-Time Models
+7.5.1. Lévy Processes
+7.5.2. The Geometric Brownian Motion (GBM) Model for
+Asset Prices
+7.5.3. A Continuous-Time SV Model
+7.6. An Introduction to Option Pricing
+Problems
+
+8. Multivariate Time Series
+8.1. Examples
+8.2. Second-Order Properties of Multivariate Time Series
+8.2.1. Second-Order Properties in the Frequency Domain
+8.3. Estimation of the Mean and Covariance Function
+8.3.1. Estimation of μ
+8.3.2. Estimation of Ŵ(h)
+8.3.3. Testing for Independence of Two Stationary Time
+Series
+8.3.4. Bartlett’s Formula
+8.4. Multivariate ARMA Processes
+8.4.1. The Covariance Matrix Function of a Causal ARMA
+Process
+8.5. Best Linear Predictors of Second-Order Random Vectors
+8.6. Modeling and Forecasting with Multivariate AR Processes
+8.6.1. Estimation for Autoregressive Processes Using
+Whittle’s Algorithm
+8.6.2. Forecasting Multivariate Autoregressive Processes
+8.7. Cointegration
+Problems
+
+9. State-Space Models
+9.1. State-Space Representations
+9.1.1. State-Space Models with t ∈ {0, ±1, . . .}
+9.2. The Basic Structural Model
+
+196
+197
+204
+205
+207
+209
+212
+212
+215
+217
+221
+224
+
+227
+228
+232
+236
+236
+236
+238
+239
+240
+243
+245
+246
+247
+248
+250
+254
+255
+
+259
+260
+262
+263
+
+
+
+=== PDF PAGE 13 | HEAD: xii | Contents | 9.3. State-Space Representation of ARIMA Models | 9.4. The Kalman Recursions ===
+xii
+
+Contents
+
+9.3. State-Space Representation of ARIMA Models
+9.4. The Kalman Recursions
+9.4.1. h-Step Prediction of {Yt } Using the Kalman
+Recursions
+9.5. Estimation for State-Space Models
+9.5.1. Application to Structural Models
+9.6. State-Space Models with Missing Observations
+9.6.1. The Gaussian Likelihood of {Yi1 , . . . , Yir },
+1 ≤ i1 < i2 < · · · < ir ≤ n
+9.6.2. Estimation of Missing Values for State-Space Models
+9.7. The EM Algorithm
+9.7.1. Missing Data
+9.8. Generalized State-Space Models
+9.8.1. Parameter-Driven Models
+9.8.2. Observation-Driven Models
+9.8.3. Exponential Family Models
+Problems
+
+10.Forecasting Techniques
+10.1.The ARAR Algorithm
+10.1.1.Memory Shortening
+10.1.2.Fitting a Subset Autoregression
+10.1.3.Forecasting
+10.1.4.Application of the ARAR Algorithm
+10.2.The Holt–Winters Algorithm
+10.2.1.The Algorithm
+10.2.2.Holt–Winters and ARIMA Forecasting
+10.3.The Holt–Winters Seasonal Algorithm
+10.3.1.The Algorithm
+10.3.2.Holt–Winters Seasonal and ARIMA Forecasting
+10.4.Choosing a Forecasting Algorithm
+Problems
+
+11.Further Topics
+11.1.Transfer Function Models
+11.1.1.Prediction Based on a Transfer Function Model
+11.2.Intervention Analysis
+11.3.Nonlinear Models
+11.3.1.Deviations from Linearity
+11.3.2.Chaotic Deterministic Sequences
+11.3.3.Distinguishing Between White Noise and iid
+Sequences
+11.3.4.Three Useful Classes of Nonlinear Models
+11.4.Long-Memory Models
+11.5.Continuous-Time ARMA Processes
+11.5.1.The Gaussian CAR(1) Process, {Y(t), t ≥ 0}
+11.5.2.The Gaussian CARMA(p, q) Process, {Y(t), t ∈ R}
+11.5.3.Lévy-driven CARMA Processes, {Y(t), t ∈ R}
+Problems
+
+266
+270
+272
+275
+276
+280
+281
+283
+285
+286
+287
+288
+294
+296
+303
+
+309
+310
+310
+311
+311
+312
+314
+314
+316
+317
+317
+318
+318
+320
+
+323
+323
+327
+331
+334
+335
+335
+337
+338
+338
+342
+343
+345
+347
+350
+
+
+
+=== PDF PAGE 14 | HEAD: Contents | xiii | A. Random Variables and Probability Distributions ===
+Contents
+
+xiii
+
+A. Random Variables and Probability Distributions
+
+353
+
+A.1. Distribution Functions and Expectation
+A.1.1. Examples of Continuous Distributions
+A.1.2. Examples of Discrete Distributions
+A.1.3. Expectation, Mean, and Variance
+A.2. Random Vectors
+A.2.1. Means and Covariances
+A.3. The Multivariate Normal Distribution
+Problems
+
+353
+354
+355
+356
+357
+359
+360
+363
+
+B. Statistical Complements
+B.1. Least Squares Estimation
+B.1.1. The Gauss–Markov Theorem
+B.1.2. Generalized Least Squares
+B.2. Maximum Likelihood Estimation
+B.2.1. Properties of Maximum Likelihood Estimators
+B.3. Confidence Intervals
+B.3.1. Large-Sample Confidence Regions
+B.4. Hypothesis Testing
+B.4.1. Error Probabilities
+B.4.2. Large-Sample Tests Based on Confidence Regions
+
+365
+365
+367
+367
+368
+369
+369
+370
+370
+371
+371
+
+C. Mean Square Convergence
+
+373
+
+C.1. The Cauchy Criterion
+
+373
+
+D. Lévy Processes, Brownian Motion and Itô Calculus
+D.1. Lévy Processes
+D.2. Brownian Motion and the Itô Integral
+D.3. Itô Processes and Itô’s Formula
+D.4. Itô Stochastic Differential Equations
+
+E. An ITSM Tutorial
+E.1. Getting Started
+E.1.1. Running ITSM
+E.2. Preparing Your Data for Modeling
+E.2.1. Entering Data
+E.2.2. Information
+E.2.3. Filing Data
+E.2.4. Plotting Data
+E.2.5. Transforming Data
+E.3. Finding a Model for Your Data
+E.3.1. Autofit
+E.3.2. The Sample ACF and PACF
+E.3.3. Entering a Model
+E.3.4. Preliminary Estimation
+E.3.5. The AICC Statistic
+E.3.6. Changing Your Model
+
+375
+375
+377
+381
+383
+
+387
+388
+388
+388
+389
+389
+389
+390
+390
+394
+394
+394
+396
+397
+398
+399
+
+
+
+=== PDF PAGE 15 | HEAD: xiv | Contents | E.3.7. Maximum Likelihood Estimation | E.3.8. Optimization Results ===
+xiv
+
+Contents
+
+E.3.7. Maximum Likelihood Estimation
+E.3.8. Optimization Results
+E.4. Testing Your Model
+E.4.1. Plotting the Residuals
+E.4.2. ACF/PACF of the Residuals
+E.4.3. Testing for Randomness of the Residuals
+E.5. Prediction
+E.5.1. Forecast Criteria
+E.5.2. Forecast Results
+E.6. Model Properties
+E.6.1. ARMA Models
+E.6.2. Model ACF, PACF
+E.6.3. Model Representations
+E.6.4. Generating Realizations of a Random Series
+E.6.5. Spectral Properties
+E.7. Multivariate Time Series
+
+399
+400
+401
+401
+402
+403
+404
+404
+405
+405
+406
+406
+408
+409
+409
+409
+
+References
+
+411
+
+Index
+
+419
+
+
+
+=== PDF PAGE 16 | HEAD: 1 | Introduction | 1.1 | 1.2 ===
+1
+
+Introduction
+
+1.1
+1.2
+1.3
+1.4
+1.5
+1.6
+
+Examples of Time Series
+Objectives of Time Series Analysis
+Some Simple Time Series Models
+Stationary Models and the Autocorrelation Function
+Estimation and Elimination of Trend and Seasonal Components
+Testing the Estimated Noise Sequence
+
+In this chapter we introduce some basic ideas of time series analysis and stochastic
+processes. Of particular importance are the concepts of stationarity and the autocovariance and sample autocovariance functions. Some standard techniques are described
+for the estimation and removal of trend and seasonality (of known period) from
+an observed time series. These are illustrated with reference to the data sets in
+Section 1.1. The calculations in all the examples can be carried out using the time
+series package ITSM, the professional version of which is available at http://extras.
+springer.com. The data sets are contained in files with names ending in .TSM. For
+example, the Australian red wine sales are filed as WINE.TSM. Most of the topics
+covered in this chapter will be developed more fully in later sections of the book. The
+reader who is not already familiar with random variables and random vectors should
+first read Appendix A, where a concise account of the required background is given.
+
+1.1 Examples of Time Series
+A time series is a set of observations xt , each one being recorded at a specific time t.
+A discrete-time time series (the type to which this book is primarily devoted) is one
+in which the set T0 of times at which observations are made is a discrete set, as is the
+case, for example, when observations are made at fixed time intervals. Continuoustime time series are obtained when observations are recorded continuously over some
+time interval, e.g., when T0 = [0, 1].
+
+© Springer International Publishing Switzerland 2016
+P.J. Brockwell, R.A. Davis, Introduction to Time Series and Forecasting,
+Springer Texts in Statistics, DOI 10.1007/978-3-319-29854-2_1
+
+1
+
+
+
+=== PDF PAGE 17 | HEAD: Introduction | 1.0 | (thousands) | 1.5 ===
+Introduction
+
+1.0
+
+(thousands)
+1.5
+2.0
+
+2.5
+
+3.0
+
+Chapter 1
+
+Figure 1-1
+The Australian red wine
+sales, Jan. 1980–Oct. 1991
+
+Example 1.1.1
+
+0.5
+
+2
+
+1980
+
+1982
+
+1984
+
+1986
+
+1988
+
+1990
+
+1992
+
+Australian Red Wine Sales; WINE.TSM
+Figure 1-1 shows the monthly sales (in kiloliters) of red wine by Australian winemakers from January 1980 through October 1991. In this case the set T0 consists of the
+142 times {(Jan. 1980), (Feb. 1980), …,(Oct. 1991)}. Given a set of n observations
+made at uniformly spaced time intervals, it is often convenient to rescale the time axis
+in such a way that T0 becomes the set of integers {1, 2, . . . , n}. In the present example
+this amounts to measuring time in months with (Jan. 1980) as month 1. Then T0 is the
+set {1, 2, . . . , 142}. It appears from the graph that the sales have an upward trend and
+a seasonal pattern with a peak in July and a trough in January. To plot the data using
+ITSM, run the program by double-clicking on the ITSM icon and then select the option
+File>Project>Open>Univariate, click OK, and select the file WINE.TSM.
+The graph of the data will then appear on your screen.
+
+
+Example 1.1.2
+
+All-Star Baseball Games, 1933–1995
+Figure 1-2 shows the results of the all-star games by plotting xt , where
+⎧
+⎨1
+if the National League won in year t,
+xt =
+⎩−1 if the American League won in year t.
+
+This is a series with only two possible values, ±1. It also has some missing values,
+since no game was played in 1945, and two games were scheduled for each of the
+years 1959–1962.
+
+
+Example 1.1.3
+
+Accidental Deaths, U.S.A., 1973–1978; DEATHS.TSM
+Like the red wine sales, the monthly accidental death figures show a strong seasonal
+pattern, with the maximum for each year occurring in July and the minimum for each
+year occurring in February. The presence of a trend in Figure 1-3 is much less apparent
+than in the wine sales. In Section 1.5 we shall consider the problem of representing
+the data as the sum of a trend, a seasonal component, and a residual term.
+
+
+

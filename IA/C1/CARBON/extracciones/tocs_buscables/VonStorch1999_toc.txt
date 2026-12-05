@@ -1,0 +1,953 @@
+=== PDF PAGE 4 | HEAD: Statistical Analysis in Climate Research | Hans von Storch | and Francis W. Zwiers ===
+Statistical Analysis in Climate Research
+
+Hans von Storch
+and Francis W. Zwiers
+
+
+
+=== PDF PAGE 5 | HEAD: PUBLISHED BY CAMBRIDGE UNIVERSITY PRESS (VIRTUAL PUBLISHING) | FOR AND ON BEHALF OF THE PRESS SYNDICATE OF THE ===
+PUBLISHED BY CAMBRIDGE UNIVERSITY PRESS (VIRTUAL PUBLISHING)
+FOR AND ON BEHALF OF THE PRESS SYNDICATE OF THE UNIVERSITY OF CAMBRIDGE
+The Pitt Building, Trumpington Street, Cambridge CB2 IRP
+40 West 20th Street, New York, NY 10011-4211, USA
+477 Williamstown Road, Port Melbourne, VIC 3207, Australia
+http://www.cambridge.org
+© Cambridge University Press 1999
+This edition © Cambridge University Press (Virtual Publishing) 2003
+First published in printed format 1999
+
+A catalogue record for the original printed book is available
+from the British Library and from the Library of Congress
+Original ISBN 0 521 45071 3 hardback
+Original ISBN 0 521 01230 9 paperback
+
+ISBN 0 511 01018 4 virtual (netLibrary Edition)
+
+
+
+=== PDF PAGE 6 | HEAD: Contents | Preface | Thanks | ix | x ===
+Contents
+Preface
+Thanks
+
+ix
+x
+
+1
+
+Introduction
+1.1 The Statistical Description
+1.2 Some Typical Problems and Concepts
+
+1
+1
+2
+
+I
+
+Fundamentals
+
+17
+
+2
+
+Probability Theory
+2.1 Introduction
+2.2 Probability
+2.3 Discrete Random Variables
+2.4 Examples of Discrete Random Variables
+2.5 Discrete Multivariate Distributions
+2.6 Continuous Random Variables
+2.7 Example of Continuous Random Variables
+2.8 Random Vectors
+2.9 Extreme Value Distributions
+
+19
+19
+20
+21
+23
+26
+29
+33
+38
+45
+
+3
+
+Distributions of Climate Variables
+3.1 Atmospheric Variables
+3.2 Some Other Climate Variables
+
+51
+52
+63
+
+4
+
+Concepts in Statistical Inference
+4.1 General
+4.2 Random Samples
+4.3 Statistics and Sampling Distributions
+
+69
+69
+74
+76
+
+5
+
+Estimation
+5.1 General
+5.2 Examples of Estimators
+5.3 Properties of Estimators
+5.4 Interval Estimators
+5.5 Bootstrapping
+
+79
+79
+80
+84
+90
+93
+
+Confirmation and Analysis
+
+95
+
+Overview
+
+97
+
+II
+
+v
+
+
+
+=== PDF PAGE 7 | HEAD: CONTENTS | vi | 6 | The Statistical Test of a Hypothesis ===
+CONTENTS
+
+vi
+6
+
+The Statistical Test of a Hypothesis
+6.1 The Concept of Statistical Tests
+6.2 The Structure and Terminology of a Test
+6.3 Monte Carlo Simulation
+6.4 On Establishing Statistical Significance
+6.5 Multivariate Problems
+6.6 Tests of the Mean
+6.7 Test of Variances
+6.8 Field Significance Tests
+6.9 Univariate Recurrence Analysis
+6.10 Multivariate Recurrence Analysis
+
+99
+99
+100
+104
+106
+108
+111
+118
+121
+122
+126
+
+7
+
+Analysis of Atmospheric Circulation Problems
+7.1 Validating a General Circulation Model
+7.2 Analysis of a GCM Sensitivity Experiment
+7.3 Identification of a Signal in Observed Data
+7.4 Detecting the ‘CO2 Signal’
+
+129
+129
+131
+133
+136
+
+III
+
+Fitting Statistical Models
+
+141
+
+Overview
+
+143
+
+8
+
+Regression
+8.1 Introduction
+8.2 Correlation
+8.3 Fitting and Diagnosing Simple Regression Models
+8.4 Multiple Regression
+8.5 Model Selection
+8.6 Some Other Topics
+
+145
+145
+146
+150
+160
+166
+168
+
+9
+
+Analysis of Variance
+9.1 Introduction
+9.2 One Way Analysis of Variance
+9.3 Two Way Analysis of Variance
+9.4 Two Way ANOVA with Mixed Effects
+9.5 Tuning a Basin Scale Ocean Model
+
+171
+171
+173
+181
+184
+191
+
+IV
+
+Time Series
+Overview
+
+193
+195
+
+10 Time Series and Stochastic Processes
+10.1 General Discussion
+10.2 Basic Definitions and Examples
+10.3 Auto-regressive Processes
+10.4 Stochastic Climate Models
+10.5 Moving Average Processes
+
+197
+197
+199
+203
+211
+213
+
+11 Parameters of Univariate and Bivariate Time Series
+11.1 The Auto-covariance Function
+11.2 The Spectrum
+11.3 The Cross-covariance Function
+11.4 The Cross-spectrum
+11.5 Frequency–Wavenumber Analysis
+
+217
+217
+222
+228
+234
+241
+
+
+
+=== PDF PAGE 8 | HEAD: CONTENTS | vii | 12 Estimating Covariance Functions and Spectra | 12.1 Non-parametric Estimation of the Auto-c ===
+CONTENTS
+
+vii
+
+12 Estimating Covariance Functions and Spectra
+12.1 Non-parametric Estimation of the Auto-correlation Function
+12.2 Identifying and Fitting Auto-regressive Models
+12.3 Estimating the Spectrum
+12.4 Estimating the Cross-correlation Function
+12.5 Estimating the Cross-spectrum
+
+251
+252
+255
+263
+281
+282
+
+V
+
+Eigen Techniques
+
+289
+
+Overview
+
+291
+
+13 Empirical Orthogonal Functions
+13.1 Definition of Empirical Orthogonal Functions
+13.2 Estimation of Empirical Orthogonal Functions
+13.3 Inference
+13.4 Examples
+13.5 Rotation of EOFs
+13.6 Singular Systems Analysis
+
+293
+294
+299
+301
+304
+305
+312
+
+14 Canonical Correlation Analysis
+14.1 Definition of Canonical Correlation Patterns
+14.2 Estimating Canonical Correlation Patterns
+14.3 Examples
+14.4 Redundancy Analysis
+
+317
+317
+322
+323
+327
+
+15 POP Analysis
+15.1 Principal Oscillation Patterns
+15.2 Examples
+15.3 POPs as a Predictive Tool
+15.4 Cyclo-stationary POP Analysis
+15.5 State Space Models
+
+335
+335
+339
+345
+346
+350
+
+16 Complex Eigentechniques
+16.1 Introduction
+16.2 Hilbert Transform
+16.3 Complex and Hilbert EOFs
+
+353
+353
+353
+357
+
+VI
+
+367
+
+Other Topics
+Overview
+
+369
+
+17 Specific Statistical Concepts in Climate Research
+17.1 The Decorrelation Time
+17.2 Potential Predictability
+17.3 Composites and Associated Correlation Patterns
+17.4 Teleconnections
+17.5 Time Filters
+
+371
+371
+374
+378
+382
+384
+
+18 Forecast Quality Evaluation
+18.1 The Skill of Categorical Forecasts
+18.2 The Skill of Quantitative Forecasts
+18.3 The Murphy–Epstein Decomposition
+18.4 Issues in the Evaluation of Forecast Skill
+18.5 Cross-validation
+
+391
+392
+395
+399
+402
+405
+
+
+
+=== PDF PAGE 9 | HEAD: CONTENTS | viii | VII ===
+CONTENTS
+
+viii
+
+VII
+
+Appendices
+
+407
+
+A Notation
+
+409
+
+B Elements of Linear Analysis
+
+413
+
+C Fourier Analysis and Fourier Transform
+
+416
+
+D Normal Density and Cumulative Distribution Function
+
+419
+
+E The χ 2 Distribution
+
+421
+
+F Student’s t Distribution
+
+423
+
+G The F Distribution
+
+424
+
+H Table-Look-Up Test
+
+431
+
+I
+
+Critical Values for the Mann–Whitney Test
+
+437
+
+J
+
+Quantiles of the Squared-ranks Test Statistic
+
+443
+
+K Quantiles of the Spearman Rank Correlation Coefficient
+
+446
+
+L Correlations and Probability Statements
+
+447
+
+M Some Proofs of Theorems and Equations
+
+451
+
+References
+
+455
+
+
+
+=== PDF PAGE 10 | HEAD: Preface | • The concept of the statistical model. Such a | model is implicit in every statistical analysis | t ===
+Preface
+• The concept of the statistical model. Such a
+model is implicit in every statistical analysis
+technique and has substantial implications for
+the conclusions drawn from the analysis.
+
+The tools of mathematical statistics find wide
+application in climatological research. Indeed,
+climatology is, to a large degree, the study of the
+statistics of our climate. Mathematical statistics
+provides powerful tools which are invaluable for
+this pursuit. Applications range from simple uses
+of sampling distributions to provide estimates
+of the uncertainty of a climatological mean to
+sophisticated statistical methodologies that form
+the basis of diagnostic calculations designed
+to reveal the dynamics of the climate system.
+However, even the simplest of statistical tools
+has limitations and pitfalls that may cause the
+climatologist to draw false conclusions from
+valid data if the tools are used inappropriately
+and without a proper understanding of their
+conceptual foundations. The purpose of this
+book is to help the climatologist understand
+the basic precepts of the statistician’s art and
+to provide some of the background needed
+to apply statistical methodology correctly and
+usefully.
+We do not claim that this volume is in any
+way an exhaustive or comprehensive guide to the
+use of statistics in climatology, nor do we claim
+that the methodology described here is a current
+reflection of the art of applied statistics as it is
+conducted by statisticians. Statistics as it is applied
+in climatology is far removed from the cutting
+edge of methodological development. This is
+partly because statistical research has not come yet
+to grips with many of the problems encountered
+by climatologists and partly because climatologists
+have not yet made very deep excursions into the
+world of mathematical statistics. Instead, this book
+presents a subjectively chosen discourse on the
+tools we have found useful in our own research on
+climate diagnostics.
+We will discuss a variety of statistical concepts
+and tools which are useful for solving problems in
+climatological research, including the following.
+
+• The differences between parametric and nonparametric approaches to statistical analysis.
+• The estimation of ‘parameters’ that describe
+the properties of the geophysical process
+being studied. Examples of these ‘parameters’ include means and variances, temporal
+and spatial power spectra, correlation coefficients, empirical orthogonal functions and
+Principal Oscillation Patterns. The concept of
+parameter estimation includes not only point
+estimation (estimation of the specific value
+of a parameter) but also interval estimation
+which account for uncertainty.
+• The concepts of hypothesis testing, significance, and power.
+We do not deal with:
+• Bayesian statistics, which is philosophically
+quite different from the more common
+frequentist approach to statistics we use in
+this book. Bayesians, as they are known,
+incorporate a priori beliefs into a statistical
+analysis of a sample in a rational manner (see
+Epstein [114], Casella [77], or Gelman et al.
+[139]).
+• Geostatistics, which is widely used in geology and related fields. This approach deals
+with the analysis of spatial fields sampled at
+a relatively small number of locations. The
+most prominent technique is called kriging
+(see Journel and Huijbregts [207], Journel
+[206], or Wackernagel [406]), which is related to the data assimilation techniques used
+in atmospheric and oceanic science (see, e.g.,
+Daley [98] and Lorenc [258]).
+
+• The concept of a sample.
+
+A collection of applications of many statistical
+techniques has been compiled by von Storch and
+Navarra [395]; we recommend this collection as
+complementary reading to this book and refer to
+
+• The notions of exploratory and confirmatory
+statistics.
+ix
+
+
+
+=== PDF PAGE 11 | HEAD: x | its contributions throughout. This collection does | not cover the field systematically; instead it offers ===
+x
+its contributions throughout. This collection does
+not cover the field systematically; instead it offers
+examples of the exploitation of statistical methods
+in the analysis of climatic data and numerical
+experiments.
+Cookbook recipes for a variety of standard
+statistical situations are not offered by this book
+because they are dangerous for anyone who does
+not understand the basic concepts of statistics.
+Therefore, we offer a course in the concepts
+and discuss cases we have encountered in our
+work. Some of these examples refer to standard
+situations, and others to more exotic cases. Only
+the understanding of the principles and concepts
+prevents the scientist from falling into the many
+pitfalls specific to our field, such as multiplicity
+in statistical tests, the serial dependence within
+samples, or the enormous size of the climate’s
+phase space. If these dangers are not understood,
+then the use of simple recipes will often lead to
+erroneous conclusions. Literature describes many
+cases, both famous and infamous, in which this has
+occurred.
+We have tried to use a consistent notation
+throughout the book, a summary of which is
+offered in Appendix A. Some elements of linear
+algebra are available in Appendix B, and some
+aspects of Fourier analysis and transform are listed
+in Appendix C. Proofs of statements, which we do
+not consider essential for the overall understanding, are in Appendix M.
+
+Thanks
+We are deeply indebted to a very large number
+of people for their generous assistance with this
+project. We have tried to acknowledge all who contributed, but we will inevitably have overlooked
+some. We apologize sincerely for these oversights.
+• Thanks for her excellent editorial assistance:
+Robin Taylor.
+
+• Thanks for discussion, review, advice and
+useful comments: Gerd Bürger, Bill Burrows,
+Ulrich Callies, Susan Chen, Christian Eckert,
+Claude Frankignoul, Marco Giorgetta, Silvio Gualdi, Stefan Güß, Klaus Hasselmann,
+Gabi Hegerl, Patrick Heimbach, Andreas
+Hense, Hauke Heyen, Martina Junge, Thomas
+Kaminski, Frank Kauker, Dennis Lettenmaier, Bob Livezey, Ute Luksch, Katrin
+Maak, Rol Madden, Ernst Maier-Reimer, Peter Müller, Dörthe Müller-Navarra, Matthias
+Münnich, Allan Murphy, Antonio Navarra,
+Peter Rayner, Mark Saunders, Reiner Schnur,
+Dennis Shea, Achim Stössel, Sylvia Venegas,
+Stefan Venzke, Koos Verbeeck, Jin-Song von
+Storch, Hans Wackernagel, Xiaolan Wang,
+Chris Wickle, Arne Winguth, Eduardo Zorita.
+• Thanks for making diagrams available to
+us: Howard Barker, Anthony Barnston,
+Grant Branstator, Gerd Bürger, Bill Burrows,
+Klaus Fraedrich, Claude Frankignoul, Eugenia Kalnay, Viacheslaw Kharin, Kees Korevaar, Steve Lambert, Dennis Lettenmaier,
+Bob Livezey, Katrin Maak, Allan Murphy,
+Hisashi Nakamura, Reiner Schnur, Lucy Vincent, Jin-Song von Storch, Mike Wallace,
+Peter Wright, Eduardo Zorita.
+• Thanks for preparing diagrams: Marion
+Grunert, Doris Lewandowski, Katrin Maak,
+Norbert Noreiks, and Hinrich Reichardt, who
+helped also to create some of the tables in the
+Appendices. For help with the LATEX-system:
+Jörg Wegner. For help with the Hamburg
+computer network: Dierk Schriever. For help
+with the Canadian Centre for Climate Modelling and Analysis computer network in Victoria: Mike Berkley. For scanning diagrams:
+Mike Berkley, Jutta Bernlöhr, and Marion
+Grunert.
+
+
+
+=== PDF PAGE 12 | HEAD: 1 Introduction | 1.1 | its enormously large phase space.1 Thus it is not | possible to map the state of the at ===
+1 Introduction
+1.1
+
+its enormously large phase space.1 Thus it is not
+possible to map the state of the atmosphere, the
+ocean, and the other components of the climate
+system in full detail. Also, the models are not
+deterministic in a practical sense: an insignificant
+change in a single digit in the model’s initial
+conditions causes the model’s trajectory through
+phase space to diverge quickly from the original
+trajectory (this is Lorenz’s [260] famous discovery,
+which leads to the concept of chaotic systems).
+Therefore, in a strict sense, we have a
+‘deterministic’ system, but we do not have
+the ability to analyse and describe it with
+‘deterministic’ tools, as in thermodynamics.
+Instead, we use probabilistic ideas and statistics to
+describe the ‘climate’ system.
+Four factors ensure that the climate system is
+amenable to statistical thinking.
+
+The Statistical Description and
+Understanding of Climate
+
+Climatology was originally a sub-discipline of
+geography, and was therefore mainly descriptive
+(see, e.g., Brückner [70], Hann [155], or Hann
+and Knoch [156]). Description of the climate
+consisted primarily of estimates of its mean state
+and estimates of its variability about that state,
+such as its standard deviations and other simple
+measures of variability. Much of climatology is
+still focused on these concerns today. The main
+purpose of this description is to define ‘normals’
+and ‘normal deviations,’ which are eventually
+displayed as maps. These maps are then used
+for regionalization (in the sense of identifying
+homogeneous geographical units) and planning.
+The paradigm of climate research evolved from
+the purely descriptive approach towards an
+understanding of the dynamics of climate with the
+advent of computers and the ability to simulate the
+climatic state and its variability. Statistics plays an
+important role in this new paradigm.
+
+• The climate is controlled by innumerable
+factors. Only a small proportion of these
+factors can be considered, while the rest
+are necessarily interpreted as background
+noise. The details of the generation of this
+‘noise’ are not important, but it is important
+to understand that this noise is an internal
+source of variation in the climate system
+(see also the discussion of ‘stochastic climate
+models’ in Section 10.4).
+
+The climate is a dynamical system influenced
+not only by immense external factors, such as solar
+radiation or the topography of the surface of the
+solid Earth, but also by seemingly insignificant
+phenomena, such as butterflies flapping their
+wings. Its evolution is controlled by more or
+less well-known physical principles, such as the
+conservation of angular momentum. If we knew
+all these factors, and the state of the full climate
+system (including the atmosphere, the ocean, the
+land surface, etc.), at a given time in full detail,
+then there would not be room for statistical
+uncertainty, nor a need for this book. Indeed, if we
+repeat a run of a General Circulation Model, which
+is supposedly a model of the real climate system,
+on the same computer with exactly the same code,
+operating system, and initial conditions, we obtain
+a second realization of the simulated climate that
+is identical to the first simulation.
+
+• The dynamics of climate are nonlinear.
+Nonlinear components of the hydrodynamic
+part include important advective terms, such
+as u ∂∂ux . The thermodynamic part contains
+various other nonlinear processes, including
+many that can be represented by step
+functions (such as condensation).
+1 We use the expression ‘phase space’ rather casually. It
+is the space spanned by the state variables x of a system
+d x = f (x). In the case of the climate system, the state
+dt
+variables consist of the collection of all climatic variables at
+all geographic locations (latitude, longitude, height/depth). At
+any given time, the state of the climate system is represented by
+one point in this space; its development in time is represented
+by a smooth curve (‘trajectory’).
+This concept deviates from the classical mechanical definition
+where the phase space is the space of generalized coordinates.
+Perhaps it would be better to use the term ‘state space.’
+
+Of course, there is a ‘but.’ We do not know
+all factors that control the trajectory of climate in
+1
+
+
+
+=== PDF PAGE 13 | HEAD: 2 | 1: Introduction | • The dynamics include linearly unstable create their own unpredictability. These models ===
+2
+
+1: Introduction
+
+• The dynamics include linearly unstable create their own unpredictability. These models
+processes, such as the baroclinic instability in behave in such a way that a repeated run will
+the midlatitude troposphere.
+diverge quickly from the original run even if only
+minimal changes are introduced into the initial
+• The dynamics of climate are dissipative. The conditions.
+hydrodynamic processes transport energy
+from large spatial scales to small spatial
+scales, while molecular diffusion takes place 1.1.1 The Paradigms of the Chaotic and
+at the smallest spatial scales. Energy is Stochastic Model of Climate. In the paradigm
+dissipated through friction with the solid of the chaotic model of the climate, and
+earth and by means of gravity wave drag at particularly the atmosphere, a small difference
+introduced into the system at some initial time
+larger spatial scales.2
+causes the system to diverge from the trajectory it
+The nonlinearities and the instabilities make would otherwise have travelled. This is the famous
+the climate system unpredictable beyond certain Butterfly Effect3 in which infinitesimally small
+characteristic times. These characteristic time disturbances may provoke large reactions. In terms
+scales are different for different subsystems, such of climate, however, there is not just one small
+as the ocean, midlatitude troposphere, and tropical disturbance, but myriads of such disturbances at
+troposphere. The nonlinear processes in the system all times. In the metaphor of the butterfly: there
+amplify minor disturbances, causing them to are millions of butterflies that flap their wings all
+evolve irregularly in a way that allows their the time. The paradigm of the stochastic climate
+interpretation as finite-amplitude noise.
+model is that this omnipresent noise causes the
+In general, the dissipative character of the system to vary on all time and space scales,
+system guarantees its ‘stationarity.’ That is, it does independently of the degree of nonlinearity of the
+not ‘run away’ from the region of phase space that climate’s dynamics.
+it currently occupies, an effect that can happen in
+general nonlinear systems or in linearly unstable
+systems. The two factors, noise and damping, 1.2 Some Typical Problems and
+are the elements required for the interpretation of
+Concepts
+climate as a stationary stochastic system (see also
+1.2.0 Introduction. The following examples,
+Section 10.4).
+Under what circumstances should the output which we have subjectively chosen as being
+of climate models be considered stochastic? A typical of problems encountered in climate
+major difference between the real climate and any research, illustrate the need for statistical analysis
+climate model is the size of the phase space. The in atmospheric and climatic research. The order
+phase space of a model is much smaller than that of of the examples is somewhat random and it is
+the real climate system because the model’s phase certainly not a must to read all of them; the purpose
+space is truncated in both space and time. That is, of this ‘potpourri’ is to offer a flavour of typical
+the background noise, due to unknown factors, is questions, answers, and errors.
+missing. Therefore a model run can be repeated
+with identical results, provided that the computing 1.2.1 The Mean Climate State: Interpretation
+environment is unchanged and the same initial and Estimation. From the point of view of
+conditions are used. To make the climate model the climatologist, the most fundamental statistical
+output realistic we need to make the model parameter is the mean state. This seemingly trivial
+unpredictable. Most Ocean General Circulation animal in the statistical zoo has considerable
+Models are strongly dissipative and behave almost complexity in the climatological context.
+linearly. Explicit noise must therefore be added
+First, the computed mean is not entirely reliable
+to the system as an explicit forcing term to as an estimate of the climate system’s true longcreate statistical variations in the simulated system term mean state. The computed mean will contain
+(see, for instance [276] or [418]). In dynamical errors caused by taking observations over a limited
+atmospheric models (as opposed to energy-balance observing period, at discrete times and a finite
+models) the nonlinearities are strong enough to number of locations. It may also be affected
+2 The gravity wave drag maintains an exchange of
+momentum between the solid earth and the atmosphere, which
+is transported by means of vertically propagating gravity waves.
+See McFarlane et al. [269] for details.
+
+by the presence of instrumental, recording, and
+3 Inaudil et al. [194] claimed to have identified a Lausanne
+butterfly that caused a rainfall in Paris.
+
+
+
+=== PDF PAGE 14 | HEAD: 1.2: Some Typical Problems and Concepts | 3 | Figure 1.1: The 300 hPa geopotential height fields in the Northe ===
+1.2: Some Typical Problems and Concepts
+
+3
+
+Figure 1.1: The 300 hPa geopotential height fields in the Northern Hemisphere: the mean 1967–81
+January field, the January 1971 field, which is closer to the mean field than most others, and the January
+1981 field, which deviates significantly from the mean field. Units: 10 m [117].
+transmission errors. In addition, reliability is not
+likely to be uniform as a function of location.
+Reliability may be compromised if the data has
+been ‘analysed’, that is, interpolated to a regular
+grid using techniques that make assumptions
+about atmospheric dynamics. The interpolation is
+performed either subjectively by someone who
+has experience and knowledge of the shape of
+dynamical structures typically observed in the
+atmosphere, or it is performed objectively using a
+combination of atmospheric and statistical models.
+Both kinds of analysis are apt to introduce biases
+not present in the ‘raw’ station data, and errors
+at one location in analysed data will likely be
+correlated with those at another. (See Daley [98]
+or Thiébaux and Pedder [362] for comprehensive
+treatments of objective analysis.)
+Second, the mean state is not a typical state.
+To demonstrate this we consider the January
+Northern Hemisphere 300 hPa geopotential height
+field4 (Figure 1.1). The mean January height field,
+obtained by averaging monthly mean analyses for
+each January between 1967 and 1981, has contours
+of equal height which are primarily circular with
+minor irregularities. Two troughs are situated over
+the eastern coasts of Siberia and North America.
+The Siberian trough extends slightly farther south
+than the North American trough. A secondary
+trough can be identified over eastern Europe and
+two minor ridges are located over the northeast
+Pacific and the east Atlantic.
+4 The geopotential height field is a parameter that is
+
+frequently used to describe the dynamical state of the
+atmosphere. It is the height of the surface of constant pressure
+at, e.g., 300 hPa and, being a length, is measured in metres. We
+will often simply refer to ‘height’ when we mean ‘geopotential
+height’.
+
+Some individual January mean fields (e.g.,
+1971) are similar to the long-term mean field.
+There are differences in detail, but they share
+the zonal wavenumber 2 pattern5 of the mean
+field. The secondary ridges and troughs have
+different intensities and longitudinal phases. Other
+Januaries (e.g., 1981) 300 hPa geopotential height
+fields are very different from the mean state. They
+are characterized by a zonal wavenumber 3 pattern
+rather than a zonal wavenumber 2 pattern.
+The long-term mean masks a great deal of
+interannual variability. For example, the minimum
+of the long-term mean field is larger than the
+minima of all but one of the individual January
+states. Also, the spatial variability of each of the
+individual monthly means is larger than that of the
+long-term mean. Thus, the long-term mean field is
+not a ‘typical’ field, as it is very unlikely to be
+observed as an individual monthly mean. In that
+sense, the long-term mean field is a rare event.
+Characterization of the ‘typical’ January requires more than the long-term mean. Specifically,
+it is necessary to describe the dominant patterns
+of spatial variability about the long-term mean and
+to say something about the range of patterns one
+is likely to see in a ‘typical’ January. This can be
+accomplished to a limited extent through the use of
+a technique called Empirical Orthogonal Function
+analysis (Chapter 13).
+Third, a climatological mean should be understood to be a moving target. Today’s climate is
+different from that which prevailed during the
+Holocene (6000 years before present) or even
+during the Little Ice Age a few hundred years ago.
+5 A zonal wavenumber 2 pattern contains two ridges and two
+troughs in the zonal, or east–west, direction.
+
+
+
+=== PDF PAGE 15 | HEAD: 4 | We therefore need a clear understanding of | our interpretation of the ‘true’ mean state before | interpre ===
+4
+We therefore need a clear understanding of
+our interpretation of the ‘true’ mean state before
+interpreting an estimate computed from a set of
+observations.
+To accomplish this, it is necessary to think of
+the ‘January 300 hPa height field’ as a random
+field, and we need to determine whether the
+observed height fields in our 15-year sample are
+representative of the ‘true’ mean state we have in
+mind (presumably that of the ‘current’ climate).
+From a statistical perspective, the answer is a
+conditional ‘yes,’ provided that:
+
+1: Introduction
+
+To demonstrate the point, consider the following
+two procedures for estimating the long-term mean
+January air pressure in Hamburg (Germany). Two
+data sets, consisting of 104 observations each, are
+available. The first data set is taken at one minute
+intervals, the second is taken at weekly intervals,
+and a mean is computed from each. Both means
+are estimates of the long-term mean air pressure in
+Hamburg, and each tells us something about our
+parameter.
+The reliability of the first estimate is questionable because air pressure varies on time scales
+considerably longer than the 104 minutes spanned
+1 the time series of January mean 300 hPa by the data set. Nonetheless, the estimate does
+height fields is stationary (i.e., their statistical contain information useful to someone who has
+no prior information about the climate of locations
+properties do not drift with time), and
+near sea level: it indicates that the mean air
+2 the memory of this time series is short relative pressure in Hamburg is neither 2000 mb nor 20 hPa
+to the length of the 15-year sample.
+but somewhere near 1000 mb.
+The second data set provides us with a
+Under these conditions, the mean state is much more reliable estimate of long-term mean
+representative of the random sample, in the sense air pressure because it contains 104 almost
+that it lies in the ‘centre’ of the scatter of the independent observations of air pressure spanning
+individual points in the state space. As we noted two annual cycles. The first estimate is not
+above, however, it is not representative in many ‘wrong,’ but it is not very informative; the second
+other ways.
+is not ‘right,’ but it is adequate for many purposes.
+The characteristics of the 15-year sample may
+not be representative of the properties of January
+mean 300 hPa height fields on longer time scales 1.2.2 Correlation. In the statistical lexicon,
+when assumption 1 is not satisfied. The uncertainty the word correlation is used to describe a
+of the 15-year mean height field as an estimator linear statistical relationship between two random
+of the long-term mean will be almost as great variables. The phrase ‘linear statistical’ indicates
+as the interannual variability of the individual that the mean of one of the random variables is
+January means when assumption 2 is not satisfied. linearly dependent upon the random component
+We can have confidence in the 15-year mean of the other (see Section 8.2). The stronger the
+as an estimator of the long-term mean January linear relationship, the stronger the correlation.
+300 hPa height field when assumptions 1 and 2 A correlation coefficient of +1 (−1) indicates a
+hold in the following sense: the law of large pair of variables that vary together precisely, one
+numbers dictates that a multi-year mean becomes variable being related to the other by means of a
+an increasingly better estimator of the long-term positive (negative) scaling factor.
+mean as the number of years in the sample
+While this concept seems to be intuitively
+increases. However, there is still a considerable simple, it does warrant scrutiny. For example,
+amount of uncertainty in an estimate based on a consider a satellite instrument that makes radiance
+15-year sample.
+observations in two different frequency bands.
+Statements to the effect that a certain estimate Suppose that these radiometers have been designed
+of the mean is ‘wrong’ or ‘right’ are often made in such a way that instrumental error in one
+in discussions of data sets and climatologies. Such channel is independent of that in the other. This
+an assessment indicates that the speakers do not means that knowledge of the noise in one channel
+really understand the art of estimation. An estimate provides no information about that in the other.
+is by definition an approximation, or guess, based However, suppose also that the radiometers drift
+on the available data. It is almost certain that the (go out of calibration) together as they age because
+exact value will never be determined. Therefore both share the same physical environment, share
+estimates are never ‘wrong’ or ‘right;’ rather, some the same power supply and are exposed to the same
+estimates will be closer to the truth than others on physical abuse. Reasonable models for the total
+average.
+error as a function of time in the two radiometer
+
+

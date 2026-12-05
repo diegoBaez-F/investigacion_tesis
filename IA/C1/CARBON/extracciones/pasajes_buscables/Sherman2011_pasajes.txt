@@ -1,0 +1,1254 @@
+=== PDF PAGE 17 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 18 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+1
+
+Introduction
+
+Spatial statistics, like all branches of statistics, is the process of learning
+from data. Many of the questions that arise in spatial analyses are common
+to all areas of statistics. Namely,
+i. What are the phenomena under study.
+ii. What are the relevant data and how should it be collected.
+iii. How should we analyze the data after it is collected.
+iv. How can we draw inferences from the data collected to the
+phenomena under study.
+The way these questions are answered depends on the type of
+phenomena under study. In the spatial or spatio-temporal setting, these
+issues are typically addressed in certain ways. We illustrate this from the
+following study of phosphorus measurements in shrimp ponds.
+Figure 1.1 gives the locations of phosphorus measurements in a
+300 m  100 m pond in a Texas shrimp farm.
+i. The phenomena under study are:
+a. Are the observed measurements sufficient to measure total
+phosphorus in the pond? What can be gained in precision by
+further sampling?
+b. What are the levels of phosphorus at unsampled locations in the
+pond, and how can we predict them?
+Spatial Statistics and Spatio-Temporal Data: Covariance Functions and Directional Properties
+© 2011 John Wiley & Sons, Ltd
+
+Michael Sherman
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 19 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+
+50
+20
+
+30
+
+40
+
+y (meters)
+
+60
+
+70
+
+80
+
+2
+
+0
+
+Figure 1.1
+
+50
+
+100
+
+150
+200
+x (meters)
+
+250
+
+300
+
+Sampling locations of phosphorus measurements.
+
+c. How does the phosphorus level at one location relate to the
+amount at another location?
+d. Does this relationship depend only on distance or also on
+direction?
+ii. The relevant data that are collected are as follows: a total of
+n D 103 samples were collected from the top 10 cm of the soil
+from each pond by a core sampler with a 2.5 cm diameter. We see
+15 equidistant samples on the long edge (300 m), and 5 equidistant
+samples from the short edge (100 m). Additionally, 14 samples
+were taken from each of the shallow and deep edges of each pond.
+The 14 samples were distributed in a cross shape. Two of the sides
+of the cross consist of samples at distances of 1, 5, 10, and 15 m
+from the center while the remaining two have samples at 1, 5, and
+10 m from the center.
+iii. The analysis of the data shows that the 14 samples in each of
+the two cross patterns turn out to be very important for both the
+analysis, (iii), and inferences, (iv), drawn from these data. This
+will be discussed further in Section 3.5.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 20 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+INTRODUCTION
+
+3
+
+iv. Inferences show that the answer to (d) helps greatly in answering
+question (c), which in turn helps in answering question (b) in an
+informative and efficient manner. Further, the answers to (b), (c),
+and (d) determine how well we can answer question (a). Also, we
+will see that increased sampling will not give much better answers
+to (a); while addressing (c), it is found that phosphorus levels are
+related but only up to a distance of about 15–20 m. The exact
+meaning of ‘related,’ and how these conclusions are reached, are
+discussed in the next paragraph and in Chapter 2.
+We consider all observed values to be the outcome of random variables
+observed at the given locations. Let fZ.si /, i D 1; : : : ; ng denote the
+random quantity Z of interest observed at locations s 2 D  Rd , where
+D is the domain where observations are taken, and d is the dimension of
+the domain. In the phosphorus study, Z.si / denotes the log(phosphorus)
+measurement at the ith sampling location, i D 1; : : : ; 103. The dimension
+d is 2, and the domain D is the 300 m  100 m pond. For usual spatial
+data, the dimension, d , is 2.
+Sometimes the locations themselves will be considered random, but
+for now we consider them to be fixed by the experimenter (as they are,
+e.g., in the phosphorus study). A fundamental concept for addressing
+question (iii) in the first paragraph of the introduction is the covariance
+function.
+For any two variables Z.s/ and Z.t/ with means .s/ and .t/,
+respectively, we define the covariance to be
+CovŒZ.s/; Z.t/ D EŒ.Z.s/  .s//.Z.t/  .t//:
+The correlation function is then C ovŒZ.s/; Z.t/=.s t /, where s
+and t denote the standard deviations of the two variables. We see,
+for example, that if all random observations are independent, then the
+covariance and the correlation are identically zero, for all locations s and
+t, such that s ¤ t. In the special case where the mean and variances are
+constant, that is, .s/ D  and s D  for all locations s, we have
+CorrŒZ.s/; Z.t/ D CovŒZ.s/; Z.t/= 2 :
+The covariance function, which is very important for prediction and
+inference, typically needs to be estimated. Without any replication this is
+usually not feasible. We next give a common assumption made in order to
+obtain replicates.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 21 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+4
+
+1.1
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+
+Stationarity
+
+A standard method of obtaining replication is through the assumption of
+second-order stationarity (SOS). This assumption holds that:
+i. EŒZ.s/ D ;
+ii. CovŒZ.s/; Z.t/ D CovŒZ.s C h/; Z.t C h/ for all shifts h.
+Figure 1.2 shows the locations for a particular shift vector h. In this case
+we can write
+CovŒZ.s/; Z.t/ D CovŒZ.0/; Z.t  s/ DW C.t  s/;
+so that the covariance depends only on the spatial lag between the
+locations, t  s, and not on the two locations themselves. Second-order
+stationarity is often known as ‘weak stationarity.’ Strong (or strict)
+stationarity assumes that, for any collection of k variables, Z.si /,
+i D 1; : : : ; k, and constants ai , i D 1; : : : ; k, we have
+P ŒZ.s1 /  a1 ; : : : ; Z.sk /  ak 
+D P ŒZ.s1 C h/  a1 ; : : : ; Z.sk C h/  ak ;
+for all shift vectors h.
+
+t
+s
+
+h=t−s
+o
+
+Figure 1.2
+
+A depiction of stationarity: two identical lag vectors.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 22 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+INTRODUCTION
+
+5
+
+This says that the entire joint distribution of k variables is invariant
+under shifts. Taking k D 1 and k D 2, and observing that covariances
+are determined by the joint distribution, it is seen that strong stationarity
+implies SOS. Generally, to answer the phenomenon of interest in the
+phosphorus study (and many others) only the assumption of weak
+stationarity is necessary. Still, we will have occasions to use both concepts
+in what follows.
+It turns out that the effects of covariance and correlation in estimation
+and prediction are entirely different. To illustrate this, the role of
+covariance in estimation and prediction is considered in the times series
+setting (d D 1). The lessons learned here are more simply derived,
+but are largely analogous to the situation for spatial observations, and
+spatio-temporal observations.
+
+1.2
+
+The effect of correlation in estimation and
+prediction
+
+1.2.1 Estimation
+Consider equally spaced observations, Zi , representing the response
+variable of interest at time i. Assume that the observations come from
+an autoregressive time series of order one. This AR(1) model is given by
+Zi D  C .Zi1  / C i ;
+where the independent errors, i , are such that E.i / D 0 and Var.i /
+D 2 . For the sake of simplicity, take  D 0 and 2 D 1, and then the
+AR(1) model simplifies to
+Zi D Zi1 C i ;
+with Var.i / D 1.
+For 1 <  < 1, assume that Var.Zi / is constant. Then we
+have Var.Zi / D .1  2 /1 , and thus direct calculations show that
+Cov.ZiC1 ; Zi / D =.1  2 /. Iteration then shows that, for any time lag
+k, we have:
+Cov.ZiCk ; Zi / D jkj =.1  2 /:
+Noting that the right hand side does not depend on i , it is seen that
+SOS holds, and we can define C.k/ WD jkj =.1  2 /. Further, note that
+the distribution of Zi conditional on the entire past is the same as the
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 80 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+VARIOGRAM AND COVARIANCE MODELS AND ESTIMATION
+
+63
+
+O 0 / is the ordinary kriging predictor of ı.s0 /, based on the
+where ı.s
+residuals in (b).
+ii. Ignore the nonconstant mean
+This may seem inappropriate, but the kriging predictor typically
+puts most weight on observations that are close to the desired
+location prediction. For relatively smooth mean functions, we have
+that .s C h/  .s/ is small, for small h. In this situation, it may be
+appropriate to ignore the nonconstant mean. If the nonconstant mean
+is such that it is constant over subdomains of the data domain, then
+the variogram can be estimated using the moment estimator on each
+subdomain, and combined. Local or general relative variograms use
+an assumed relation between the mean and the variance to account
+for the nonconstant mean. See, for example, Isaaks and Srivastava
+(1989), for more details on these approaches.
+iii. Assume Gaussianity
+If the data are jointly Gaussian, it is often preferable to find the
+maximum likelihood estimators (MLEs) by maximizing the data
+likelihood in the trend and covariance parameters. We give details
+on this approach in Chapter 4.
+iv. The empirical likelihood method in Section 3.5 can be modified for
+use with a nonconstant mean function, as discussed in Nordman and
+Caragea (2008).
+
+3.6
+
+Prediction for the phosphorus data
+
+We now illustrate fitting a nonconstant mean function and IS variogram
+model for the phosphorus data set. This will enable a comparison of
+predictions using approaches (i) and (ii) in the previous section for
+nonconstant mean functions.
+First: mean function fitting
+Consider a smooth function of the form
+X
+ˇkl x k y l ;
+.s/ D
+0kClr
+
+with r D 2, yielding
+b
+.s/ D 1:722  0:00194x C 0:0693y C 0:0000164x 2  0:000672y 2 :
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 81 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+64
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+4.0
+3.5
+
+Z
+
+3.0
+2.5
+2.0
+
+80
+60
+Y
+
+250
+
+40
+
+200
+150
+
+20
+
+100
+
+X
+
+50
+
+Figure 3.2
+
+Mean function fit to the phosphorus data.
+
+The coefficient for the xy term is quite nonsignificant. This estimated
+mean function is shown in Figure 3.2. The overall proportion
+of variation in log(Phosphorus) levels explained by this model is
+approximately 20%, and the p-value for the overall model is 0:003.
+A possible explanation for the observed accumulations is the position
+of aerators in the ponds. An aerator is a mechanical device that increases
+the level of dissolved oxygen in the water. In this pond, four aerators are
+located along each side of the x axis of the pond. The paddle wheels
+are evenly spaced starting at 10 m from each edge. The accumulation
+in the deep (x D 300 m) and shallow (x D 0 m) ends of the pond may
+be a result of the reduced water current where no aerator is present.
+The relatively high accumulation in the center (along the y axis) can
+be explained in the same way. This effect has also been noted by Smith
+(1996) and Boyd (1992).
+This model is fit using OLS using only the 75 equidistant
+observations (excluding the observations from the crosses in Figure 1.1)
+in fitting the mean surface.
+Second: covariance function estimation
+Next, consider parameter modeling of the covariance function of all
+residuals from the OLS fit in the previous section. The residuals are
+also discussed in Section 2.5. First, consider fitting a member of the
+exponential family. From the moment estimates displayed in Figure 3.3,
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 82 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+65
+
+0.2
+
+0.4
+
+Semivariance
+0.6
+0.8
+
+1.0
+
+1.2
+
+VARIOGRAM AND COVARIANCE MODELS AND ESTIMATION
+
+0
+
+10
+
+20
+Distance
+
+30
+
+40
+
+Figure 3.3 Variogram moment estimates and WLS fits of the exponential
+(dotted) and Matérn model (smooth) covariances to phosphorus data.
+it seems appropriate to allow for a nugget effect. Thus, we seek to
+fit the variogram
+given
+in Equation 3.1. Here, the parameter vector
+
+
+is  T D e2 ;  2 ;  . Minimizing the OLS and WLS criteria given in
+Equations 3.2 and 3.5 gives the parameter estimates in Table 3.1.
+The OLS and WLS estimates are in reasonable agreement for the
+exponential model. In terms of the value of the sill, e2 C  2 ; WLS
+gives .0:27 C 0:48/ D 0:75. The OLS estimator, for reasons given
+previously, is generally not as reliable as WLS (under approximate
+normality). The fitted semivariogram using the WLS fit is
+Table 3.1 Covariance parameter estimates for
+the phosphorus variogram.
+Parameter
+
+OLSe
+
+W LSe
+
+OLSm
+
+W LSm
+
+e2
+2
+
+
+0.30
+0.46
+0.14
+
+0.27
+0.48
+0.19
+
+0.33
+0.43
+0.27
+
+0.34
+0.41
+0.33
+
+OLSe and W LSe denote the ordinary least squares
+and weighted least squares estimates in the exponential model, while OLSm and W LSm are the estimates
+for the Matérn model with  D 1:5.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 83 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+66
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+
+b
+ .h; b
+ / D 0:27 C 0:48Œ1  exp.0:19khk/:
+Note the effective range, where correlation is practically 0, is given
+by the distance such that b
+ .h; b
+ / D 0:95.0:75/ D 0:71: The range is
+estimated to be khk D 14 m for the WLS estimates, and khk D 18 m
+for the OLS estimates. Note that either range indicates that without the
+densely located observations in the cross, in Figure 1.1, we would have
+no information until 15 m on the variogram, and thus would incorrectly
+report a complete lack of correlation. This would falsely suggest that
+increased sampling would linearly decrease variation in estimating
+the total amount of phosphorus. The locally dense design allows for a
+more accurate appraisal of correlation at this finer scale. Both the OLS
+and WLS estimates attribute a large proportion of total variation to the
+nugget effect. In particular, the OLS estimate attributes 0:30=.0:30 C
+0:46/ D 0:40 of the total variation to measurement error, while the
+WLS estimate attributes 0:27=.0:27 C 0:48/ D 0:36 of the variation
+to the nugget effect. Either estimate assigns a significant proportion
+of the total variation in log(Phosphorus) to measurement error. After
+this study was finished, a followup study actually took replicate
+measurements at a few locations, and analyzed the results separately.
+The estimated measurement error turned out to be approximately 30%
+of e2 C  2 , which is roughly compatible with either the WLS or
+OLS estimates.
+The Matérn family (with smoothness parameter  D 1:5) gives
+apparently quite different estimates from the exponential family. Recall,
+however, that the interpretation of the two sets of parameter estimates is
+different for the two parametric families. Figure 3.3 plots the estimated
+semivariogram for the exponential and Matérn families where each is
+estimated via WLS. The two curves are quite similar over the majority
+of the range of the variogram. In particular, the sills are approximately
+the same for the two models. The main difference is for khk close to
+0. It is seen that the estimated Matérn covariance function approaches
+0 much more smoothly than does the exponential function, as we have
+seen earlier in Section 3.3. The WLS fitting criterion mildly indicates
+that the Matérn fit is better than the exponential fit, due to a decrease in
+sum of squared error (SSE) of about 2%. We take this WLS fit to the
+Matérn family with smoothness parameter  D 1:5 to be the estimated
+covariance in what follows.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 84 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+VARIOGRAM AND COVARIANCE MODELS AND ESTIMATION
+
+67
+
+Third: prediction
+As discussed in Section 3.5.1, there are a few different choices in
+how to handle a possibly nonconstant mean function. In the previous
+development we have laid out approach (i) in Section 3.5.1: estimating
+the mean function and estimating the variogram from the residuals from
+the fitted mean. When using this approach to make predictions, there
+is variability in both the mean function estimation and in the kriging
+prediction through the residuals. To illustrate this approach, consider
+prediction at a given location, sT0 D .x; y/. The predictor is
+O 0 /;
+b 0 / D xT0b̌ C ı.s
+Z.s
+O 0 / is the kriged
+where x0 D .1; x; y; x 2 ; y 2 /, b̌ is given above, and ı.s
+predictor of ı.s0 / based on the residuals from the OLS fit. Noting that
+OLS parameter estimates are independent of the residuals, we take the
+prediction variance of this predictor to be
+b ˇ x0 C b
+ 2ı ;
+xT0 †
+the estimated variance of the linear predictor, xT0b̌, plus the kriging
+O 0 / in predicting ı.s0 /.
+variance of ı.s
+In approach (ii) in Section 3.5.1, we simply calculate the ordinary
+kriging predictor and kriging variance as in Chapter 2. In assuming
+that the linear predictor is of the correct form, we have that the linear
+predictor is unbiased for its predictand. This suggests that the predictor
+in approach (ii) has a bias that can be estimated by the difference in
+prediction using approach (i) and the prediction using approach (ii).
+In Table 3.2, for approaches (i) and (ii), we give the predictions of
+log (Phosphorus), the prediction variance, and the estimated MSE in
+prediction for five locations.
+For these locations, the estimated variance of the linear predictor,
+bˇ x0 , ranges between 0:04 and 0:18, and so this variation is a
+xT0 †
+relatively small percentage of the total variation. For the location
+.40; 42:5/ the predictions using (i) or (ii) are quite similar, and
+thus estimating the mean function did not help, and approach (ii)
+is superior. For locations .275; 45/ and .10; 10/, however, it is seen
+that the predictor that ignores the trend induces a bias that greatly
+increases the overall prediction MSE. Of course, the bias calculation
+assumes that the mean function is correct, which makes MSE1 possibly
+optimistically small. Overall, the mean function is of moderate use in
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 85 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+68
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+
+Table 3.2 Prediction and kriging variances for five phosphorus locations.
+x
+
+y
+
+Pred1
+
+Var1 D MSE1
+
+Pred2
+
+Var2
+
+MSE2
+
+40
+31
+275
+30
+10
+
+42:5
+36
+45
+21
+10
+
+3.43
+3.37
+4.67
+3.01
+2.38
+
+0.76
+0.47
+0.73
+0.58
+0.93
+
+3.31
+3.24
+3.38
+3.16
+3.28
+
+0.65
+0.59
+0.92
+0.63
+0.84
+
+0.66
+0.60
+2.60
+0.66
+1.66
+
+For each location, ‘Pred1’ and ‘Var1’ give the predictions and
+kriging variances under a mean function. ‘Pred2’ and ‘Var2’ give
+the predictions and kriging variances under an assumed constant
+mean function. ‘MSE2’ includes the estimated square bias under this
+approach.
+
+this example, and there is a suggestion that approach (i) is worthwhile,
+although approach (ii) seems reasonable here as well. In Chapter 4,
+using approach (iii) (maximum likelihood), we see an example where
+the mean function explains a larger percentage of overall variability.
+A further question arising in this phosphorus study is: what is the
+increased utility of additional sampling? One way to address this question
+is to find the estimated variance of the mean level of phosphorus using
+the estimated variogram assuming that the mean model is accurately fit.
+In the observed data there are a total of 15  5 D 75 observations on
+an equally spaced lattice in each dimension. To compare the sampling
+actually performed to alternative sampling rates, consider equally spaced
+designs of the form:
+Dn WD fs W s D .x; y/
+
+where
+
+x D .300i/=.3n C 1/;
+
+y D .100j /=.n C 1/g;
+for i D 1; : : : ; 3n, j D 1; : : : ; n. Our observed data are approximately
+from this design with n D 5. It is found that increasing the sampling by
+a factor of 4, that is, n D 10, makes the estimated variance of the mean
+decrease to 62% of the value when n D 5. Note that this decrease is far
+less than the 25% we would expect under independent observations. This
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 86 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+VARIOGRAM AND COVARIANCE MODELS AND ESTIMATION
+
+69
+
+suggests that little is gained by significant increased sampling beyond that
+performed.
+
+3.7
+
+Nonstationary covariance models
+
+Ordinary kriging in Section 2.1 and universal kriging in Section 2.4 differ
+in their assumptions on the underlying mean function. In both cases,
+however, we have assumed that the errors are intrinsically stationary
+(or second-order stationary). These models successfully model a wide
+range of observed data. Despite this, there are many cases in ecology
+and geosciences where a stationary covariance function is untenable.
+What are the effects of using a nonstationary covariance function? First,
+recall that the ordinary kriging predictor is the optimal predictor for
+any assumed-to-be-known variogram or covariance function that is valid.
+As long as .si  sj / is known for i; j D 0; 1; : : : ; n, then the optimal
+weights are the kriging weights from Section 2.2. This is also the case
+for universal kriging. When the mean function is unknown, it can be
+optimally estimated using weighted least squares. The difficulty is that the
+variogram function is generally unknown, and the moment estimators in
+Section 3 and the variogram model estimates based on them (OLS,WLS,
+GLS) depend on replication. General nonstationary covariance functions
+are not naturally estimable. If, however, there is local stationarity, at a
+certain spatial scale, then estimation is still possible.
+One way to allow for local estimation is to fit a global covariance
+function, but to make the kriging neighborhood local. Let C.h; /
+denote a parametric covariance function, and let †.b
+/ denote the
+.n C 1/  .n C 1/ estimated covariance matrix, and .b
+/ the vector of
+covariances between observed variables and the unobserved prediction
+location as in Section 2.5. To predict an unobserved variable at location
+sj , consider the reduced kriging neighborhood ZŒsi W i 2 N.j /. The
+kriging predictor is then based on the jNj j  jNj j matrix † Nj .b
+/ and
+b
+jNj j  1 vector,  Nj ./. The main motivation of this predictor is to reduce
+the computations associated with the full kriging predictor. If there are
+sufficient data in Nj to allow for estimation of , then the covariance
+parameter can be estimated separately on each Nj neighborhood, yielding
+ j /. This fitting of separate covariance models on subsets of data can
+† Nj .b
+account for large amounts of nonstationarity due to a varying covariance
+function. Further, this approach makes the assumption of a constant mean
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 95 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+78
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+
+The final model for the observations is then
+EŒZ.i; j /jZ.k; l/ D Ri C Cj C 1 ŒZ.i; j C 1/ C Z.i; j  1/
+
+
+C 2 Z.i C 1; j / C Z.i  1; j / ;
+with fitted values of 1 D 0:213, 2 D 0:002, and an estimated
+conditional variance of
+ 2 D 0:122:
+b
+v2 D b
+The sample variance of the wheat yields is 0:210, and thus the model
+containing column and row mean effects, and nearest neighbor
+correlation effects, explains approximately 40 percent of the total
+variation in wheat yields. From Models (2) and (6) (and a model
+fit with mean effects only), we find that approximately 20–30% is
+attributed to the mean effects, and approximately 10–20% to the
+nearest neighbor correlation.
+
+4.2
+
+Estimation for binary spatial observations
+
+In this section, we give some details on estimation for a non-Gaussian
+conditional model. Specifically, we consider binary outcomes that are
+spatially located. As before, let fZ.s/ W s 2 Dg denote the observed data,
+where D denotes the set of indices where data are observed, and jDj
+denotes the total number of observations. It will be seen shortly that we
+need to employ less standard methods of estimation in this setting, and
+more generally, in other non-Gaussian settings.
+Cancer rates of the liver and gallbladder (including bile ducts) for white
+males, during the decade from 1950 to 1959, for each county in the eastern
+USA, are shown in Figure 4.4. Here D denotes the set of county locations
+in the data set, of which there are 2003 total locations, so that jDj D 2003.
+For each location s, as in Section 1.2.1, the neighborhood N.s/ denotes
+the four nearest neighbors of s. Code Z.s/ D C1 if the cancer mortality
+rate is ‘high’ at site i, and code Z.s/ D 1 if the rate is ‘low.’ This was
+done using the quantiles of the observed rates from maps in Riggan et al.
+(1987). The given cutoffs classify approximately 27 percent of all counties
+as having a high rate. There is some apparent geographic clustering,
+particularly in the south east of the USA. The question is, whether this
+is a significant feature of the data.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 96 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+SPATIAL MODELS AND STATISTICAL INFERENCE
+
+79
+
+Figure 4.4 County cancer rates for cancer of the liver and gallbladder
+in the eastern USA. Solid circle D ‘high’ rate, empty circle D ‘low’ rate.
+Assume the data were generated by an autologistic model [Besag
+(1974)]. The model has conditional probabilities given by
+P ŒZ.s/ D ´.s/jZ.t/ W s ¤ t D
+P
+expf´.s/Œ˛ C ˇ t2N.s/ Z.t/g
+P
+P
+;
+expŒ˛ C ˇ t2N.s/ Z.t/ C expŒ˛  ˇ t2N.s/ Z.t/
+
+(4.2)
+
+so that the conditional distribution of Z.s/ depends on all other
+observations only through the sum of its four nearest neighbors.
+This is the same neighborhood structure as in the previous Gaussian
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 97 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+60
+40
+20
+0
+
+0
+
+20
+
+40
+
+60
+
+80
+
+(b)
+
+80
+
+40
+
+60
+
+80
+
+100
+
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+60
+40
+20
+0
+
+0
+
+20
+
+40
+
+60
+
+80
+
+(d)
+
+80
+
+(c)
+
+20
+
+100
+
+0
+
+100
+
+(a)
+
+100
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+100
+
+80
+
+0
+
+20
+
+40
+
+60
+
+80
+
+100
+
+Figure 4.5 Four binary spatial fields with varying strengths of
+correlation. Correlation parameter ˇ D 0:1 (a), 0:3 (b), 0:5 (c), and
+1:0 (d).
+model. Note, that for every location s, it holds that P ŒZ.s/ D 1j
+Z.t/ C P ŒZ.s/ D 1jZ.t/ D 1 for any values of Z.t/, as it must. As in
+the Gaussian case, one can define the neighborhood as appropriate to the
+application. In this case, the parameter ˛ determines the overall proportion
+of high mortality rates, while the parameter ˇ determines the strength of
+clustering in the data. Clearly ˇ D 0 corresponds to no clustering or no
+dependence of a county’s rate with neighboring county rates.
+To see the effect of the value of ˇ, four data sets each generated from
+this model with ˛ D 0 for four values of ˇ are displayed in Figure 4.5. This
+model is known as the Ising model [Ising (1925)] in statistical mechanics,
+and image analysis. In statistical mechanics, this models whether a ‘spin
+up’ or ‘spin down’ state is present, while in image analysis this models
+whether some entity is present or absent (for example, black or white on a
+white surface).
+Note that, as ˇ increases, we see increased clustering of Z.s/ D C1
+(and of Z.s/ D 1/. In particular, note that if a given location has all
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 98 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+SPATIAL MODELS AND STATISTICAL INFERENCE
+
+81
+
+four neighbors with a positive response, then the chance of a positive
+response at this location is given by exp.4ˇ/=Œexp.4ˇ/ C exp.4ˇ/,
+which is 0:6900, 0:9168, 0:9821, and 0:9997 for ˇ D 0:1; 0:3; 0:5, and
+1.0, respectively. In other words, in 10 000 such situations in a model with
+ˇ D 1:0, a response of Z.s/ D 1 is expected to be seen approximately
+three times. This increasing dearth of sign ‘flipping’ is clearly observed in
+Figure 4.5.
+For the cancer data, given the model, the goal becomes to estimate the
+parameters ˛ and ˇ, and to draw inferences on these parameters. Due to its
+asymptotic optimality in a variety of settings, and to its tractability in the
+spatial Gaussian case, it is natural to attempt to fit the model and assess
+accuracy using maximum likelihood. It can be shown [see, e.g., Besag
+(1974)] that the joint likelihood of the parameters given the observations is
+L.˛; ˇ/ WD
+P
+
+˚ P
+P
+exp ˛ s2D ´.s/ C .ˇ=2/ s2D ´.s/ t2N.s/ ´.t/
+˚ P
+P
+ ;
+P
+P
+´.s1 /;:::;´.sn / exp ˛
+u2D ´.u/ C .ˇ=2/
+u2D ´.u/
+v2N.u/ ´.v/
+(4.3)
+P
+where ´.s1 /;:::;´.sn / denotes the sum over all 2jDj possible realizations.
+For our data set, the denominator has 22003 summands. This example
+shows why it is not, in contrast to the Gaussian case, practical to carry
+out maximum likelihood estimation for moderate to large spatial binary
+data sets by direct enumeration.
+For this reason, alternative methods of estimation have been sought. In
+particular, Besag (1974) noted that ŒZ.s/jZ.t/ W t ¤ s and ŒZ.u/jZ.t/ W
+t ¤ u are conditionally independent if s … N.u/ and u … N.s/. In the
+current nearest neighborhood model for the cancer data, this conditional
+independence holds whenever d.s; u/ > 1. Thus, the data grid can be
+‘coded’ into two groups of observations, such that within each group
+individual components are conditionally independent. Using this coding,
+the usual likelihood theory for data in each group applies. These estimates
+can be obtained in a standard fashion, and this gives two sets of estimates
+which can be combined, by averaging, for example, to form one estimator.
+Instead of combining the coding estimators, it appears reasonable to
+more simply pool all conditional probability components together to form
+a single likelihood. The resulting ‘pseudo-likelihood’ [Besag (1975)] is
+P
+Y
+expf´.s/Œ˛ C ˇ t2N.s/ ´.t/g
+P
+P
+:
+PL.˛; ˇ/ D
+expŒ˛ C ˇ t2N.s/ ´.t/ C expŒ˛  ˇ t2N.s/ ´.t/
+s2D
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 99 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+82
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+
+The corresponding maximum pseudo-likelihood estimators (MPLEs) are
+the parameter values that maximize PL.˛; ˇ/. Note that this is simply the
+product over all sites of the conditional probabilities given in Equation 4.2.
+Although this is not a likelihood in the traditional sense, the large sample
+consistency and asymptotic normality of MPLEs have been demonstrated
+by, for example, Geman and Graffigne (1987), Comets (1992), and Guyon
+and Künsch (1992), and the method has been applied in a variety of
+settings. For practical implementation, note that Equation 4.2 can be
+written as
+
+X
+P ŒZ.s/ D 1jZ.t/
+1
+Z.t/;
+ln
+D˛Cˇ
+2
+1  P ŒZ.s/ D 1jZ.t/
+t2N.s/
+
+and thus the parameter estimates can be found using a standard
+logistic regression
+for independent observations with responses Z.s/ and
+P
+covariates
+t2N.s/ Z.t/. The transformation of the observations from
+Œ1; 1 to Œ0; 1 is given by Z  .s/ D 12 ŒZ.s/ C 1, and then the parameter
+˛ Db
+˛  =2 C b̌ .
+estimates are related by b̌ D b̌ =4 and b
+For the cancer of the liver and gallbladder data set, the MPLEs are
+b
+˛ D 0:322 and b̌ D 0:106: The parameter values suggest an overall
+majority of low-rate counties (b
+˛ < 0), and that there is some indication of
+clumping or positive association between neighboring counties (b̌ > 0/.
+Although it is straightforward to find parameter estimates via pseudolikelihood, standard errors for the PL estimators usually have no closed
+form solution, and so it is a nontrivial problem to estimate them.
+Nonparametric resampling gives that s:e:.b
+˛ / D 0:044 and s:e:.b̌/ D
+0:026. See Chapter 10 for further details on how these are calculated, and
+large sample justification of their use.
+Another method to obtain standard errors is through parametric
+resampling (details are given in Chapter 10) from the conditional
+distribution using the observed parameter estimates and Gibbs sampling.
+Using this approach across a wide range of tuning parameters
+suggests s:e:.b
+˛ / ' 0:036, and that the s:e:.b̌/ ' 0:019. Using the (more
+conservative) nonparametric standard errors we see that the indications of
+an overall majority of low-rate counties (t D 0:322=0:044 D 7:3), and
+positive association between neighboring counties (t D 0:106=0:026 D
+4:1), are statistically sound. Using the parametric standard errors gives
+qualitatively similar, and slightly stronger, conclusions.
+An alternative method of estimation is the generalized pseudolikelihood (GPL) of Huang and Ogata (2002). They note that the full
+
+i
+
+i
+i
+
+i
+
+

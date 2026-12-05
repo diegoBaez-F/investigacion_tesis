@@ -1,0 +1,822 @@
+=== PDF PAGE 6 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+Spatial Statistics and
+Spatio-Temporal Data
+Covariance Functions and
+Directional Properties
+
+Michael Sherman
+Texas A&M University, USA
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 7 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+This edition first published 2011
+© 2011 John Wiley & Sons, Ltd
+Registered office
+John Wiley & Sons Ltd, The Atrium, Southern Gate, Chichester, West Sussex, PO19 8SQ,
+United Kingdom
+For details of our global editorial offices, for customer services and for information about
+how to apply for permission to reuse the copyright material in this book please see our
+website at www.wiley.com.
+The right of the author to be identified as the author of this work has been asserted in
+accordance with the Copyright, Designs and Patents Act 1988.
+All rights reserved. No part of this publication may be reproduced, stored in a
+retrieval system, or transmitted, in any form or by any means, electronic, mechanical,
+photocopying, recording or otherwise, except as permitted by the UK Copyright,
+Designs and Patents Act 1988, without the prior permission of the publisher.
+Wiley also publishes its books in a variety of electronic formats. Some content that
+appears in print may not be available in electronic books.
+Designations used by companies to distinguish their products are often claimed as
+trademarks. All brand names and product names used in this book are trade names,
+service marks, trademarks or registered trademarks of their respective owners. The
+publisher is not associated with any product or vendor mentioned in this book. This
+publication is designed to provide accurate and authoritative information in regard to
+the subject matter covered. It is sold on the understanding that the publisher is not
+engaged in rendering professional services. If professional advice or other expert
+assistance is required, the services of a competent professional should be sought.
+Library of Congress Cataloging-in-Publication Data
+Sherman, Michael, 1963–
+Spatial statistics and spatio-temporal data : covariance functions and
+directional properties / Michael Sherman.
+p. cm.
+Includes bibliographical references and index.
+ISBN 978-0-470-69958-4 (cloth)
+1. Spatial analysis (Statistics) 2. Analysis of covariance. I. Title.
+QA278.2.S497 2010
+519.5–dc22
+2010029551
+A catalogue record for this book is available from the British Library.
+Print ISBN: 978-0-470-69958-4
+ePDF ISBN: 978-0-470-97440-7
+oBook ISBN: 978-0-470-97439-1
+ePub ISBN: 978-0-470-97492-6
+Typeset in 11/13pt Times by SPi Publishers Services, Pondicherry, India
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 8 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+Contents
+Preface
+
+xi
+
+1 Introduction
+1.1 Stationarity
+1.2 The effect of correlation in estimation and prediction
+1.2.1 Estimation
+1.2.2 Prediction
+1.3 Texas tidal data
+
+1
+4
+5
+5
+12
+14
+
+2 Geostatistics
+2.1 A model for optimal prediction and error assessment
+2.2 Optimal prediction (kriging)
+2.2.1 An example: phosphorus prediction
+2.2.2 An example in the power family of variogram
+functions
+2.3 Prediction intervals
+2.3.1 Predictions and prediction intervals for lognormal
+observations
+2.4 Universal kriging
+2.4.1 Optimal prediction in universal kriging
+2.5 The intuition behind kriging
+2.5.1 An example: the kriging weights in the
+phosphorus data
+
+21
+23
+25
+28
+
+3
+
+45
+
+Variogram and covariance models and estimation
+3.1 Empirical estimation of the variogram or covariance
+function
+3.1.1 Robust estimation
+3.1.2 Kernel smoothing
+3.2 On the necessity of parametric variogram and
+covariance models
+
+32
+34
+35
+38
+39
+40
+41
+
+45
+46
+47
+47
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 9 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+vi
+
+CONTENTS
+
+3.3 Covariance and variogram models
+3.3.1 Spectral methods and the Matérn covariance model
+3.4 Convolution methods and extensions
+3.4.1 Variogram models where no covariance function
+exists
+3.4.2 Jumps at the origin and the nugget effect
+3.5 Parameter estimation for variogram and covariance
+models
+3.5.1 Estimation with a nonconstant mean function
+3.6 Prediction for the phosphorus data
+3.7 Nonstationary covariance models
+
+48
+51
+55
+56
+56
+57
+62
+63
+69
+
+4 Spatial models and statistical inference
+4.1 Estimation in the Gaussian case
+4.1.1 A data example: model fitting for the wheat
+yield data
+4.2 Estimation for binary spatial observations
+4.2.1 Edge effects
+4.2.2 Goodness of model fit
+
+71
+74
+
+5
+
+87
+91
+92
+93
+94
+96
+97
+97
+101
+104
+105
+107
+111
+111
+112
+113
+115
+117
+120
+
+Isotropy
+5.1 Geometric anisotropy
+5.2 Other types of anisotropy
+5.3 Covariance modeling under anisotropy
+5.4 Detection of anisotropy: the rose plot
+5.5 Parametric methods to assess isotropy
+5.6 Nonparametric methods of assessing anisotropy
+5.6.1 Regularly spaced data case
+5.6.2 Irregularly spaced data case
+5.6.3 Choice of spatial lags for assessment of isotropy
+5.6.4 Test statistics
+5.6.5 Numerical results
+5.7 Assessment of isotropy for general sampling designs
+5.7.1 A stochastic sampling design
+5.7.2 Covariogram estimation and asymptotic properties
+5.7.3 Testing for spatial isotropy
+5.7.4 Numerical results for general spatial designs
+5.7.5 Effect of bandwidth and block size choice
+5.8 An assessment of isotropy for the longleaf pine sizes
+
+75
+78
+83
+84
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 10 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+6
+
+CONTENTS
+
+vii
+
+Space–time data
+6.1 Space–time observations
+6.2 Spatio-temporal stationarity and spatio-temporal
+prediction
+6.3 Empirical estimation of the variogram, covariance
+models, and estimation
+6.3.1 Space–time symmetry and separability
+6.4 Spatio-temporal covariance models
+6.4.1 Nonseparable space–time covariance models
+6.5 Space–time models
+6.6 Parametric methods of assessing full symmetry and
+space–time separability
+6.7 Nonparametric methods of assessing full symmetry
+and space–time separability
+6.7.1 Irish wind data
+6.7.2 Pacific Ocean wind data
+6.7.3 Numerical experiments based on the Irish
+wind data
+6.7.4 Numerical experiments on the test for separability
+for data on a grid
+6.7.5 Taylor’s hypothesis
+6.8 Nonstationary space–time covariance models
+
+123
+123
+124
+125
+126
+127
+128
+130
+132
+133
+139
+141
+142
+144
+145
+147
+
+7 Spatial point patterns
+7.1 The Poisson process and spatial randomness
+7.2 Inhibition models
+7.3 Clustered models
+
+149
+150
+156
+158
+
+8
+
+167
+169
+170
+171
+173
+173
+176
+177
+
+Isotropy for spatial point patterns
+8.1 Some large sample results
+8.2 A test for isotropy
+8.3 Practical issues
+8.4 Numerical results
+8.4.1 Poisson cluster processes
+8.4.2 Simple inhibition processes
+8.5 An application to leukemia data
+
+9 Multivariate spatial and spatio-temporal models
+9.1 Cokriging
+9.2 An alternative to cokriging
+
+181
+183
+186
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 11 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+viii
+
+CONTENTS
+
+9.3
+
+9.4
+
+9.5
+
+9.6
+9.7
+
+9.2.1 Statistical model
+9.2.2 Model fitting
+9.2.3 Prediction
+9.2.4 Validation
+Multivariate covariance functions
+9.3.1 Variogram function or covariance function?
+9.3.2 Intrinsic correlation, separable models
+9.3.3 Coregionalization and kernel convolution
+models
+Testing and assessing intrinsic correlation
+9.4.1 Testing procedures for intrinsic correlation and
+symmetry
+9.4.2 Determining the order of a linear model of
+coregionalization
+9.4.3 Covariance estimation
+Numerical experiments
+9.5.1 Symmetry
+9.5.2 Intrinsic correlation
+9.5.3 Linear model of coregionalization
+A data application to pollutants
+Discussion
+
+10 Resampling for correlated observations
+10.1 Independent observations
+10.1.1 U-statistics
+10.1.2 The jackknife
+10.1.3 The bootstrap
+10.2 Other data structures
+10.3 Model-based bootstrap
+10.3.1 Regression
+10.3.2 Time series: autoregressive models
+10.4 Model-free resampling methods
+10.4.1 Resampling for stationary dependent
+observations
+10.4.2 Block bootstrap
+10.4.3 Block jackknife
+10.4.4 A numerical experiment
+10.5 Spatial resampling
+10.5.1 Model-based resampling
+10.5.2 Monte Carlo maximum likelihood
+
+187
+188
+191
+192
+194
+195
+196
+197
+198
+201
+202
+204
+205
+205
+207
+209
+209
+213
+215
+218
+218
+220
+221
+224
+225
+225
+227
+228
+230
+232
+233
+233
+236
+237
+238
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 12 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+CONTENTS
+
+ix
+
+10.6 Model-free spatial resampling
+10.6.1 A spatial numerical experiment
+10.6.2 Spatial bootstrap
+10.7 Unequally spaced observations
+
+240
+244
+246
+246
+
+Bibliography
+
+251
+
+Index
+
+263
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 13 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 14 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+Preface
+The fields of spatial data and spatio-temporal data have expanded greatly
+over the previous 20 years. This has occurred as the amount of spatial and
+spatio-temporal data has increased. One main tool in spatial prediction
+is the covariance function or the variogram. Given these functions,
+we know how to make optimal predictions of quantities of interest at
+unsampled locations. In practice, these covariance functions are unknown
+and need to be estimated from sample data. Covariance functions and their
+estimation is a subset of the field of geostatistics. Several previous texts
+in geostatistics consider these topics in great detail, specifically those of
+Cressie (1993), Chiles and Delfiner (1999), Diggle and Ribeiro (2007),
+Isaaks and Srivastava (1989), and Stein (1999).
+A common assumption on variogram or covariance functions is that
+they are isotropic, that is, not direction dependent. For spatio-temporal
+covariance functions, a common assumption is that the spatial and
+temporal covariances are separable. For multivariate spatial observations,
+a common assumption is intrinsic correlation; that is, that the variable
+correlations and spatial correlations are separable. All these types of
+assumptions make models simpler, and thus aid in effective parameter
+estimation in these covariance models. Much of this book details the
+effects of these assumptions, and addresses methods to assess the
+appropriateness of such assumptions for these various data structures.
+Chapters 1–3 are an introduction to the topics of stationarity, spatial
+prediction, variogram and covariance models, and estimation for these
+models. Chapter 4 gives a brief survey of spatial models, highlighting the
+Gaussian case and the binary data setting and the different methodologies
+for these two data structures. Chapter 5 discusses the assumption of
+isotropy for spatial covariances, and methods to assess and correct
+for anisotropies; while Chapter 6 discusses models for spatio-temporal
+covariances and assessment of symmetry and separability assumptions.
+Chapter 7 serves as an introduction to spatial point patterns. In this chapter
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 15 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+xii
+
+PREFACE
+
+we discuss testing for spatial randomness and models for both regular and
+clustered point patterns. These and further topics in the analysis of point
+patterns can be found in, for example, Diggle (2003) or Illian et al. (2008).
+The isotropy assumption for point pattern models has not been as often
+addressed as in the geostatistical setting. Chapter 8 details methods for
+testing for isotropy based on spatial point pattern observations. Chapter 9
+considers models for multivariate spatial and spatio-temporal observations
+and covariance functions for these data. Due to spatial correlations and
+unwieldy likelihoods in the spatial setting, many statistics are complicated.
+In particular, this means that variances and other distributional properties
+are difficult to derive analytically. Resampling methodology can greatly
+aid in estimating these quantities. For this reason, Chapter 10 gives some
+background and details on resampling methodology for independent, time
+series, and spatial observations.
+The first four chapters and Chapters 7 and 10 of this book are relatively
+non-technical, and any necessary technical items should be accessible on
+the way. Chapters 5, 6, 8, and 9 often make reference to large sample
+theory, but the basic methodology can be followed without reference
+to these large sample results. The chapters that address the testing of
+various assumptions of covariance functions, Chapters 5, 6, 8, and 9,
+often rely on a common testing approach. This approach is repeated
+separately, to some extent, within each of these chapters. Hopefully, this
+will aid the data analyst who may be interested in only one or two of
+the data structures addressed in these chapters. There are no exercises
+given at the end of chapters. It is hoped that some of the details within
+the chapters will lend themselves to further exploration, if desired, for an
+instructor. All data analyses have been carried out using the R language,
+and various R packages. I have not listed any specific packages, as the
+continual growth and improvement of these packages would make this
+inappropriate. Furthermore, as R is freeware, users can experiment, and
+find the software they are most comfortable with.
+This book introduces spatial covariance models and discusses their
+importance in making predictions. Whenever building models based on
+data, a key component is to assess the validity of any model assumptions. It
+is hoped that this book shows how this can be done, and hopefully suggests
+further methodology to expand the applicability of such assessments.
+The content of this book could never have come into being without
+the benefits of associations with mentors, colleagues, collaborators, and
+students. Specifically, I greatly appreciate Ed Carlstein and Martin Tanner
+for their imparting of wisdom and experience to me when I was a student.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 16 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+PREFACE
+
+xiii
+
+I greatly thank colleagues, with whom many of the results in this
+book have been obtained. Specifically, I thank Tanya Apanosovich, Jim
+Calvin, Ray Carroll, Marc Genton, Yongtao Guan, Bo Li, Johan Lim,
+Arnab Maity, Dimitris Politis, Gad Ritvo, and Michael Speed for their
+collaborative efforts over the years. I also thank Professor Christopher K.
+Wikle for the use of the Pacific Ocean wind-speed data in Chapters 5 and
+6, and Professor Sue Carrozza for use of the leukemia data in Chapter 8.
+Lastly, I sincerely appreciate the loving aid of my wife, Aviva Sherman,
+who provided the utmost emotional and technical support in the writing of
+this book.
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 17 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 18 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+1
+
+Introduction
+
+Spatial statistics, like all branches of statistics, is the process of learning
+from data. Many of the questions that arise in spatial analyses are common
+to all areas of statistics. Namely,
+i. What are the phenomena under study.
+ii. What are the relevant data and how should it be collected.
+iii. How should we analyze the data after it is collected.
+iv. How can we draw inferences from the data collected to the
+phenomena under study.
+The way these questions are answered depends on the type of
+phenomena under study. In the spatial or spatio-temporal setting, these
+issues are typically addressed in certain ways. We illustrate this from the
+following study of phosphorus measurements in shrimp ponds.
+Figure 1.1 gives the locations of phosphorus measurements in a
+300 m  100 m pond in a Texas shrimp farm.
+i. The phenomena under study are:
+a. Are the observed measurements sufficient to measure total
+phosphorus in the pond? What can be gained in precision by
+further sampling?
+b. What are the levels of phosphorus at unsampled locations in the
+pond, and how can we predict them?
+Spatial Statistics and Spatio-Temporal Data: Covariance Functions and Directional Properties
+© 2011 John Wiley & Sons, Ltd
+
+Michael Sherman
+
+i
+
+i
+i
+
+i
+
+
+
+=== PDF PAGE 19 | HEAD: i | i | i ===
+i
+
+i
+
+i
+
+i
+
+SPATIAL STATISTICS AND SPATIO-TEMPORAL DATA
+
+50
+20
+
+30
+
+40
+
+y (meters)
+
+60
+
+70
+
+80
+
+2
+
+0
+
+Figure 1.1
+
+50
+
+100
+
+150
+200
+x (meters)
+
+250
+
+300
+
+Sampling locations of phosphorus measurements.
+
+c. How does the phosphorus level at one location relate to the
+amount at another location?
+d. Does this relationship depend only on distance or also on
+direction?
+ii. The relevant data that are collected are as follows: a total of
+n D 103 samples were collected from the top 10 cm of the soil
+from each pond by a core sampler with a 2.5 cm diameter. We see
+15 equidistant samples on the long edge (300 m), and 5 equidistant
+samples from the short edge (100 m). Additionally, 14 samples
+were taken from each of the shallow and deep edges of each pond.
+The 14 samples were distributed in a cross shape. Two of the sides
+of the cross consist of samples at distances of 1, 5, 10, and 15 m
+from the center while the remaining two have samples at 1, 5, and
+10 m from the center.
+iii. The analysis of the data shows that the 14 samples in each of
+the two cross patterns turn out to be very important for both the
+analysis, (iii), and inferences, (iv), drawn from these data. This
+will be discussed further in Section 3.5.
+
+i
+
+i
+i
+
+i
+
+

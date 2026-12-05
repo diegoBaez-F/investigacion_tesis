@@ -1,0 +1,5 @@
+C1-U01-01 | Con la misma masa ideal 10, las selecciones producen 7 y 12.
+C1-U01-02 | Media temporal 20; ponderada por caudal 25; perfiles distintos con igual agregado.
+C1-U01-03 | En bloques de duraciones 1 y 2, el promedio total es 70/3.
+C1-U01-05 | Marginales idénticas con conjuntas distintas; las tres parejas anticoincidentes son incompatibles.
+C1-U01-06/07 | Añadir una covariable refina la partición; la concentración al cierre es ajena a la historia disponible hasta su entrega.

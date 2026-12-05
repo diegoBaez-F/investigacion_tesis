@@ -1,0 +1,1256 @@
+=== PDF PAGE 4 | HEAD: INTRODUCTION TO | ENVIRONMENTAL DATA SCIENCE | William W. Hsieh | University of British Columbia ===
+INTRODUCTION TO
+ENVIRONMENTAL DATA SCIENCE
+
+William W. Hsieh
+University of British Columbia
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 5 | HEAD: Shaftesbury Road, Cambridge CB2 8EA, United Kingdom | One Liberty Plaza, 20th Floor, New York, NY 10006, USA | ===
+Shaftesbury Road, Cambridge CB2 8EA, United Kingdom
+One Liberty Plaza, 20th Floor, New York, NY 10006, USA
+477 Williamstown Road, Port Melbourne, VIC 3207, Australia
+314–321, 3rd Floor, Plot 3, Splendor Forum, Jasola District Centre,
+New Delhi – 110025, India
+103 Penang Road, #05–06/07, Visioncrest Commercial, Singapore 238467
+Cambridge University Press is part of Cambridge University Press & Assessment,
+a department of the University of Cambridge.
+We share the University’s mission to contribute to society through the pursuit of
+education, learning and research at the highest international levels of excellence.
+www.cambridge.org
+Information on this title: www.cambridge.org/9781107065550
+c William W. Hsieh 2023
+This publication is in copyright. Subject to statutory exception
+and to the provisions of relevant collective licensing agreements,
+no reproduction of any part may take place without the written
+permission of Cambridge University Press & Assessment.
+First published 2023
+Printed in the United Kingdom by TJ Books Limited, Padstow Cornwall
+A catalogue record for this publication is available from the British Library
+Library of Congress Cataloging-in-Publication data
+Names: Hsieh, William Wei, 1955– author.
+Title: Introduction to environmental data science / William W. Hsieh.
+Description: New York : Cambridge University Press, 2023. |
+Includes bibliographical references and index.
+Identifiers: LCCN 2022054278 | ISBN 9781107065550 (hardback)
+Subjects: LCSH: Environmental sciences–Data processing. | Environmental
+protection–Data processing. | Environmental management–Data processing. |
+Machine learning.
+Classification: LCC GE45.D37 H74 2023 | DDC 363.700285–dc23/eng20221219
+LC record available at https://lccn.loc.gov/2022054278
+ISBN 978-1-107-06555-0
+
+Hardback
+
+Cambridge University Press & Assessment has no responsibility for the persistence
+or accuracy of URLs for external or third-party internet websites referred to in this
+publication and does not guarantee that any content on such websites is, or will
+remain, accurate or appropriate.
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 6 | HEAD: Contents | Preface | Page xv | Notation Used . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . xviii ===
+Contents
+Preface
+Page xv
+Notation Used . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . xviii
+List of Abbreviations . . . . . . . . . . . . . . . . . . . . . . . . . . xix
+1 Introduction
+1.1 Statistics and Machine Learning A
+. . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . .
+1.2 Environmental Data Science A
+1.3 A Simple Example of Curve Fitting A
+. . . . . . . . . . . . .
+1.4 Main Types of Data Problems A
+. . . . . . . . . . . . . . . .
+1.4.1 Supervised Learning A . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . .
+1.4.2 Unsupervised Learning A
+1.4.3 Reinforced Learning A
+. . . . . . . . . . . . . . . . .
+1.5 Curse of Dimensionality A . . . . . . . . . . . . . . . . . . . .
+
+1
+1
+6
+9
+12
+15
+16
+17
+17
+
+2 Basics
+19
+2.1 Data Types A . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+2.2 Probability A
+. . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+. . . . . . . . . . . . . . . . . . . . . . 22
+2.3 Probability Density A
+2.4 Expectation and Mean A
+. . . . . . . . . . . . . . . . . . . . 24
+2.5 Variance and Standard Deviation A
+. . . . . . . . . . . . . . 25
+2.6 Covariance A
+. . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+2.7 Online Algorithms for Mean, Variance and Covariance C . . . 27
+2.8 Median and Median Absolute Deviation A . . . . . . . . . . . 29
+2.9 Quantiles A
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+2.10 Skewness and Kurtosis B . . . . . . . . . . . . . . . . . . . . . 32
+2.11 Correlation A
+. . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+2.11.1 Pearson Correlation A
+. . . . . . . . . . . . . . . . . . 33
+. . . . . . . . . . . . . . . . . . . 36
+2.11.2 Serial Correlation A
+2.11.3 Spearman Rank Correlation A
+. . . . . . . . . . . . . 38
+2.11.4 Kendall Rank Correlation A
+. . . . . . . . . . . . . . 39
+2.11.5 Biweight Midcorrelation B . . . . . . . . . . . . . . . . 40
+2.12 Exploratory Data Analysis A
+. . . . . . . . . . . . . . . . . . 41
+2.12.1 Histograms A
+. . . . . . . . . . . . . . . . . . . . . . . 41
+2.12.2 Quantile–Quantile (Q–Q) Plots B
+. . . . . . . . . . . 42
+v
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 7 | HEAD: vi | Contents | 2.12.3 Boxplots A | . . . . . . . . . . . . . . . . . . . . . . . . | 2.13 Mahalanobis Distanc ===
+vi
+
+Contents
+2.12.3 Boxplots A
+. . . . . . . . . . . . . . . . . . . . . . . .
+2.13 Mahalanobis Distance A
+. . . . . . . . . . . . . . . . . . . . .
+2.13.1 Mahalanobis Distance and Principal Component Analysis
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+B
+2.14 Bayes Theorem A . . . . . . . . . . . . . . . . . . . . . . . . .
+2.15 Classification A
+. . . . . . . . . . . . . . . . . . . . . . . . . .
+2.16 Clustering A
+. . . . . . . . . . . . . . . . . . . . . . . . . . .
+2.17 Information Theory B
+. . . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . . . . . .
+2.17.1 Entropy B
+2.17.2 Joint Entropy and Conditional Entropy B
+. . . . . .
+. . . . . . . . . . . . . . . . . . .
+2.17.3 Relative Entropy B
+2.17.4 Mutual Information B
+. . . . . . . . . . . . . . . . . .
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+45
+47
+47
+49
+52
+54
+56
+58
+59
+60
+61
+62
+
+3 Probability Distributions
+65
+. . . . . . . . . . . . . . . . . . . . . 66
+3.1 Binomial Distribution A
+3.2 Poisson Distribution B
+. . . . . . . . . . . . . . . . . . . . . . 68
+3.3 Multinomial Distribution B
+. . . . . . . . . . . . . . . . . . . 68
+3.4 Gaussian Distribution A
+. . . . . . . . . . . . . . . . . . . . . 69
+3.5 Maximum Likelihood Estimation A . . . . . . . . . . . . . . . 73
+3.6 Multivariate Gaussian Distribution B . . . . . . . . . . . . . . 75
+. . . . . 77
+3.7 Conditional and Marginal Gaussian Distributions C
+3.8 Gamma Distribution B . . . . . . . . . . . . . . . . . . . . . . 78
+3.9 Beta Distribution B
+. . . . . . . . . . . . . . . . . . . . . . . 80
+. . . . . . . . . . . . . . . . . . . . 82
+3.10 Von Mises Distribution C
+3.11 Extreme Value Distributions C
+. . . . . . . . . . . . . . . . . 83
+. . . . . . . . . . . . . . . . . . . 86
+3.12 Gaussian Mixture Model B
+3.12.1 Expectation–Maximization (EM) Algorithm B
+. . . . 90
+3.13 Kernel Density Estimation B
+. . . . . . . . . . . . . . . . . . 91
+3.14 Re-expressing Data A
+. . . . . . . . . . . . . . . . . . . . . . 93
+3.15 Student t-distribution B
+. . . . . . . . . . . . . . . . . . . . . 95
+3.16 Chi-squared Distribution B
+. . . . . . . . . . . . . . . . . . . 97
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 99
+4 Statistical Inference
+101
+4.1 Hypothesis Testing A . . . . . . . . . . . . . . . . . . . . . . . 101
+4.2 Student t-test A
+. . . . . . . . . . . . . . . . . . . . . . . . . 104
+4.2.1 One-Sample t-test A
+. . . . . . . . . . . . . . . . . . 105
+4.2.2 Independent Two-Sample t-test A
+. . . . . . . . . . . 105
+4.2.3 Dependent t-test for Paired Samples A
+. . . . . . . . 107
+4.2.4 Serial Correlation A
+. . . . . . . . . . . . . . . . . . . 107
+4.2.5 Significance Test for Correlation A
+. . . . . . . . . . . 109
+4.3 Non-parametric Alternatives to t-test B
+. . . . . . . . . . . . 111
+4.3.1 Wilcoxon–Mann–Whitney Test C
+. . . . . . . . . . . 111
+4.3.2 Wilcoxon Signed-Rank Test C
+. . . . . . . . . . . . . 114
+4.4 Confidence Interval A
+. . . . . . . . . . . . . . . . . . . . . . 115
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 8 | HEAD: Contents | vii | 4.4.1 Confidence Interval for Population Mean B | . . . . . . 116 ===
+Contents
+
+vii
+
+4.4.1 Confidence Interval for Population Mean B
+. . . . . . 116
+4.4.2 Confidence Interval for Correlation B
+. . . . . . . . . 118
+4.5 Goodness-of-Fit Tests B
+. . . . . . . . . . . . . . . . . . . . . 119
+. . . . . . . . . 119
+4.5.1 One-Sample Goodness-of-Fit Tests B
+4.5.2 Two-Sample Goodness-of-Fit Tests B
+. . . . . . . . . 121
+4.6 Test of Variances B . . . . . . . . . . . . . . . . . . . . . . . . 124
+4.7 Mann–Kendall Trend Test B
+. . . . . . . . . . . . . . . . . . 125
+4.8 Bootstrapping A
+. . . . . . . . . . . . . . . . . . . . . . . . . 126
+4.9 Field Significance B
+. . . . . . . . . . . . . . . . . . . . . . . 131
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 134
+5 Linear Regression
+137
+. . . . . . . . . . . . . . . . . . . 137
+5.1 Simple Linear Regression A
+. . . . . . . . . . . . . 139
+5.1.1 Partition of Sums of Squares A
+5.1.2 Confidence Interval for Regression Parameters B
+. . . 141
+5.1.3 Confidence Interval and Prediction Interval for the
+. . . . . . . . . . . . . . . . . . 143
+Response Variable B
+5.1.4 Serial Correlation B
+. . . . . . . . . . . . . . . . . . . 144
+5.2 Multiple Linear Regression A
+. . . . . . . . . . . . . . . . . . 145
+. . . . . . . . . . . . . . . 147
+5.2.1 Gauss–Markov Theorem B
+5.2.2 Partition of Sums of Squares B
+. . . . . . . . . . . . . 148
+. . . . . . . . . . . . . . . 148
+5.2.3 Standardized Predictors A
+5.2.4 Analysis of Variance (ANOVA) B
+. . . . . . . . . . . 149
+5.2.5 Confidence and Prediction Intervals B
+. . . . . . . . . 151
+. . . . . . . . . . . . . . . . 153
+5.3 Multivariate Linear Regression B
+5.4 Online Learning with Linear Regression C
+. . . . . . . . . . . 154
+. . . . . . . . . . . . . . . . 156
+5.5 Circular and Categorical Data A
+5.6 Predictor Selection C . . . . . . . . . . . . . . . . . . . . . . . 158
+5.7 Ridge Regression B . . . . . . . . . . . . . . . . . . . . . . . . 161
+5.8 Lasso C
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 165
+5.9 Quantile Regression C
+. . . . . . . . . . . . . . . . . . . . . . 167
+5.10 Generalized Least Squares C . . . . . . . . . . . . . . . . . . . 168
+5.10.1 Optimal Fingerprinting in Climate Change C
+. . . . . 170
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 170
+6 Neural Networks
+173
+6.1 McCulloch and Pitts Model B . . . . . . . . . . . . . . . . . . 174
+6.2 Perceptrons A . . . . . . . . . . . . . . . . . . . . . . . . . . . 175
+6.2.1 Limitation of Perceptrons B
+. . . . . . . . . . . . . . 178
+6.3 Multi-layer Perceptrons A
+. . . . . . . . . . . . . . . . . . . . 180
+6.3.1 Comparison with Polynomials B
+. . . . . . . . . . . . 185
+6.3.2 Hidden Neurons A
+. . . . . . . . . . . . . . . . . . . . 186
+6.3.3 Monotonic Multi-layer Perceptron Model C
+. . . . . . 187
+6.4 Extreme Learning Machines A
+. . . . . . . . . . . . . . . . . 189
+6.4.1 Online Learning B
+. . . . . . . . . . . . . . . . . . . . 193
+6.4.2 Random Vector Functional Link C
+. . . . . . . . . . . 194
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 9 | HEAD: viii | Contents | 6.5 | 6.6 ===
+viii
+
+Contents
+6.5
+6.6
+
+Radial Basis Functions B
+. . . . . . . . . . . . . . . . . . . . 195
+Modelling Conditional Distributions B
+. . . . . . . . . . . . . 199
+6.6.1 Mixture Density Network B
+. . . . . . . . . . . . . . 201
+6.7 Quantile Regression C
+. . . . . . . . . . . . . . . . . . . . . . 204
+6.8 Historical Development of NN in Environmental Science B . . 207
+6.8.1 Remote Sensing B
+. . . . . . . . . . . . . . . . . . . . 208
+6.8.2 Hydrology B
+. . . . . . . . . . . . . . . . . . . . . . . 212
+6.8.3 Atmospheric Science B
+. . . . . . . . . . . . . . . . . 213
+6.8.4 Oceanography B
+. . . . . . . . . . . . . . . . . . . . . 213
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 214
+7 Non-linear Optimization
+216
+7.1 Extrema and Saddle Points A
+. . . . . . . . . . . . . . . . . . 216
+7.2 Gradient Vector in Optimization A
+. . . . . . . . . . . . . . . 219
+. . . . . . . . . . . . . . . . . . . . . . . 221
+7.3 Back-Propagation B
+7.4 Training Protocol A
+. . . . . . . . . . . . . . . . . . . . . . . 224
+7.5 Gradient Descent Method A . . . . . . . . . . . . . . . . . . . 225
+7.6 Stochastic Gradient Descent B
+. . . . . . . . . . . . . . . . . 227
+7.7 Conjugate Gradient Method C
+. . . . . . . . . . . . . . . . . 229
+7.8 Quasi-Newton Methods C
+. . . . . . . . . . . . . . . . . . . . 232
+. . . . . . . . . . . . . . 234
+7.9 Non-linear Least Squares Methods C
+7.10 Evolutionary Algorithms B
+. . . . . . . . . . . . . . . . . . . 236
+7.11 Hill Climbing C . . . . . . . . . . . . . . . . . . . . . . . . . . 238
+. . . . . . . . . . . . . . . . . . . . . . . 239
+7.12 Genetic Algorithm C
+7.13 Differential Evolution C
+. . . . . . . . . . . . . . . . . . . . . 241
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 244
+8 Learning and Generalization
+245
+. . . . . . . 245
+8.1 Mean Squared Error and Maximum Likelihood A
+8.2 Objective Functions and Robustness A . . . . . . . . . . . . . 247
+8.3 Variance and Bias Errors A
+. . . . . . . . . . . . . . . . . . . 250
+8.4 Regularization A
+. . . . . . . . . . . . . . . . . . . . . . . . . 251
+8.4.1 Weight Penalty A
+. . . . . . . . . . . . . . . . . . . . 251
+8.4.2 Early Stopping A
+. . . . . . . . . . . . . . . . . . . . 254
+8.5 Cross-Validation A
+. . . . . . . . . . . . . . . . . . . . . . . . 255
+8.6 Hyperparameter Tuning A . . . . . . . . . . . . . . . . . . . . 258
+8.7 Ensemble Methods A . . . . . . . . . . . . . . . . . . . . . . . 261
+8.7.1 Bagging A
+. . . . . . . . . . . . . . . . . . . . . . . . 263
+8.7.2 Error of Ensemble B
+. . . . . . . . . . . . . . . . . . . 263
+8.7.3 Unequal Weighting of Ensemble Members C
+. . . . . 266
+8.7.4 Stacking C
+. . . . . . . . . . . . . . . . . . . . . . . . 268
+8.8 Dropout B . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 269
+8.9 Maximum Norm Constraint B . . . . . . . . . . . . . . . . . . 271
+8.10 Bayesian Model Selection B
+. . . . . . . . . . . . . . . . . . . 272
+8.11 Information Criterion B
+. . . . . . . . . . . . . . . . . . . . . 273
+. . . . . . . . . . . 273
+8.11.1 Bayesian Information Criterion C
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 10 | HEAD: Contents | ix | 8.11.2 Akaike Information Criterion C | . . . . . . . . . . . . 275 ===
+Contents
+
+ix
+
+8.11.2 Akaike Information Criterion C
+. . . . . . . . . . . . 275
+8.12 Bayesian Model Averaging C
+. . . . . . . . . . . . . . . . . . 278
+8.13 Interpretable ML C . . . . . . . . . . . . . . . . . . . . . . . . 280
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 281
+9 Principal Components and Canonical Correlation
+283
+9.1 Principal Component Analysis (PCA) A
+. . . . . . . . . . . . 283
+9.1.1 Geometric Approach to PCA A
+. . . . . . . . . . . . 284
+9.1.2 Eigenvector Approach to PCA A
+. . . . . . . . . . . . 284
+. . . . . . . . . . . . . . . 288
+9.1.3 Real and Complex Data C
+9.1.4 Orthogonality Relations A
+. . . . . . . . . . . . . . . 289
+9.1.5 PCA of the Tropical Pacific Climate Variability A
+. . 290
+. . . . . . . . . . 298
+9.1.6 Scaling the PCs and Eigenvectors A
+9.1.7 Degeneracy of Eigenvalues A
+. . . . . . . . . . . . . . 299
+. . . . . . . . . . . . 299
+9.1.8 A Smaller Covariance Matrix A
+9.1.9 How Many Modes to Retain B
+. . . . . . . . . . . . . 300
+9.1.10 Temporal and Spatial Mean Removal B
+. . . . . . . . 302
+9.1.11 Singular Value Decomposition B
+. . . . . . . . . . . . 302
+9.1.12 Missing Data C
+. . . . . . . . . . . . . . . . . . . . . 304
+9.2 Rotated PCA B . . . . . . . . . . . . . . . . . . . . . . . . . . 305
+. . . . . . . . . . . . . . . . . . . 308
+9.2.1 E-frame Rotation B
+9.2.2 A-frame Rotation B
+. . . . . . . . . . . . . . . . . . . 311
+9.2.3 Advantages and Disadvantages of Rotation A
+. . . . 315
+9.3 PCA for Two-Dimensional Vectors C . . . . . . . . . . . . . . 317
+9.4 Canonical Correlation Analysis (CCA) B . . . . . . . . . . . . 320
+. . . . . . . . . . . . . . . . . . . . . 320
+9.4.1 CCA Theory B
+9.4.2 Pre-filter with PCA B
+. . . . . . . . . . . . . . . . . . 324
+9.5 Maximum Covariance Analysis B
+. . . . . . . . . . . . . . . . 326
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 327
+10 Unsupervised Learning
+330
+10.1 Clustering B . . . . . . . . . . . . . . . . . . . . . . . . . . . . 330
+10.1.1 Distance Measure B
+. . . . . . . . . . . . . . . . . . . 331
+10.1.2 Model Evaluation B
+. . . . . . . . . . . . . . . . . . . 332
+10.2 Non-hierarchical Clustering B
+. . . . . . . . . . . . . . . . . . 337
+10.2.1 K -means Clustering B
+. . . . . . . . . . . . . . . . . 337
+10.2.2 Nucleated Agglomerative Clustering C
+. . . . . . . . 338
+10.2.3 Gaussian Mixture Model C
+. . . . . . . . . . . . . . . 339
+10.3 Hierarchical Clustering C
+. . . . . . . . . . . . . . . . . . . . 339
+10.4 Self-Organizing Map C . . . . . . . . . . . . . . . . . . . . . . 343
+10.4.1 Applications of SOM C
+. . . . . . . . . . . . . . . . . 345
+10.5 Autoencoder A
+. . . . . . . . . . . . . . . . . . . . . . . . . . 347
+10.6 Non-linear Principal Component Analysis B
+. . . . . . . . . . 349
+10.6.1 Overfitting C
+. . . . . . . . . . . . . . . . . . . . . . . 358
+10.6.2 Closed Curves C
+. . . . . . . . . . . . . . . . . . . . . 360
+. . . 363
+10.7 Other Non-linear Dimensionality Reduction Methods C
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 11 | HEAD: x | Contents | 10.8 Non-linear Canonical Correlation Analysis C | . . . . . . . . . 365 | Exercises . . . . .  ===
+x
+
+Contents
+10.8 Non-linear Canonical Correlation Analysis C
+. . . . . . . . . 365
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 369
+
+11 Time Series
+372
+11.1 Fourier Analysis A
+. . . . . . . . . . . . . . . . . . . . . . . . 372
+. . . . . . . . . . . . . . . . . . . . . 373
+11.1.1 Fourier Series A
+11.1.2 Discrete Fourier Transform A
+. . . . . . . . . . . . . 374
+. . . . . . . . 375
+11.1.3 Continuous-Time Fourier Transform B
+11.1.4 Discrete-Time Fourier Transform B
+. . . . . . . . . . 376
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . 376
+11.2 Windows A
+11.3 Spectrum A
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . 379
+. . . . . . . . . . . . . 380
+11.3.1 Effects of Window Functions A
+11.3.2 Trend Removal A
+. . . . . . . . . . . . . . . . . . . . 382
+11.3.3 Nyquist Frequency and Aliasing A
+. . . . . . . . . . . 382
+. . . . . . . . . . . . . . . 384
+11.3.4 Smoothing the Spectrum A
+11.3.5 Confidence Interval B
+. . . . . . . . . . . . . . . . . . 385
+11.3.6 Examples B
+. . . . . . . . . . . . . . . . . . . . . . . 385
+. . . . . . . . . . . . . . . . 386
+11.3.7 Fast Fourier Transform B
+11.3.8 Relation with Auto-covariance B
+. . . . . . . . . . . . 387
+. . . . . . . . . . 387
+11.3.9 Rotary Spectrum for 2-D Vectors C
+11.3.10 Wavelets C
+. . . . . . . . . . . . . . . . . . . . . . . . 390
+. . . . . . . . . . . . . . . . . . . . . . . . 393
+11.4 Cross-Spectrum B
+11.5 Filtering A
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . 395
+11.5.1 Periodic Signals A
+. . . . . . . . . . . . . . . . . . . . 396
+. . . . . . . . . . . . . . . . . . . . . . 397
+11.5.2 Ideal Filters A
+11.5.3 Finite Impulse Response Filters B
+. . . . . . . . . . . 398
+11.6 Averaging A . . . . . . . . . . . . . . . . . . . . . . . . . . . . 401
+11.6.1 Moving Average Filters A
+. . . . . . . . . . . . . . . . 402
+11.6.2 Grid-Scale Noise B
+. . . . . . . . . . . . . . . . . . . 402
+11.6.3 Linearization from Time-Averaging B
+. . . . . . . . . 404
+11.7 Singular Spectrum Analysis B . . . . . . . . . . . . . . . . . . 405
+11.7.1 Multichannel Singular Spectrum Analysis B
+. . . . . 407
+11.8 Auto-regressive Process B
+. . . . . . . . . . . . . . . . . . . . 410
+11.8.1 AR(p) Process B
+. . . . . . . . . . . . . . . . . . . . 411
+. . . . . . . . . . . . . . . . . . . . . 412
+11.8.2 AR(1) Process B
+11.8.3 AR(2) Process C
+. . . . . . . . . . . . . . . . . . . . . 413
+11.9 Box–Jenkins Models C
+. . . . . . . . . . . . . . . . . . . . . . 414
+11.9.1 Moving Average (MA) Process C
+. . . . . . . . . . . 414
+11.9.2 Auto-regressive Moving Average (ARMA) Model C
+. 414
+11.9.3 Auto-regressive Integrated Moving Average
+(ARIMA) Model C . . . . . . . . . . . . . . . . . . . . 415
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 416
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 12 | HEAD: Contents | xi | 12 Classification | 418 ===
+Contents
+
+xi
+
+12 Classification
+418
+. . . . . . . . . . . . . . . . . 419
+12.1 Linear Discriminant Analysis A
+12.1.1 Fisher Linear Discriminant B
+. . . . . . . . . . . . . . 421
+12.2 Logistic Regression A
+. . . . . . . . . . . . . . . . . . . . . . 424
+12.2.1 Multiclass Logistic Regression B
+. . . . . . . . . . . . 425
+. . . . . . . . . . . . . . . . . . . . . 427
+12.3 Naive Bayes Classifier B
+12.4 K -nearest Neighbours B
+. . . . . . . . . . . . . . . . . . . . . 428
+. . . . . . . . . . . . 430
+12.5 Extreme Learning Machine Classifier A
+. . . . . . . . . . . . . . . . . . . . . . . . . 432
+12.6 Cross-Entropy A
+12.7 Multi-layer Perceptron Classifier A
+. . . . . . . . . . . . . . . 434
+12.8 Class Imbalance A
+. . . . . . . . . . . . . . . . . . . . . . . . 436
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 438
+13 Kernel Methods
+440
+13.1 From Neural Networks to Kernel Methods B . . . . . . . . . . 441
+. . . . . . 442
+13.2 Primal and Dual Solutions for Linear Regression B
+13.3 Kernels B
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 444
+13.4 Kernel Ridge Regression B . . . . . . . . . . . . . . . . . . . . 448
+13.5 Advantages and Disadvantages B
+. . . . . . . . . . . . . . . . 449
+. . . . . . . . . . . . . . . . . . . . . . 451
+13.6 Pre-image Problem C
+13.7 Support Vector Machines (SVM) B
+. . . . . . . . . . . . . . . 453
+. . . . . . . . . . . . . . . 454
+13.7.1 Linearly Separable Case B
+13.7.2 Linearly Non-separable Case B
+. . . . . . . . . . . . . 458
+13.7.3 Non-linear Classification by SVM B
+. . . . . . . . . . 460
+13.7.4 Multi-class Classification by SVM C
+. . . . . . . . . . 461
+. . . . . . . . . . . . . . 462
+13.7.5 Support Vector Regression C
+13.8 Gaussian Processes B . . . . . . . . . . . . . . . . . . . . . . . 463
+13.8.1 Learning the Hyperparameters B
+. . . . . . . . . . . 466
+13.8.2 Other Common Kernels C
+. . . . . . . . . . . . . . . 467
+13.9 Kernel Principal Component Analysis C
+. . . . . . . . . . . . 469
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 471
+14 Decision Trees, Random Forests and Boosting
+473
+14.1 Classification and Regression Trees (CART) A
+. . . . . . . . 474
+14.1.1 Relative Importance of Predictors B
+. . . . . . . . . . 479
+14.1.2 Surrogate Splits B
+. . . . . . . . . . . . . . . . . . . . 480
+14.2 Random Forests A
+. . . . . . . . . . . . . . . . . . . . . . . . 482
+14.2.1 Extremely Randomized Trees (Extra Trees) B
+. . . . 487
+14.3 Boosting A
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . 487
+14.3.1 Gradient Boosting B
+. . . . . . . . . . . . . . . . . . 488
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 492
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 13 | HEAD: xii | Contents | 15 Deep Learning | 494 ===
+xii
+
+Contents
+
+15 Deep Learning
+494
+15.1 Transfer Learning A
+. . . . . . . . . . . . . . . . . . . . . . . 498
+15.2 Convolutional Neural Network B
+. . . . . . . . . . . . . . . . 499
+. . . . . . . . . . . . . . . . 499
+15.2.1 Convolution Operation B
+15.2.2 Pooling B
+. . . . . . . . . . . . . . . . . . . . . . . . . 502
+15.2.3 AlexNet B
+. . . . . . . . . . . . . . . . . . . . . . . . 503
+15.2.4 Residual Neural Network (ResNet) B
+. . . . . . . . . 505
+15.2.5 Data Augmentation C
+. . . . . . . . . . . . . . . . . . 506
+15.2.6 Applications in Environment Science B
+. . . . . . . . 506
+. . . . . . . . . . . . . . . . . . 507
+15.3 Encoder–Decoder Network B
+15.3.1 U-net B
+. . . . . . . . . . . . . . . . . . . . . . . . . . 508
+15.4 Time Series C . . . . . . . . . . . . . . . . . . . . . . . . . . . 510
+. . . . 510
+15.4.1 Long Short-Term Memory (LSTM) Network C
+. . . . . . . . . . 513
+15.4.2 Temporal Convolutional Network C
+15.5 Generative Adversarial Network C
+. . . . . . . . . . . . . . . 514
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 517
+16 Forecast Verification and Post-processing
+518
+16.1 Binary Classes B
+. . . . . . . . . . . . . . . . . . . . . . . . . 519
+. . . . . . . . . . . . 524
+16.1.1 Skill Scores for Binary Classes B
+. . . . . . . . . . . . . . . . . . . . . . . . 527
+16.2 Multiple Classes C
+16.3 Probabilistic Forecasts for Binary Classes B
+. . . . . . . . . . 528
+. . . . . . . . . . . . . . . . . . 529
+16.3.1 Reliability Diagram B
+. . . . . . . . . 531
+16.4 Probabilistic Forecasts for Multiple Classes B
+16.5 Continuous Variables B
+. . . . . . . . . . . . . . . . . . . . . 532
+. . . . . . . . . . . . . . . . . . . . 532
+16.5.1 Forecast Scores B
+16.5.2 Skill Scores B
+. . . . . . . . . . . . . . . . . . . . . . 533
+16.6 Probabilistic Forecasts for Continuous Variables B
+. . . . . . 535
+16.7 Minimizing Loss C
+. . . . . . . . . . . . . . . . . . . . . . . . 535
+16.8 Spurious Skills A
+. . . . . . . . . . . . . . . . . . . . . . . . . 536
+. . . . . . . . . . . . . . . . . . . . . . . . . 538
+16.9 Extrapolation A
+16.10Post-processing C . . . . . . . . . . . . . . . . . . . . . . . . . 541
+16.11Downscaling C
+. . . . . . . . . . . . . . . . . . . . . . . . . . 543
+16.11.1 Reduced Variance C
+. . . . . . . . . . . . . . . . . . . 546
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 547
+17 Merging of Machine Learning and Physics
+549
+17.1 Physics Emulation and Hybrid Models C . . . . . . . . . . . . 550
+17.1.1 Radiation in Atmospheric Models C
+. . . . . . . . . . 550
+17.1.2 Clouds C
+. . . . . . . . . . . . . . . . . . . . . . . . . 551
+17.1.3 Turbulent Fluxes C
+. . . . . . . . . . . . . . . . . . . 553
+17.1.4 Hybrid Coupled Atmosphere–Ocean
+Modelling C
+. . . . . . . . . . . . . . . . . . . . . . . 554
+17.1.5 Wind Wave Modelling C
+. . . . . . . . . . . . . . . . 555
+17.2 Physics-Informed Machine Learning A
+. . . . . . . . . . . . . 556
+17.2.1 Soft Constraint C
+. . . . . . . . . . . . . . . . . . . . 556
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 14 | HEAD: Contents | xiii | 17.2.2 Hard Constraint C | . . . . . . . . . . . . . . . . . . . . 558 ===
+Contents
+
+xiii
+
+17.2.2 Hard Constraint C
+. . . . . . . . . . . . . . . . . . . . 558
+17.3 Data Assimilation and ML C
+. . . . . . . . . . . . . . . . . . 560
+17.3.1 3D-Var C
+. . . . . . . . . . . . . . . . . . . . . . . . . 562
+. . . . . . . . . . . . . . . . . . . . . . . . . 563
+17.3.2 4D-Var C
+17.3.3 Neural Networks in 4D-Var C
+. . . . . . . . . . . . . 564
+Exercises . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 568
+Appendices
+569
+A
+Trends in Terminology . . . . . . . . . . . . . . . . . . . . . . . 569
+B
+Lagrange Multipliers . . . . . . . . . . . . . . . . . . . . . . . . 569
+References
+
+573
+
+Index
+
+613
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 15 | HEAD: Published online by Cambridge University Press ===
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 16 | HEAD: Preface | Modern data science has two main branches – statistics and machine learning – | analogous to physics ===
+Preface
+
+Modern data science has two main branches – statistics and machine learning –
+analogous to physics containing classical mechanics and quantum mechanics.
+Statistics, the much older branch, grew out from mathematics, while the advent
+of the computer and computer science in the post–World War II era led to an
+interest in intelligent machines, henceforth artificial intelligence (AI), and machine learning (ML), the fastest growing branch of AI. As quantum mechanics
+arrived in the 1920s with a fuzzy, random view of nature, which made many
+physicists, including Einstein, uncomfortable, the ML models too have been
+disapprovingly called ‘black boxes’ from their use of a large number of parameters that are opaque in practical problems. Quantum mechanics was eventually
+accepted, and a modern physicist learns both classical mechanics and quantum
+mechanics, using the former on everyday problems and the latter on atomicscale problems. Similarly, a modern data scientist learns both statistics and
+machine learning, choosing the appropriate statistical or ML tool based on the
+particular data problem.
+Environmental data science is the intersection between environmental science and data science. Environmental science is composed of many parts – atmospheric science, oceanography, hydrology, cryospheric science, ecology, agricultural science, remote sensing, climate science, and so on. Environmental
+datasets have their unique characteristics, for example most non-environmental
+datasets used in ML contain discrete or categorical data (alphabets and numbers in texts, colour pixels in an image, etc.), whereas most environmental
+datasets contain continuous variables (temperature, air pressure, precipitation
+amount, pollutant concentration, sea level height, streamflow, crop yield, etc.).
+Hence, environmental scientists need to assess astutely whether data methods
+developed from non-environmental fields would work well for particular environmental datasets.
+This book is an introduction to environmental data science, attempting to
+balance the yin (ML) and the yang (statistics) when teaching data science to
+environmental science students. Written as a textbook for advanced undergraduates and beginning graduate students, it should also be useful for researchers
+and practitioners in environmental science. The reader is assumed to know
+multivariate calculus, linear algebra and basic probability.
+xv
+
+https://doi.org/10.1017/9781107588493.001 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 17 | HEAD: xvi | Preface | Sections are marked by the flags A for core material, B for generally useful | material and C  ===
+xvi
+
+Preface
+
+Sections are marked by the flags A for core material, B for generally useful
+material and C for more specialized material, and emojis indicating the level of
+technical difficulty for students – (easy), (moderately easy), (moderate),
+(moderately difficult) and (difficult). For instance, an instructor giving a
+one-term course would select topics mainly from sections A and if the students
+have limited mathematical background, skip topics marked by and .
+The book website www.cambridge.org/hsieh-ieds contains downloadable
+datasets needed for some of the exercises provided in this book, and the solutions to most of the exercises. Readers of the printed book (with only greyscale
+figures) can also download a file containing coloured figures.
+:::::::::::::::::::::::::::::::::::::::::::::
+
+How this book came about: With an undergraduate degree in mathematics and physics and a PhD (1981) in physical oceanography, I had, prior to
+1992, zero knowledge of machine learning and very little of statistics! Through
+serendipity, I met Dr Benyang Tang, who introduced me to neural network models from ML. After learning this exotic topic (often the hard way) and training
+some graduate students in this direction, I wrote my first book Machine Learning Methods in the Environmental Sciences, published by Cambridge University
+Press in 2009. This was actually a gruelling ordeal lasting over eight years, so
+I thought that would be my last book.
+However, three things happened on my way to retirement: (i) For a long
+time, machine learning was a fringe topic in the environmental sciences, but
+over the last five or six years, it has broken into the mainstream and has been
+growing exponentially. With so many fascinating new advances, I felt like a
+young boy unable to leave a toy store. (ii) ML and statistics have been taught
+separately from different books, which seems unnatural as I gradually view the
+two as the yin and yang side of a larger data science. Of course, this view is
+idiosyncratic as every ML/statistics researcher would have his/her own unique
+view. (iii) At conferences, enthusiastic graduate students told me that they had
+got into this research area from having read my first book – such comments
+were heartwarming to an author and made all the hard work worthwhile. So I
+dropped my serene retirement plans for one more book!
+Writing this book has been a humbling learning experience for me. For
+such a vast, diverse subject, it is impossible to cover all important areas, and
+contributions from many brilliant scientists have regrettably been omitted.
+:::::::::::::::::::::::::::::::::::::::::::::
+
+I have been fortunate in having supervised numerous talented graduate students, postdoctoral fellows and research associates, many of whom taught me
+more than I taught them. In particular, Dr Benyang Tang, Dr Aiming Wu and
+Dr Alex Cannon have, respectively, contributed the most to my research group
+during the early, mid and late phases of my research career, especially in helping
+my graduate students with their research projects.
+
+https://doi.org/10.1017/9781107588493.001 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 18 | HEAD: Preface | xvii | The support from the editorial team led by Dr Matt Lloyd at Cambridge | University Press was  ===
+Preface
+
+xvii
+
+The support from the editorial team led by Dr Matt Lloyd at Cambridge
+University Press was essential for bringing this book to fruition. The book has
+also benefitted from the comments provided by many colleagues who carefully
+read various draft chapters.
+Although retired, I remain connected, as professor emeritus, to the Department of Earth, Ocean and Atmospheric Sciences at the University of British
+Columbia. Having moved from Vancouver to Victoria in 2016, I am grateful to
+the School of Earth and Ocean Sciences, University of Victoria, for giving me
+Visiting Scientist status.
+Without the loving support from my family (my wife, Jean, and my daughters, Teresa and Serena) and the strong educational roots planted decades ago by
+my parents and my teachers, especially my PhD supervisor, Professor Lawrence
+Mysak, I could not have written this book.
+
+https://doi.org/10.1017/9781107588493.001 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 19 | HEAD: xviii | Notation Used | Notation Used | In general, scalars are typeset in italics (e.g. x or J), vectors are  ===
+xviii
+
+Notation Used
+
+Notation Used
+In general, scalars are typeset in italics (e.g. x or J), vectors are denoted by
+lower case bold letters (e.g. x or a) and matrices by upper case bold letters
+(e.g. X or A). The elements of a vector a are denoted by ai , while the elements
+of a matrix A are written as Aij or (A)ij . A column vector is denoted by x,
+while its transpose xT is a row vector, for example:
+
+
+x1
+
+
+xT = [x1 , x2 , . . . , xm ] and x = [x1 , x2 , . . . , xm ]T =  ...  ,
+(1)
+xm
+and the inner or dot product of two vectors a · x = aT x = xT a.
+In many environmental problems, x can denote m different variables or measurements of a variable (e.g. temperature) at m different stations. The measurements are often taken repeatedly at different times up to n times, yielding
+x(1) , x(2) , . . ., x(n) . The total dataset containing m variables measured n times
+can be arranged in either of the matrix forms
+
+
+
+
+x11 . . . x1n
+x11 . . . x1m
+
+
+
+
+.. . . ..
+.. . . ..
+(2)
+
+ or 
+,
+. . .
+. . .
+xm1 . . . xmn
+
+xn1 . . . xnm
+
+with each matrix being simply the transpose of the other. In my first book
+(Hsieh, 2009), the first matrix form was used, but the second form has become
+increasingly widely used, probably due to the way data are typically arranged
+in spreadsheets. Hence, in this book, the data matrix X is written as
+  (1)T 
+
+x11 . . . x1m
+x
+
+
+
+
+.
+.
+..
+.
+.. . . ..
+X=
+(3)
+=
+.
+.
+xn1 . . . xnm
+
+x(n)T
+
+The probability for discrete variables is denoted by upper case P , whereas
+the probability density for continuous variables is denoted by lower case p. The
+expectation is denoted by E[. . .] or h. . .i. The natural logarithm is denoted by
+ln or log.
+
+Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 20 | HEAD: xix | Abbreviations | Abbreviations | AAO Antarctic Oscillation ===
+xix
+
+Abbreviations
+
+Abbreviations
+AAO Antarctic Oscillation
+AIC Akaike information criterion
+ANOVA analysis of variance
+ANN artificial neural network
+AO Arctic Oscillation
+AR auto-regressive
+ARIMA auto-regressive integrated
+moving average
+ARMA auto-regressive moving
+average
+BIC Bayesian information criterion
+BLUE best linear unbiased
+estimator
+BMA Bayesian model averaging
+BS Brier score
+CART classification and regression
+tree
+CCA canonical correlation analysis
+CCDF complementary cumulative
+distribution function
+CDF cumulative distribution
+function
+CDN conditional density network
+CI confidence interval
+CNN convolutional neural network
+ConvLSTM convolutional long
+short-term memory model
+CRPS continuous ranked
+probability score
+CSI critical success index
+CTFT continuous-time Fourier
+transform
+DE differential evolution
+DFT discrete Fourier transform
+DL deep learning
+DNN deep neural network
+DNS direct numerical simulation (in
+computational fluid
+dynamics)
+DTFT discrete-time Fourier
+transform
+EA evolutionary algorithm
+
+Published online by Cambridge University Press
+
+ECMWF
+
+European Centre for
+Medium-Range Weather
+Forecasts
+EDA exploratory data analysis
+EEOF extended empirical
+orthogonal function
+ELM extreme learning machine
+ENSO El Niño-Southern Oscillation
+EOF empirical orthogonal function
+ES environmental science
+ET extra trees (extremely
+randomized trees)
+ETS equitable threat score
+FFNN feed-forward neural network
+FFT fast Fourier transform
+GA genetic algorithm
+GAN generative adversarial network
+GBM gradient boosting machine
+GCM general circulation model or
+global climate model
+GEV generalized extreme value
+distribution
+GP Gaussian process model
+GSS Gilbert skill score
+HSS Heidke skill score
+IC information criterion
+i.i.d. independent and identically
+distributed
+IPCC Intergovernmental Panel on
+Climate Change
+IQR interquartile range
+IR infrared
+KDA kernel density estimation
+KNN K-nearest neighbours
+LDA linear discriminant analysis
+LSTM long short-term memory
+model
+MA moving average
+MAD median absolute deviation
+MAE mean absolute error
+MCA maximum covariance analysis
+MDN mixture density network
+ME mean error
+
+
+
+=== PDF PAGE 21 | HEAD: xx | MJO Madden–Julian Oscillation | ML machine learning | MLP multi-layer perceptron neural | network | MLR m ===
+xx
+MJO Madden–Julian Oscillation
+ML machine learning
+MLP multi-layer perceptron neural
+network
+MLR multiple linear regression
+MOS model output statistics
+MSE mean squared error
+MSSA multichannel singular
+spectrum analysis
+NAO North Atlantic Oscillation
+NASA National Aeronautics and
+Space Administration
+(USA)
+NCAR National Center for
+Atmospheric Research
+(USA)
+NCEP National Centers for
+Environmental Prediction
+(USA)
+NLCCA nonlinear canonical
+correlation analysis
+NLCPCA nonlinear complex PCA
+NLPC nonlinear principal
+component
+NLPCA nonlinear principal
+component analysis
+NLSSA nonlinear singular spectrum
+analysis
+NN neural network
+NOAA National Oceanic and
+Atmospheric
+Administration (USA)
+NWP numerical weather prediction
+OSELM online sequential extreme
+learning machine
+PC principal component
+PCA principal component analysis
+PDF probability density function
+or probability distribution
+function
+
+Published online by Cambridge University Press
+
+Abbreviations
+PI prediction interval
+PNA Pacific-North American
+pattern
+POD probability of detection
+POFD probability of false detection
+PSS Peirce skill score
+QBO Quasi-Biennial Oscillation
+QRNN quantile regression neural
+network
+RBF radial basis function
+RCM regional climate model
+ReLU rectified linear unit
+RF random forest
+RMSE root mean squared error
+RNN recurrent neural network
+ROC relative operating
+characteristic
+RPCA rotated principal component
+analysis
+RPS ranked probability score
+SGD stochastic gradient descent
+SLP sea level pressure
+SOI Southern Oscillation Index
+SOM self-organizing map
+SS skill score
+SSA singular spectrum analysis
+SSE sum of squared errors
+SSR sum of squares due to
+regression
+SST sea surface temperature; sum
+of squares (total)
+SVD singular value decomposition
+SVM support vector machine
+SVR support vector regression
+SWE snow water equivalent
+TS threat score
+UAS unmanned aerial systems
+XGBoost extreme gradient
+boosting
+
+
+
+=== PDF PAGE 22 | HEAD: 1 | Introduction | Two roads diverged in a wood, and I – | I took the one less traveled by, | And that has mad ===
+1
+
+Introduction
+Two roads diverged in a wood, and I –
+I took the one less traveled by,
+And that has made all the difference.
+Robert Frost, The Road Not Taken
+
+1.1
+
+Statistics and Machine Learning A
+
+Back in the early 1970s when the author was starting his undergraduate studies,
+freshmen interested in studying data analysis would pursue statistics in a mathematics department or a statistics department. In contrast, today’s freshmen
+would most likely study machine learning in a computer science department,
+though they still have the option of majoring in statistics. Once there was one,
+now there are two options. Or is machine learning (ML) merely statistics with
+a fancy new wrapping? In this section, we will try to answer this question by
+first following the evolution of the two fields.
+ML and statistics have very different origins, with statistics being the much
+older science. Statistics came from the German word Statistik, which appeared
+in 1749, meaning ‘collection of data about the State’, that is, government data on
+demographics and economics, useful for running the government. The collected
+data were analysed and the new science of probability was found to provide a
+solid mathematical foundation for data analysis. Probability itself began in 1654
+when two famous French mathematicians, Blaise Pascal and Pierre de Fermat,
+solved a gambling problem brought to their attention by Antoine Gombaud.
+Christian Huygens wrote the first book on probability in 1657, followed by
+contributions from Jakob Bernoulli in 1713 and Abraham de Moivre in 1718. In
+1812, Pierre de Laplace published Théorie analytique des probabilités, greatly
+expanding probability from games of chance to many scientific and practical
+1
+
+https://doi.org/10.1017/9781107588493.002 Published online by Cambridge University Press
+
+
+
+=== PDF PAGE 23 | HEAD: 2 | 1 Introduction | problems. By the time of World War II, statistics was already a well-established | field. ===
+2
+
+1 Introduction
+
+problems. By the time of World War II, statistics was already a well-established
+field.
+The birth of the electronic digital programmable computer by the end of
+World War II led to the growth of computer science and engineering, and the first
+successful numerical weather prediction in 1950 (Charney et al., 1950). While
+computers could compute with enormous speed and solve many problems, it
+soon became clear that they were very poor at performing simple tasks humans
+could do easily, such as recognizing a face, understanding speech, and so on.
+The term artificial intelligence (AI) was invented by John McCarthy when
+he organized the Dartmouth Summer Research Project on Artificial Intelligence
+in 1956, an 8-week summer school held at Dartmouth College in Hanover, New
+Hampshire with about 20 invited attendees. This seminal workshop was considered by many to spark the field of AI research, with AI research mainly pursued
+by computer scientists/engineers and psychologists.
+Machine learning (ML) is a major branch of AI1 that allows computers
+to learn from data without being explicitly programmed. As for the origin of
+the term “machine learning”, Turing (1950) raised the question ‘can computers
+think?’ and introduced the concept of “learning machines”. In the 1955 Western
+Joint Computer Conference in Los Angeles, there was a session on “Learning
+Machines” (Nilsson, 2009), while the term ‘machine learning’ appeared later in
+Samuel (1959).
+Meanwhile, the general public has become fascinated with the new genre of
+science fiction, depicting machines with human intelligence. Under this intoxicating atmosphere, some AI researchers became unrealistically optimistic about
+how soon it would take to produce intelligent machines; thus, a backlash against
+overpromises became inevitable. The UK Science Research Council asked the
+Cambridge Lucasian professor Sir James Lighthill to evaluate the academic research in AI with an outsider perspective, as Lighthill was a fluid dynamicist.
+The 1973 report was largely negative, stating that ‘Most workers in AI research and in related fields confess to a pronounced feeling of disappointment
+in what has been achieved in the past twenty-five years. Workers entered the
+field around 1950, and even around 1960, with high hopes that are very far
+from having been realised in 1972. In no part of the field have the discoveries made so far produced the major impact that was then promised’ (Lighthill,
+1973). AI was devastated, as the UK closed all academic AI research except at
+three universities. Around the same time, the US Defense Advanced Research
+Projects Agency (then known as ‘ARPA’, now ‘DARPA’), which had been the
+main source of AI funding in the US, also lost faith in AI, leading to drastic
+funding cuts. There were two major ‘AI winters’, periods of poor funding in AI,
+lasting around 1974–1980 and 1987–1993 (Crevier, 1993; Nilsson, 2009).
+As AI suffered a tarnished reputation during the long AI winters, many researchers in AI in the mid-2000s referred to their work using other names, such as
+machine learning, informatics, computational intelligence, soft computing, data
+1 AI has other branches besides ML; for example expert systems were once very popular
+but have almost completely disappeared.
+
+https://doi.org/10.1017/9781107588493.002 Published online by Cambridge University Press
+
+

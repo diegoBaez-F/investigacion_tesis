@@ -1,0 +1,114 @@
+144   C H A P T E R o 5 Hypothesis Testing
+
+
+                                           (a) 100 independent Gaussian values
+
+
+
+
+                      0
+
+
+
+
+                                      (b) 100 autocorrelated Gaussian values, ρ1 = 0.6
+
+
+
+
+                      0
+
+
+
+
+      FIGURE 5.4 Comparison of artificial time series of (a) independent Gaussian variates, and (b) auto-
+      correlated Gaussian variates having 1 = 06. Both series were drawn from a generating process with
+       = 0, and the two panels have been scaled to have unit variances for the data points. Nearby values
+      in the autocorrelated series tend to be more alike, with the result that averages over segments with
+      n = 10 (horizontal grey bars) of the autocorrelated time series are more likely to be far from zero than
+      are averages from the independent series. The sampling distribution of averages computed from the
+      autocorrelated series accordingly has larger variance: the sample variances of the 10 subsample averages
+      in panels (a) and (b) are 0.0825 and 0.2183, respectively.
+
+
+
+      n = 10 points, and these are visually more variable in Figure 5.4b. The sample variances
+      of the 10 subsample means are 0.0825 and 0.2183 in panels (a) and (b), respectively.
+           Not surprisingly, the problem of estimating the variance of the sampling distribution
+      of a time average has received considerable attention in the meteorological literature
+      (e.g., Jones 1975; Katz 1982; Madden 1979; Zwiers and Thiébaux 1987; Zwiers and von
+      Storch 1995). One convenient and practical approach to dealing with the problem is to
+      think in terms of the effective sample size, or equivalent number of independent samples,
+      n . That is, imagine that there is a fictitious sample size, n < n of independent values,
+      for which the sampling distribution of the average has the same variance as the sampling
+      distribution of the average over the n autocorrelated values at hand. Then, n could be
+      substituted for n in Equation 5.4, and the classical tests described in the previous section
+      could be carried through as before.
+           Estimation of the effective sample size is most easily approached if it can be assumed
+      that the underlying data follow a first-order autoregressive process (Equation 8.16). It turns
+      out that first-order autoregressions are often reasonable approximations for representing
+      the persistence of daily meteorological values. This assertion can be appreciated informally
+      by looking at Figure 5.4b. This plot consists of random numbers, but resembles statistically
+      the day-to-day fluctuations in a meteorological variable like surface temperature.
+           The persistence in a first-order autoregression is completely characterized by the single
+      parameter 1 , the lag-1 autocorrelation coefficient, which can be estimated from a data
+      series using the sample estimate, r1 (Equation 3.30). Using this correlation, the effective
+      sample size can be estimated using the approximation
+
+                                                            1 − 1
+                                                   n  n                                            (5.12)
+                                                            1 + 1
+SOME PARAMETRIC TESTS                                                                  145
+
+When there is no time correlation, 1 = 0 and n = n. As 1 increases the effective
+sample size becomes progressively smaller. When a more complicated time-series model
+is necessary to describe the persistence, appropriate but more complicated expressions for
+the effective sample size can be derived (see Katz 1982, 1985; and Section 8.3.5). Note
+that Equation 5.12 is applicable only to sampling distributions of the mean, and different
+expressions will be appropriate for use with different statistics (Livezey 1995a; Matalas
+and Langbein 1962; Thiebaux and Zwiers 1984; von Storch and Zwiers 1999; Zwiers and
+von Storch 1995).
+    Using Equation 5.12, the counterpart to Equation 5.4 for the variance of a time average
+over a sufficiently large sample becomes
+                                                          
+                                ˆ          s2  s2 1 + 1
+                               Var x̄   =                                         (5.13)
+                                           n    n 1 − 1
+
+The ratio 1 + 1 /1 − 1  acts as a variance inflation factor, adjusting the variance
+of the sampling distribution of the time average to reflect the influence of the serial
+correlation. Sometimes this variance inflation factor is called the time between effectively
+independent samples, T0 (e.g., Leith 1973). Equation 5.4 can be seen as a special case of
+Equation 5.13, with 1 = 0.
+
+EXAMPLE 5.2 Two-Sample t Test for Correlated Data
+Consider testing whether the average maximum temperatures at Ithaca and Canandaigua
+for January 1987 (Table A.1 in Appendix A) are significantly different. This is equivalent
+to testing whether the difference of the two sample means is significantly different from
+zero, so that Equation 5.6 will hold for the null hypothesis. It has been shown previously
+(see Figure 3.5) that these two batches of daily data are reasonably symmetric and well-
+behaved, so the sampling distribution of the monthly average should be nearly Gaussian
+under the Central Limit Theorem. Thus, the parametric test just described (which assumes
+the Gaussian form for the sampling distribution) should be appropriate.
+    The data for each location were observed on the same 31 days in January 1987, so
+the two batches are paired samples. Equation 5.11 is therefore the appropriate choice
+for the test statistic. Furthermore, we know that the daily data underlying the two time
+averages exhibit serial correlation (Figure 3.19 for the Ithaca data) so it is expected that
+the effective sample size corrections in Equations 5.12 and 5.13 will be necessary as well.
+    Table A1 shows the mean January 1987 temperatures, so the difference (Ithaca –
+Canandaigua) in mean maximum temperature is 2987 − 3177 = −19 F. Computing the
+standard deviation of the differences between the 31 pairs of maximum temperatures
+yields s = 2285 F. The lag-1 autocorrelation for these differences is 0.076, yielding
+n = 311 − 076/1 + 076 = 266. Since the null hypothesis is that the two population
+means are equal,  = 0, and Equation 5.11 (using the effective sample size n rather
+than the actual sample size n) yields z = −19/22852 /2661/2 = −429. This is a
+sufficiently extreme value not to be included in Table B.1, although Equation 4.29
+estimates −429 ≈ 0000002; so the 2-tailed p-value would be 0.000004, which is
+clearly significant. This extremely strong result is possible in part because much of the
+variability of the two temperature series is shared (the correlation between them is 0.957),
+and removing shared variance results in a rather small denominator for the test statistic.
+    Finally, notice that the lag-1 autocorrelation for the paired temperature differences is
+only 0.076, which is much smaller than the autocorrelations in the two individual series:
+0.52 for Ithaca and 0.61 for Canandaigua. Much of the temporal dependence is also
+exhibited jointly by the two series, and so is removed when calculating the differences .
+

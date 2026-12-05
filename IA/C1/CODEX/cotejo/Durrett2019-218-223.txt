@@ -1,0 +1,276 @@
+210                                           CHAPTER 4. MARTINGALES
+
+1.6.9) and the fact that the distribution of (X, Y ) is product measure
+(Theorem 2.1.11), then the definition of g, and change of variables again,
+          Z
+              ϕ(X, Y ) dP = E{ϕ(X, Y )1C (X)}
+            A
+                            Z Z
+                          =       φ(x, y)1C (x) ν(dy) µ(dx)
+                            Z                      Z
+                          = 1C (x)g(x) µ(dx) =         g(X) dP
+                                                      A
+
+which proves the desired result.
+Example 4.1.8. Borel’s paradox. Let X be a randomly chosen point
+on the earth, let θ be its longitude, and ϕ be its latitude. It is customary
+to take θ ∈ [0, 2π) and ϕ ∈ (−π/2, π/2] but we can equally well take
+θ ∈ [0, π) and ϕ ∈ (−π, π]. In words, the new longitude specifies the
+great circle on which the point lies and then ϕ gives the angle.
+    At first glance it might seem that if X is uniform on the globe then
+θ and the angle ϕ on the great circle should both be uniform over their
+possible values. θ is uniform but ϕ is not. The paradox completely evap-
+orates once we realize that in the new or in the traditional formulation ϕ
+is independent of θ, so the conditional distribution is the unconditional
+one, which is not uniform since there is more land near the equator than
+near the North Pole.
+
+4.1.2   Properties
+Conditional expectation has many of the same properties that ordinary
+expectation does.
+Theorem 4.1.9. In the first two parts we assume E|X|, E|Y | < ∞.
+(a) Conditional expectation is linear:
+
+                  E(aX + Y |F) = aE(X|F) + E(Y |F)                   (4.1.1)
+
+(b) If X ≤ Y then
+                           E(X|F) ≤ E(Y |F).                         (4.1.2)
+(c) If Xn ≥ 0 and Xn ↑ X with EX < ∞ then
+
+                           E(Xn |F) ↑ E(X|F)                         (4.1.3)
+
+Remark. By applying the last result to Y1 − Yn , we see that if Yn ↓ Y
+and we have E|Y1 |, E|Y | < ∞, then E(Yn |F) ↓ E(Y |F).
+Proof. To prove (a), we need to check that the right-hand side is a version
+of the left. It clearly is F-measurable. To check (ii), we observe that if
+4.1. CONDITIONAL EXPECTATION                                                 211
+
+A ∈ F then by linearity of the integral and the defining properties of
+E(X|F) and E(Y |F),
+ Z                              Z                Z
+    {aE(X|F) + E(Y |F)} dP = a E(X|F) dP +           E(Y |F) dP
+  A                             Z A        Z      A    Z
+                            = a X dP +        Y dP =      aX + Y dP
+                                       A            A            A
+
+which proves (4.1.1).
+  Using the definition
+        Z              Z        Z        Z
+           E(X|F) dP =   X dP ≤   Y dP =   E(Y |F) dP
+           A                  A            A            A
+
+Letting A = {E(X|F) − E(Y |F) ≥  > 0}, we see that the indicated set
+has probability 0 for all  > 0, and we have proved (4.1.2).
+   Let Yn = X − Xn . It suffices to show that E(Yn |F) ↓ 0. Since Yn ↓,
+(4.1.2) implies Zn ≡ E(Yn |F) ↓ a limit Z∞ . If A ∈ F then
+                           Z           Z
+                              Zn dP =     Yn dP
+                              A            A
+
+Letting n → ∞, noting
+                  R    Yn ↓ 0, and using the dominated convergence
+theorem gives that A Z∞ dP = 0 for all A ∈ F, so Z∞ ≡ 0.
+
+Theorem 4.1.10. If ϕ is convex and E|X|, E|ϕ(X)| < ∞ then
+
+                         ϕ(E(X|F)) ≤ E(ϕ(X)|F)                           (4.1.4)
+
+Proof. If ϕ is linear, the result is trivial, so we will suppose ϕ is not linear.
+We do this so that if we let S = {(a, b) : a, b ∈ Q, ax + b ≤ ϕ(x) for all
+x}, then ϕ(x) = sup{ax + b : (a, b) ∈ S}. See the proof of Theorem 1.6.2
+for more details. If ϕ(x) ≥ ax + b then (4.1.2) and (4.1.1) imply
+
+                     E(ϕ(X)|F) ≥ a E(X|F) + b a.s.
+
+Taking the sup over (a, b) ∈ S gives
+
+                      E(ϕ(X)|F) ≥ ϕ(E(X|F)) a.s.
+
+which proves the desired result.
+
+Remark. Here we have written a.s. by the inequalities to stress that
+there is an exceptional set for each a, b, so we have to take the sup over
+a countable set.
+Theorem 4.1.11. Conditional expectation is a contraction in Lp , p ≥ 1.
+212                                           CHAPTER 4. MARTINGALES
+
+Proof. (4.1.4) implies |E(X|F)|p ≤ E(|X|p |F). Taking expected values
+gives
+                E(|E(X|F)|p ) ≤ E(E(|X|p |F)) = E|X|p
+   In the last equality, we have used an identity that is an immediate
+consequence of the definition (use property (ii) in the definition with
+A = Ω).
+                          E(E(Y |F)) = E(Y )                     (4.1.5)
+  Conditional expectation also has properties, like (4.1.5), that have no
+analogue for “ordinary” expectation.
+Theorem 4.1.12. If F ⊂ G and E(X|G) ∈ F then E(X|F) = E(X|G).
+Proof. By assumption E(X|G) ∈ F. To check the other part of the
+definition we note that if A ∈ F ⊂ G then
+                       Z          Z
+                           X dP =    E(X|G) dP
+                         A            A
+
+Theorem 4.1.13. If F1 ⊂ F2 then (i) E(E(X|F1 )|F2 ) = E(X|F1 )
+(ii) E(E(X|F2 )|F1 ) = E(X|F1 ).
+In words, the smaller σ-field always wins. As the proof will show, the first
+equality is trivial. The second is easy to prove, but in combination with
+Theorem 4.1.14 is a powerful tool for computing conditional expectations.
+I have seen it used several times to prove results that are false.
+Proof. Once we notice that E(X|F1 ) ∈ F2 , (i) follows from Example
+4.1.3. To prove (ii), notice that E(X|F1 ) ∈ F1 , and if A ∈ F1 ⊂ F2 then
+             Z                    Z          Z
+                 E(X|F1 ) dP =      X dP =      E(X|F2 ) dP
+               A                  A            A
+
+   The next result shows that for conditional expectation with respect
+to F, random variables X ∈ F are like constants. They can be brought
+outside the “integral.”
+Theorem 4.1.14. If X ∈ F and E|Y |, E|XY | < ∞ then
+
+                         E(XY |F) = XE(Y |F).
+
+Proof. The right-hand side ∈ F, so we have to check (ii). To do this, we
+use the usual four-step procedure. First, suppose X = 1B with B ∈ F.
+In this case, if A ∈ F
+    Z                   Z                   Z             Z
+       1B E(Y |F) dP =       E(Y |F) dP =        Y dP =     1B Y dP
+      A                   A∩B                  A∩B           A
+4.1. CONDITIONAL EXPECTATION                                             213
+
+so (ii) holds. The last result extends to simple X by linearity. If X, Y ≥ 0,
+let Xn be simple random variables that ↑ X, and use the monotone
+convergence theorem to conclude that
+                       Z                    Z
+                           XE(Y |F) dP =       XY dP
+                        A                      A
+
+To prove the result in general, split X and Y into their positive and
+negative parts.
+
+Theorem 4.1.15. Suppose EX 2 < ∞. E(X|F) is the variable Y ∈ F
+that minimizes the “mean square error” E(X − Y )2 .
+Remark. This result gives a “geometric interpretation” of E(X|F).
+L2 (Fo ) = {Y ∈ Fo : EY 2 < ∞} is a Hilbert space, and L2 (F) is a closed
+subspace. In this case, E(X|F) is the projection of X onto L2 (F). That
+is, the point in the subspace closest to X.
+
+                                           X
+                                          B
+                                        
+                                            B     L2 (F)
+                                             B 
+                                         ↑
+                                  
+                                        E(X|F)
+                              
+                            
+                             0
+
+
+            Figure 4.1: Conditional expectation as projection in L2 .
+
+
+
+Proof. We begin by observing that if Z ∈ L2 (F), then Theorem 4.1.14
+implies
+                       ZE(X|F) = E(ZX|F)
+(E|XZ| < ∞ by the Cauchy-Schwarz inequality.) Taking expected values
+gives
+             E(ZE(X|F)) = E(E(ZX|F)) = E(ZX)
+or, rearranging,
+
+                   E[Z(X − E(X|F))] = 0 for Z ∈ L2 (F)
+
+If Y ∈ L2 (F) and Z = E(X|F) − Y then
+
+   E(X − Y )2 = E{X − E(X|F) + Z}2 = E{X − E(X|F)}2 + EZ 2
+
+since the cross-product term vanishes. From the last formula, it is easy
+to see E(X − Y )2 is minimized when Z = 0.
+214                                             CHAPTER 4. MARTINGALES
+
+4.1.3   Regular Conditional Probabilities*
+Let (Ω, F, P ) be a probability space, X : (Ω, F) → (S, S) a measurable
+map, and G a σ-field ⊂ F. µ : Ω × S → [0, 1] is said to be a regular
+conditional distribution for X given G if
+(i) For each A, ω → µ(ω, A) is a version of P (X ∈ A|G).
+(ii) For a.e. ω, A → µ(ω, A) is a probability measure on (S, S).
+When S = Ω and X is the identity map, µ is called a regular condi-
+tional probability.
+Continuation of Example 4.1.6. Suppose X and Y have a joint
+density f (x, y) > 0. If
+                            Z             Z
+                  µ(y, A) =   f (x, y) dx    f (x, y) dx
+                               A
+
+then µ(Y (ω), A) is a r.c.d. for X given σ(Y ).
+(i) in the definition follows by taking h = 1A in Example 4.1.1. To
+check (ii) note that the dominated convergence theorem implies that
+A → µ(y, A) is a probability measure.
+   Regular conditional distributions are useful because they allow us to
+simultaneously compute the conditional expectation of all functions of X
+and to generalize properties of ordinary expectation in a more straight-
+forward way.
+Theorem 4.1.16. Let µ(ω, A) be a r.c.d. for X given F. If f : (S, S) →
+(R, R) has E|f (X)| < ∞ then
+                             Z
+                 E(f (X)|F) = µ(ω, dx)f (x) a.s.
+
+Proof. If f = 1A this follows from the definition. Linearity extends the
+result to simple f and monotone convergence to nonnegative f . Finally
+we get the result in general by writing f = f + − f − .
+    Unfortunately, r.c.d.’s do not always exist. The first example was due
+to Dieudonné (1948). See Doob (1953), p. 624, or Faden (1985) for more
+recent developments. Without going into the details of the example, it
+is easy to see the source of the problem. If A1 , A2 , . . . are disjoint, then
+(4.1.1) and (4.1.3) imply
+                                     X
+                P (X ∈ ∪n An |G) =      P (X ∈ An |G) a.s.
+                                      n
+
+but if S contains enough countable collections of disjoint sets, the excep-
+tional sets may pile up. Fortunately,
+4.1. CONDITIONAL EXPECTATION                                                    215
+
+Theorem 4.1.17. r.c.d.’s exist if (S, S) is nice.
+Proof. By definition, there is a 1-1 map ϕ : S → R so that ϕ and ϕ−1 are
+measurable. Using monotonicity (4.1.2) and throwing away a countable
+collection of null sets, we find there is a set Ωo with P (Ωo ) = 1 and
+a family of random variables G(q, ω), q ∈ Q so that q → G(q, ω) is
+nondecreasing and ω → G(q, ω) is a version of P (ϕ(X) ≤ q|G). Let
+F (x, ω) = inf{G(q, ω) : q > x}. The notation may remind the reader
+of the proof of Theorem 3.2.12. The argument given there shows F
+is a distribution function. Since G(qn , ω) ↓ F (x, ω), the remark after
+Theorem 4.1.9 implies that F (x, ω) is a version of P (ϕ(X) ≤ x|G).
+    Now, for each ω ∈ Ωo , there is a unique measure ν(ω, ·) on (R, R) so
+that ν(ω, (−∞, x]) = F (x, ω). To check that for each B ∈ R , ν(ω, B)
+is a version of P (ϕ(X) ∈ B|G), we observe that the class of B for which
+this statement is true (this includes the measurability of ω → ν(ω, B))
+is a λ-system that contains all sets of the form (a1 , b1 ] ∪ · · · (ak , bk ] where
+−∞ ≤ ai < bi ≤ ∞, so the desired result follows from the π − λ theorem.
+To extract the desired r.c.d., notice that if A ∈ S and B = ϕ(A), then
+B = (ϕ−1 )−1 (A) ∈ R, and set µ(ω, A) = ν(ω, B).
+
+   The following generalization of Theorem 4.1.17 will be needed in Sec-
+tion 6.1.
+Theorem 4.1.18. Suppose X and Y take values in a nice space (S, S)
+and G = σ(Y ). There is a function µ : S × S → [0, 1] so that
+(i) for each A, µ(Y (ω), A) is a version of P (X ∈ A|G)
+(ii) for a.e. ω, A → µ(Y (ω), A) is a probability measure on (S, S).
+Proof. As in the proof of Theorem 4.1.17, we find there is a set Ωo with
+P (Ωo ) = 1 and a family of random variables G(q, ω), q ∈ Q so that
+q → G(q, ω) is nondecreasing and ω → G(q, ω) is a version of P (ϕ(X) ≤
+q|G). Since G(q, ω) ∈ σ(Y ) we can write G(q, ω) = H(q, Y (ω)). Let
+F (x, y) = inf{G(q, y) : q > x}. The argument given in the proof of
+Theorem 4.1.17 shows that there is a set A0 with P (Y ∈ A0 ) = 1 so
+that when y ∈ A0 , F is a distribution function and that F (x, Y (ω)) is a
+version of P (ϕ(X) ≤ x|Y ).
+   For each y ∈ Ao , there is a unique measure ν(y, ·) on (R, R) so that
+ν(y, (−∞, x]) = F (x, y)). To check that for each B ∈ R , ν(Y (ω), B) is a
+version of P (ϕ(X) ∈ B|Y ), we observe that the class of B for which this
+statement is true (this includes the measurability of ω → ν(Y (ω), B)) is
+a λ-system that contains all sets of the form (a1 , b1 ] ∪ · · · (ak , bk ] where
+−∞ ≤ ai < bi ≤ ∞, so the desired result follows from the π − λ theorem.
+To extract the desired r.c.d. notice that if A ∈ S, and B = ϕ(A) then
+B = (ϕ−1 )−1 (A) ∈ R, and set µ(y, A) = ν(y, B).
+

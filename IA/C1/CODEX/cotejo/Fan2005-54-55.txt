@@ -1,0 +1,107 @@
+                                                                  2.1 Stationarity      37
+
+  The conditions imposed above are unfortunately more stringent than
+necessary. It remains as a challenge to derive the necessary and suﬃcient
+condition for model (2.13) to be ergodic. Chan and Tong (1985) proved
+that the simple TAR model
+                      
+                         α + Xt−1 + εt ,       Xt−1 ≤ 0,
+                 Xt =                                              (2.14)
+                         β + Xt−1 + εt ,       Xt−1 > 0
+is ergodic if and only if α < 0 < β. Note that, for this model, condition
+(2.12) holds with ρ = 1.
+   From Theorems 2.2 and 2.4, we may derive some suﬃcient conditions for
+AAR model (1.12) or FAR model (1.11) admitting a strictly stationary
+solution. In general, (2.7) admits a strictly stationary solution if f (x) grows
+slower than x as x → ∞, since (2.11) holds with all bi = 0. On the
+other hand, if f (·) in (2.7) is a polynomial function with order greater than
+1, which is unbounded, the condition that εt be compactly supported is
+necessary for ergodicity when p = 1 (Chan and Tong 1994). Finally, we
+note that a causal AR(p) model with i.i.d. white noise is geometrically
+ergodic, which can be seen easily from Theorem 2.4(i).
+
+2.1.5    Stationary ARCH Processes
+We introduce a general form of ARCH (∞) model
+                                                ∞
+                                                
+                      Yt = ρt ξt ,   ρt = a +         bj Yt−j ,                      (2.15)
+                                                j=1
+
+where {ξt } is a sequence of nonnegative i.i.d. random variables with Eξt = 1
+and a ≥ 0 and bj ≥ 0. Obviously, the model above includes the standard
+ARCH model (1.6) as a special case if we let Yt = Xt2 (the standard model
+allows observing the sign of {Xt }, which, however, contains no information
+on the variance of the series). It also contains the GARCH model (1.7)
+if the coeﬃcients
+                   {ai } in (1.7) fulﬁll certain conditions; for example, all
+ai ≥ 0 and i≥1 ai < 1. In this case, (1.7) admits the expression σt2 =
+      ∞
+a0 + j=1 cj Xt−j 2
+                     with a0 ≥ 0 and cj ≥ 0.
+                                            ∞
+Theorem 2.5 (i) Under the condition j=1 bj < 1, model (2.15) has a
+unique strictly stationary solution {Yt , t = 0, ±1, ±2, · · · } for which
+                                      ⎧           ⎫
+                                      ⎨     ∞    ⎬
+                           EYt = a/ 1 −         bj .
+                                      ⎩           ⎭
+                                              j=1
+
+Furthermore the unique solution is Yt ≡ 0 for all t if a = 0.
+  (ii) Suppose that Eξt2 < ∞ and
+                                              ∞
+                                              
+                        max{1, (Eξt2 )1/2 }         bj < 1.                          (2.16)
+                                              j=1
+38     2. Characteristics of Time Series
+
+Then, model (2.15) has a unique strictly stationary solution {Yt } with EYt2
+< ∞.
+
+   The theorem above was established by Giraitis, Kokoszka, and Leipus
+(2000) through a Volterra expansion of Yt in terms of {ξt−k , k ≥ 0}. We
+reproduce its proof for part (i) in §2.7.1 below. Note that an ARCH process
+is not a linear process in the sense that it cannot be expressed as an
+MA(∞) process deﬁned in terms of an i.i.d. white noise. In fact, the Volterra
+expansion contains multiplicative terms of ξj , which makes the theoretical
+investigation more complicated. But, on the other hand, the fact that all
+of the quantities involved (such as c, bj , and ξj ) are nonnegative does bring
+appreciable convenience to the analytic derivations; see §2.7.1.
+   It follows from Theorem
+                       q 2.5 that the ARCH model (1.6) admits a strictly
+stationary solution if j=1 bj < 1. Giraitis, Kokoszka, and Leipus (2000)
+also established the central limit theorem below. A stochastic process W (t)
+is called a Brownian motion or Wiener process if it is a Gaussian process
+starting at zero with mean zero and covariance function EW (t)W (τ ) =
+min(t, τ ).
+
+Theorem 2.6 Suppose that {Yt } is the strictly stationary process deﬁned
+by (2.15) for which condition (2.16) holds. Deﬁne for t ∈ [0, 1]
+
+                                  1 
+                                          [nt]
+                          S(t) = √        (Yj − EYj ),
+                                   nσ j=1
+
+               ∞
+where σ 2 = t=−∞ Cov(Yt , Y0 ) < ∞. Then, for any k ≥ 1 and 0 ≤ t1 <
+· · · < tk ≤ 1,
+
+                                        D
+                {S(t1 ), · · · , S(tk )} −→ {W (t1 ), · · · , W (tk )},
+
+where {W (t), 0 ≤ t ≤ 1} is the standard Wiener process with mean 0 and
+covariance E{W (t)W (s)} = min(t, s).
+
+  The theorem above indicates that the stochastic process {S(t), 0 < t ≤
+1} converges in distribution to the Brownian motion {W (t), 0 < t ≤ 1}.
+
+
+
+2.2 Autocorrelation
+For linear time series {Xt }, we are interested in the linear relationships
+among the random variables at diﬀerent time points t. The autocorrelation
+coeﬃcient measures the linear dependence between Xt+k and Xt . The
+partial autocorrelation coeﬃcient is the correlation between the residual of
+Xt+k and that of Xt after regressing both linearly on Xt+1 , · · · , Xt+k−1 .
+

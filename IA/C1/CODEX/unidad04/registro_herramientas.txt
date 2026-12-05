@@ -1,0 +1,3 @@
+pdftotext version 22.02.0
+pdftoppm version 22.02.0
+16 páginas; 16 contrastes con Carbon

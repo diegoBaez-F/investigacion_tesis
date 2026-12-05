@@ -1,0 +1,7 @@
+recorrido	paginas_nucleares	paginas_contraste_opcional	paginas_totales_recorrido	documentos_nucleares	suma_pdf_documentos_nucleares
+R1	50	0	50	Brockwell1987.pdf,Durrett2019.pdf,Williams1991.pdf	1285
+R2	72	22	94	Brockwell1987.pdf,Hamilton1994.pdf	1343
+R3	35	7	42	Durrett2019.pdf,Fan2005.pdf,Hamilton1994.pdf	1868
+R4	69	0	69	Hsieh2023.pdf,VonStorch1999.pdf,Wilks2006.pdf	1793
+GLOBAL_SIN_DUPLICAR_LIBROS	226	29	255	Brockwell1987.pdf,Durrett2019.pdf,Fan2005.pdf,Hamilton1994.pdf,Hsieh2023.pdf,VonStorch1999.pdf,Wilks2006.pdf,Williams1991.pdf	4456
+GLOBAL_CON_CONTRASTE_SIN_DUPLICAR_LIBROS	226	29	255	Brockwell1987.pdf,Durrett2019.pdf,Fan2005.pdf,Grimmett2001.pdf,Hamilton1994.pdf,Hsieh2023.pdf,Shumway2011.pdf,VonStorch1999.pdf,Wilks2006.pdf,Williams1991.pdf	5670

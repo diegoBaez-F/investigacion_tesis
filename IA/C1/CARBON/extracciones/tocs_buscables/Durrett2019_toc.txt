@@ -1,0 +1,411 @@
+=== PDF PAGE 1 | HEAD: i | Probability: Theory and Examples | Rick Durrett ===
+i
+
+Probability: Theory and Examples
+
+Rick Durrett
+
+Version 5 January 11, 2019
+
+Copyright 2019, All rights reserved.
+
+
+
+=== PDF PAGE 2 | HEAD: ii ===
+ii
+
+
+
+=== PDF PAGE 3 | HEAD: Preface | Some times the lights are shining on me. Other times I can | barely see. | Lately it occurs to me wh ===
+Preface
+Some times the lights are shining on me. Other times I can
+barely see.
+Lately it occurs to me what a long strange trip its been.
+Grateful Dead
+In 1989 when the first edition of the book was completed, my sons
+David and Greg were 3 and 1, and the cover picture showed the Dow
+Jones at 2650. The last twenty-nine years have brought many changes
+but the song remains the same. “The title of the book indicates that as we
+develop the theory, we will focus our attention on examples. Hoping that
+the book would be a useful reference for people who apply probability
+in their work, we have tried to emphasize the results that are important
+for applications, and illustrated their use with roughly 200 examples.
+Probability is not a spectator sport, so the book contains almost 450
+exercises to challenge the reader and to deepen their understanding.”
+The fifth edition has a number of changes:
+• The exercises have been moved to the end of the section. The Examples, Theorems, and Lemmas are now numbered in one sequence
+to make it easier to find things.
+• There is a new chapter on multidimensional Brownian motion and
+its relationship to PDEs. To make this possible a proof of Itô’s
+formula has been added to Chapter 7.
+• The lengthy Brownian motion chapter has been split into two, with
+the second focusing on Donsker’s theorem, etc. The material on
+the central limit theorem for martingales and stationary sequences
+deleted from the fourth edition has been reinstated.
+• The four sections of the random walk chapter have been relocated.
+Stopping times have been moved to the martingale chapter; recurrence of random walks and the arcsine laws to the Markov chain
+chapter; renewal theory has been moved to Chapter 2.
+• Some of the exercises that were simply proofs left to the reader, have
+been put into the text as lemmas. There are a few new exercises
+iii
+
+
+
+=== PDF PAGE 4 | HEAD: iv | Typos. The fourth edition contains a list of the people who made | corrections to the first three edition ===
+iv
+
+Typos. The fourth edition contains a list of the people who made
+corrections to the first three editions. With apologies to those whose
+contributions I lost track of, this time I need to thank: Richard Arratia, Benson Au, Swee Hong Chan, Conrado Costa, Nate Eldredge, Steve
+Evans, Jason Farnon, Christina Goldschmidt, Eduardo Horta, Martin
+Hildebrand, Shlomo Leventhal, Jan Lieke, Kyle MacDonald, Ron Peled,
+Jonathan Peterson, Erfan Salavati, Byron Schmuland, Timo Seppalainen,
+Antonio Carlos de Azevedo Sodre, Shouda Wang, and Ruth Williams. I
+must confess that Christophe Leuridan pointed one out that I have not
+corrected. Lemma 3.4.19 incorrectly asserts that the distributions in its
+statement have mean 0, but their means do not exist. The conclusion
+remains valid since they are differentiable at 0. A sixth edition is extremely unlikely, but you can email me about typos and I will post them
+on my web page.
+Family update. As the fourth edition was being completed, David
+had recently graduated from Ithaca College and Greg was in his last
+semester at MIT applying to graduate school in computer science. Now,
+eight years later, Greg has graduated from Berkeley, and is an Assistant
+Professor in the Computer Science department at U of Texas in Austin.
+Greg works in the field of machine learning, specifically natural language
+processing. No, I don’t know what that means but it seems to pay well.
+David got his degree in journalism. After an extensive job search process
+and some free lance work, David has settled into a steady job working for
+a company that produces newsletters for athletic directors and trainers.
+In the summer of 2010, Susan and I moved to Durham. Since many
+people think that the move was about the weather, I will mention that
+during our first summer it was 104 degrees (and humid!) three days in a
+row. Yes, it almost never snows here, but when it does, three inches of
+snow (typically mixed with ice) will shut down the whole town for four
+days. It took some time for us to adjust to the Durham/Chapel area,
+which has about 10 times as many people as Ithaca and is criss-crossed
+by freeways, but we live in a nice quiet neighborhood near the campus.
+Susan enjoys volunteering at the Sarah P. Duke gardens and listening to
+their talks about the plants of North Carolina and future plans for the
+gardens.
+I doubt there will be a sixth edition, but it is inevitable there will be
+typos. Email me at rtd@math.duke.edu and I will put a list on the web
+page.
+Rick Durrett, January 2019
+
+
+
+=== PDF PAGE 5 | HEAD: Contents | 1 Measure Theory | 1.1 Probability Spaces . . . . . . . . . . . . . . . . . . . . . . | 1.2 Distrib ===
+Contents
+1 Measure Theory
+1.1 Probability Spaces . . . . . . . . . . . . . . . . . . . . . .
+1.2 Distributions . . . . . . . . . . . . . . . . . . . . . . . . .
+1.3 Random Variables . . . . . . . . . . . . . . . . . . . . . . .
+1.4 Integration . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1.5 Properties of the Integral . . . . . . . . . . . . . . . . . . .
+1.6 Expected Value . . . . . . . . . . . . . . . . . . . . . . . .
+1.6.1 Inequalities . . . . . . . . . . . . . . . . . . . . . .
+1.6.2 Integration to the Limit . . . . . . . . . . . . . . .
+1.6.3 Computing Expected Values . . . . . . . . . . . . .
+1.7 Product Measures, Fubini’s Theorem . . . . . . . . . . . .
+
+1
+1
+10
+15
+18
+24
+28
+29
+30
+32
+37
+
+2 Laws of Large Numbers
+43
+2.1 Independence . . . . . . . . . . . . . . . . . . . . . . . . . 43
+2.1.1 Sufficient Conditions for Independence . . . . . . . 45
+2.1.2 Independence, Distribution, and Expectation . . . . 48
+2.1.3 Sums of Independent Random Variables . . . . . . 49
+2.1.4 Constructing Independent Random Variables . . . . 52
+2.2 Weak Laws of Large Numbers . . . . . . . . . . . . . . . . 56
+2.2.1 L2 Weak Laws . . . . . . . . . . . . . . . . . . . . . 56
+2.2.2 Triangular Arrays . . . . . . . . . . . . . . . . . . . 59
+2.2.3 Truncation . . . . . . . . . . . . . . . . . . . . . . . 62
+2.3 Borel-Cantelli Lemmas . . . . . . . . . . . . . . . . . . . . 67
+2.4 Strong Law of Large Numbers . . . . . . . . . . . . . . . . 76
+2.5 Convergence of Random Series* . . . . . . . . . . . . . . . 81
+2.5.1 Rates of Convergence . . . . . . . . . . . . . . . . . 87
+2.5.2 Infinite Mean . . . . . . . . . . . . . . . . . . . . . 88
+2.6 Renewal Theory* . . . . . . . . . . . . . . . . . . . . . . . 91
+2.7 Large Deviations* . . . . . . . . . . . . . . . . . . . . . . . 105
+3 Central Limit Theorems
+113
+3.1 The De Moivre-Laplace Theorem . . . . . . . . . . . . . . 113
+3.2 Weak Convergence . . . . . . . . . . . . . . . . . . . . . . 116
+3.2.1 Examples . . . . . . . . . . . . . . . . . . . . . . . 116
+v
+
+
+
+=== PDF PAGE 6 | HEAD: vi | CONTENTS | 3.2.2 Theory . . . . . . . . . . . . . . . . . . . . . . . . . 118 | 3.3 Characteristic Functi ===
+vi
+
+CONTENTS
+
+3.2.2 Theory . . . . . . . . . . . . . . . . . . . . . . . . . 118
+3.3 Characteristic Functions . . . . . . . . . . . . . . . . . . . 125
+3.3.1 Definition, Inversion Formula . . . . . . . . . . . . 125
+3.3.2 Weak Convergence . . . . . . . . . . . . . . . . . . 132
+3.3.3 Moments and Derivatives . . . . . . . . . . . . . . 134
+3.3.4 Polya’s Criterion* . . . . . . . . . . . . . . . . . . . 137
+3.3.5 The Moment Problem* . . . . . . . . . . . . . . . . 140
+3.4 Central Limit Theorems . . . . . . . . . . . . . . . . . . . 143
+3.4.1 i.i.d. Sequences . . . . . . . . . . . . . . . . . . . . 144
+3.4.2 Triangular Arrays . . . . . . . . . . . . . . . . . . . 148
+3.4.3 Prime Divisors (Erdös-Kac)* . . . . . . . . . . . . . 153
+3.4.4 Rates of Convergence (Berry-Esseen)* . . . . . . . 157
+3.5 Local Limit Theorems* . . . . . . . . . . . . . . . . . . . . 161
+3.6 Poisson Convergence . . . . . . . . . . . . . . . . . . . . . 167
+3.6.1 The Basic Limit Theorem . . . . . . . . . . . . . . 167
+3.6.2 Two Examples with Dependence . . . . . . . . . . 171
+3.7 Poisson Processes . . . . . . . . . . . . . . . . . . . . . . . 174
+3.7.1 Compound Poisson Processes . . . . . . . . . . . . 177
+3.7.2 Thinning . . . . . . . . . . . . . . . . . . . . . . . . 178
+3.7.3 Conditioning . . . . . . . . . . . . . . . . . . . . . 181
+3.8 Stable Laws* . . . . . . . . . . . . . . . . . . . . . . . . . 182
+3.9 Infinitely Divisible Distributions* . . . . . . . . . . . . . . 193
+3.10 Limit Theorems in Rd . . . . . . . . . . . . . . . . . . . . 196
+4 Martingales
+205
+4.1 Conditional Expectation . . . . . . . . . . . . . . . . . . . 205
+4.1.1 Examples . . . . . . . . . . . . . . . . . . . . . . . 207
+4.1.2 Properties . . . . . . . . . . . . . . . . . . . . . . . 210
+4.1.3 Regular Conditional Probabilities* . . . . . . . . . 214
+4.2 Martingales, Almost Sure Convergence . . . . . . . . . . . 217
+4.3 Examples . . . . . . . . . . . . . . . . . . . . . . . . . . . 224
+4.3.1 Bounded Increments . . . . . . . . . . . . . . . . . 224
+4.3.2 Polya’s Urn Scheme . . . . . . . . . . . . . . . . . . 226
+4.3.3 Radon-Nikodym Derivatives . . . . . . . . . . . . . 227
+4.3.4 Branching Processes . . . . . . . . . . . . . . . . . 230
+4.4 Doob’s Inequality, Convergence in Lp , p > 1 . . . . . . . . 235
+4.5 Square Integrable Martingales* . . . . . . . . . . . . . . . 240
+4.6 Uniform Integrability, Convergence in L1 . . . . . . . . . . 244
+4.7 Backwards Martingales . . . . . . . . . . . . . . . . . . . . 249
+4.8 Optional Stopping Theorems . . . . . . . . . . . . . . . . . 255
+4.8.1 Applications to random walks . . . . . . . . . . . . 257
+4.9 Combinatorics of simple random walk* . . . . . . . . . . . 262
+
+
+
+=== PDF PAGE 7 | HEAD: CONTENTS | vii | 5 Markov Chains | 269 ===
+CONTENTS
+
+vii
+
+5 Markov Chains
+269
+5.1 Examples . . . . . . . . . . . . . . . . . . . . . . . . . . . 269
+5.2 Construction, Markov Properties . . . . . . . . . . . . . . 273
+5.3 Recurrence and Transience . . . . . . . . . . . . . . . . . . 281
+5.4 Recurrence of Random Walks* . . . . . . . . . . . . . . . . 287
+5.5 Stationary Measures . . . . . . . . . . . . . . . . . . . . . 299
+5.6 Asymptotic Behavior . . . . . . . . . . . . . . . . . . . . . 310
+5.7 Periodicity, Tail σ-field* . . . . . . . . . . . . . . . . . . . 317
+5.8 General State Space* . . . . . . . . . . . . . . . . . . . . . 322
+5.8.1 Recurrence and Transience . . . . . . . . . . . . . . 325
+5.8.2 Stationary Measures . . . . . . . . . . . . . . . . . 326
+5.8.3 Convergence Theorem . . . . . . . . . . . . . . . . 327
+5.8.4 GI/G/1 queue . . . . . . . . . . . . . . . . . . . . . 327
+6 Ergodic Theorems
+331
+6.1 Definitions and Examples . . . . . . . . . . . . . . . . . . 331
+6.2 Birkhoff’s Ergodic Theorem . . . . . . . . . . . . . . . . . 335
+6.3 Recurrence . . . . . . . . . . . . . . . . . . . . . . . . . . . 339
+6.4 A Subadditive Ergodic Theorem . . . . . . . . . . . . . . . 343
+6.5 Applications . . . . . . . . . . . . . . . . . . . . . . . . . . 347
+7 Brownian Motion
+353
+7.1 Definition and Construction . . . . . . . . . . . . . . . . . 353
+7.2 Markov Property, Blumenthal’s 0-1 Law . . . . . . . . . . 360
+7.3 Stopping Times, Strong Markov Property . . . . . . . . . . 366
+7.4 Path Properties . . . . . . . . . . . . . . . . . . . . . . . . 370
+7.4.1 Zeros of Brownian Motion . . . . . . . . . . . . . . 370
+7.4.2 Hitting times . . . . . . . . . . . . . . . . . . . . . 371
+7.5 Martingales . . . . . . . . . . . . . . . . . . . . . . . . . . 375
+7.6 Itô’s formula* . . . . . . . . . . . . . . . . . . . . . . . . . 379
+8 Applications to Random Walk
+389
+8.1 Donsker’s Theorem . . . . . . . . . . . . . . . . . . . . . . 389
+8.2 CLT’s for Martingales . . . . . . . . . . . . . . . . . . . . 396
+8.3 CLTs for Stationary Sequences . . . . . . . . . . . . . . . . 402
+8.3.1 Mixing Properties . . . . . . . . . . . . . . . . . . . 406
+8.4 Empirical Distributions, Brownian Bridge . . . . . . . . . 410
+8.5 Laws of the Iterated Logarithm . . . . . . . . . . . . . . . 416
+9 Multidimensional Brownian Motion
+421
+9.1 Martingales . . . . . . . . . . . . . . . . . . . . . . . . . . 421
+9.2 Heat Equation . . . . . . . . . . . . . . . . . . . . . . . . . 424
+9.3 Inhomogeneous Heat Equation . . . . . . . . . . . . . . . . 426
+9.4 Feynman-Kac Formula . . . . . . . . . . . . . . . . . . . . 428
+
+
+
+=== PDF PAGE 8 | HEAD: viii | CONTENTS | 9.5 | 9.6 ===
+viii
+
+CONTENTS
+
+9.5
+9.6
+9.7
+9.8
+
+Dirichlet problem . . . . . . . . . . . . . . . . . . . . . . . 432
+9.5.1 Exit distributions . . . . . . . . . . . . . . . . . . . 436
+Green’s Functions and Potential Kernels . . . . . . . . . . 438
+Poisson’s Equation . . . . . . . . . . . . . . . . . . . . . . 441
+9.7.1 Occupation times . . . . . . . . . . . . . . . . . . . 444
+Schrödinger Equation . . . . . . . . . . . . . . . . . . . . . 447
+
+A Measure Theory Details
+455
+A.1 Caratheéodory’s Extension Theorem . . . . . . . . . . . . 455
+A.2 Which Sets Are Measurable? . . . . . . . . . . . . . . . . . 461
+A.3 Kolmogorov’s Extension Theorem . . . . . . . . . . . . . . 464
+A.4 Radon-Nikodym Theorem . . . . . . . . . . . . . . . . . . 466
+A.5 Differentiating under the Integral . . . . . . . . . . . . . . 470
+
+
+
+=== PDF PAGE 9 | HEAD: Chapter 1 | Measure Theory | In this chapter, we will recall some definitions and results from measure | theor ===
+Chapter 1
+
+Measure Theory
+In this chapter, we will recall some definitions and results from measure
+theory. Our purpose here is to provide an introduction for readers who
+have not seen these concepts before and to review that material for those
+who have. Harder proofs, especially those that do not contribute much
+to one’s intuition, are hidden away in the appendix. Readers with a solid
+background in measure theory can skip Sections 1.4, 1.5, and 1.7, which
+were previously part of the appendix.
+
+1.1
+
+Probability Spaces
+
+Here and throughout the book, terms being defined are set in boldface.
+We begin with the most basic quantity. A probability space is a triple
+(Ω, F, P ) where Ω is a set of “outcomes,” F is a set of “events,” and
+P : F → [0, 1] is a function that assigns probabilities to events. We
+assume that F is a σ-field (or σ-algebra), i.e., a (nonempty) collection
+of subsets of Ω that satisfy
+(i) if A ∈ F then Ac ∈ F, and
+(ii) if Ai ∈ F is a countable sequence of sets then ∪i Ai ∈ F.
+Here and in what follows, countable means finite or countably infinite.
+Since ∩i Ai = (∪i Aci )c , it follows that a σ-field is closed under countable
+intersections. We omit the last property from the definition to make it
+easier to check.
+Without P , (Ω, F) is called a measurable space, i.e., it is a space
+on which we can put a measure. A measure is a nonnegative countably
+additive set function; that is, a function µ : F → R with
+(i) µ(A) ≥ µ(∅) = 0 for all A ∈ F, and
+(ii) if Ai ∈ F is a countable sequence of disjoint sets, then
+X
+µ(∪i Ai ) =
+µ(Ai )
+i
+
+1
+
+
+
+=== PDF PAGE 10 | HEAD: 2 | CHAPTER 1. MEASURE THEORY | If µ(Ω) = 1, we call µ a probability measure. In this book, probability | meas ===
+2
+
+CHAPTER 1. MEASURE THEORY
+
+If µ(Ω) = 1, we call µ a probability measure. In this book, probability
+measures are usually denoted by P .
+The next result gives some consequences of the definition of a measure
+that we will need later. In all cases, we assume that the sets we mention
+are in F.
+Theorem 1.1.1. Let µ be a measure on (Ω, F)
+(i) monotonicity. If A ⊂ B then µ(A) ≤ µ(B).
+(ii) subadditivity. If A ⊂ ∪∞
+m=1 Am then µ(A) ≤
+
+P∞
+
+m=1 µ(Am ).
+
+(iii) continuity from below. If Ai ↑ A (i.e., A1 ⊂ A2 ⊂ . . . and
+∪i Ai = A) then µ(Ai ) ↑ µ(A).
+(iv) continuity from above. If Ai ↓ A (i.e., A1 ⊃ A2 ⊃ . . . and
+∩i Ai = A), with µ(A1 ) < ∞ then µ(Ai ) ↓ µ(A).
+Proof. (i) Let B − A = B ∩ Ac be the difference of the two sets. Using
++ to denote disjoint union, B = A + (B − A) so
+µ(B) = µ(A) + µ(B − A) ≥ µ(A).
+0
+(ii) Let A0n = An ∩ A, B1 = A01 and for n > 1, Bn = A0n − ∪n−1
+m=1 Am . Since
+the Bn are disjoint and have union A we have using (ii) of the definition
+of measure, Bm ⊂ Am , and (i) of this theorem
+
+µ(A) =
+
+∞
+X
+
+µ(Bm ) ≤
+
+m=1
+
+∞
+X
+
+µ(Am )
+
+m=1
+
+(iii) Let Bn = An − An−1 . Then the Bn are disjoint and have ∪∞
+m=1 Bm =
+n
+A, ∪m=1 Bm = An so
+µ(A) =
+
+∞
+X
+m=1
+
+µ(Bm ) = lim
+
+n→∞
+
+n
+X
+m=1
+
+µ(Bm ) = lim µ(An )
+n→∞
+
+(iv) A1 −An ↑ A1 −A so (iii) implies µ(A1 −An ) ↑ µ(A1 −A). Since A1 ⊃ A
+we have µ(A1 − A) = µ(A1 ) − µ(A) and it follows that µ(An ) ↓ µ(A).
+The simplest setting, which should be familiar from undergraduate
+probability, is:
+Example 1.1.2. Discrete probability spaces. Let Ω = a countable
+set, i.e., finite or countably infinite. Let F = the set of all subsets of Ω.
+Let
+X
+X
+P (A) =
+p(ω) where p(ω) ≥ 0 and
+p(ω) = 1
+ω∈A
+
+ω∈Ω
+
+A little thought reveals that this is the most general probability measure
+on this space. In many cases when Ω is a finite set, we have p(ω) = 1/|Ω|
+where |Ω| = the number of points in Ω.
+
+

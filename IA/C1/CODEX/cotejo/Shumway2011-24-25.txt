@@ -1,0 +1,102 @@
+                                         1.3 Time Series Statistical Models        11
+
+1.3 Time Series Statistical Models
+
+The primary objective of time series analysis is to develop mathematical mod-
+els that provide plausible descriptions for sample data, like that encountered
+in the previous section. In order to provide a statistical setting for describing
+the character of data that seemingly fluctuate in a random fashion over time,
+we assume a time series can be defined as a collection of random variables in-
+dexed according to the order they are obtained in time. For example, we may
+consider a time series as a sequence of random variables, x1 , x2 , x3 , . . . , where
+the random variable x1 denotes the value taken by the series at the first time
+point, the variable x2 denotes the value for the second time period, x3 denotes
+the value for the third time period, and so on. In general, a collection of ran-
+dom variables, {xt }, indexed by t is referred to as a stochastic process. In this
+text, t will typically be discrete and vary over the integers t = 0, ±1, ±2, ...,
+or some subset of the integers. The observed values of a stochastic process are
+referred to as a realization of the stochastic process. Because it will be clear
+from the context of our discussions, we use the term time series whether we
+are referring generically to the process or to a particular realization and make
+no notational distinction between the two concepts.
+    It is conventional to display a sample time series graphically by plotting
+the values of the random variables on the vertical axis, or ordinate, with
+the time scale as the abscissa. It is usually convenient to connect the values
+at adjacent time periods to reconstruct visually some original hypothetical
+continuous time series that might have produced these values as a discrete
+sample. Many of the series discussed in the previous section, for example,
+could have been observed at any continuous point in time and are conceptually
+more properly treated as continuous time series. The approximation of these
+series by discrete time parameter series sampled at equally spaced points
+in time is simply an acknowledgment that sampled data will, for the most
+part, be discrete because of restrictions inherent in the method of collection.
+Furthermore, the analysis techniques are then feasible using computers, which
+are limited to digital computations. Theoretical developments also rest on the
+idea that a continuous parameter time series should be specified in terms of
+finite-dimensional distribution functions defined over a finite number of points
+in time. This is not to say that the selection of the sampling interval or rate
+is not an extremely important consideration. The appearance of data can be
+changed completely by adopting an insufficient sampling rate. We have all
+seen wagon wheels in movies appear to be turning backwards because of the
+insufficient number of frames sampled by the camera. This phenomenon leads
+to a distortion called aliasing (see §4.2).
+    The fundamental visual characteristic distinguishing the different series
+shown in Examples 1.1–1.7 is their differing degrees of smoothness. One pos-
+sible explanation for this smoothness is that it is being induced by the suppo-
+sition that adjacent points in time are correlated, so the value of the series at
+time t, say, xt , depends in some way on the past values xt−1 , xt−2 , . . .. This
+12     1 Characteristics of Time Series
+
+model expresses a fundamental way in which we might think about gener-
+ating realistic-looking time series. To begin to develop an approach to using
+collections of random variables to model time series, consider Example 1.8.
+
+Example 1.8 White Noise
+ A simple kind of generated series might be a collection of uncorrelated ran-
+                                                              2
+ dom variables, wt , with mean 0 and finite variance σw         . The time series
+ generated from uncorrelated variables is used as a model for noise in en-
+ gineering applications, where it is called white noise; we shall sometimes
+                                          2
+ denote this process as wt ∼ wn(0, σw       ). The designation white originates
+ from the analogy with white light and indicates that all possible periodic
+ oscillations are present with equal strength.
+    We will, at times, also require the noise to be independent and identically
+                                                                      2
+ distributed (iid) random variables with mean 0 and variance σw         . We shall
+ distinguish this case by saying white independent noise, or by writing wt ∼
+         2
+ iid(0, σw ). A particularly useful white noise series is Gaussian white noise,
+ wherein the wt are independent normal random variables, with mean 0 and
+              2                                      2
+ variance σw    ; or more succinctly, wt ∼ iid N(0, σw ). Figure 1.8 shows in the
+                                                                   2
+ upper panel a collection of 500 such random variables, with σw       = 1, plotted
+ in the order in which they were drawn. The resulting series bears a slight
+ resemblance to the explosion in Figure 1.7 but is not smooth enough to
+ serve as a plausible model for any of the other experimental series. The plot
+ tends to show visually a mixture of many different kinds of oscillations in
+ the white noise series.
+
+    If the stochastic behavior of all time series could be explained in terms of
+the white noise model, classical statistical methods would suffice. Two ways
+of introducing serial correlation and more smoothness into time series models
+are given in Examples 1.9 and 1.10.
+
+Example 1.9 Moving Averages
+ We might replace the white noise series wt by a moving average that smooths
+ the series. For example, consider replacing wt in Example 1.8 by an average
+ of its current value and its immediate neighbors in the past and future. That
+ is, let
+                           vt = 31 wt−1 + wt + wt+1 ,
+                                                    
+                                                                          (1.1)
+ which leads to the series shown in the lower panel of Figure 1.8. Inspecting
+ the series shows a smoother version of the first series, reflecting the fact that
+ the slower oscillations are more apparent and some of the faster oscillations
+ are taken out. We begin to notice a similarity to the SOI in Figure 1.5, or
+ perhaps, to some of the fMRI series in Figure 1.6.
+   To reproduce Figure 1.8 in R use the following commands. A linear com-
+ bination of values in a time series such as in (1.1) is referred to, generically,
+ as a filtered series; hence the command filter.
+

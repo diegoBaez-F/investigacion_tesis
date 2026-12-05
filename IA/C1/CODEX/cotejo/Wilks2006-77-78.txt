@@ -1,0 +1,129 @@
+58   C H A P T E R o 3 Empirical Distributions and Exploratory Data Analysis
+
+
+         The lag-1 autocorrelation is the most commonly computed measure of persistence,
+     but it is also sometimes of interest to compute autocorrelations at longer lags. Concep-
+     tually, this is no more difficult than the procedure for the lag-1 autocorrelation, and
+     computationally the only difference is that the two series are shifted by more than one
+     time unit. Of course, as a time series is shifted increasingly relative to itself there is
+     progressively less overlapping data to work with. Equation 3.30 can be generalized to the
+     lag-k autocorrelation coefficient using
+                                               
+                                               n−k
+                                                     xi − x̄− xi+k − x̄+ 
+                                               i=1
+                                rk =                                                  1/2   (3.31)
+                                       
+                                       n−k                      
+                                                                n
+                                               xi − x̄−   2           xi − x̄+   2
+
+                                         i=1                   i=k+1
+
+     Here the subscripts “−” and “+” indicate sample means over the first and last n − k data
+     values, respectively. Equation 3.31 is valid for 0 ≤ k < n − 1, although it is usually only
+     the lowest few values of k that will be of interest. So much data is lost at large lags that
+     correlations for roughly k > n/2 or k > n/3 rarely are computed.
+         In situations where a long data record is available it is sometimes acceptable to use
+     an approximation to Equation 3.31, which simplifies the calculations and allows use of
+     a computational form. In particular, if the data series is sufficiently long, the overall
+     sample mean will be very close to the subset averages of the first and last n − k values.
+     The overall sample standard deviation will be close to the two subset standard deviations
+     for the first and last n − k values as well. Invoking these assumptions leads to the very
+     commonly used approximation
+                                                                           n 2
+                          
+                         n−k                          
+                                                      n−k             n−k 
+                             xi − x̄ xi+k − x̄        xi xi+k − 2           xi
+                         i=1                          i=1              n     i=1
+                    rk ≈                            ≈                   n 2              (3.32)
+                                
+                                n
+                                                            n       1 
+                                   xi − x̄ 2                   xi −
+                                                                 2
+                                                                          x
+                               i=1                          i=1      n i=1 i
+
+
+3.5.5 Autocorrelation Function
+     Together, the collection of autocorrelations computed for various lags are called the
+     autocorrelation function. Often autocorrelation functions are displayed graphically with
+     the autocorrelations plotted as a function of lag. Figure 3.19 shows the first seven values
+     of the autocorrelation function for the January 1987 Ithaca maximum temperature data.
+     An autocorrelation function always begins with r0 = 1, since any unshifted series of data
+     will exhibit perfect correlation with itself. It is typical for an autocorrelation function
+     to exhibit a more or less gradual decay toward zero as the lag k increases, reflecting
+     the generally weaker statistical relationships between data points further removed from
+     each other in time. It is instructive to relate this observation to the context of weather
+     forecasting. If the autocorrelation function did not decay toward zero after a few days,
+     making reasonably accurate forecasts at that range would be very easy: simply forecasting
+     today’s observation (the persistence forecast) or some modification of today’s observation
+     would give good results.
+         Sometimes it is convenient to rescale the autocorrelation function, by multiplying all
+     the autocorrelations by the variance of the data. The result, which is proportional to the
+     numerators of Equations 3.31 and 3.32, is called the autocovariance function,
+
+                                      k =  rk            k = 0 1 2   
+                                           2
+                                                                                              (3.33)
+     EXPLORATORY TECHNIQUES F OR HIGHER-DIMENSIONAL DATA                                                59
+
+                                 1.00
+
+                                 0.75
+
+                                 0.50
+
+
+
+
+                            rk
+                                 0.25
+
+                                 0.00
+
+                              –0.25
+                                        0   1    2      3       4      5     6     7
+                                                       lag, k (days)
+
+     FIGURE 3.19 Sample autocorrelation function for the January 1987 Ithaca maximum temperature
+     data. The correlation is 1 for k = 0, since the unlagged data are perfectly correlated with themselves.
+     The autocorrelation function decays to essentially zero for k ≥ 5.
+
+
+         The existence of autocorrelation in meteorological and climatological data has impor-
+     tant implications regarding the applicability of some standard statistical methods to
+     atmospheric data. In particular, uncritical application of classical methods requiring inde-
+     pendence of data within a sample will often give badly misleading results when applied
+     to strongly persistent series. In some cases it is possible to successfully modify these
+     techniques, by accounting for the temporal dependence using sample autocorrelations.
+     This topic will be discussed in Chapter 5.
+
+
+3.6 Exploratory Techniques for Higher-Dimensional Data
+     When exploration, analysis, or comparison of matched data consisting of more than two
+     variables are required, the methods presented so far can be applied only to pairwise subsets
+     of the variables. Simultaneous display of three or more variables is intrinsically difficult
+     due to a combination of geometric and cognitive problems. The geometric problem is
+     that most available display media (i.e., paper and computer screens) are two-dimensional,
+     so that directly plotting higher-dimensional data requires a geometric projection onto
+     the plane, during which process information is inevitably lost. The cognitive problem
+     derives from the fact that our brains have evolved to deal with life in a three-dimensional
+     world, and visualizing four or more dimensions simultaneously is difficult or impos-
+     sible. Nevertheless clever graphical tools have been devised for multivariate (three or
+     more variables simultaneously) EDA. In addition to the ideas presented in this section,
+     some multivariate graphical EDA devices designed particularly for ensemble forecasts
+     are shown in Section 6.6.6, and a high-dimensional EDA approach based on principal
+     component analysis is described in Section 11.7.3.
+
+
+3.6.1 The Star Plot
+     If the number of variables, K, is not too large, each of a set of n K-dimensional observa-
+     tions can be displayed graphically as a star plot. The star plot is based on K coordinate
+     axes with the same origin, spaced 360/K apart on the plane. For each of the n observa-
+     tions, the value of the kth of the K variables is proportional to the radial plotting distance
+     on the corresponding axis. The “star” consists of line segments connecting these points
+     to their counterparts on adjacent radial axes.
+

@@ -1,0 +1,97 @@
+                    11
+
+                    Time Series
+
+                    A time series is a series of data values observed at successive times, usually with
+                    equal time intervals between observations. As data points are often collected
+                    sequentially as time progresses, many datasets contain time series. While many
+                    of the data techniques we have studied so far, for example linear regression, can
+                    be applied to time series data, these techniques do not take advantage of the
+                    fact that the data points are ordered in time.
+                        Time series analysis involves using methods that utilize the information con-
+                    tained in the time order of the data points. Methods for time series analysis are
+                    divided into two groups: frequency-domain methods and time-domain methods.
+                        This chapter starts from the frequency domain: after introducing Fourier
+                    analysis (Section 11.1) and the effects of using different windows for observa-
+                    tion (Section 11.2), we come to the major topic of spectral analysis (Section
+                    11.3) – that is, how the energy or variance of a time series is distributed as a
+                    function of frequency. With two time series, their relation can be revealed by
+                    cross-spectral analysis (Section 11.4). Time series data can be filtered (Section
+                    11.5) to select signals in particular frequency bands while eliminating others.
+                    Time-averaging data (Section 11.6) also involves applying a filter, with some
+                    unexpected consequences. Principal component analysis can be converted to a
+                    multivariate spectral technique called singular spectrum analysis (Section 11.7).
+                    Turning to the time domain, we study auto-regressive processes (Section 11.8)
+                    and Box-Jenkins models (Section 11.9), a large class of stochastic time series
+                    models.
+
+
+                    11.1           Fourier Analysis A
+                    With time series data, information is presented in the time domain. Alterna-
+                    tively, one can present the information in the frequency domain, as first intro-
+                    duced by Jean-Baptiste Joseph Fourier in the early nineteenth century. Given
+                    a function y(t) defined on the interval [0, T ], or y(t) periodic with period T ,
+                    one can write out a corresponding infinite sum of cosine and sine functions of
+
+                                                                           372
+
+
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+                     11.1 Fourier Analysis                                                                              373
+
+                     various frequencies, that is, the fluctuations in y(t) can be decomposed into a
+                     series of separate frequency components. From Fourier series, the subject is
+                     broadened into Fourier analysis, which encompasses Fourier series (FS), dis-
+                     crete Fourier transform (DFT), continuous-time Fourier transform (CTFT) and
+                     discrete-time Fourier transform (DTFT). Table 11.1 lists the characteristics of
+                     these four types of Fourier analysis, where continuous/discrete time in column
+                     2 is paired with infinite/finite frequency range in column 5, and finite/infinite
+                     time duration (column 3) is paired with discrete/continuous frequency (column
+                     4). Of the four types, only DFT and its inverse can be performed on a com-
+                     puter as they only need summation over finite number of terms – in contrast,
+                     the others involve infinite sums or integrals. The next four subsections look at
+                     the four types individually.
+
+
+                     Table 11.1 Characteristics of the four types of Fourier analysis: Fourier se-
+                     ries (FS), discrete Fourier transform (DFT), continuous-time Fourier transform
+                     (CTFT) and discrete-time Fourier transform (DTFT). In FS and DFT, time
+                     duration is finite or the function is extended periodically outside the finite du-
+                     ration.
+                             type            time             time duration            frequency      frequency range
+                             FS           continuous              finite                discrete          infinite
+                             DFT           discrete               finite                discrete           finite
+                             CTFT         continuous             infinite             continuous          infinite
+                             DTFT          discrete              infinite             continuous           finite
+
+
+
+
+                     11.1.1          Fourier Series A
+                     For a function y(t) defined on the interval [0, T ], or y(t) being periodic with
+                     period T , the Fourier series representation for y(t) is
+                                                              ∞
+                                                        a0   X                              
+                                             y̌(t) =       +      am cos(ωm t) + bm sin(ωm t) ,                     (11.1)
+                                                        2    m=1
+
+                     with the angular frequency ωm given by
+                                                                  2πm
+                                                         ωm =         ,           m = 1, 2, . . .                   (11.2)
+                                                                   T
+                     and the Fourier coefficients am and bm given by
+                                                            Z T
+                                                        2
+                                               am =               y(t) cos(ωm t) dt,       m = 1, 2, . . .          (11.3)
+                                                        T    0
+                                                            Z T
+                                                        2
+                                               bm =               y(t) sin(ωm t) dt,       m = 1, 2, . . .          (11.4)
+                                                        T    0
+
+
+
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+

@@ -1,0 +1,193 @@
+2                 Stationary Processes
+
+
+
+                        2.1     Basic Properties
+                        2.2     Linear Processes
+                        2.3     Introduction to ARMA Processes
+                        2.4     Properties of the Sample Mean and Autocorrelation Function
+                        2.5     Forecasting Stationary Time Series
+                        2.6     The Wold Decomposition
+
+
+
+
+                  A key role in time series analysis is played by processes whose properties, or some
+                  of them, do not vary with time. If we wish to make predictions, then clearly we
+                  must assume that something does not vary with time. In extrapolating deterministic
+                  functions it is common practice to assume that either the function itself or one of its
+                  derivatives is constant. The assumption of a constant first derivative leads to linear
+                  extrapolation as a means of prediction. In time series analysis our goal is to predict
+                  a series that typically is not deterministic but contains a random component. If this
+                  random component is stationary, in the sense of Definition 1.4.2, then we can develop
+                  powerful techniques to forecast its future values. These techniques will be developed
+                  and discussed in this and subsequent chapters.
+
+
+
+2.1 Basic Properties
+                  In Section 1.4 we introduced the concept of stationarity and defined the autocovari-
+                  ance function (ACVF) of a stationary time series {Xt } as
+                            γ (h) = Cov(Xt+h , Xt ),          h = 0, ±1, ±2, . . . .
+                  The autocorrelation function (ACF) of {Xt } was defined similarly as the function ρ(·)
+                  whose value at lag h is
+                                       γ (h)
+                            ρ(h) =           .
+                                       γ (0)
+
+
+                  © Springer International Publishing Switzerland 2016                                 39
+                  P.J. Brockwell, R.A. Davis, Introduction to Time Series and Forecasting,
+                  Springer Texts in Statistics, DOI 10.1007/978-3-319-29854-2_2
+40   Chapter 2   Stationary Processes
+
+
+                 The ACVF and ACF provide a useful measure of the degree of dependence among
+                 the values of a time series at different times and for this reason play an important role
+                 when we consider the prediction of future values of the series in terms of the past and
+                 present values. They can be estimated from observations of X1 , . . . , Xn by computing
+                 the sample ACVF and ACF as described in Section 1.4.1.
+                      The role of the autocorrelation function in prediction is illustrated by the following
+                 simple example. Suppose that {Xt } is a stationary Gaussian time series (see Defi-
+                 nition A.3.2) and that we have observed Xn . We would like to find the function of
+                 Xn that gives us the best predictor of Xn+h , the value of the series after another h
+                 time units have elapsed. To define the problem we must first say what we mean by
+                 “best.” A natural and computationally convenient definition is to specify our required
+                 predictor to be the function of Xn with minimum mean squared error. In this illustration,
+                 and indeed throughout the remainder of this book, we shall use this as our criterion
+                 for “best.” Now by Proposition A.3.1 the conditional distribution of Xn+h given that
+                 Xn = xn is
+                          N μ + ρ(h)(xn − μ), σ 2 1 − ρ(h)2 ,
+                 where μ and σ 2 are the mean and variance of {Xt }. It was shown in Problem 1.1 that
+                 the value of the constant c that minimizes E(Xn+h − c)2 is c = E(Xn+h ) and that the
+                 function m of Xn that minimizes E(Xn+h − m(Xn ))2 is the conditional mean
+                          m(Xn ) = E(Xn+h|Xn ) = μ + ρ(h)(Xn − μ).                                  (2.1.1)
+                 The corresponding mean squared error is
+                          E(Xn+h − m(Xn))2 = σ 2 1 − ρ(h)2 .                                        (2.1.2)
+                 This calculation shows that at least for stationary Gaussian time series, prediction of
+                 Xn+h in terms of Xn is more accurate as |ρ(h)| becomes closer to 1, and in the limit as
+                 ρ(h) → ±1 the best predictor approaches μ ± (Xn − μ) and the corresponding mean
+                 squared error approaches 0.
+                       In the preceding calculation the assumption of joint normality of Xn+h and Xn
+                 played a crucial role. For time series with nonnormal joint distributions the correspond-
+                 ing calculations are in general much more complicated. However, if instead of looking
+                 for the best function of Xn for predicting Xn+h , we look for the best linear predictor,
+                 i.e., the best predictor of the form ℓ(Xn ) = aXn + b, then our problem becomes that of
+                 finding a and b to minimize E(Xn+h − aXn − b)2 . An elementary calculation (Problem
+                 2.1), shows that the best predictor of this form is
+                          ℓ(Xn ) = μ + ρ(h)(Xn − μ)                                                 (2.1.3)
+                 with corresponding mean squared error
+                          E(Xn+h − ℓ(Xn))2 = σ 2 (1 − ρ(h)2 ).                                      (2.1.4)
+                 Comparison with (2.1.1) and (2.1.3) shows that for Gaussian processes, ℓ(Xn ) and
+                 m(Xn ) are the same. In general, of course, m(Xn ) will give smaller mean squared
+                 error than ℓ(Xn ), since it is the best of a larger class of predictors (see Problem 1.8).
+                 However, the fact that the best linear predictor depends only on the mean and ACF of
+                 the series {Xt } means that it can be calculated without more detailed knowledge of the
+                 joint distributions. This is extremely important in practice because of the difficulty of
+                 estimating all of the joint distributions and because of the difficulty of computing the
+                 required conditional expectations even if the distributions were known.
+             2.1   Basic Properties                                                                         41
+
+
+                       As we shall see later in this chapter, similar conclusions apply when we consider
+                   the more general problem of predicting Xn+h as a function not only of Xn , but also of
+                   Xn−1 , Xn−2 , . . . . Before pursuing this question we need to examine in more detail the
+                   properties of the autocovariance and autocorrelation functions of a stationary time
+                   series.
+
+                     Basic Properties of γ(·):
+                              γ (0) ≥ 0,
+                              |γ (h)| ≤ γ (0) for all h,
+                     and γ (·) is even, i.e.,
+                              γ (h) = γ (−h) for all h.
+
+
+
+
+          Proof    The first property is simply the statement that Var(Xt ) ≥ 0, the second is an immediate
+                   consequence of the fact that correlations are less than or equal to 1 in absolute value
+                   (or the Cauchy–Schwarz inequality), and the third is established by observing that
+                            γ (h) = Cov(Xt+h , Xt ) = Cov(Xt , Xt+h ) = γ (−h).                             
+
+                      Autocovariance functions have another fundamental property, namely that of
+                   nonnegative definiteness.
+
+
+
+Definition 2.1.1    A real-valued function κ defined on the integers is nonnegative definite if
+                                n
+                                       ai κ(i − j)aj ≥ 0                                              (2.1.5)
+                              i, j=1
+
+                    for all positive integers n and vectors a = (a1 , . . . , an )′ with real-valued compo-
+                    nents ai .
+
+
+ Theorem 2.1.1     A real-valued function defined on the integers is the autocovariance function of a
+                   stationary time series if and only if it is even and nonnegative definite.
+
+          Proof    To show that the autocovariance function γ (·) of any stationary time series {Xt } is
+                   nonnegative definite, let a be any n × 1 vector with real components a1 , . . . , an and let
+                   Xn = (Xn , . . . , X1 )′ . Then by equation (A.2.5) and the nonnegativity of variances,
+                                                           n
+                            Var(a′ Xn ) = a′ Ŵn a =             ai γ (i − j)aj ≥ 0,
+                                                       i, j=1
+
+                   where Ŵn is the covariance matrix of the random vector Xn . The last inequality,
+                   however, is precisely the statement that γ (·) is nonnegative definite. The converse
+                   result, that there exists a stationary time series with autocovariance function κ if
+                   κ is even, real-valued, and nonnegative definite, is more difficult to establish (see
+                   Brockwell and Davis (1991), Theorem 1.5.1 for a proof). A slightly stronger statement
+42        Chapter 2   Stationary Processes
+
+
+                      can be made, namely, that under the specified conditions there exists a stationary
+                      Gaussian time series {Xt } with mean 0 and autocovariance function κ(·).        
+
+                      Remark 1. An autocorrelation function ρ(·) has all the properties of an autocovari-
+                      ance function and satisfies the additional condition ρ(0) = 1. In particular, we can say
+                      that ρ(·) is the autocorrelation function of a stationary process if and only if ρ(·) is an
+                      ACVF with ρ(0) = 1.                                                                      
+
+                      Remark 2. To verify that a given function is nonnegative definite it is often simpler
+                      to find a stationary process that has the given function as its ACVF than to verify the
+                      conditions (2.1.5) directly. For example, the function κ(h) = cos(ωh) is nonnegative
+                      definite, since (see Problem 2.2) it is the ACVF of the stationary process
+                               Xt = A cos(ωt) + B sin(ωt),
+                      where A and B are uncorrelated random variables, both with mean 0 and variance 1.
+                      Another illustration is provided by the following example.                     
+
+     Example 2.1.1    We shall show now that the function defined on the integers by
+                                     ⎧
+                                     ⎨1, if h = 0,
+                                     ⎪
+                             κ(h) = ρ, if h = ±1,
+                                     ⎪
+                                     ⎩
+                                      0, otherwise,
+
+                      is the ACVF of a stationary time series if and only if |ρ| ≤ 21 . Inspection of the ACVF
+                      of the MA(1) process of Example 1.4.4 shows that κ is the ACVF of such a process if
+                      we can find real θ and nonnegative σ 2 such that
+                               σ 2 (1 + θ 2 ) = 1
+                      and
+                               σ 2 θ = ρ.
+                                                                                           
+                      If |ρ| ≤ 21 , these equations give solutions θ = (2ρ)−1 1 ±              1 − 4ρ 2 and σ 2 =
+                             2 −1
+                       1+θ        . However, if |ρ| > 21 , there is no real solution for θ and hence no MA(1)
+                      process with ACVF κ. To show that there is no stationary process with ACVF κ,
+                      we need to show that κ is not nonnegative definite. We shall do this directly from the
+                      definition (2.1.5). First, if ρ > 21 , K = [κ(i − j)]ni, j=1 , and a is the n-component vector
+                      a = (1, −1, 1, −1, . . .)′ , then
+                               a′ Ka = n − 2(n − 1)ρ < 0 for n > 2ρ/(2ρ − 1),
+                      showing that κ(·) is not nonnegative definite and therefore, by Theorem 2.1.1, is not
+                      an autocovariance function. If ρ < − 12 , the same argument with a = (1, 1, 1, 1, . . .)′
+                      again shows that κ(·) is not nonnegative definite.
+                                                                                                                  
+                          If {Xt } is a (weakly) stationary time series, then the vector (X1 , . . . , Xn )′ and the
+                      time-shifted vector (X1+h , . . . , Xn+h )′ have the same mean vectors and covariance
+                      matrices for every integer h and positive integer n. A strictly stationary sequence is
+                      one in which the joint distributions of these two vectors (and not just the means and
+                      covariances) are the same. The precise definition is given below.
+

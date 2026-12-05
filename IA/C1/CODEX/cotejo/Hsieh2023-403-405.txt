@@ -1,0 +1,178 @@
+                    382                                                                            11 Time Series
+
+                    11.3.2          Trend Removal A
+                    The lowest frequency in the spectrum, known as the fundamental frequency, is
+                                                                    2π                     1
+                                                           ω1 =        ,     or ν1 =         .             (11.37)
+                                                                    T                      T
+                        Often a time series displays a trend, that is, a positive or negative slope
+                    in the data over the time record. As the frequency associated with a trend is
+                    lower than the fundamental frequency, the information from the trend cannot be
+                    presented properly in spectral analysis. The presence of a trend leaks spurious
+                    energy to the fundamental frequency and neighbouring low frequency bands,
+                    thereby distorting the low frequency part of the spectrum. Therefore, the usual
+                    approach is to remove the trend from the time series before performing spectral
+                    analysis.
+                        To detrend the data, first find a linear regression relation between t and y,
+                    that is,
+                                                    ytrend = a0 + a1 t.                       (11.38)
+                    Then subtract the regression line from the time series data, that is,
+
+                                                        ydetrended (t) = y(t) − ytrend (t).                (11.39)
+
+                    Spectral analysis is then performed using ydetrended .
+
+                    11.3.3          Nyquist Frequency and Aliasing A
+                    The highest resolvable frequency from (11.8) is ω = 2π M/T . With M ≈ N/2
+                    and T = N ∆t, we have M/T ≈ 1/(2∆t). Thus, the highest resolvable frequency,
+                    called the Nyquist frequency or the folding frequency, is defined to be
+                                                                  π                         1
+                                                         ωN =        ,      or νN =            .           (11.40)
+                                                                  ∆t                       2∆t
+                        To resolve a wave of period τ , we need at least two data points to cover
+                    the period τ , that is, τ = 2∆t = 1/νN . Aliasing arises when ∆t is too large to
+                    resolve the highest frequency oscillations in the data. Figure 11.4 illustrates a
+                    signal measured too infrequently, resulting in an aliased signal of much lower
+                    frequency.3 In a spectrum, aliasing causes signals with frequencies above the
+                    Nyquist frequency to be reflected across the Nyquist frequency into the fre-
+                    quency bands below the Nyquist frequency, thereby transferring spurious energy
+                    to those frequency bands (Bendat and Piersol, 2010, section 10.2.3).
+                        To illustrate aliasing, consider the following signal with four frequency com-
+                    ponents,
+
+                       y(t) = sin(2πν1 t) + 0.03 sin(2πν2 t) + 0.3 sin(2πν3 t) + 0.1 sin(2πν4 t),          (11.41)
+                       3 In movies, one sometimes notices aliasing, where fast spinning wheels and propellors
+
+                    appear to rotate backwards as the frame rate (the number of frames or images displayed per
+                    second) is not high enough for the high-frequency phenomenon.
+
+
+
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+                     11.3 Spectrum                                                                                            383
+
+
+                     Figure 11.4 Illustrating the phe-
+                     nomenon of aliasing. The sampling                                  y
+                     time interval is ∆t, but the signal
+                     (solid curve) is oscillating too quickly
+                                                                                                                               t
+                     to be resolved by the sampling. From
+                     the observations (dots), an incorrect
+                     signal (dashed curve) of much lower                                          t
+                     frequency is inferred. [Source: Hsieh
+                     (2009)]
+
+
+                     for t ∈ [0, 100]. The frequencies are: ν1 = 0.1, ν2 = 0.4, ν3 = 0.65 and ν4 = 0.8.
+                     First, we sample twice per time unit, so the Nyquist frequency νN = 1. The
+                     four frequencies ν1 , . . . , ν4 are all below the Nyquist frequency, so there is no
+                     aliasing in the computed spectrum (using rectangular window) in Fig. 11.5(a).
+
+                                                                                             (a) Non-aliased spectrum
+                                                                               0
+
+                                                                             –20
+                                                             Spectrum (dB)
+
+
+
+
+                     Figure 11.5 The       (a)
+                     non-aliased    spectrum                                 –40
+                     where all four signals
+                     have frequencies below                                  –60
+                     the Nyquist frequency
+                                                                             –80
+                     νN = 1 and (b) the
+                     aliased spectrum where                                        0   0.2            0.4     0.6       0.8    1
+                     by sampling at half                                                               Frequency
+                     the rate, νN = 0.5                                                        (b) Aliased spectrum
+                                                                               0
+                     and two of the higher
+                     frequency signals in (a)                                –20
+                                                             Spectrum (dB)
+
+
+
+
+                     are reflected or folded
+                     back across the vertical                                –40
+                     dashed line at νN = 0.5,
+                     creating spurious peaks                                 –60
+                     at the frequencies of 0.2
+                     and 0.35.                                               –80
+
+                                                                                   0   0.2            0.4     0.6       0.8    1
+                                                                                                       Frequency
+
+
+                         Next, we sample only once per time unit, so νN = 0.5. Now ν3 and ν4
+                     are above νN , so aliasing occurs for these two frequency components and their
+                     spectral peaks are reflected across νN = 0.5 into the lower frequency part of the
+                     spectrum. The signal at ν3 = 0.65 now appears at ν = 0.5 − (0.65 − 0.5) = 0.35,
+                     almost masking the signal from ν2 = 0.4. The signal at ν4 = 0.8 now appears
+                     at ν = 0.5 − (0.8 − 0.5) = 0.2.
+
+
+
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+                    384                                                                    11 Time Series
+
+                        The aliasing phenomenon reminds us that it is important to filter out con-
+                    tributions from frequencies above νN in the time series data before computing
+                    the spectrum. For example, suppose one wants to compute the spectrum using
+                    monthly values of air temperature and one is provided with daily observations.
+                    One can simply pick the observation from the 15th day of each month to form a
+                    monthly time series, or one can average the daily values in each month to get a
+                    monthly time series. The latter approach would largely eliminate the contribu-
+                    tions from weather systems passing through every few days, whereas the former
+                    would not, thereby yielding an aliased spectrum.
+
+                    11.3.4          Smoothing the Spectrum A
+                    Observed data are usually noisy, so the raw spectrum Sm calculated from (11.33)
+                    can look terribly noisy. There are two common approaches for smoothing the
+                    spectrum: (a) band averaging and (b) ensemble averaging.
+                       In approach (a), a moving average filter (a.k.a. running mean filter) (Section
+                    11.6.1) is applied to the raw spectrum, that is,
+                                                                            K
+                                                                      1     X
+                                                         S̃m =                Sm+k ,               (11.42)
+                                                                   (2K + 1)
+                                                                                 k=−K
+
+
+                    where S̃m is the smoothed spectrum resulting from averaging the raw spectrum
+                    over 2K + 1 frequency bands. This is called the Daniell method.
+                       In approach (b), the data record is divided into J blocks of equal length L =
+                                                                                  (j)
+                    T /J. The periodogram is computed for each block to get Sm (j = 1, . . . , J).
+                    The spectrum Sm is then the ensemble average over the J periodograms:
+                                                                                J
+                                                                           1 X (j)
+                                                                 Sm =           S .                (11.43)
+                                                                           J j=1 m
+
+                    This is called the Bartlett method.
+                         Approach (b) has an advantage over (a) when there are data gaps – in (b),
+                    the data gaps do not pose a serious problem since the data record is to be
+                    chopped into J blocks anyway, whereas in (a), the data gaps may have to be
+                    filled with interpolated values or zeros. The disadvantage of (b) is that the
+                    lowest resolvable frequency is ν1 = 1/L = J/T , hence there is a loss of low
+                    frequency information when the record is chopped up.
+                         The Bartlett method has been improved upon by the Welch method, which
+                    is now the most popular of the three methods. In the Welch method, the time
+                    series is divided into overlapping blocks, that is, the data record is split up into
+                    J blocks of length L, overlapping by M points. For instance, for J = 8 and
+                    M = L/2, one divides the data record into 9 approximately equal segments.
+                    The first block contains the data from segment 1 and segment 2, the second
+                    block from segments 2 and 3, . . . and the eighth block from segments 8 and
+                    9. A window such as a Hann or Hamming window is used in computing the
+
+
+
+
+https://doi.org/10.1017/9781107588493.012 Published online by Cambridge University Press
+
