@@ -1,0 +1,5 @@
+# Continuidad de C5
+
+Expediente completo para revisión científica y editorial. Bases comprobadas en cluster, manuscrito 6f2c5c047a678b625b981e951e0780e9bccc81bb e investigación 08661ba7fc221eea7ae17fb89078e18f8f249fd2. El antecedente rector es A7 de IA/C1/CODEX/confrontacion/arquitectura/AUDITORIA_CODEX_FUNDAMENTOS_IA.md junto con la propuesta de Carbon y el traspaso IA/CONTINUIDAD_ORQUESTADOR_TRAS_C4.md. Se recuperaron AGENTS.md y las entradas vigentes de ESTADO_TESIS.md. Las pérdidas mantienen L(acción, resultado) y las operaciones se conectan con C2–C4.
+
+Para continuar, leer INFORME_FINAL_C5.md, luego los seis puntos de comprobación independiente de AUDITORIA_MATEMATICA_BIBLIOGRAFICA_C5.md. La composición, 17 afirmaciones, las derivaciones, dos controles Python, figura reproducible y prueba compilada están archivados. Las versiones externas de Cho, Chung, Oreshkin y Challu quedan localizables en la auditoría. El borrador no se ha integrado al manuscrito oficial. Las decisiones experimentales y la incorporación quedan para etapas autorizadas.

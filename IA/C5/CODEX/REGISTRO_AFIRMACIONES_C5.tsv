@@ -1,0 +1,18 @@
+ID	Afirmación y alcance	Localizador	Naturaleza
+C5-U1-01	Tensor por tiempo, canal y origen. Cabezal y acceso al corte.	C2 (2.144)–(2.146); C4 (2.181)	Modelización propia
+C5-U1-02	Diferenciación inversa, muestreo y condiciones para un gradiente empírico insesgado.	Prince §7.4 / PDF 117–121; Goodfellow cap. 8	Fuente y derivación
+C5-U1-03	Gradiente temporal como suma de productos ordenados, con cotas en norma.	Goodfellow §§10.2,10.7 / PDF 391 y 417; Bengio PDF 1–3; A7	Derivación y contraejemplo
+C5-U2-01	Estado recurrente aprendido y distinción frente al estado físico.	Goodfellow cap. 10 PDF 389 ss.; C3	Modelización y alcance
+C5-U2-02	LSTM y GRU, ruta directa y completa, variantes de compuerta.	Goodfellow §10.10 PDF 424–426; Hochreiter PDF 8–9; Cho p. 1726 / PDF 3	Fuente, derivación y contraejemplo
+C5-U2-03	Soporte causal compuesto con paso, dilatación y posible hueco.	Bai §§3.2–3.4 / PDF 3–4	Fuente y generalización
+C5-U3-01	Alineamiento aditivo y atención QKV con conjunto de claves no vacío.	Bahdanau §3.1 / PDF 3 y A.1.2 / PDF 12; Vaswani §§3.1–3.2 / PDF 2–4	Fuente y caso degenerado
+C5-U3-02	Traza de covarianzas para vectores independientes y centrados.	Vaswani §3.2.1 / PDF 3–4; A7	Reconstrucción y contraejemplo
+C5-U3-03	Equivariancia ante reindexación y compatibilidad de máscara. Atención cruzada.	Vaswani §§3.2 y 3.5 / PDF 3–5; A7	Demostración propia
+C5-U3-04	Máscara por admisibilidad y blancos desplazados.	Vaswani §3.1 / PDF 2–3; C2 (2.146)	Fuente y verificación operacional
+C5-U3-05	Cabezas, topologías y efectos de la posición de normalización.	Vaswani §§3.1–3.5 / PDF 2–5	Fuente y derivación
+C5-U4-01	Parches sin relleno y parche final añadido, cobertura y compartición.	Nie §3.1 / PDF 4	Fuente y derivación
+C5-U4-02	Historia incorporada en cada token de variable.	Liu §§3.1–3.2 / PDF 3–5	Fuente e interpretación
+C5-U4-03	RevIN e inversión con estadísticos fijados. Constantes y ausencia.	Kim §§3.1–3.2 / PDF 4–5; Alg. 1 / PDF 21	Fuente y deducción
+C5-U4-04	TFT, covariables, atención, selección y cuantiles marginales.	Lim §§3–5 / PDF 5–12; ecs. (1),(9)–(16),(23)–(25)	Fuente y alcance
+C5-U4-05	Costo de atención, proyecciones, FFN y ejes efectivos de cómputo.	Vaswani §4 / PDF 6; Nie PDF 4; Liu PDF 3–5	Derivación propia
+C5-U5-01	Contraste lineal y multiescala circunscrito a mecanismos.	Zeng PDF 4; Oreshkin PDF 3–4; Challu PDF 3–4	Fuentes y reconstrucción
