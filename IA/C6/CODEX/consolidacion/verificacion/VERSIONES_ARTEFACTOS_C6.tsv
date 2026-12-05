@@ -1,0 +1,8 @@
+Familia	Artefacto	Revisión	Tarjeta_fijada	Estado_de_verificación
+Chronos-T5 original	amazon/chronos-t5-small	a971ba21945c4f1796b17a91fe69214b5f4ad472	https://huggingface.co/amazon/chronos-t5-small/blob/a971ba21945c4f1796b17a91fe69214b5f4ad472/README.md	Registro original cotejado; sin carga de pesos
+Chronos-Bolt Small	amazon/chronos-bolt-small	772f3d25d38aec6d914c8949dab4462e2d46f5d8	https://huggingface.co/amazon/chronos-bolt-small/blob/772f3d25d38aec6d914c8949dab4462e2d46f5d8/README.md	Registro original cotejado; sin carga de pesos
+Chronos-2	amazon/chronos-2	29ec3766d36d6f73f0696f85560a422f50e8498c	https://huggingface.co/amazon/chronos-2/blob/29ec3766d36d6f73f0696f85560a422f50e8498c/README.md	Registro original cotejado; sin carga de pesos
+TimesFM 1.0	google/timesfm-1.0-200m	8775f7531211ac864b739fe776b0b255c277e2be	https://huggingface.co/google/timesfm-1.0-200m/blob/8775f7531211ac864b739fe776b0b255c277e2be/README.md	Registro original cotejado; sin carga de pesos
+TimesFM 2.5 PyTorch	google/timesfm-2.5-200m-pytorch	1d952420fba87f3c6dee4f240de0f1a0fbc790e3	https://huggingface.co/google/timesfm-2.5-200m-pytorch/blob/1d952420fba87f3c6dee4f240de0f1a0fbc790e3/README.md	Registro original cotejado; sin carga de pesos
+Moirai 1.0 R	Salesforce/moirai-1.0-R-small	f5bd5d01f0d67de856107d43abdd637380aae0a3	https://huggingface.co/Salesforce/moirai-1.0-R-small/blob/f5bd5d01f0d67de856107d43abdd637380aae0a3/README.md	Registro original cotejado; sin carga de pesos
+TTM primera generación	ibm-granite/granite-timeseries-ttm-r1	f04bebdd4c13475b006ce72672e74c9dc28871dc	https://huggingface.co/ibm-granite/granite-timeseries-ttm-r1/blob/f04bebdd4c13475b006ce72672e74c9dc28871dc/README.md	Registro original cotejado; sin carga de pesos

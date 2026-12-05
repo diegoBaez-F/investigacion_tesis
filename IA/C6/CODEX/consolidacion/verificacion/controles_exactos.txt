@@ -1,0 +1,5 @@
+C6-02/03/04/19/22: pesos 2 vs 3; riesgos 0, 4 y 1; segundo momento parcial n/3; control por procedencia.
+C6-07: rango(BA)=2; gradientes de A y B exactos; B=0 y A no nula.
+C6-09: error máximo interior=1/2, error en z=4 igual a 2.
+C6-10/12: producto autorregresivo normalizado; mismas marginales y varianzas de suma 1, 0 y 1/2.
+f0b0e347a893c9675ae28ed0a74929ccf857e9bdd2963423b106b59b6d061ba1  figuras/fig_c6_cuantizacion.pdf (dos generaciones idénticas)

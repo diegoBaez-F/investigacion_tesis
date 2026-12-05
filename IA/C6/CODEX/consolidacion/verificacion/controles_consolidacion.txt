@@ -1,0 +1,9 @@
+C6-02/03/04/19/22: pesos 2 vs 3; riesgos 0, 4 y 1; segundo momento parcial n/3; control por procedencia.
+C6-07: rango(BA)=2; gradientes de A y B exactos; B=0 y A no nula.
+C6-09: error máximo interior=1/2, error en z=4 igual a 2.
+C6-10/12: producto autorregresivo normalizado; mismas marginales y varianzas de suma 1, 0 y 1/2.
+H-01: reducción, igualdad y aumento; carta de Schur de dimensión 8; producto invariante y penalización no invariante; gradiente degenerado.
+H-02: condicionales por prefijo; medias 2 frente a 3; reconstrucción perfecta frente a riesgo causal 1/4; incompatibilidad de condicionales.
+H-03: covarianza 1/4 con selector común, 0 bajo producto y 1/16 al integrar contexto cambiante.
+H-04: E=3/4, Var=9/(16n), cociente E=1/2 con n=1; soporte ausente; cambio condicional; segundo momento parcial 3n con peso unitario.
+H-05: artefacto congelado y selección por prueba recuperan Y; riesgo independiente 2; los relojes impiden ambos tipos de emisión histórica.
