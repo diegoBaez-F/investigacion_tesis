@@ -1,0 +1,19 @@
+PDF base 142 pp., prueba 150 pp. El texto de PDF 1–135 difiere sólo en el índice.
+224 etiquetas precedentes conservan número y página.
+subsec:c5_aprendizaje_secuencial 2.5.2 135
+eq:c5_gradiente_temporal 2.189 135
+eq:c5_gradiente_parametros 2.190 136
+eq:c5_lstm 2.191 136
+eq:c5_campo_receptivo 2.192 137
+eq:c5_atencion 2.193 137
+eq:c5_multicabeza 2.194 138
+fig:c5_soporte_mascara 2.25 139
+eq:c5_jacobianos_ln 2.195 139
+eq:c5_revin 2.196 140
+Referencias [1]–[49], las primeras 34 conservadas. Sin remisiones indefinidas ni desbordamientos.
+Igualdad de rasters a 72 ppp en PDF 3–135. Fuentes y figuras previas preservadas.
+Texto completo y las 7 páginas rasterizadas de C5 coinciden con la prueba aprobada.
+SHA-256 oficial 76195b63170d9346814619f78b665efa8dba17c9c0a46b89c5a60b4e75a36760
+Aviso preexistente: Use of uninitialized value $tool in concatenation (.) or string at /usr/share/perl5/Biber/Config.pm line 307.
+Aviso preexistente: Use of uninitialized value in quotemeta at /usr/share/perl5/Biber/Config.pm line 228.
+Aviso preexistente: xdvipdfmx:warning: Object @page.1 already defined.
