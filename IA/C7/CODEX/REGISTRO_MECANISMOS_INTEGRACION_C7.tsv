@@ -1,0 +1,8 @@
+ID	Eje	Interfaz u objeto	Comparación pertinente	Límite
+INT-01	Predictores físicos	f(H,Φ(Ξ))	Ablación con reajuste, mismos cortes y blancos; separar meteorología, fuego y transporte	Los diagnósticos pueden ser redundantes con historia o tener disponibilidad retrospectiva
+INT-02	Enlace unidireccional	WRF entrega U; CHIMERE calcula C(U,E,B) fuera de línea	Auditar apoyo meteorológico y versiones de entradas; comparar estados alineados	La recepción del modelo de pronóstico no se deduce de la fecha de validez
+INT-03	Extracción y entrada estadística	M = E_s,I C; f(H,M,Φ(Ξ))	Contrastar en receptor y soporte común, información efectiva; política completa si varía cobertura	Celda, nivel y sensor no miden automáticamente el mismo objeto
+INT-04	Posprocesamiento	MOS, acción o ley de Y condicionada a salida del simulador y contexto	Referencia numérica alineada, evaluación cronológica y calibración	La mejora de pronóstico no identifica un proceso físico corregido
+INT-05	Residuo	Y=M+E; M+E[E|I] bajo hipótesis	Homólogo directo y salida sin ajuste, pérdida y cortes comparables	M medible para sumarla al corte; corrección aditiva no universal
+INT-06	Emulación	Operador físico completo o componente aprendido	Prueba de fidelidad, estabilidad acoplada y contraste luego con observación	Fidelidad a simulador y precisión frente al receptor son estimandos distintos
+INT-07	Restricciones	Penalización de residuo/contorno o clase que cumple propiedad	Comparar régimen sin/con restricción y verificar balances por separado	Positividad, coherencia cuantílica, conservación e identificabilidad no son equivalentes

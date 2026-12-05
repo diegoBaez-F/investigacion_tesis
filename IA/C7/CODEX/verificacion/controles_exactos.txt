@@ -1,0 +1,6 @@
+U1: estados distintos, fuente neta distinta y observaciones/condiciones coincidentes.
+U2: b=0, riesgos óptimos (Fraction(1, 1), Fraction(1, 1)), riesgos medios ajustados (Fraction(3, 2), Fraction(2, 1)).
+U2: b=1/2, riesgos óptimos (Fraction(5, 4), Fraction(1, 1)), riesgos medios ajustados (Fraction(7, 4), Fraction(2, 1)).
+U3/U4: inversión por cobertura; covarianza de cuadrados 2; solapamiento MA de caminata exacto.
+U5: dilema del pronosticador y empate de alertas.
+U6: aditividad y complementariedad comparadas mediante enumeración.
