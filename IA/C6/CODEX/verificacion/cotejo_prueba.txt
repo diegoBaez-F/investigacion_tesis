@@ -1,0 +1,13 @@
+Etiquetas previas: 234, cambios: {}
+eq:c6_objetivo_pre 2.197 142
+eq:c6_adaptacion 2.198 143
+eq:c6_lora 2.199 143
+eq:c6_gradiente_lora 2.200 143
+eq:c6_ley_autorregresiva 2.201 145
+eq:c6_ponderacion 2.202 146
+fig:c6_cuantizacion 2.26 144
+subsec:c6_transferencia 2.5.3 141
+Fuentes, tablas, figuras y bibliografía anteriores verificadas por bytes.
+Páginas 3–141: rasters idénticos a 55 ppp.
+Página 142 compartida: identidad hasta la última fila con tinta del cuerpo previo (365).
+Registro final XeLaTeX sin errores, referencias/citas indefinidas ni cajas fuera de medida.
