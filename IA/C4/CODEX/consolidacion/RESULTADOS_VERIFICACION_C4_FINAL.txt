@@ -1,0 +1,25 @@
+H-01. Negativo de la derivada: 3/4 y -1/4. Empate: [-1/4, 3/4].
+H-02. Entrada de origen idéntica. Centrado al corte de ajuste: 0, -1/2.
+      La validez 6 no hace accesible al corte 8 la etiqueta recibida en 9.
+H-03. B=1: riesgo 2, riesgo medio 1, término MC 1. Acoplar Y a una semilla: 0 en lugar de 2.
+H-03. B=2: riesgo 3/2, riesgo medio 1, término MC 1/2. Acoplar Y a una semilla: 1/2 en lugar de 3/2.
+H-03. B=4: riesgo 5/4, riesgo medio 1, término MC 1/4. Acoplar Y a una semilla: 3/4 en lugar de 5/4.
+H-04. P(omitir 0)=8/27; P(1,2,2)=1/27. Cada trayectoria tiene probabilidad 1/16.
+      En origen 0 las predicciones OOB son 1 y 2/3.
+H-05. No convexa: inicio 1, derivada -1, mínimo 0, paso contraído 11/8.
+H-06. Curvatura positiva: w=1/2, cambio aproximado -1/4, objetivo original regularizado 1 -> 7/4.
+      Se verifican ejemplos de contribución plana, lineal y cóncava.
+
+Controles originales de Codex reproducidos
+U1. La etiqueta con validez 6 y acceso 9 se excluye del ajuste al corte 8.
+U1. Ventanas (0,2) y (2,0) tienen media 1 y distinta última lectura.
+U2. SSE tras corte inicial: ['7/2', '4', '4']
+U2. SSE mínimo para cada raíz a profundidad dos: ['3', '2', '2']
+U2. Ganancia de la mejor raíz inmediata: 1/2
+U2. Umbrales en escala original 1 y 1.433780830; x=1.2 cambia de hoja.
+U3. Covarianza marginal: 1 varianza del promedio: 5/4 P(OOB) N=4: 81/256
+U4. Inicio x1, F1: ['1/2', '1/2', '1', '1']; SSE de cortes en x1 y x2: ['1/2', '1/2']
+U4. Inicio x1, F2: ['1/4', '3/4', '3/4', '5/4']; SSE de cortes en x1 y x2: ['1/2', '1/4']
+U4. Inicio x2, F1: ['1/2', '1', '1/2', '1']; SSE de cortes en x1 y x2: ['1/2', '1/2']
+U4. Inicio x2, F2: ['1/4', '3/4', '3/4', '5/4']; SSE de cortes en x1 y x2: ['1/4', '1/2']
+U4. Pesos regulares ['1', '-1/2'] y ganancia XGBoost 21/20
