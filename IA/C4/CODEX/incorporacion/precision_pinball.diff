@@ -1,0 +1,5 @@
+--- COMPOSICION_C4_FINAL.tex
++++ 02_aprendizaje_supervisado_ensambles.tex
+@@ -132 +132 @@
+-La expansión es exacta para la pérdida cuadrática. Para otras pérdidas suaves, una ganancia positiva en el objetivo aproximado puede coexistir con un aumento del objetivo original al aplicar el paso. La magnitud del paso y el resto de Taylor intervienen en esa comparación. La pérdida pinball presenta un quiebre, por lo que el Hessiano ordinario no justifica esta actualización en el empate \parencite[\S\S~2.1--2.3, ecs.~(1)--(7)]{chen2016xgboost}.
++La expansión es exacta para pérdida cuadrática. Con otras pérdidas suaves, reducir el objetivo aproximado puede aumentar el original, según el paso y el resto de Taylor \parencite[\S\S~2.1--2.3, ecs.~(1)--(7)]{chen2016xgboost}. En \eqref{eq:c2_pinball_cuantiles}, la segunda derivada ordinaria respecto de la acción es cero fuera del quiebre e indefinida en él. Si el paso cruza el quiebre, la aproximación cuadrática local no recoge el cambio de pendiente.

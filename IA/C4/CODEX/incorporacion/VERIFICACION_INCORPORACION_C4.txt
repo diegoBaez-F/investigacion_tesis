@@ -1,0 +1,22 @@
+Fuentes y figuras aprobadas idénticas. La copia añade la entrada modular y tres referencias.
+Figura 2.24: 59696e7d4b490af90103b431c638541c6885a515b1199cb243f3ea07144fa143
+Las 15 afirmaciones y los seis hallazgos tienen rastro en la composición.
+213 etiquetas previas conservan numeración y página.
+sec:aprendizaje_series_temporales: 2.5, impresa 128, PDF 129.
+subsec:aprendizaje_supervisado_ensambles: 2.5.1, impresa 128, PDF 129.
+eq:c4_representacion_medible: 2.181, impresa 128, PDF 129.
+eq:c4_arbol_riesgo_hoja: 2.182, impresa 130, PDF 131.
+eq:c4_ganancia_cuadratica: 2.183, impresa 130, PDF 131.
+eq:c4_varianza_arboles: 2.184, impresa 131, PDF 132.
+eq:c4_varianza_condicional_bosque: 2.185, impresa 131, PDF 132.
+eq:c4_riesgo_bosque_finito: 2.186, impresa 131, PDF 132.
+eq:c4_boosting_funcional: 2.187, impresa 132, PDF 133.
+eq:c4_xgboost_segundo_orden: 2.188, impresa 133, PDF 134.
+fig:c4_arbol_potenciacion: 2.24, impresa 134, PDF 135.
+Preexistente: Use of uninitialized value in quotemeta at /usr/share/perl5/Biber/Config.pm line 228.
+Preexistente: Use of uninitialized value $tool in concatenation (.) or string at /usr/share/perl5/Biber/Config.pm line 307.
+Preexistente: xdvipdfmx:warning: Object @page.1 already defined.
+Últimos logs de XeLaTeX y Biber sin avisos ni desbordamientos.
+135 → 142 páginas. Texto hasta PDF 128 idéntico salvo el índice (PDF 2).
+Identidad de raster en PDF 3–128 a 96 ppp.
+Citas consecutivas [1]–[34]. Se conserva el orden de las primeras 31.
