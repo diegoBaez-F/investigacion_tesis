@@ -1,0 +1,27 @@
+Etiquetas previas: 234, cambios: {}
+eq:c6_objetivo_pre 2.197 142
+eq:c6_adaptacion 2.198 143
+eq:c6_lora 2.199 143
+eq:c6_umbral_lora 2.200 143
+eq:c6_gradiente_lora 2.201 144
+eq:c6_ley_autorregresiva 2.202 144
+eq:c6_nll_autorregresiva 2.203 145
+eq:c6_objetivo_reconstructivo 2.204 146
+eq:c6_acoplamiento_mezclas 2.205 146
+eq:c6_ponderacion 2.206 148
+eq:c6_varianza_ponderada 2.207 148
+eq:c6_regla_procedencia 2.208 149
+fig:c6_cuantizacion 2.26 145
+subsec:c6_transferencia 2.5.3 141
+Fuentes, tablas, figuras y bibliografía anteriores verificadas por bytes.
+Páginas 3–141: rasters idénticos a 55 ppp.
+Página 142 compartida: identidad hasta la última fila con tinta del cuerpo previo (365).
+Registro final XeLaTeX sin errores, referencias/citas indefinidas ni cajas fuera de medida.
+
+Comparación completa con la prueba aprobada
+Igualdad literal con pdftotext -layout y raster idéntico a 55 ppp en 159/159 páginas.
+Fecha de creación en Paraguay: prueba 16:06:53 y PDF oficial 16:36:27 del 2026-12-05.
+Tamaño: prueba 1357340 bytes, oficial 1357348 bytes.
+SHA-256 oficial a6e9402f71aaa106fa250340be96b40f9ec878ae8ea1c39dbfec2f74a08534bb
+SHA-256 figura f0b0e347a893c9675ae28ed0a74929ccf857e9bdd2963423b106b59b6d061ba1
+SHA-256 generador cd223a38f73bebf27ecc98732cad80dbf5edc151f2a01f01c1081815814a74ef

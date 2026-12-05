@@ -1,0 +1,7 @@
+# Incorporación oficial de C6
+
+La composición consolidada `c5b6ced82c01d371160a78a051201404a37d0159` se incorporó como §2.5.3 al manuscrito en `21e0fcec736a0ab4f2209361de8505f2fdd97718`. La aprobación del investigador comprende el cierre de H‑01–H‑05 tras la confrontación favorable de ChatGPT. La validación externa integral permanece diferida.
+
+El PDF oficial tiene 159 páginas y SHA-256 `a6e9402f71aaa106fa250340be96b40f9ec878ae8ea1c39dbfec2f74a08534bb`. C6 ocupa impresas 141–149 / PDF 142–150, con (2.197)–(2.208), Figura 2.26 en impresa 145 / PDF 146 y referencias [50]–[58] en impresa 158 / PDF 159. Se cotejaron las 25 huellas del expediente consolidado y las 20 del original. El texto íntegro y los rasters de las 159 páginas coinciden con la prueba aprobada. La recompilación actualiza la fecha de creación y añade ocho bytes al PDF. Las 234 etiquetas previas y la composición de C5 en la página compartida se preservan. La revisión visual cubrió las nueve páginas y la bibliografía nueva. Persisten solamente los avisos de compilación preexistentes.
+
+El manuscrito conserva el generador y la figura aprobada. La regeneración en un directorio temporal confirmó identidad byte a byte. Las comprobaciones de incorporación se conservan en [el registro técnico](VERIFICACION_INCORPORACION_C6.txt). El [traspaso a C7](../../../CONTINUIDAD_ORQUESTADOR_TRAS_C6.md) recoge los antecedentes de la arquitectura revisada, las fuentes locales y el punto de partida de la investigación aún pendiente.
