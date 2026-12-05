@@ -1,0 +1,5 @@
+ M ESTADO_TESIS.md
+ M bibliografia/referencias.bib
+ M capitulos/02_marco_teorico.tex
+?? capitulos/02_integracion_validacion.tex
+?? figuras/fig_c7_riesgos_informacion.pdf

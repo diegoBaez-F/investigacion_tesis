@@ -1,0 +1,179 @@
+diff --git a/ESTADO_TESIS.md b/ESTADO_TESIS.md
+index b879e37..7ac0910 100644
+--- a/ESTADO_TESIS.md
++++ b/ESTADO_TESIS.md
+@@ -338,7 +338,11 @@ La investigación evolucionó hacia dos líneas complementarias:
+ 
+ - **2026-12-05, incorporación oficial de C6 en el clúster.** El investigador autorizó «Preentrenamiento, transferencia de aprendizaje y modelos fundacionales para series temporales» como §2.5.3 tras la confrontación favorable de ChatGPT sobre el expediente `c5b6ced82c01d371160a78a051201404a37d0159`. Los hallazgos H-01–H-05 quedan resueltos. La validación externa integral sigue diferida.
+   - **Edición y cotejo.** Se incorporaron la composición aprobada, el PDF vectorial con su generador y las nueve entradas bibliográficas. C6 ocupa las pp. impresas 141–149 / PDF 142–150, con (2.197)–(2.208), Figura 2.26 en p. impresa 145 y referencias [50]–[58]. XeLaTeX y Biber resolvieron las referencias y citas. Las 234 etiquetas precedentes y la composición hasta el cierre de C5, incluida la página compartida, se preservaron. La revisión visual y el cotejo completo con la prueba aprobada confirmaron identidad de contenido y presentación. Persisten los tres avisos técnicos preexistentes, sin desbordamientos.
+-  - **PDF y continuidad.** El PDF oficial tiene 159 páginas y SHA-256 `a6e9402f71aaa106fa250340be96b40f9ec878ae8ea1c39dbfec2f74a08534bb`. El [informe de incorporación](notas/informe_incorporacion_c6.md) registra la diferencia de metadatos y tamaño frente a la prueba. El punto de partida de C7 se documentó en `IA/CONTINUIDAD_ORQUESTADOR_TRAS_C6.md` del repositorio de investigación. Su investigación integral queda pendiente.
++  - **PDF y continuidad.** El PDF oficial tiene 159 páginas y SHA-256 `a6e9402f71aaa106fa250340be96b40f9ec878ae8ea1c39dbfec2f74a08534bb`. El [informe de incorporación](notas/informe_incorporacion_c6.md) registra la diferencia de metadatos y tamaño frente a la prueba. El punto de partida de C7 se documentó en `IA/CONTINUIDAD_ORQUESTADOR_TRAS_C6.md` del repositorio de investigación.
++
++- **2026-12-05, incorporación oficial de C7 en el clúster.** El investigador autorizó «Integración físico-computacional y fundamentos teóricos de la validación predictiva» como §2.6 desde el expediente aprobado `3969a94941cb4138f1f185f77455d32089ff2328`, con base oficial `21e0fcec736a0ab4f2209361de8505f2fdd97718`. Los hallazgos H-01–H-06 quedan resueltos. La validación externa integral sigue diferida.
++  - **Edición y cotejo.** Se incorporaron exactamente la composición aprobada, la Figura 2.27 y las trece entradas [59]–[71]. C7 ocupa las pp. impresas 150–160 / PDF 151–161, con (2.209)–(2.214) y la figura en p. impresa 154 / PDF 155. XeLaTeX y Biber resolvieron las referencias y remisiones. Las 248 etiquetas precedentes y las páginas PDF 3–150 se preservaron. Los 171 rasters a 55 ppp coinciden con la prueba aprobada; solo difieren metadatos y tamaño del PDF. Persisten los avisos técnicos preexistentes, sin desbordamientos.
++  - **PDF y continuidad.** El PDF oficial tiene 171 páginas y SHA-256 `da1119aa2d68352c608cc6ef4cdc7b1955de1a32ca1e5cdc235c1ed0de2058d5`. El expediente de incorporación se conserva en `IA/C7/OPENCODE/SAVANT/incorporacion_oficial/` del repositorio de investigación.
+ 
+ 
+ ## Tareas pendientes (actualizar al cerrar cada sesión)
+@@ -410,4 +414,5 @@ La investigación evolucionó hacia dos líneas complementarias:
+ - [ ] Completar, en etapa diferida, la validación externa integral de C5.
+ - [x] Desarrollar, consolidar e incorporar C6 tras la aprobación del investigador.
+ - [ ] Completar, en etapa diferida, la validación externa integral de C6.
+-- [ ] Iniciar C7 desde el traspaso científico, las auditorías A9–A10 y el resultado de valor de la información.
++- [x] Desarrollar, consolidar e incorporar C7 tras la aprobación del investigador.
++- [ ] Completar, en etapa diferida, la validación externa integral de C7.
+diff --git a/bibliografia/referencias.bib b/bibliografia/referencias.bib
+index 0f674ea..0953089 100644
+--- a/bibliografia/referencias.bib
++++ b/bibliografia/referencias.bib
+@@ -553,3 +553,140 @@
+   year = {2024},
+   url = {https://proceedings.mlr.press/v235/goswami24a.html}
+ }
++
++@article{reichstein2019c7,
++  author = {Reichstein, Markus and Camps-Valls, Gustau and Stevens, Bjorn and Jung, Martin and Denzler, Joachim and Carvalhais, Nuno and Prabhat},
++  title = {Deep Learning and Process Understanding for Data-Driven Earth System Science},
++  journaltitle = {Nature},
++  year = {2019},
++  volume = {566},
++  pages = {195--204},
++  doi = {10.1038/s41586-019-0912-1}
++}
++
++@article{menut2021c7,
++  author = {Menut, Laurent and Bessagnet, Bertrand and Briant, Régis and Cholakian, Arineh and Couvidat, Florian and Mailler, Sylvain and Pennel, Romain and Siour, Guillaume and Tuccella, Paolo and Turquety, Solène and Valari, Myrto},
++  title = {The {CHIMERE} v2020r1 Online Chemistry-Transport Model},
++  journaltitle = {Geoscientific Model Development},
++  year = {2021},
++  volume = {14},
++  pages = {6781--6811},
++  doi = {10.5194/gmd-14-6781-2021}
++}
++
++@article{glahnlowry1972c7,
++  author = {Glahn, Harry R. and Lowry, Dale A.},
++  title = {The Use of Model Output Statistics ({MOS}) in Objective Weather Forecasting},
++  journaltitle = {Journal of Applied Meteorology},
++  year = {1972},
++  volume = {11},
++  number = {8},
++  pages = {1203--1211},
++  url = {https://vlab.noaa.gov/documents/6609493/8231727/Glahn_1972.pdf}
++}
++
++@article{willard2023c7,
++  author = {Willard, Jared and Jia, Xiaowei and Xu, Shaoming and Steinbach, Michael and Kumar, Vipin},
++  title = {Integrating Scientific Knowledge with Machine Learning for Engineering and Environmental Systems},
++  journaltitle = {ACM Computing Surveys},
++  year = {2023},
++  volume = {55},
++  number = {4},
++  eid = {66},
++  doi = {10.1145/3514228}
++}
++
++@article{raissi2019c7,
++  author = {Raissi, Maziar and Perdikaris, Paris and Karniadakis, George Em},
++  title = {Physics-Informed Neural Networks: A Deep Learning Framework for Solving Forward and Inverse Problems Involving Nonlinear Partial Differential Equations},
++  journaltitle = {Journal of Computational Physics},
++  year = {2019},
++  volume = {378},
++  pages = {686--707},
++  doi = {10.1016/j.jcp.2018.10.045}
++}
++
++@article{tashman2000c7,
++  author = {Tashman, Leonard J.},
++  title = {Out-of-Sample Tests of Forecasting Accuracy: An Analysis and Review},
++  journaltitle = {International Journal of Forecasting},
++  year = {2000},
++  volume = {16},
++  number = {4},
++  pages = {437--450},
++  doi = {10.1016/S0169-2070(00)00065-0}
++}
++
++@article{bergmeir2018c7,
++  author = {Bergmeir, Christoph and Hyndman, Rob J. and Koo, Bonsoo},
++  title = {A Note on the Validity of Cross-Validation for Evaluating Autoregressive Time Series Prediction},
++  journaltitle = {Computational Statistics and Data Analysis},
++  year = {2018},
++  volume = {120},
++  pages = {70--83},
++  doi = {10.1016/j.csda.2017.11.003}
++}
++
++@article{dieboldmariano1995c7,
++  author = {Diebold, Francis X. and Mariano, Roberto S.},
++  title = {Comparing Predictive Accuracy},
++  journaltitle = {Journal of Business and Economic Statistics},
++  year = {1995},
++  volume = {13},
++  number = {3},
++  pages = {253--263},
++  doi = {10.1080/07350015.1995.10524599}
++}
++
++@report{clarkwest2005c7,
++  author = {Clark, Todd E. and West, Kenneth D.},
++  title = {Approximately Normal Tests for Equal Predictive Accuracy in Nested Models},
++  type = {Research Working Paper},
++  institution = {Federal Reserve Bank of Kansas City},
++  number = {05-05},
++  year = {2005},
++  url = {https://www.kansascityfed.org/documents/5368/pdf-RWP05-05.pdf}
++}
++
++@article{lerch2017c7,
++  author = {Lerch, Sebastian and Thorarinsdottir, Thordis L. and Ravazzolo, Francesco and Gneiting, Tilmann},
++  title = {Forecaster's Dilemma: Extreme Events and Forecast Evaluation},
++  journaltitle = {Statistical Science},
++  year = {2017},
++  volume = {32},
++  number = {1},
++  pages = {106--127},
++  doi = {10.1214/16-STS588}
++}
++
++@incollection{thorarinschuhen2018c7,
++  author = {Thorarinsdottir, Thordis L. and Schuhen, Nina},
++  title = {Verification: Assessment of Calibration and Accuracy},
++  editor = {Vannitsem, Stéphane and Wilks, Daniel S. and Messner, Jakob W.},
++  booktitle = {Statistical Postprocessing of Ensemble Forecasts},
++  publisher = {Elsevier},
++  year = {2018},
++  pages = {155--186},
++  doi = {10.1016/B978-0-12-812372-0.00006-6}
++}
++
++@article{shmueli2010c7,
++  author = {Shmueli, Galit},
++  title = {To Explain or to Predict?},
++  journaltitle = {Statistical Science},
++  year = {2010},
++  volume = {25},
++  number = {3},
++  pages = {289--310},
++  doi = {10.1214/10-STS330}
++}
++
++@article{strobl2008c7,
++  author = {Strobl, Carolin and Boulesteix, Anne-Laure and Kneib, Thomas and Augustin, Thomas and Zeileis, Achim},
++  title = {Conditional Variable Importance for Random Forests},
++  journaltitle = {BMC Bioinformatics},
++  year = {2008},
++  volume = {9},
++  eid = {307},
++  doi = {10.1186/1471-2105-9-307}
++}
+diff --git a/capitulos/02_marco_teorico.tex b/capitulos/02_marco_teorico.tex
+index 29a159f..9985267 100644
+--- a/capitulos/02_marco_teorico.tex
++++ b/capitulos/02_marco_teorico.tex
+@@ -1666,3 +1666,5 @@ Para la predicción de $\text{PM}_{2{,}5}$, estos mecanismos motivan examinar in
+ \input{capitulos/02_aprendizaje_profundo_secuencial}
+ 
+ \input{capitulos/02_preentrenamiento_transferencia}
++
++\input{capitulos/02_integracion_validacion}

@@ -1,0 +1,7 @@
+Paginas comparadas: 171
+Paginas con raster distinto: []
+Pages:           171
+Page size:       595.28 x 841.89 pts (A4)
+File size:       1423152 bytes
+da1119aa2d68352c608cc6ef4cdc7b1955de1a32ca1e5cdc235c1ed0de2058d5  /home/dbaez/tesis_maestria/main.pdf
+7e2f42fd0d0c54f325ad0403fc3b4d48c5a143481ee8320d3fece62c6e5cf14c  IA/C7/CODEX/consolidacion/PRUEBA_COMPOSICION_C7_FINAL.pdf
