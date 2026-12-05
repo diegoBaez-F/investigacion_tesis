@@ -1,0 +1,4 @@
+U1. Jacobianos: AB y BA difieren; radio individual 0; gradiente acumulado [0, 8]
+U2. LSTM ruta directa 1/2, completa 1; GRU no conmutativo; soporte con huecos y paso verificado
+U3. Varianza 9; equivariancia e invariancia comprobadas
+U4. Conteo exhaustivo de parches; RevIN reconstruye ventanas constantes y variables; la forma difiere

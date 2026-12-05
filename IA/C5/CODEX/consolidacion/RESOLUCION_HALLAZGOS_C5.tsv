@@ -1,0 +1,6 @@
+Hallazgo	Resolución	Procedencia y prueba	Destino
+H-01	Separar gradiente local, adjunto de estado, dependencia directa y estado inicial.	Regla de cadena y telescopado; derivada polinómica exacta 3.	C5-U1-03; nueva fórmula después de (2.189).
+H-02	Explicitar las proyecciones con anchos de consulta y memoria distintos, la concatenación y la proyección de salida.	Vaswani §3.2.2 p./PDF 4–5; control no cuadrado.	C5-U3-05 y C5-U4-05; ecuación y desglose de costos.
+H-03	Sustituir comparación de valores por propagación de identidades a través de consulta, memoria y residual.	A7, C2 y deducción; dos capas, valores repetidos y consulta con fuga aun sin diagonal.	C5-U3-04; párrafo y control nuevo.
+H-04	Llevar conjunto de cuantiles y extremos bajo mapas afines, distinguir ganancia nula y el denominador estabilizado.	C2, ecuación etiquetada eq:c2_extremos_cuantiles; Kim et al. ecs. (1)–(3) y RevIN.py; enumeración exacta.	C5-U4-03; precisión cuantílica; derivación y convención de código en expediente.
+H-05	Explicitar LayerNorm y jacobianos de Pre-LN y Post-LN sin extender la ruta identidad a estabilidad global.	Ba §3, Xiong Fig. 1, §§2–3; derivación, diferencias centrales y cancelación.	C5-U3-05; ecuación de composiciones y complemento analítico.

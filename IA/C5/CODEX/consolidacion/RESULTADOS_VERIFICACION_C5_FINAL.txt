@@ -1,0 +1,5 @@
+H-01. Total 3 directa 15/16 estado inicial 101/64 transiciones 31/64
+H-02. Cabezas (3, 3) concatenación (3, 6) salida (3, 4)
+H-03. Con datos repetidos, dependencias de salida correctas [[], [1], [1, 2]] e incorrectas [[1], [1, 2], [1, 2, 3]]
+H-04. Mediana de -Z: [-2,0]. La división estabilizada no recompone exactamente x.
+H-05. Diferencias centrales concuerdan para LN, Pre-LN y Post-LN; cancela en el subespacio centrado.
