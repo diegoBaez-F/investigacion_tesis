@@ -1,0 +1,26 @@
+U1 · Regla constante y dos leyes de evaluación
+ajuste, copia independiente, continuación, óptimo histórico: 1/8 15/8 9/16 7/16
+optimismo log-score: 0.5493061443340549 2 Cov(probabilidad,Y): 1/4
+OLS no especificado, coeficiente óptimo y esperanza del ajuste: 3/4 1/2
+autovalores de Cov(OLS) − Cov(ridge): [-0.02598206  0.86598206]
+
+U2 · Factores exactos de varianza
+N= 24, φ= 0.99, κ=22.184466165956, N_ef=1.08183807
+N=100, φ=-0.90, κ=0.057617596093, N_ef=1735.58091245
+N=100, φ=-0.50, κ=0.337777777778, N_ef=296.05263158
+N=100, φ= 0.00, κ=1.000000000000, N_ef=100.00000000
+N=100, φ= 0.50, κ=2.960000000000, N_ef=33.78378378
+N=100, φ= 0.90, κ=17.200047810518, N_ef=5.81393733
+N=144, φ= 0.90, κ=17.750000321982, N_ef=8.11267591
+N=720, φ= 0.95, κ=37.944444444444, N_ef=18.97510981
+N_ef del error y de su cuadrado (ejemplo gaussiano): 6440.24539877 158.52612504
+Solapamiento, cancelación alternante y ventanas de Bartlett comprobados.
+
+U3 · Catálogo de versiones y estacionalidad
+Persistencia al corte 24: 63. Homólogo válido al corte 24: 25. Al corte 25: 42.
+
+U4 · Caja constante y registro integrado
+[0,1): C_fin=34.715177647, media=45.284822353
+[1,2): C_fin=25.413411329, media=29.301766317
+[2,3): C_fin=21.991482735, media=23.421928595
+Recuperación de (2.96) y continuidad en λ=0 comprobadas.
