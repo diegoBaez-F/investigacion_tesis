@@ -1,0 +1,34 @@
+Salida de verificacion_unidad01.py (Python 3, numpy, semilla 20261204). Copia literal de la ejecución del 4-dic-2026.
+
+== V1  sum_i ||h(x_i)||^2 = p
+suma ||h(x_i)||^2 = 3.0  (p = 3 )
+
+== V2  diseño fijo: Err_in = s2(1+p/N)+sesgo^2 ; E err = s2(1-p/N)+sesgo^2
+sesgo^2 (modelo, empirico) = 1.1583
+E err   MC = 1.9082  teoria = 1.9083
+Err_in  MC = 2.4079  teoria = 2.4083
+Err_in - E err MC = 0.4996  2 s2 p/N = 0.5
+max |E beta_hat - proy. empirica| = 0.0008
+
+== V3  diseño aleatorio gaussiano: Err = s2 (1 + p/(N-p-1))
+Err MC = 1.3704  teoria = 1.375  (p/N usado en (7.12) daria 1.25 )
+E[(X'X)^-1] diag MC = [0.125  0.1252 0.1247]  teoria 1/(N-p-1) = 0.125
+
+== V4  X~U(0,1), f(x)=x^2, OLS sin intercepto: E beta_hat != beta* = 3/4
+N = 1  E beta_hat MC = 0.4996  beta* = 0.75
+N = 2  E beta_hat MC = 0.6259  beta* = 0.75
+N = 5  E beta_hat MC = 0.7109  beta* = 0.75
+N = 20  E beta_hat MC = 0.742  beta* = 0.75
+
+== V5  clase de constantes, Y~N(0,1): err puede superar Err_T
+muestra (-3,3): err = 9.0  Err_T = 1 + ybar^2 = 1.0
+P(err > Err_T) MC = 0.1041  E err = 0.4993  E Err_T = 1.4981
+
+== V6  columnas ortogonales (X'X=N I): Err_in(p) - Err_in(p-1) = s2/N - beta_p^2
+q = 1  Delta = -2.225  s2/N - beta_q^2 = -2.225
+q = 2  Delta = -0.975  s2/N - beta_q^2 = -0.975
+q = 3  Delta = -0.335  s2/N - beta_q^2 = -0.335
+q = 4  Delta = -0.065  s2/N - beta_q^2 = -0.065
+q = 5  Delta = -0.015  s2/N - beta_q^2 = -0.015
+q = 6  Delta = 0.015  s2/N - beta_q^2 = 0.015
+q minimo = 5  (incluir j sii beta_j^2 > s2/N = 0.025 )
