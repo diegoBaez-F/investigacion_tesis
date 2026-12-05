@@ -1,0 +1,38 @@
+ID	Elemento	Cuestión prioritaria	Dictamen	Clasificación de observación	Método de verificación independiente	Observación	Estado
+C3-U1-01	Niveles de riesgo y ley de evaluación	1	Confirmado	—	Reconstrucción analítica; V1 (a,b,d,f)	Err_T de Hastie = E[r_n|T] bajo copia independiente; semilla: ver F-06	Verificado
+C3-U1-02	Optimismo en esperanza y ejemplo AR(1) N=2, φ=3/4	1,2	Confirmado	Menor	V1 exacto (1/8,15/8,9/16,7/16) y Monte Carlo; V1e	El óptimo 7/16 exige innovación de media condicional nula	Verificado
+C3-U1-03	Brechas y cota con optimización	3	Confirmado	—	Derivación analítica propia de la cota	Sin comprobación numérica	Verificado analíticamente
+C3-U1-04	Sesgo–varianza y subespacio afín	3	Confirmado con precisión	Menor (F-03)	V2d; derivación (2.133)(2.135)	Integrabilidad de coeficientes para f̄ en la clase afín	Verificado
+C3-U1-05	Ridge y covarianza general	3	Confirmado con precisiones	Menor	V2a-f, V3i	Contraejemplo persiste con Σ=11ᵀ+εI (ε<0,15); s_j² vale para toda Σ	Verificado
+C3-U1-06	Promedio con regla congelada	1	Confirmado analíticamente	—	Argumento de Birkhoff sobre momentos revisado a mano	Sin script propio	Pendiente numérico
+C3-U2-01	Factor finito y tamaño efectivo	4	Confirmado	—	V3 (a,b,e,f) exacto	κ=1 no implica independencia (MA(2)); N_ef=N² alternante impar	Verificado
+C3-U2-02	AR(1) exacto y límites	4	Confirmado	Menor	V3 (a,c,d)	Cota 4/N válida pero laxa (~0,47/N)	Verificado
+C3-U2-03	Errores, pérdidas, diferencias	5	Confirmado con precisión	Complementaria	V3 (d,g,h)	2γ² exige gaussianidad conjunta; contraejemplo de amplitud compartida	Verificado
+C3-U2-04	Innovaciones compartidas multihorizonte	5	Confirmado analíticamente	—	Derivación manual del emparejamiento de innovaciones	Sin script propio	Pendiente numérico
+C3-U2-05	Varianza de largo plazo, TCL, Bartlett	5	No examinado independientemente	—	Solo lectura de Codex	Reconstrucción pendiente	Pendiente
+C3-U3-01	Comparabilidad de referencias	6,10	Confirmado con observación	Sustancial (F-01)	V5c	Falta tratamiento de orígenes comunes	Verificado
+C3-U3-02	Persistencia y versión	6	Confirmado con observación	Sustancial (F-01)	V5b,d	Distinguir disponibilidad al corte y del blanco	Verificado
+C3-U3-03	Referencia estacional y fase	6	Confirmado	Menor	V5a (0 discrepancias), V5b	La fórmula (2.177) asume acceso inmediato	Verificado
+C3-U3-04	Climatología, ley empírica, alisamiento	6	Confirmado analíticamente	Menor (F-04)	Lectura; Wilks p. 259 / PDF 278	Alcance de la cita	Verificado analíticamente
+C3-U3-05	Referencia afín, ARX, riesgos AR(1) de persistencia/media/óptimo	6	Confirmado analíticamente	—	Cálculo manual (2σ²(1−φ^h), σ², σ²(1−φ^{2h}), umbral φ^h>1/2)	Sin script propio	Pendiente numérico
+C3-U4-01	Transición exacta de la caja	7	Confirmado por lectura frente a (2.95)(2.96)	—	Comparación con 02_marco_teorico.tex l.1275–1287; recuperación analítica de (2.96)	Integración numérica propia pendiente (subsidencia, pérdida lineal, λ→0)	Pendiente V6
+C3-U4-02	Coeficientes inciertos y torre	7	Confirmado analíticamente	—	Lectura frente a (2.153)	—	Verificado analíticamente
+C3-U4-03	Observación promediada del estado	8	Confirmado analíticamente	—	Valores 45,2848/34,7152 y λ=0 recomputados a mano	Media con λ(t) variable no cubierta por Codex; V6 pendiente	Pendiente V6
+C3-U4-04	Proceso y observación puntual; ortogonalidad del residual	8	Confirmado con alcance limitado	Complementaria	Covarianza −aVarν y pendiente atenuada derivadas analíticamente	Hipótesis de ARMA(1,1) para observación promediada con forzamiento: no verificada	Pendiente V6
+EQ-2.172	R̂_N y R_P(f̂_T)	1	Confirmado	—	V1	—	Verificado
+EQ-2.173	Riesgos de la media ajustada	2	Confirmado	—	V1	—	Verificado
+EQ-2.174	Sesgo–varianza	3	Confirmado	Menor (F-03)	V2d	—	Verificado
+EQ-2.175	Factor y N_ef	4	Confirmado	—	V3	—	Verificado
+EQ-2.176	κ_N AR(1) y límite	4	Confirmado	—	V3a exacto	—	Verificado
+EQ-2.177	Homólogo	6	Confirmado	Menor	V5a	Supone malla inmediata	Verificado
+EQ-2.178	ARX	8	Confirmado analíticamente	—	Lectura	—	Verificado analíticamente
+EQ-2.179	Transición de caja (A_k,B_k)	7	Confirmado por lectura	Menor (F-02)	Frente a (2.95)	Aclarar retirada de D_f de b	Pendiente V6
+EQ-2.180	Media del tramo	7,8	Confirmado analíticamente	—	Recomputo a mano	Solo λ y b constantes	Pendiente V6
+FIG-2.22	Riesgo y dependencia	1,4	Confirmado	Complementaria (F-07)	Revisión visual; curva same_path = 1+(1+φ)/2−φ−φ² recomputada	Cruce con el óptimo constante en φ=0,5	Verificado
+FIG-2.23	Caja y observación	8	Confirmado	—	Revisión visual; valores coinciden con cálculo analítico	—	Verificado
+SCR-verificar_c3.py	Script de Codex	—	Lectura sin ejecución	—	Lectura; no se ejecutó	Su validez numérica se contrastó con V1–V5 independientes	Leído
+PDF-composición	Prueba de composición (7 pp.)	10	Sin errores tipográficos observados	—	Revisión visual de las 7 páginas	Numeración 2.172–2.180, Figs. 2.22–2.23	Verificado
+BIB-localizadores	28 localizadores impreso/PDF	—	Confirmado en número de página	—	V0	Contenido de Brockwell, Shumway, Seinfeld p.1017 sin leer	Parcial
+BIB-REFERENCIAS_PROPUESTAS_C3.bib	Entrada de Hastie	—	No examinado	—	—	—	Pendiente
+SEL-editorial	Selección y transición a C4–C7	10	Favorable provisional	Complementaria (F-08)	Lectura de la composición y del informe	Densidad y ridge: preferencias	Parcial
+OBS-Hastie-7.21	Optimismo para entropía binaria	9	Confirmado con precisiones	Menor (F-05)	V4 enumeración exacta	Regla general −Cov(y,u(ŷ)); escala del ejemplo	Verificado

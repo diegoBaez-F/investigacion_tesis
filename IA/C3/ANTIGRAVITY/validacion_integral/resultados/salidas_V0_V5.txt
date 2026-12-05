@@ -1,0 +1,69 @@
+Salidas literales de las comprobaciones independientes ejecutadas (5-dic-2026). Scripts en ../scripts/. Semillas fijas indicadas en cada script.
+
+################ V0_localizadores.py ################
+Resultado: los 28 pares (obra, página impresa, página PDF) citados por Codex presentan el número impreso en encabezado o pie de la página PDF correspondiente
+(Hastie 219/238, 228/247, 229/248, 63/82, 66/85, 232/251, 254/273, 255/274, 18/37, 28/47; Shumway 28/41, 319/330, 320/331, 355/366;
+Brockwell 23/38, 93/106, 94/107, 184/195, 185/196, 314/322, 260/269; Wilks 144/163, 259/278, 352/371, 363/382, 364/383; Seinfeld 1016/1044, 1017/1045).
+Limitación: la comprobación es del número de página, no del contenido de cada ecuación. Contenido leído directamente: Hastie 238-248 (7.1-7.21), 82 y 85 (3.41-3.47), 47 (2.29);
+Wilks 163 (5.12), 383 (8.38-8.41), 278 (§7.1.4); Seinfeld 1044 (25.10-25.11). Contenido NO leído: Brockwell 106-107, 195-196, 322, 269; Shumway 330-331, 366; Seinfeld 1045.
+
+################ V1_riesgos_ar1.py ################
+== (a) exacto con matriz de covarianza explícita (índices 1,2 entrenamiento; 3 siguiente)
+Var(media)= 7/8  Cov(Z3,media)= 21/32
+E err ajuste = 1/8   copia = 15/8   siguiente = 9/16   óptimo a un paso (1-phi^2) = 7/16
+== (b) Monte Carlo (AR(1) gaussiano, 2e6 trayectorias)
+E err       0.125  (1/8 = 0.125)
+E R_P copia 1.8765  (15/8 = 1.875)
+siguiente   0.5617  (9/16 = 0.5625)
+phi*Z2      0.4368  (7/16 = 0.4375)
+riesgo condicionado a la historia, regla c: media por tramos de z2 = [0.587, 0.551, 0.55, 0.585]
+== (c) Err_copia - Err_siguiente = 2 Cov(Z_{N+j}, media) = (2/N) phi^(j-1) sum_{i=1..N} phi^i
+N=2 phi=+0.75 j=1,2,3 -> +1.3125 +0.9844 +0.7383
+N=2 phi=-0.75 j=1,2,3 -> -0.1875 +0.1406 -0.1055
+N=2 phi=-0.50 j=1,2,3 -> -0.2500 +0.1250 -0.0625
+N=2 phi=+0.90 j=1,2,3 -> +1.7100 +1.5390 +1.3851
+N=3 phi=+0.75 -> +1.1562 +0.8672 +0.6504 ; N=3 phi=-0.75 -> -0.4062 +0.3047 -0.2285 ; N=3 phi=-0.50 -> -0.2500 +0.1250 -0.0625 ; N=3 phi=+0.90 -> +1.6260 +1.4634 +1.3171
+identidad con matriz de covarianza: ok
+== (d) algoritmo aleatorio (semilla integrada en la regla)
+E R_P artefacto (semilla integrada) MC = 2.1778  teoría = 2.175
+semilla fija s0=0.8: riesgo condicionado = 2.5159  (1+7/8+0.64)
+== (e) E err <= R*_F <= E R_P con marginales distintas de media P
+E err = 1.3327  R*_F = 1.6667  E R_P = 2.0
+
+################ V2_ridge_covarianza.py ################
+(a) sesgo MC [-0.5898 0.6859 0.0191] frente a teoría [-0.5899 0.6864 0.0184]; max|Cov MC - A X'Σ X A| = 0.00022
+(b) cociente de varianzas en v_j = s_j^2 para Sigma AR(1) rho=0.8: [0.629163 0.408112 0.003566] (igual a s_j^2)
+    X=diag(2,1), Sigma=11', lambda=1: Cov(OLS)-Cov(ridge) = [[0.09,0.3],[0.3,0.75]], autovalores [-0.02598, 0.86598] (indefinida)
+    dirección (1,-0.4): Var OLS = 0.01, Var ridge = 0.04
+(c) varianza predictiva en x0=(1,-0.4): OLS 0.01, ridge 0.04 (ruido correlacionado); con ruido esférico OLS 0.41, ridge 0.2; autovalores esféricos [0.09, 0.75] >= 0
+(d) riesgo MC 2.029 frente a ruido + sesgo^2 + varianza = 2.0254 (ruido 1.000, sesgo2 0.276, var 0.749)
+(e) diseño singular rango 2: OLS norma mínima = ridge(lambda->0+) = [0.9382,-0.3072,0.631]; ||Xb - Xb2|| = 0 a lo largo del núcleo
+(f) pendientes con intercepto libre = pendientes centradas (ok, ruido general)
+
+################ V3_factor_varianza.py ################
+(a) fórmula cerrada AR(1) = suma de la matriz de autocorrelación, exacto, 7 coeficientes x 6 tamaños
+(b) phi=-1: kappa_N (N=2..8) = 0,1/3,0,1/5,0,1/7,0 ; phi=1: kappa_N = N ; 0<=kappa<=N en rejilla |phi|<=0.99
+(c) sup_{phi in [-1,0]} |kappa_N - kappa_inf|: N=10 0.04717, N=24 0.02048, N=100 0.00499, N=720 0.00069 (cota 4/N válida pero laxa, ~0.47/N);
+    error relativo máximo de N_ef/N con phi>-0.99: 0.486, 0.468, 0.377, 0.112. N=24, phi=0.99: kappa=22.18 frente a kappa_inf=199 (falla absoluta)
+(d) N=24 phi=.99: kappa=22.184466 N_ef=1.081838 atajo 0.120603; N=100 phi=-.9: N_ef=1735.5809; N=720 phi=-.8: N_ef(e)=6440.2454, N_ef(e^2)=158.5261
+(e) MA(2) theta=(1/2,-1/2), N=3: r1=1/6, r2=-1/3, kappa_3=1 (N_ef=3 con dependencia)
+(f) alternante: kappa=1/N (N impar), 0 (N par); Z_t=e_t-e_{t-1}: kappa=1/N
+(g) e_t=A eps_t, A in {1,3} compartida: e blanco; autocorr de e^2 = 8/49 en todo desfase; N_ef(e)=N, N_ef(e^2)=5.047 (N=24), 5.826 (N=100)
+(h) identidad gamma_D = gamma_A+gamma_B-Gam_AB-Gam_BA (Monte Carlo, T=4e5): lags 0,1,2 coinciden; gamma_A(0)+gamma_B(0)=5.1045 frente a gamma_D(0)=1.1123
+(i) Sigma = 11' + eps I: Cov(OLS)-Cov(ridge) indefinida hasta eps~0.15 (eps=0.15: autovalor mínimo -7.6e-4), semidefinida desde eps=0.16
+
+################ V4_optimismo_hastie.py ################
+N=3, y binarias con ley conjunta no producto, ajuste dependiente de toda la muestra.
+(1) cuadrática: omega = 0.2972 = (2/N) sum Cov(yhat,y); 0-1 con yhat entero: omega = 0.491851851852 = (2/N) sum Cov(yhat,y) (exacto)
+(2) entropía -log con yhat=p: omega = 0.741573142878 = (1/N) sum Cov(y, logit p); (7.21) literal 2 Cov(y,p) = 0.2972; Cov(y,p) = 0.1486
+    devianza -2log: omega = 1.483146285755 = 2 (1/N) sum Cov(y, logit p)
+(3) regla general L(y,a)=y u(a)+v(a): omega = -(1/N) sum Cov(y, u(yhat)): reproduce entropía (u=-logit) y cuadrática (u=1-2a)
+(4) ejemplo de Codex (N=1): omega(-log) = (1/2) log 3 = 0.549306 = Cov(y,logit p); 2 Cov(y,p) = 0.25; a igual escala: devianza log 3 = 1.0986 frente a 0.25; -log 0.5493 frente a Cov(y,p) = 0.125
+(6) logística con 1 covariable, N=6 (enumeración exacta; MLE con recorte por separación): omega(devianza) = (2/N) sum Cov(y,logit p) = 2.6088; (7.21) literal 0.1671. NO usar este caso para comparar con 2d/N (régimen de separación).
+
+################ V5_referencias_abstencion.py ################
+(a) fórmula n+h-s*ceil(h/s) = último índice <= n congruente con n+h: 0 discrepancias (s=1..12, n=0..79, h=1..59)
+(b) catálogo: corte 24: persistencia (23,v1) y homólogo (18,v1); corte 25: homólogo (22,v1); corte 28: homólogo (22,v2). Sin filtrar acceso, al corte 25 se elegiría (22,v2,acceso 28): fuga.
+    La fórmula con n=24,h=2,s=4 da 22, que no estaba accesible al corte 24.
+(c) abstención: P(P emite)=17/20. Subconjunto común: MSE_P = 11/17 = 0.6471, MSE_M = 58/85 = 0.6824 (gana P). Todos los orígenes: MSE_M = 22/25 = 0.88, P con respaldo climatológico = 1 (gana M).
+(d) blancos verificados con prob. 1/4 en episodios: MSE de M 0.880 con todos los blancos, 0.682 sólo con verificados (subestima 0.198).
