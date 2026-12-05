@@ -1,0 +1,14 @@
+135 → 141 páginas. En PDF 1–128 sólo cambia el índice (PDF 2).
+Identidad de raster PDF 3–128 a 96 ppp.
+213 etiquetas previas conservan número y página.
+sec:aprendizaje_series_temporales: 2.5, impresa 128, PDF 129.
+subsec:aprendizaje_supervisado_ensambles: 2.5.1, impresa 128, PDF 129.
+eq:c4_representacion_medible: 2.181, impresa 128, PDF 129.
+eq:c4_arbol_riesgo_hoja: 2.182, impresa 129, PDF 130.
+eq:c4_ganancia_cuadratica: 2.183, impresa 130, PDF 131.
+eq:c4_varianza_arboles: 2.184, impresa 131, PDF 132.
+eq:c4_varianza_condicional_bosque: 2.185, impresa 131, PDF 132.
+eq:c4_boosting_funcional: 2.186, impresa 132, PDF 133.
+eq:c4_xgboost_segundo_orden: 2.187, impresa 132, PDF 133.
+fig:c4_arbol_potenciacion: 2.24, impresa 133, PDF 134.
+Referencias [1]–[34] consecutivas. Sin avisos de LaTeX o del log de Biber.
