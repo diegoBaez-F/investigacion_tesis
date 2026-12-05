@@ -1,0 +1,2 @@
+7e38716c49a8339a7c024bc015cd901d70dafec9683d8a1da5fd11a68d0a5797  figuras/fig_c7_riesgos_informacion.pdf
+Matplotlib 3.5.1 NumPy 1.21.5

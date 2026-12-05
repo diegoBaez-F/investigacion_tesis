@@ -1,0 +1,5 @@
+Información anidada: riesgos 2 y 1, norma del incremento al cuadrado 1
+Corrección residual: identidad con M medible; contraejemplo con M no medible
+Disponibilidad: blanco válido en 11, inadmisible al ajuste 11 y admisible en 12
+Varianza del promedio pareado: 1 con covarianza unitaria, 1/2 con independencia
+Importancia en duplicados: marginal (2,0), condicional (0,0), grupal (2,2)

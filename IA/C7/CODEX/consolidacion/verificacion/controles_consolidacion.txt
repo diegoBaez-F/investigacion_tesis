@@ -1,0 +1,6 @@
+H-01. Factores 1/2 y 4/5; riesgos 5/8 y 2/5; error de emulación 1, pérdidas 4 y 0.
+H-02. Enumeración del umbral b²=1/2, Brier 1/16; caso binario CRPS y KL.
+H-03. Ganancia común +2 y global −1/2; disponibilidad posterior puede seleccionar.
+H-04. Varianza (12N−4)/N² para pérdidas; dependencia pareada 16ρ^k hasta k=4.
+H-05. Brier 11/48, PIT marginal uniforme con covarianza 1/16 y CRPS ponderado por soporte.
+H-06. Interacciones −1, 0 y 1; reemplazo condicional conserva la ley de predictores.

@@ -1,0 +1,43 @@
+ID	Unidad	Resultado	Procedencia	Localizador_o_control	Destino
+C7-01	U1	Los modos de integración son ejes combinables con objetos distintos	Síntesis con fuentes	Reichstein pp. 200–202 PDF 6–8; Willard §§2–3 PDF 5–16	Cadena y prosa
+C7-02	U1	El modo fuera de línea usa meteorología sin retroacción química hacia WRF	Bibliografía y evidencia de cabecera	Menut pp. 6784,6805 PDF 4,25; inventario de muestras	Ecuación de cadena
+C7-03	U1	La extracción de celda requiere operador de correspondencia con registro	Interpretación	§§2.1–2.3 y C1; INVENTARIO_EXPERIMENTAL_C7.md	Cuerpo
+C7-04	U1	MOS ajusta con productos pronosticados y registros; el residual aditivo exige M medible	Bibliográfico y derivación	Glahn–Lowry p. 1203 PDF 1; C1–C2	Ecuación de residuo
+C7-05	U1	Restricciones suaves y duras dependen de la propiedad codificada	Síntesis y formulación	Raissi ec. (4) PDF 3; Willard §3 PDF 11–16	Ecuación de residuo físico
+C7-06	U1	Fuentes y estados distintos pueden reproducir observaciones y residuos exactos	Contraejemplo	Investigación U1; scripts/verificar_c7.py	Cuerpo
+C7-07	U2	Proyecciones con información anidada reducen riesgo cuadrático óptimo; igualdad de medias c.s.	Deducción	Auditoría §3; C1; investigación U2	Ecuación principal
+C7-08	U2	Información de dispersión puede mejorar Brier sin cambiar MSE	Contraejemplo	Investigación U2; control exacto	Cuerpo
+C7-09	U2	Monotonía de ínfimos y arrepentimiento con existencia de Bayes	Deducción	C2; investigación U2	Cuerpo
+C7-10	U2	Brier, KL y CRPS dan divergencias esperadas bajo las hipótesis indicadas	Bibliográfico y derivación	Gneiting–Raftery §§2 y 4; C2; investigación U2	Cuerpo y registro
+C7-11	U2	Ínfimos de familias requieren inclusión efectiva; riesgo ajustado puede empeorar con señal	Contraejemplo y derivación	Auditoría §3; controles de b=0 y b=1/2	Cuerpo
+C7-12	U3	Elegibilidad de blancos depende de recepción y artefacto; ajustar y emitir pueden usar calendarios distintos	Reconstrucción	C2 §relojes; C4 y C6; Tashman §§3–4.4	Ecuación de elegibilidad
+C7-13	U3	Solapamiento sólo implica fuga si se accede a información inadmisible; resultados CV condicionales	Ejemplo y contraste	C4 OOB; Bergmeir §3 PDF 4–7	Cuerpo
+C7-14	U3	Cobertura común y política general definen poblaciones distintas	Reconstrucción	C3 F-01; ejemplo en investigación U3	Cuerpo y nota
+C7-15	U4	Error óptimo ortogonal al error anterior si éste está disponible; no independencia	Derivación y contraejemplo	C1, A10; producto de innovaciones comprobado	Cuerpo
+C7-16	U4	La caminata aleatoria da un MA(h−1) sólo bajo el modelo y su información	Deducción	Investigación U4; conteo exacto	Cuerpo
+C7-17	U4	Varianza pareada usa covarianzas de diferencias y estimación HAC exige hipótesis	Deducción y fuente	C3/C6; Diebold–Mariano §1.1 p. 254 PDF 3	Cuerpo
+C7-18	U4	Anidación y estimación pueden alterar la ley del contraste	Bibliográfico e interpretación	Clark–West RWP pp. 1–5 PDF 3–7	Cuerpo
+C7-19	U5	Eventos de bloques y de trayectoria tienen soportes distintos; umbral de alerta depende de costos	Deducción	C2, C5, C6; investigación U5	Cuerpo
+C7-20	U5	Selección por excedencia invalida la comparación propia incondicional	Contraejemplo y fuente	Lerch §2 PDF 3–8, ec. (2.13); Brier exacto	Cuerpo
+C7-21	U5	PIT uniforme, calibración marginal, cobertura, resolución y nitidez son atributos distintos	Bibliográfico y deducción	Thorarinsdottir–Schuhen §6.2 PDF 160–165; investigación U5	Cuerpo
+C7-22	U6	Ganancia Bayes, de clase, de artefacto y estimada requieren estimandos distintos	Síntesis	Investigación U2/U3/U6; A9–A10	Cuerpo
+C7-23	U6	Retirar información y reajustar difiere de enmascarar en inferencia	Interpretación	Investigación U6; C2/C4/C5	Cuerpo
+C7-24	U6	Redundancia y complementariedad impiden sumar aportes en general	Contraejemplo	Enumeración exacta U6	Cuerpo
+C7-25	U6	Una intervención sobre entradas de un modelo no identifica respuesta causal del sistema	Interpretación y contraejemplo	Shmueli §§1–2; investigación U6	Cierre
+C7-26	U6	La importancia por perturbación depende de la regla y de la ley de reemplazo	Reconstrucción y contraejemplo	Strobl §§2.3–2.5 PDF 5–7; Hooker pp./PDF 1–4; verificar_ampliacion_c7.py	Permutación
+C7-27	U6	La motivación mecanística de los grupos depende del soporte y la disponibilidad de cada diagnóstico	Interpretación física	Capítulo 2, §§2.1–2.3, ecuaciones de balance y supervivencia; Figura 2.15	Hipótesis físicas
+C7-28	U6	La admisibilidad, el valor poblacional y el contraste empírico responden a tres preguntas distintas	Síntesis	C2–C6; REGISTRO_HIPOTESIS_ESTIMANDOS_C7.tsv	Cierre
+C7-29	U1	La traslación por M conocida conserva la clase completa y transforma la ley residual; clases restringidas requieren correspondencia	Derivación propia	H-01; eq:c7_residuo; C7-04	Demostración breve y desarrollo
+C7-30	U1	El criterio cuadrático del cociente pondera distinto el error objetivo; ceros y soporte limitan su uso	Identidad y contraejemplo	H-01; factores 1/2 y 4/5; control exacto	Cuerpo y contraejemplo en expediente
+C7-31	U1	La discrepancia del emulador añade un término cruzado al error frente al blanco	Identidad y contraejemplo	H-01; controlar ortogonalidad y error 4 o 0	Cuerpo y contraejemplo en expediente
+C7-32	U2	Clases anidadas ordenan ínfimos; la coincidencia de mínimos no identifica selecciones arbitrarias	Derivación propia	H-02; C2 y C7-07	Cuerpo
+C7-33	U2	Brier, log-score y CRPS tienen ganancias expresables como divergencias bajo hipótesis de existencia y finitud	Reconstrucción con fuente	H-02; Gneiting–Raftery §§2,4; C7-09	Cuerpo y condiciones
+C7-34	U2	En el diseño original la ganancia media ajustada es b²−1/2 y cruza en |b|=1/√2	Deducción y control exacto	H-02; C7-10; Figura 2.27	Cuerpo
+C7-35	U3	Cobertura común y políticas completas difieren, e incluir verificables define un condicionamiento adicional	Derivación y contraejemplo	H-03; C7-14 y C7-23; control exacto	Cuerpo
+C7-36	U4	La varianza del promedio de pérdidas en el ejemplo de innovaciones es (12N−4)/N²	Derivación y control exacto	H-04; eq:c7_varianza_pareada; C7-15	Cuerpo
+C7-37	U4	Una diferencia pareada a un paso puede exhibir covarianza a todo desfase; una suma convergente no asegura TCL	Contraejemplos y derivación	H-04; DM §1.1; Markov y mezcla normal	Cuerpo y expediente
+C7-38	U5	Peso por resultado inclina la ley; peso por umbral preserva propiedad con auto-riesgo finito	Derivación con fuente	H-05; Lerch §2; C2–CRPS	Cuerpo
+C7-39	U5	Brier poblacional se descompone en incertidumbre menos resolución más error de fiabilidad	Reconstrucción con fuente	H-05; Wilks 2.ª ed. p.286 / PDF 305; control exacto	Cuerpo
+C7-40	U5	PIT marginalmente uniforme no implica independencia temporal ni calibración por régimen	Contraejemplo	H-05; Thorarinsdottir–Schuhen §6.2; C7-22	Cuerpo
+C7-41	U6	J distingue redundancia, aditividad y complementariedad dentro de una misma comparación	Definición y ejemplos exactos	H-06; C7-25	Cuerpo
+C7-42	U6	La sustitución mediante el núcleo condicional conserva la ley de predictores y puede cambiar su acoplamiento con el blanco	Demostración y control exacto	H-06; Strobl §§2.3–2.5; C7-26	Cuerpo

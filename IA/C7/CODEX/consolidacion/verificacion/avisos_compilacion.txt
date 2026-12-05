@@ -1,0 +1,4 @@
+Latexmk: All targets (main.xdv main.pdf) are up-to-date
+Use of uninitialized value $tool in concatenation (.) or string at /usr/share/perl5/Biber/Config.pm line 307.
+Use of uninitialized value in quotemeta at /usr/share/perl5/Biber/Config.pm line 228.
+xdvipdfmx:warning: Object @page.1 already defined.

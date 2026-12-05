@@ -1,0 +1,11 @@
+Etiquetas previas conservadas: 248
+sec:c7_integracion_validacion 2.6 150
+eq:c7_cadena_fisica 2.209 150
+eq:c7_residuo 2.210 151
+eq:c7_perdida_fisica 2.211 152
+eq:c7_valor_mse 2.212 153
+eq:c7_elegibilidad 2.213 154
+eq:c7_varianza_pareada 2.214 156
+Fuentes previas, tablas y figuras conservadas, con inclusión modular y anexado bibliográfico.
+Rasters de la PDF 3 hasta la 150 idénticos a 55 ppp.
+Registro final sin referencias indefinidas, cajas fuera de medida o errores.
