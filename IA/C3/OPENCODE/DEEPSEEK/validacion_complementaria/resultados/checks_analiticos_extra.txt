@@ -1,0 +1,40 @@
+== C3-U1-02 fracciones N=2, phi=3/4 ==
+V_N 0.875 fit 0.125 copy 1.875 cov 0.65625 next 0.5625 opt 0.4375
+OK fracciones exactas
+
+== C3-U2-01/U2-02 factor finito AR(1) ==
+N= 24 phi= 0.99 kappa_dir=22.184466165956 kappa_closed=22.184466165956 dif=1.42e-14 Nef=1.081838 Nef/N_lim=0.005025 asint(24)=0.1206
+N= 10 phi= 0.70 kappa_dir=4.155051705400 kappa_closed=4.155051705400 dif=0.00e+00 Nef=2.406709 Nef/N_lim=0.176471 asint(10)=1.7647
+N= 50 phi= 0.90 kappa_dir=15.418553590746 kappa_closed=15.418553590746 dif=5.33e-15 Nef=3.242846 Nef/N_lim=0.052632 asint(50)=2.6316
+N=  3 phi=-0.50 kappa_dir=0.500000000000 kappa_closed=0.500000000000 dif=0.00e+00 Nef=6.000000 Nef/N_lim=3.000000 asint(3)=9.0000
+OK factor finito
+
+== C3-U3-03 homólogo n+h-s*ceil(h/s) ==
+n=24 h=1 s=24 -> idx=1 brute=1
+n=24 h=24 s=24 -> idx=24 brute=24
+n=24 h=25 s=24 -> idx=1 brute=1
+n=24 h=48 s=24 -> idx=24 brute=24
+n=10 h=5 s=7 -> idx=8 brute=8
+n=0 h=1 s=1 -> idx=0 brute=0
+n=100 h=13 s=4 -> idx=97 brute=97
+OK homólogo
+
+== C3-U3-05 riesgos AR(1) y umbral ==
+phi= 0.00 h=1 pers=2.000000 const=1 opt=1.000000 pers<const? False (phi^h>1/2? False)
+phi= 0.00 h=2 pers=2.000000 const=1 opt=1.000000 pers<const? False (phi^h>1/2? False)
+phi= 0.00 h=3 pers=2.000000 const=1 opt=1.000000 pers<const? False (phi^h>1/2? False)
+phi= 0.30 h=1 pers=1.400000 const=1 opt=0.910000 pers<const? False (phi^h>1/2? False)
+phi= 0.30 h=2 pers=1.820000 const=1 opt=0.991900 pers<const? False (phi^h>1/2? False)
+phi= 0.30 h=3 pers=1.946000 const=1 opt=0.999271 pers<const? False (phi^h>1/2? False)
+phi= 0.50 h=1 pers=1.000000 const=1 opt=0.750000 pers<const? False (phi^h>1/2? False)
+phi= 0.50 h=2 pers=1.500000 const=1 opt=0.937500 pers<const? False (phi^h>1/2? False)
+phi= 0.50 h=3 pers=1.750000 const=1 opt=0.984375 pers<const? False (phi^h>1/2? False)
+phi= 0.70 h=1 pers=0.600000 const=1 opt=0.510000 pers<const? True (phi^h>1/2? True)
+phi= 0.70 h=2 pers=1.020000 const=1 opt=0.759900 pers<const? False (phi^h>1/2? False)
+phi= 0.70 h=3 pers=1.314000 const=1 opt=0.882351 pers<const? False (phi^h>1/2? False)
+phi=-0.40 h=1 pers=2.800000 const=1 opt=0.840000 pers<const? False (phi^h>1/2? False)
+phi=-0.40 h=2 pers=1.680000 const=1 opt=0.974400 pers<const? False (phi^h>1/2? False)
+phi=-0.40 h=3 pers=2.128000 const=1 opt=0.995904 pers<const? False (phi^h>1/2? False)
+OK riesgos AR(1)
+
+TODAS LAS COMPROBACIONES ANALÍTICAS EXTRA PASARON.

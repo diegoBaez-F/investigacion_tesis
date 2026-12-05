@@ -1,0 +1,54 @@
+===================== WILKS2006 PDF 278 (F-04) =====================
+      BACKGROUND                                                                                259
+
+      given the observations, pyi oj , in the likelihood-base rate factorization (Equation 7.3).
+      The discrimination attribute reflects the ability of the forecasting system to produce
+      different forecasts for those occasions having different realized outcomes of the
+      predictand. If a forecasting system forecasts y = snow with equal frequency when
+      o = snow and o = sleet, the two conditional probabilities of a forecast of snow are
+      equal, and the forecasts are not able to discriminate between snow and sleet events.
+   6) Sharpness, or refinement, is an attribute of the forecasts alone, without regard to their
+      corresponding observations. Measures of sharpness characterize the unconditional
+      distribution (relative frequencies of use) of the forecasts, pyi  in the
+      calibration-refinement factorization (Equation 7.2). Forecasts that rarely deviate much
+      from the climatological value of the predictand exhibit low sharpness. In the extreme,
+      forecasts consisting only of the climatological value of the predictand exhibit no
+      sharpness. By contrast, forecasts that are frequently much different from the
+      climatological value of the predictand are sharp. Sharp forecasts exhibit the tendency to
+      “stick their neck out.” Sharp forecasts will be accurate only if they also exhibit good
+      reliability, or calibration: anyone can produce sharp forecasts, but the difficult task is to
+      ensure that these forecasts correspond well to the subsequent observations.
+
+
+7.1.4 Forecast Skill
+      Forecast skill refers to the relative accuracy of a set of forecasts, with respect to some set
+      of standard control, or reference, forecasts. Common choices for the reference forecasts
+      are climatological average values of the predictand, persistence forecasts (values of
+      the predictand in the previous time period), or random forecasts (with respect to the
+      climatological relative frequencies of the forecast events oj ). Yet other choices for the
+      reference forecasts can be more appropriate in some cases. For example, when evaluating
+      the performance of a new forecasting system, it might be appropriate to compute skill
+      relative to the forecasts that this new system might replace.
+          Forecast skill is usually presented as a skill score, which is interpreted as a percentage
+      improvement over the reference forecasts. In generic form, the skill score for forecasts
+      characterized by a particular measure of accuracy A, with respect to the accuracy Aref of
+      a set of reference forecasts, is given by
+
+                                                 A − Aref
+                                      SSref =                × 100%                           (7.4)
+                                                Aperf − Aref
+
+      where Aperf is the value of the accuracy measure that would be achieved by perfect
+      forecasts. Note that this generic skill score formulation gives consistent results whether
+      the accuracy measure has a positive (larger values of A are better) or negative (smaller
+      values of A are better) orientation. If A = Aperf the skill score attains its maximum value
+      of 100%. If A = Aref then SSref = 0%, indicating no improvement over the reference
+      forecasts. If the forecasts being evaluated are inferior to the reference forecasts with
+      respect to the accuracy measure A SSref < 0%.
+          The use of skill scores often is motivated by a desire to equalize effects of intrinsically
+      more or less difficult forecasting situations, when comparing forecasters or forecast
+      systems. For example, forecasting precipitation in a very dry climate is generally relatively
+      easy, since forecasts of zero, or the climatological average (which will be very near
+      zero), will exhibit good accuracy on most days. If the accuracy of the reference forecasts
+      (Aref in Equation 7.4) is relatively high, a higher accuracy A is required to achieve a
+

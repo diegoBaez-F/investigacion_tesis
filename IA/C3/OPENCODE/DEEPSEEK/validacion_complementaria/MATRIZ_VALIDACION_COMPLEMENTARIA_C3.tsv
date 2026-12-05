@@ -1,0 +1,52 @@
+ID	Elemento	Cuestión	Dictamen	Clasificación	Método independiente	Observación	Estado
+C3-U1-01	Niveles de riesgo y ley de evaluación	1	Confirmado	Observación de alcance (F-01)	Análisis de estimandos y V6-D	Falta advertencia sobre orígenes comunes y disponibilidad del blanco	Verificado con corrección pendiente
+C3-U1-02	Optimismo y ejemplo AR(1) N=2, phi=3/4	1,2	Confirmado	—	Recálculo exacto (1/8, 15/8, 9/16, 7/16) y checks extra	—	Verificado
+C3-U1-03	Brechas y cota con optimización	3	Confirmado	—	Derivación analítica de la cota	Sin comprobación numérica nueva	Verificado analíticamente
+C3-U1-04	Sesgo-varianza y subespacio afín	3	Confirmado con precisión	Menor (F-03)	V6-D F-03 y derivación funcional	Sigma_X definida positiva no es necesaria	Verificado
+C3-U1-05	Ridge y covarianza general	3	Confirmado	—	Derivación SVD y equivalencia lambda/N	—	Verificado analíticamente
+C3-U1-06	Promedio con regla congelada	1	Confirmado	—	V6-C	Promedio 0.644210529 frente a 0.644430880	Verificado numéricamente
+C3-U2-01	Factor finito y tamaño efectivo	4	Confirmado	—	checks_analiticos_extra.py	Fórmula cerrada igual a suma directa	Verificado
+C3-U2-02	AR(1) exacto y límites	4	Confirmado	—	checks_analiticos_extra.py	N=24, phi=0.99, N_ef=1.081838	Verificado
+C3-U2-03	Errores, pérdidas y diferencias	5	Confirmado con precisión	—	Aceptado de V3 y lectura	No reejecutado en esta entrega	Confirmado por validación previa
+C3-U2-04	Innovaciones compartidas multihorizonte	5	Confirmado	—	V6-C	Covarianza teórica y simulada coinciden	Verificado numéricamente
+C3-U2-05	Varianza de largo plazo, TCL y Bartlett	5	Confirmado	—	V6-C	Bartlett m=1..10, Omega=0, curtosis 5.7270	Verificado numéricamente
+C3-U3-01	Comparabilidad de referencias	6,10	Confirmado con observación	Sustancial (F-01)	V6-D	El orden puede invertirse; sesgo sin signo universal	Verificado con corrección pendiente
+C3-U3-02	Persistencia y versión	6	Confirmado con observación	Sustancial (F-01)	V6-D	Distinguir disponibilidad al corte y disponibilidad del blanco	Verificado con corrección pendiente
+C3-U3-03	Referencia estacional y fase	6	Confirmado	—	checks_analiticos_extra.py	Fórmula n+h-s*ceil(h/s) verificada	Verificado
+C3-U3-04	Climatología, ley empírica y alisamiento	6	Confirmado con observación	Menor (F-04)	Cotejo bibliográfico	Wilks p. 259 no respalda fase ni cuantil	Verificado con corrección pendiente
+C3-U3-05	Referencia afín, ARX y riesgos AR(1)	6	Confirmado	—	V6-C y checks_analiticos_extra.py	Umbral phi^h>1/2 confirmado	Verificado
+C3-U4-01	Transición exacta de la caja	7	Confirmado con corrección	Menor (F-02)	V6-A	Doble conteo cuantificado; retirar D_f de b	Verificado con corrección pendiente
+C3-U4-02	Coeficientes inciertos y torre	7	Confirmado	—	Lectura y derivación	Sin simulación nueva	Verificado analíticamente
+C3-U4-03	Observación promediada del estado	8	Confirmado	—	V6-B	Cierre 34.7152 y media 45.2848	Verificado
+C3-U4-04	Proceso y observación puntual	8	Confirmado con precisión	Complementaria	V6-B	Cov=-aVar(nu), atenuación 0.72, ARMA(1,1)	Verificado
+EQ-2.172	R_hat_N y R_P(f_hat_T)	1	Confirmado	—	V6-D y definición	—	Verificado
+EQ-2.173	Riesgos de la media ajustada	2	Confirmado	—	checks_analiticos_extra.py	Fracciones exactas	Verificado
+EQ-2.174	Sesgo-varianza	3	Confirmado con precisión	Menor (F-03)	V6-D	Sigma_X singular, pertenencia funcional	Verificado
+EQ-2.175	Factor y N_ef	4	Confirmado	—	checks_analiticos_extra.py	—	Verificado
+EQ-2.176	kappa_N AR(1) y límite	4	Confirmado	—	checks_analiticos_extra.py	—	Verificado
+EQ-2.177	Homólogo	6	Confirmado	—	checks_analiticos_extra.py	—	Verificado
+EQ-2.178	ARX	8	Confirmado	—	Lectura y derivación	—	Verificado analíticamente
+EQ-2.179	Transición de caja (A_k, B_k)	7	Confirmado con corrección	Menor (F-02)	V6-A	—	Verificado con corrección pendiente
+EQ-2.180	Media del tramo	7,8	Confirmado	—	V6-B	Cubre lambda=0 y lambda>0	Verificado
+LBL-C3	Etiquetas eqref de la composición	—	Confirmado	—	Búsqueda de label en el manuscrito	9 referencias a C1/C2 existen; 2 etiquetas nuevas definidas en la composición	Verificado
+FIG-2.22	Riesgo y dependencia	1,4	Confirmado	Complementaria (F-07)	V6-D	Cruce exacto en phi=0.5	Verificado con observación opcional
+FIG-2.23	Caja y observación	8	Confirmado	—	V6-B	Valores coinciden con el cálculo	Verificado
+BIB-28	Localizadores impreso/PDF de C3	—	Confirmado	Menor (F-04)	Cotejo de los pendientes y aceptación de V0	Los pendientes contienen lo citado; Wilks con salvedad	Verificado en los pendientes
+BIB-Hastie	Entrada hastie2009c3	—	Confirmado	—	Metadatos y claves	Sin colisión; datos correctos	Verificado
+SHA256	Integridad de SHA256SUMS_C3.txt	—	Confirmado	—	sha256sum -c	12 archivos coinciden	Verificado
+SCR-V6A	V6_caja_transicion.py	—	Correcto	—	Ejecución	Termina sin error y pasa aserciones	Verificado
+SCR-V6B	V6_observacion_medicion.py	—	Correcto	—	Ejecución	Termina sin error y pasa aserciones	Verificado
+SCR-V6C	V6_complementos_estadisticos.py	—	Correcto	—	Ejecución	Termina sin error y pasa aserciones	Verificado
+SCR-V6D	V6_confrontacion_hallazgos.py	—	Correcto	—	Ejecución	Termina sin error y pasa aserciones	Verificado
+SCR-V6E	V6_checks_analiticos.py	—	Correcto	—	Ejecución	Termina sin error y pasa aserciones	Verificado
+F-01	Hallazgo de alcance	—	Sustancial	—	V6-D	El orden puede invertirse; no hay sesgo de signo fijo	Abierto
+F-02	Hallazgo de redacción	—	Menor	—	V6-A	Seguir el display literal duplica la pérdida	Abierto
+F-03	Precisión de auditoría	—	Menor	—	V6-D	Sigma_X>0 no es necesario	Aclarado
+F-04	Alcance bibliográfico	—	Menor	—	Cotejo	Wilks p. 259 respalda climatología/persistencia, no fase/cuantil	Abierto
+F-05	Escalas de auditoría	—	Menor	—	V6-D	A igual escala la diferencia es menor	Aclarado
+F-06	Procedimiento frente a artefacto	—	Menor	—	V6-D	Riesgo 2.25 frente a 3.25 con semilla fija	Abierto opcional
+F-07	Pie de figura	—	Complementaria	—	V6-D	Cruce en phi=0.5; no hay paradoja	Opcional
+F-08	Vínculo con PM2.5	—	Editorial	—	Lectura	Preferencia expositiva	Opcional
+F-09	Rectificación propia	—	Correcta	—	V6-D	beta*=3/4 y E[beta_hat]=1/2	Cerrado
+SEL-C4-C7	Transición editorial a C4-C7	10	Favorable	—	Lectura	Arco coherente; C7 conserva protocolos	Verificado
+DICTAMEN	Dictamen global	—	Favorable condicionado	—	Integración	Condiciones F-01, F-02 y F-04	Emitido

@@ -1,0 +1,39 @@
+== A. lambda(t), b(t) variables: factor integrante vs EDO ==
+  C_EDO = 9.089504779249578
+  C_factor_integrante = 9.089504779249792
+  |diferencia| = 2.132e-13  (tolerancia 1e-9)
+  semigrupo en dos tramos: |diferencia| = 2.114e-13
+  [OK] factor integrante, cuadratura y composición coinciden.
+
+== B. Crecimiento puro con h(t) variable: recuperación de (2.96) ==
+  A = h0/h1 = 0.377358490566038   B = (1-A)Ce = 18.679245283018872
+  C_EDO = 30.000000000000000   A*C0+B = 30.000000000000000   (2.96) = 30.000000000000000
+  |diferencia| = 0.000e+00;  |transición-(2.96)| = 0.000e+00
+  con C0=80: C_EDO=48.867924528301  (2.96)=48.867924528302  |diff|=1.052e-12
+  [OK] (2.96) se recupera con h(t) no lineal y w_i=0.
+
+== C. Subsidencia y cambios de signo de e_h = dh/dt - w_i ==
+  e_h = 100.0 > 0 con dh/dt = -50.0 < 0; h: 500 -> 400 m
+  A_num = 0.640000000000;  A_geo = h0/h1 = 1.250000000000;  |A_num-A_geo| = 0.610000
+  C_EDO = 62.000000000000;  A*C0+B = 62.000000000000;  |diff| = 1.421e-14
+  dC/dt(0) = -10.000000 ug m-3 h-1 (manuscrito: -10)
+  [OK] subsidencia: e_h>0 aunque h disminuya; A != h0/h1.
+  cambio de signo de e_h en t = 2.375: e_h(0)=190.0, e_h(4)=-130.0
+  C_desde_contenido = 35.466517362458;  C_forma_reducida = 35.466517362197
+  |diferencia| = 2.612e-10  (tolerancia 1e-8)
+  [OK] (2.95) se reduce a C'+lambda C=b aun con e_h de signo variable.
+
+== D. Deposición lineal D_f = v_d C_m sin doble contabilización ==
+  correcto: C_red = 45.997720029396;  C_contenido = 45.997720029396; |diff| = 4.547e-13
+  doble conteo: C = 45.959473411165;  |C_ok-C_dc| = 3.825e-02
+  C* correcto = 30.059760956;  C* doble conteo = 29.940476190
+  [OK] la pérdida lineal entra en lambda y se retira de b; contarla dos veces altera la solución.
+
+== E. Límite lambda -> 0 ==
+  lambda0=1e-03: A=0.998501124437711 (|A-1|=1.50e-03), B=10.492128936023880 (|B-bdt|=7.87e-03)
+  lambda0=1e-06: A=0.999998500001125 (|A-1|=1.50e-06), B=10.499992125003937 (|B-bdt|=7.87e-06)
+  lambda0=1e-09: A=0.999999998500000 (|A-1|=1.50e-09), B=10.499999992125000 (|B-bdt|=7.88e-09)
+  media con lambda->0: 17.249999988375002;  Ck+b*dt/2 = 17.250000000000000; |diferencia| = 1.16e-08 (O(lambda))
+  [OK] A->1, B->b*dt y la media tiende a Ck+b*dt/2.
+
+TODAS LAS COMPROBACIONES DE V6-A PASARON.

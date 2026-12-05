@@ -1,0 +1,222 @@
+===================== SHUMWAY2011 PDF 41 =====================
+28     1 Characteristics of Time Series
+
+assumed to be positive definite, the multivariate normal density function can
+be written as
+                                                           
+                    −n/2     −1/2       1        0 −1
+        f (x
+           x) = (2π)     |Γ |     exp − (xx − µ) Γ (x x − µ) ,          (1.31)
+                                        2
+where |·| denotes the determinant. This distribution forms the basis for solving
+problems involving statistical inference for time series. If a Gaussian time
+series, {xt }, is weakly stationary, then µt = µ and γ(ti , tj ) = γ(|ti − tj |),
+so that the vector µ and the matrix Γ are independent of time. These facts
+imply that all the finite distributions, (1.31), of the series {xt } depend only
+on time lag and not on the actual times, and hence the series must be strictly
+stationary.
+
+
+1.6 Estimation of Correlation
+Although the theoretical autocorrelation and cross-correlation functions are
+useful for describing the properties of certain hypothesized models, most of
+the analyses must be performed using sampled data. This limitation means
+the sampled points x1 , x2 , . . . , xn only are available for estimating the mean,
+autocovariance, and autocorrelation functions. From the point of view of clas-
+sical statistics, this poses a problem because we will typically not have iid
+copies of xt that are available for estimating the covariance and correlation
+functions. In the usual situation with only one realization, however, the as-
+sumption of stationarity becomes critical. Somehow, we must use averages
+over this single realization to estimate the population means and covariance
+functions.
+    Accordingly, if a time series is stationary, the mean function (1.21) µt = µ
+is constant so that we can estimate it by the sample mean,
+                                            n
+                                         1X
+                                  x̄ =         xt .                         (1.32)
+                                         n t=1
+
+The standard error of the estimate is the square root of var(x̄), which can be
+computed using first principles (recall footnote 3 on page 20), and is given by
+                     n
+                          !                n        n
+                                                          !
+                  1X             1       X         X
+   var(x̄) = var        xt = 2 cov            xt ,     xs
+                  n t=1         n         t=1      s=1
+              1
+           = 2 nγx (0) + (n − 1)γx (1) + (n − 2)γx (2) + · · · + γx (n − 1)
+             n                                                              
+                     + (n − 1)γx (−1) + (n − 2)γx (−2) + · · · + γx (1 − n)
+                  n
+             1 X   |h| 
+           =     1−      γx (h).                                            (1.33)
+             n       n
+                h=−n
+===================== SHUMWAY2011 PDF 330 =====================
+6
+State-Space Models
+
+
+
+
+6.1 Introduction
+A very general model that seems to subsume a whole class of special cases of
+interest in much the same way that linear regression does is the state-space
+model or the dynamic linear model, which was introduced in Kalman (1960)
+and Kalman and Bucy (1961). Although the model was originally introduced
+as a method primarily for use in aerospace-related research, it has been applied
+to modeling data from economics (Harrison and Stevens, 1976; Harvey and
+Pierse, 1984; Harvey and Todd, 1983; Kitagawa and Gersch 1984, Shumway
+and Stoffer, 1982), medicine (Jones, 1984) and the soil sciences (Shumway,
+1988, §3.4.5). An excellent modern treatment of time series analysis based on
+the state space model is the text by Durbin and Koopman (2001).
+    The state-space model or dynamic linear model (DLM), in its basic form,
+employs an order one, vector autoregression as the state equation,
+
+                                      xt = Φx
+                                            xt−1 + w t ,                                     (6.1)
+
+where the state equation determines the rule for the generation of the p × 1
+state vector xt from the past p × 1 state xt−1 , for time points t = 1, . . . , n. We
+assume the w t are p × 1 independent and identically distributed, zero-mean
+normal vectors with covariance matrix Q. In the DLM, we assume the process
+starts with a normal vector x0 that has mean µ0 and p × p covariance matrix
+Σ0 .
+    The DLM, however, adds an additional component to the model in assum-
+ing we do not observe the state vector xt directly, but only a linear transformed
+version of it with noise added, say
+
+                                        y t = Atxt + v t ,                                   (6.2)
+
+where At is a q ×p measurement or observation matrix; equation (6.2) is called
+the observation equation. The model arose originally in the space tracking
+setting, where the state equation defines the motion equations for the position
+
+R.H. Shumway and D.S. Stoffer, Time Series Analysis and Its Applications: With R Examples,     319
+Springer Texts in Statistics, DOI 10.1007/978-1-4419-7865-3_6,
+© Springer Science+Business Media, LLC 2011
+===================== SHUMWAY2011 PDF 331 =====================
+320                             6 State-Space Models
+
+
+      4.0
+      3.5
+      3.0
+WBC
+      2.5
+      2.0
+      1.5
+      5.0
+PLT
+      4.5
+      4.0
+      22 24 26 28 30 32 34 36
+HCT
+
+
+
+
+                                 0            20               40                60   80
+
+                                                                    day
+
+
+Fig. 6.1. Longitudinal series of blood parameter levels monitored,
+log (white blood count) [WBC; top], log (platelet) [PLT; middle], and hematocrit
+[HCT; bottom], after a bone marrow transplant (n = 91 days).
+
+
+or state of a spacecraft with location xt and y t reflects information that can be
+observed from a tracking device such as velocity and azimuth. The observed
+data vector, y t , is q-dimensional, which can be larger than or smaller than
+p, the state dimension. The additive observation noise v t is assumed to be
+white and Gaussian with q × q covariance matrix R. In addition, we initially
+assume, for simplicity, x0 , {wwt } and {vv t } are uncorrelated; this assumption
+is not necessary, but it helps in the explanation of first concepts. The case of
+correlated errors is discussed in §6.6.
+    As in the ARMAX model of §5.8, exogenous variables, or fixed inputs,
+may enter into the states or into the observations. In this case, we suppose we
+have an r × 1 vector of inputs ut , and write the model as
+
+                                                   xt = Φx
+                                                         xt−1 + Υ ut + w t                 (6.3)
+
+                                                       y t = Atxt + Γ ut + v t             (6.4)
+where Υ is p × r and Γ is q × r.
+
+Example 6.1 A Biomedical Example
+ Suppose we consider the problem of monitoring the level of several biomedi-
+ cal markers after a cancer patient undergoes a bone marrow transplant. The
+ data in Figure 6.1, used by Jones (1984), are measurements made for 91 days
+===================== SHUMWAY2011 PDF 366 =====================
+                           6.6 State-Space Models with Correlated Errors        355
+
+     The derivation of Property 6.5 is similar to the derivation of the Kalman
+filter in Property 6.1 (Problem 6.18); we note that the gain matrix Kt dif-
+fers in the two properties. The filter values, (6.103)–(6.104), are symbolically
+identical to (6.19) and (6.20). To initialize the filter, we note that
+
+     x01 = E(x
+             x1 ) = Φµ
+                     µ0 + Υ u1 ,                     x1 ) = ΦΣ0 Φ0 + ΘQΘ0 .
+                                       and P10 = var(x
+
+     In the next two subsections, we show how to use the model (6.97)-(6.98) for
+fitting ARMAX models and for fitting (multivariate) regression models with
+autocorrelated errors. To put it succinctly, for ARMAX models, the inputs
+enter in the state equation and for regression with autocorrelated errors, the
+inputs enter in the observation equation. It is, of course, possible to combine
+the two models and we give an example of this at the end of the section.
+
+6.6.1 ARMAX Models
+
+Consider a k-dimensional ARMAX model given by
+                                 p
+                                 X                  q
+                                                    X
+                  y t = Υ ut +         Φj y t−j +         Θk v t−k + v t .   (6.105)
+                                 j=1                k=1
+
+The observations y t are a k-dimensional vector process, the Φs and Θs are
+k × k matrices, Υ is k × r, ut is the r × 1 input, and v t is a k × 1 white noise
+process; in fact, (6.105) and (5.98) are identical models, but here, we have
+written the observations as y t . We now have the following property.
+Property 6.6 A State-Space Form of ARMAX
+  For p ≥ q, let
+                                             
+        
+           Φ1 I 0 · · · 0
+                                     Θ1 + Φ1
+                                        ..         
+                                                      Υ
+         Φ2 0 I · · · 0                 .
+                                           
+                                                      0 
+                                             
+                                     Θq + Φq  H = 
+                                                  
+    F =  ...    .. .. . . ..  G =          
+                                                                             (6.106)
+                                                        
+                  . .     . . 
+                                    Φq+1          .. 
+                                                  . 
+        Φp−1 0 0 · · · I 
+                                       ..  
+                                                      0
+                                          .  
+           Φp 0 0 · · · 0               Φp
+
+where F is kp × kp, G is kp × k, and H is kp × r. Then, the state-space model
+given by
+
+                         xt+1 = F xt + Hu  ut+1 + Gvv t ,                    (6.107)
+                           y t = Ax
+                                  xt + v t ,                                 (6.108)
+                        
+where A = I, 0, · · · , 0 is k × pk and I is the k × k identity matrix, implies
+the ARMAX model (6.105). If p < q, set Φp+1 = · · · = Φq = 0, in which
+case p = q and (6.107)–(6.108) still apply. Note that the state process is kp-
+dimensional, whereas the observations are k-dimensional.
+

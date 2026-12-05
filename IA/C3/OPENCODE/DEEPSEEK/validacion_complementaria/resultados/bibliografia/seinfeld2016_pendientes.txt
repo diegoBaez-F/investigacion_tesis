@@ -1,0 +1,123 @@
+===================== SEINFELD2016 PDF 1044 =====================
+1016                                                                        ATMOSPHERIC CHEMICAL TRANSPORT MODELS
+
+
+        Box Model
+        An inert species has as initial concentration ci(0) and is emitted at a rate qi = 200 μg m 2 h 1. Assuming
+        that its background concentration is c0i  1 μg m 3 , calculate its steady-state concentration over a city
+        characterized by an average windspeed of 3 m s 1. Assume that the city has dimensions 100 × 100 km
+        and a constant mixing height of 1000 m.
+            The species of interest is inert and therefore Ri = 0. We do not have any information regarding its
+        removal rate, so we assume that its removal is dominated by advection, or
+
+                                                         vd;i      ci c0i
+                                                              ci                                                (25.6)
+                                                         H           τr
+
+        and dry removal can be neglected. Equation (25.4) is then simpliﬁed to
+
+                                                       dci qi ci0 ci
+                                                                                                               (25.7)
+                                                       dt H      τr
+
+        with initial condition at t = 0, ci = ci(0). The solution of (25.7) is
+
+                                                                  qi τr
+                                          ci t  ci 0e t=τr           c0i 1   e t=τr                        (25.8)
+                                                                   H
+
+        The time τr is the ﬂushing time for the box, that is, the time required by the airshed to clean itself after
+        emissions are set to zero. Note that the concentration evolution of the inert species in (25.8) is the sum
+        of two contributions: the initial condition contribution that decays exponentially with characteristic
+        time τr  10 h, and the contribution due to emissions and advection. For t  τr, exp( t/τr)  0; and the
+        inert species reaches a steady-state concentration
+
+                                                         qi τr
+                                                   i 
+                                                  css           c0i ≅ 3 μg m 3                                  (25.9)
+                                                          H
+
+        which is 2 μg m 3 above the background level. Equation (25.9) can be a reasonable ﬁrst guess for
+        slowly reacting material over an urban area.
+
+
+            Up to this point it has been assumed that the height of the mixing layer that deﬁnes the vertical extent of
+       the box remains constant. Frequently, the mixing height varies diurnally with low values during the
+       nighttime and higher values during the daytime. Let us assume that this variation is given by the function
+       H(t).
+            Physically, when the mixing height decreases, there is no direct change in the concentration ci inside the
+       mixed layer. As the mixing height decreases, air originally inside the box is left aloft above the box. Of
+       course, later on, because the box will be smaller, surface sources and sinks will have a more signiﬁcant
+       effect. However, if the mixing height increases, the box entrains air from the layer above. This entrainment
+       and subsequent dilution will change the concentration ci, and this process should be explicitly included in
+       the model. This dilution rate will depend on the concentration of the species aloft, cai .
+            Assume that at a given moment the box has a height H, a concentration ci, and the concentration
+       above it is cai . If after time Δt, the box height increases to H + ΔH and the concentration of i to ci + Δci then
+       a mass balance for i gives
+
+                                              ci  Δci  H  ΔH  ci H  cai ΔH                                 (25.10)
+
+       which, after neglecting the second-order term Δci ΔH, simpliﬁes to
+
+
+                                                     HΔci  cai       ci ΔH                                     (25.11)
+===================== SEINFELD2016 PDF 1045 =====================
+BOX MODELS                                                                                                      1017
+
+Dividing by Δt and taking the limit Δt → 0, (25.11) becomes
+                                              dci cai ci dH
+                                                                                                    (25.12)
+                                              dt     H dt
+For increasing mixing height, if cai > ci , this entrainment term is positive and vice versa. The entrainment
+term given by (25.12) should be included in the box model only if the mixing height is increasing.
+Summarizing, the entraining Eulerian box model equations are
+
+
+                         dci   q           vd;i     c0 ci             dH
+                              i  Ri           ci  i          for      0                        (25.13)
+                         dt H t           H t        τr             dt
+
+                         dci   q           vd;i     c0 ci cai ci dH                dH
+                              i  Ri           ci  i                      for      >0           (25.14)
+                         dt H t           H t        τr   H t dt                dt
+
+
+    Equations (25.13) and (25.14) describe mathematically the concentration of species above a given
+area assuming that the corresponding airshed is well mixed, accounting for emissions, chemical
+reactions, removal, advection of material in and out of the airshed, and entrainment of material during
+growth of the mixed layer. These equations cannot be solved analytically if one uses a realistic gas-phase
+chemical mechanism for the calculation of the Ri terms. Numerical solutions will be discussed
+subsequently.
+
+25.2.2 A Lagrangian Box Model
+The Eulerian box model developed in the previous section does not have any spatial resolution, in
+that the entire airshed is assumed to be well mixed. This weakness can be circumvented by selecting as
+the modeling framework a much smaller box that is allowed to move with the wind in the airshed
+(Figure 25.2). This box extends vertically up to the mixing height, while its horizontal dimensions can be
+selected arbitrarily. This model simulates advection of an air parcel over the airshed, its subsequent
+movement and collection of emissions, the buildup of primary and secondary species, and ﬁnally its exit
+from the airshed. The major assumption of the Lagrangian box model is that there is no horizontal
+dispersion; that is, material in the box is not removed by mixing and dilution with the surrounding air.
+     The Lagrangian box is assumed to behave like a point identically following the wind patterns.
+Knowing the position of the box at every moment s(t), one can calculate the corresponding emission
+ﬂuxes Ei(t). For example, if such a box is located in the eastern suburbs of a city at 3 p.m. and in the
+downtown area at midnight, then the emissions into the box at 3 p.m. are those from the eastern suburbs
+at this time, and at midnight those from downtown.
+     The mass balance for the Lagrangian box is identical to (25.13) and (25.14) with the exception that the
+advection terms are absent:
+
+                              dci   q           vd;i             dH
+                                   i  Ri           ci   for       0                             (25.15)
+                              dt H t           H t             dt
+
+                              dci   q           vd;i     ca ci dH             dH
+                                   i  Ri           ci  i            for       >0                (25.16)
+                              dt H t           H t      H t dt             dt
+
+
+The initial condition for the solution of (25.15) and (25.16) is
+
+                                                  ci 0  c0i                                        (25.17)
+
+perhaps reﬂecting concentrations upwind of the area of interest.
+

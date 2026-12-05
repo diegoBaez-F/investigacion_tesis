@@ -1,0 +1,47 @@
+== F-01. Orígenes comunes, disponibilidad del blanco y estimando ==
+  P(emite) = 17/20 = 0.8500
+  comunes: MSE_P = 11/17 = 0.647059, MSE_M = 58/85 = 0.682353 -> gana P
+  todos:   MSE_M = 22/25 = 0.8800, MSE_P (respaldo) = 1 = 1.0000 -> gana M
+  R = R_comun P(A=1) + R_ausente P(A=0) = 1 = 1.0000 (no contradice el orden condicionado)
+  Dos ejemplos de selección por blancos verificados:
+    (i) pérdida plena = 1.0000; sólo verificados = 0.6471 (descendente)
+    (ii) pérdida plena = 1.0000; sólo verificados = 1.7500 (ascendente)
+  [OK] el orden puede invertirse; el sesgo por disponibilidad del blanco no tiene signo universal.
+  F-01 es una omisión de alcance/interpretación, no un error de fórmula. La precisión de ChatGPT es correcta.
+
+== F-03. f̄ en el subespacio afín sin exigir Sigma_X > 0 ==
+  autovalores de Sigma_X = [-9.83493809e-33  9.99995829e-01  5.01314922e+00]
+  b̄ = [ 1.00002884  1.99991451 -0.49988004]; residuo máximo en el subespacio = 1.776e-15
+  cambio de representación: max|f̄-f̄'| = 1.066e-14
+  [OK] la pertenencia es funcional; no requiere Sigma_X definida positiva. La precisión de ChatGPT es correcta.
+
+== F-05. Optimismo, log-score y devianza: escalas ==
+  omega(-log) = 0.5 log 3 = 0.549306
+  omega(devianza) = log 3 = 1.098612
+  2 Cov(Y,p) = 0.250000;  Cov(Y,logit p) = 0.549306
+  a igual escala: -log 0.549306 vs Cov(Y,p) 0.125000; devianza 1.098612 vs 2Cov 0.250000
+  quad: omega enumerado = 0.1363298672; -1/N sum Cov(y,u) = 0.1363298672
+  entropy: omega enumerado = 0.3020494190; -1/N sum Cov(y,u) = 0.3020494190
+  [OK] (7.21) vale para cuadrática/0-1; en entropía la covarianza es con logit p. La diferencia de escalas de Codex es menor, no material.
+
+== F-06. Riesgo del procedimiento frente al artefacto con semilla fija ==
+  con media muestral m=1.0: riesgo del procedimiento = 2.2500; artefacto con semilla u0=0.5 = 3.2500
+  Monte Carlo: media sobre semillas = 2.248774 (teoría 2.250000); semilla 0 = 1.358300
+  [OK] si la aleatoriedad no se integra en T, E[.|T] promedia las semillas; con semilla fija se evalúa el artefacto.
+
+== F-07. Cruce de la curva 'siguiente origen' con el óptimo constante ==
+  R(phi)=3/2-phi/2-phi^2; raíces = [-1.   0.5]
+  phi=0.0: R=1.500000 (óptimo constante marginal = 1)
+  phi=0.5: R=1.000000 (óptimo constante marginal = 1)
+  phi=0.75: R=0.562500 (óptimo constante marginal = 1)
+  phi=0.9: R=0.240000 (óptimo constante marginal = 1)
+  [OK] el cruce es exactamente phi=0.5; no hay paradoja: la curva usa historia y el óptimo constante es de otra clase.
+
+== F-09. Contraejemplo OLS bajo mala especificación ==
+  beta* = E[X^3]/E[X^2] = 3/4 = 0.7500
+  E[beta_hat] = E[Y/X] = E[X] = 1/2 = 0.5000
+  Monte Carlo N=1: media = 0.500107
+  ridge con beta=0.0: sesgo -lambda A^-1 beta = 0
+  [OK] la retirada de la tasa O(1/N) y la corrección del lapsus de Antigravity son correctas; Codex tiene razón.
+
+TODAS LAS COMPROBACIONES DE V6-D PASARON.

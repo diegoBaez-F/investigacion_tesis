@@ -1,0 +1,38 @@
+== A. Suma bilateral y Bartlett (C3-U2-05) ==
+  N^-1 sum_ell gammahat(ell) = -5.551e-16;  N^-1(sum a)^2 = 7.704e-33
+  identidad de Bartlett verificada para m=1..10; suma no negativa.
+  [OK] la suma bilateral centrada es 0 y Bartlett es una suma exacta de cuadrados con extensión por cero.
+
+== B. Convergencia ergódica de una regla afín congelada (C3-U1-06) ==
+  regla congelada: a=0.057152, b=0.634125
+  promedio de 2000000 pérdidas = 0.644210529;  R_P(f_T) = 0.644430880
+  |diferencia| = 2.204e-04
+  mitades: 0.644631500 y 0.643789557 (|diff|=8.419e-04)
+  ajuste móvil L=50: medias por mitades 1.016237 y 1.015980 (|diff|=2.568e-04)
+  [OK] regla congelada converge a R_P(f_T); el ajuste móvil fijo es un factor ergódico bajo equivariancia.
+
+== C. Errores multihorizonte de un AR(1) conocido (C3-U2-04) ==
+  ell=0: muestra=1.732546; teoría=1.730100; |diff|=2.4458e-03
+  ell=1: muestra=1.045291; teoría=1.043000; |diff|=2.2910e-03
+  ell=2: muestra=0.491522; teoría=0.490000; |diff|=1.5220e-03
+  ell=3: muestra=0.001146; teoría=0.000000; |diff|=1.1458e-03
+  ell=4: muestra=-0.000150; teoría=0.000000; |diff|=1.5044e-04
+  [OK] la covarianza multihorizonte coincide; fuera de ell<h se anula.
+
+== D. Riesgos de persistencia, media y óptimo; umbral (C3-U3-05) ==
+  h=1: persistencia 0.600987/0.600000; media 0.998737/1.000000; óptimo 0.510577/0.510000
+  h=2: persistencia 1.022218/1.020000; media 0.998737/1.000000; óptimo 0.760658/0.759900
+  h=3: persistencia 1.315725/1.314000; media 0.998737/1.000000; óptimo 0.882397/0.882351
+  [OK] el umbral phi^h > 1/2 decide entre persistencia y media.
+
+== E. Varianza de largo plazo y mezcla no gaussiana (C3-U2-05) ==
+  N=10: Var(media) muestra=1.993e-02; teoría=2.000e-02
+  N=100: Var(media) muestra=1.992e-04; teoría=2.000e-04
+  N=1000: Var(media) muestra=2.088e-06; teoría=2.000e-06
+  [OK] Z_t=eps_t-eps_{t-1} tiene Omega=0; la media es O(1/N).
+  amplitud compartida: Cov lag 1 = 8.364e-05 (blanca en 2.º orden)
+  N=50: curtosis muestra=5.7328; teoría=5.8125
+  N=200: curtosis muestra=5.7270; teoría=5.8125
+  [OK] media consistente y varianza finita no implican TCL gaussiano.
+
+TODAS LAS COMPROBACIONES DE V6-C PASARON.

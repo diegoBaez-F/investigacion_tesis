@@ -1,0 +1,416 @@
+===================== BROCKWELL2016 PDF 38 =====================
+                          1.5    Estimation and Elimination of Trend and Seasonal Components                                             23
+
+
+
+
+                                 500
+                                 0
+                                 − 500
+
+
+
+
+              Figure 1-19
+Residuals Ŷt = Xt − m̂t after
+              subtracting the
+5-term moving average from
+              the strike data    1950                              1960                           1970                        1980
+
+
+                                         {xt}                                                {m̂t= Σ ajxt-j}
+              Figure 1-20                                   Linear Filter
+ Smoothing with a low-pass
+               linear filter
+
+
+                                 with
+                                                aj = a−j ,      | j| ≤ 7,
+                                 and
+                                                                             1
+                                                [a0 , a1 , . . . , a7 ] =       [74, 67, 46, 21, 3, −5, −6, −3].                     (1.5.6)
+                                                                            320
+                                 Applied to the process (1.5.2) with mt = c0 + c1 t + c2 t2 + c3 t3 , it gives
+                                                  7                  7                   7                     7
+                                                       aj Xt−j =            aj mt−j +          aj Yt−j ≈           aj mt−j = mt ,
+                                                j=−7               j=−7                 j=−7               j=−7
+
+                                 where the last step depends on the assumed form of mt (Problem 1.12). Further details
+                                 regarding this and other smoothing filters can be found in Kendall and Stuart (1976,
+                                 Chapter 46).
+                                     (b) Exponential smoothing. For any fixed α ∈ [0, 1], the one-sided moving
+                                 averages m̂t , t = 1, . . . , n, defined by the recursions
+                                                m̂t = αXt + (1 − α)m̂t−1,                t = 2, . . . , n,                           (1.5.7)
+                                 and
+                                                m̂1 = X1                                                                             (1.5.8)
+                                 can be computed using ITSM by selecting Smooth>Exponential and specifying
+                                 the value of α. Application of (1.5.7) and (1.5.8) is often referred to as exponential
+                                                                                                      t−2         j
+                                 smoothing, since the recursions imply that for t ≥ 2, m̂t =          j=0 α(1 − α) Xt−j +
+                                 (1 − α)t−1 X1 , a weighted moving average of Xt , Xt−1 , . . . , with weights decreasing
+                                 exponentially (except for the last one).
+                                     (c) Smoothing by elimination of high-frequency components. The option
+                                 Smooth>FFT in the program ITSM allows us to smooth an arbitrary series
+===================== BROCKWELL2016 PDF 106 =====================
+3.3   Forecasting ARMA Processes                                                             93
+
+
+                              2                           3                        
+              P10 X13 =           φi P10 X13−i +              θ12, j X13−j − X̂13−j
+                           i=1                        j=3
+                                                              
+                       = φ1 P10 X12 + φ2 X̂11 + 0.1 X10 − X̂10
+
+                       = 1.0062.
+      For k > 13, P10 Xk is easily found recursively from
+              P10 Xk = φ1 P10 Xk−1 + φ2 P10 Xk−2 .
+      To find the mean squared errors we use (3.3.13) with χ0 = 1, χ1 = φ1 = 1, and
+      χ2 = φ1 χ1 + φ2 = 0.76. Using the values of θnj and vj (= rj ) in Table 3.1, we obtain
+               2
+              σ10 (2) = E(X12 − P10 X12 )2 = 2.960
+      and
+               2
+              σ10 (3) = E(X13 − P10 X13 )2 = 4.810,
+      in accordance with the results shown in Table 3.2.
+                                                                                              
+
+      Large-Sample Approximations
+      Assuming as usual that the ARMA(p, q) process defined by φ(B)Xt = θ(B)Zt , {Zt } ∼
+      WN 0, σ 2 , is causal and invertible, we have the representations
+                        ∞
+              Xn+h =          ψj Zn+h−j                                                 (3.3.15)
+                        j=0
+
+      and
+                                        ∞
+              Zn+h = Xn+h +                   πj Xn+h−j,                                (3.3.16)
+                                        j=1
+
+      where {ψj } and {πj } are uniquely determined by equations (3.1.7) and (3.1.8), respec-
+      tively. Let P̃n Y denote the best (i.e., minimum mean squared error) approximation to
+      Y that is a linear combination or limit of linear combinations of Xt , −∞ < t ≤ n,
+      or equivalently [by (3.3.15) and (3.3.16)] of Zt , −∞ < t ≤ n. The properties
+      of the operator P̃n were discussed in Section 2.5.6. Applying P̃n to each side of
+      equations (3.3.15) and (3.3.16) gives
+                              ∞
+              P̃n Xn+h =           ψj Zn+h−j                                            (3.3.17)
+                            j=h
+
+      and
+                                  ∞
+              P̃n Xn+h = −              πj P̃n Xn+h−j .                                 (3.3.18)
+                                  j=1
+
+      For h = 1 the jth term on the right of (3.3.18) is just Xn+1−j . Once P̃n Xn+1 has
+      been evaluated, P̃n Xn+2 can then be computed from (3.3.18). The predictors P̃n Xn+3 ,
+      P̃n Xn+4 , . . . can then be computed successively in the same way. Subtracting (3.3.17)
+      from (3.3.15) gives the h-step prediction error as
+===================== BROCKWELL2016 PDF 107 =====================
+94         Chapter 3   ARMA Models
+
+
+                                                         h−1
+                               Xn+h − P̃n Xn+h =               ψj Zn+h−j ,
+                                                         j=0
+
+                       from which we see that the mean squared error is
+                                                h−1
+                               σ̃ 2 (h) = σ 2         ψj2 .                                               (3.3.19)
+                                                j=0
+
+                       The predictors obtained in this way have the form
+                                            ∞
+                               P̃n Xn+h =         cj Xn−j .                                               (3.3.20)
+                                            j=0
+
+                       In practice, of course, we have only observations X1 , . . . , Xn available, so we must
+                       truncate the series (3.3.20) after n terms. The resulting predictor is a useful approx-
+                       imation to Pn Xn+h if n is large and the coefficients cj converge to zero rapidly as j
+                       increases. It can be shown that the mean squared error (3.3.19) of P̃n Xn+h can also be
+                       obtained by letting n → ∞ in the expression (3.3.13) for the mean squared error of
+                       Pn Xn+h , so that σ̃ 2 (h) is an easily calculated approximation to σn2 (h) for large n.
+
+                       Prediction Bounds for Gaussian Processes
+                       If the ARMA process {Xt } is driven by Gaussian white noise (i.e., if {Zt } ∼
+                       IID N 0, σ 2 ), then for each h ≥ 1 the prediction error Xn+h − Pn Xn+h is normally
+                       distributed with mean 0 and variance σn2 (h) given by (3.3.19).
+                            Consequently, if 1−α/2 denotes the (1−α/2) quantile of the standard normal dis-
+                       tribution function, it follows that Xn+h lies between the bounds Pn Xn+h ± 1−α/2 σn (h)
+                       with probability (1 − α). These bounds are therefore called (1 − α) prediction bounds
+                       for Xn+h .
+
+
+
+     Problems
+
+                        3.1 Determine which of the following ARMA processes are causal and which of
+                            them are invertible. (In each case {Zt } denotes white noise.)
+                             (a) Xt + 0.2Xt−1 − 0.48Xt−2 = Zt .
+                            (b) Xt + 1.9Xt−1 + 0.88Xt−2 = Zt + 0.2Zt−1 + 0.7Zt−2 .
+                             (c) Xt + 0.6Xt−1 = Zt + 1.2Zt−1 .
+                            (d) Xt + 1.8Xt−1 + 0.81Xt−2 = Zt .
+                             (e) Xt + 1.6Xt−1 = Zt − 0.4Zt−1 + 0.04Zt−2 .
+                        3.2 For those processes in Problem 3.1 that are causal, compute and graph their
+                            ACF and PACF using the program ITSM.
+                        3.3 For those processes in Problem 3.1 that are causal, compute the first six co-
+                            efficients ψ0 , ψ1 , . . . , ψ5 in the causal representation Xt = ∞
+                                                                                              j=0 ψj Zt−j of {Xt }.
+
+                        3.4 Compute the ACF and PACF of the AR(2) process
+                                   Xt = 0.8Xt−2 + Zt ,            {Zt } ∼ WN 0, σ 2 .
+===================== BROCKWELL2016 PDF 195 =====================
+184       Chapter 6   Nonstationary and Seasonal Time Series Models
+
+
+6.6 Regression with ARMA Errors
+                      6.6.1 OLS and GLS Estimation
+                      In standard linear regression, the errors (or deviations of the observations from the
+                      regression function) are assumed to be independent and identically distributed. In
+                      many applications of regression analysis, however, this assumption is clearly
+                      violated, as can be seen by examination of the residuals from the fitted regression
+                      and their sample autocorrelations. It is often more appropriate to assume that the
+                      errors are observations of a zero-mean second-order stationary process. Since many
+                      autocorrelation functions can be well approximated by the autocorrelation function of
+                      a suitably chosen ARMA(p, q) process, it is of particular interest to consider the model
+                              Yt = x′t β + Wt , t = 1, . . . , n,                                        (6.6.1)
+                      or in matrix notation,
+                              Y = Xβ + W,                                                                (6.6.2)
+                      where Y = (Y1 , . . . , Yn )′ is the vector of observations at times t = 1, . . . , n, X
+                      is the design matrix whose tth row, x′t = (xt1 , . . . , xtk ), consists of the values of
+                      the explanatory variables at time t, β = (β1 , . . . , βk )′ is the vector of regression
+                      coefficients, and the components of W = (W1 , . . . , Wn )′ are values of a causal zero-
+                      mean ARMA( p, q) process satisfying
+                              φ(B)Wt = θ(B)Zt , {Zt } ∼ WN 0, σ 2 .                                      (6.6.3)
+                          The model (6.6.1) arises naturally in trend estimation for time series data. For
+                      example, the explanatory variables xt1 = 1, xt2 = t, and xt3 = t2 can be used to
+                      estimate a quadratic trend, and the variables xt1 = 1, xt2 = cos(ωt), and xt3 = sin(ωt)
+                      can be used to estimate a sinusoidal trend with frequency ω. The columns of X are
+                      not necessarily simple functions of t as in these two examples. Any specified column
+                      of relevant variables, e.g., temperatures at times t = 1, . . . , n, can be included in the
+                      design matrix X, in which case the regression is conditional on the observed values of
+                      the variables included in the matrix.
+                          The ordinary least squares (OLS) estimator of β is the value, β̂OLS , which
+                      minimizes the sum of squares
+                                                            n
+                                                                                2
+                              (Y − Xβ)′ (Y − Xβ) =               Yt − x′t β .
+                                                           t=1
+
+                      Equating to zero the partial derivatives with respect to each component of β and
+                      assuming (as we shall) that X ′ X is nonsingular, we find that
+                              β̂OLS = (X ′ X)−1 X ′ Y.                                                   (6.6.4)
+                      (If X ′ X is singular, β̂OLS is not uniquely determined but still satisfies (6.6.4) with
+                      (X ′ X)−1 any generalized inverse of X ′ X.) The OLS estimate also maximizes the
+                      likelihood of the observations when the errors W1 , . . . , Wn are iid and Gaussian. If
+                      the design matrix X is nonrandom, then even when the errors are non-Gaussian and
+                      dependent, the OLS estimator is unbiased (i.e., E β̂OLS = β) and its covariance
+                      matrix is
+                                                     −1                    −1
+                              Cov(β̂OLS ) = X ′ X         X ′ Ŵn X X ′ X        ,                        (6.6.5)
+                      where Ŵn = E WW′ is the covariance matrix of W.
+===================== BROCKWELL2016 PDF 196 =====================
+6.6   Regression with ARMA Errors                                                           185
+
+
+         The generalized least squares (GLS) estimator of β is the value β̂GLS that
+      minimizes the weighted sum of squares
+              (Y − Xβ)′ Ŵn−1 (Y − Xβ) .                                                 (6.6.6)
+      Differentiating partially with respect to each component of β and setting the deriva-
+      tives equal to zero, we find that
+                                    −1
+              β̂GLS = X ′ Ŵn−1 X         X ′ Ŵn−1 Y.                                    (6.6.7)
+      If the design matrix X is nonrandom, the GLS estimator is unbiased and has covariance
+      matrix
+                                      −1
+               Cov β̂GLS = X ′ Ŵn−1 X      .                                         (6.6.8)
+
+      It can be shown that the GLS estimator is the best linear unbiased estimator of β, i.e.,
+      for any k-dimensional vector c and for any unbiased estimator β̂ of β that is a linear
+      function of the observations Y1 , . . . , Yn ,
+                                  
+               Var c′ β̂GLS ≤ Var c′ β̂ .
+
+      In this sense the GLS estimator is therefore superior to the OLS estimator. However,
+      it can be computed only if φ and θ are known.
+           Let V(φ, θ) denote the matrix σ −2 Ŵn and let T(φ, θ) be any square root of V −1
+      (i.e., a matrix such that T ′ T = V −1 ). Then we can multiply each side of (6.6.2) by T
+      to obtain
+              TY = TXβ + TW,                                                            (6.6.9)
+      a regression equation with coefficient vector β, data vector TY, design matrix TX, and
+      error vector TW. Since the latter has uncorrelated, zero-mean components, each with
+      variance σ 2 , the best linear estimator of β in terms of TY (which is clearly the same
+      as the best linear estimator of β in terms of Y, i.e., β̂GLS ) can be obtained by applying
+      OLS estimation to the transformed regression equation (6.6.9). This gives
+                                    −1
+              β̂GLS = X ′ T ′ TX         X ′ T ′ TY,                                   (6.6.10)
+      which is clearly the same as (6.6.7). Cochran and Orcutt (1949) pointed out that if {Wt }
+      is an AR( p) process satisfying
+              φ(B)Wt = Zt , {Zt } ∼ WN 0, σ 2 ,
+      then application of φ(B) to each side of the regression equations (6.6.1) transforms
+      them into regression equations with uncorrelated, zero-mean, constant-variance errors,
+      so that ordinary least squares can again be used to compute best linear unbiased
+      estimates of the components of β in terms of Yt∗ = φ(B)Yt , t = p + 1, . . . , n. This
+      approach eliminates the need to compute the matrix T but suffers from the drawback
+      that Y∗ does not contain all the information in Y. Cochrane and Orcutt’s transformation
+      can be improved, and at the same generalized to ARMA errors, as follows.
+           Instead of applying the operator φ(B) to each side of the regression equations
+      (6.6.1), we multiply each side of equation (6.6.2) by the matrix T(φ, θ) that maps {Wt }
+      into the residuals [see (5.3.1)] of {Wt } from the ARMA model (6.6.3). We have already
+      seen how to calculate these residuals using the innovations algorithm in Section 3.3.
+      To see that T is a square root of the matrix V as defined in the previous paragraph, we
+      simply recall that the residuals are uncorrelated with zero mean and variance σ 2 , so
+      that
+              Cov(TW) = TŴn T ′ = σ 2 I,
+===================== BROCKWELL2016 PDF 269 =====================
+260       Chapter 9   State-Space Models
+
+
+                      likelihood when only a subset of the complete data set is available. The EM algorithm
+                      is particularly well suited for estimation problems in the state-space framework. Gen-
+                      eralized state-space models are introduced in Section 9.8. These are Bayesian models
+                      that can be used to represent time series of many different types, as demonstrated by
+                      two applications to time series of count data. Throughout the chapter we shall use the
+                      notation
+                              {Wt } ∼ WN(0, {Rt })
+                      to indicate that the random vectors Wt have mean 0 and that
+                                              (
+                                               Rt , if s = t,
+                               E Ws W′t =
+                                               0, otherwise.
+
+
+
+9.1 State-Space Representations
+                      A state-space model for a (possibly multivariate) time series {Yt , t = 1, 2, . . .}
+                      consists of two equations. The first, known as the observation equation, expresses
+                      the w-dimensional observation Yt as a linear function of a v-dimensional state variable
+                      Xt plus noise. Thus
+                              Y t = G t X t + Wt ,      t = 1, 2, . . . ,                                  (9.1.1)
+                      where {Wt } ∼ WN(0, {Rt }) and {Gt } is a sequence of w × v matrices. The second
+                      equation, called the state equation, determines the state Xt+1 at time t + 1 in terms of
+                      the previous state Xt and a noise term. The state equation is
+                              Xt+1 = Ft Xt + Vt ,         t = 1, 2, . . . ,                                (9.1.2)
+                      where {Ft } is a sequence of v × v matrices, {Vt } ∼ WN(0, {Qt }), and {Vt } is
+                      uncorrelated with {Wt } (i.e., E(Wt V′s ) = 0 for all s and t). To complete the
+                      specification, it is assumed that the initial state X1 is uncorrelated with all of the noise
+                      terms {Vt } and {Wt }.
+
+                      Remark 1. A more general form of the state-space model allows for correlation
+                      between Vt and Wt (see Brockwell and Davis (1991), Chapter 12) and for the addition
+                      of a control term Ht ut in the state equation. In control theory, Ht ut represents the effect
+                      of applying a “control” ut at time t for the purpose of influencing Xt+1 . However, the
+                      system defined by (9.1.1) and (9.1.2) with E Wt V′s = 0 for all s and t will be adequate
+                      for our purposes.                                                                          
+
+                      Remark 2. In many important special cases, the matrices Ft , Gt , Qt , and Rt will
+                      be independent of t, in which case the subscripts will be suppressed.          
+
+                      Remark 3. It follows from the observation equation (9.1.1) and the state equation
+                      (9.1.2) that Xt and Yt have the functional forms, for t = 2, 3, . . .,
+                              Xt = Ft−1 Xt−1 + Vt−1
+                                  = Ft−1 (Ft−2 Xt−2 + Vt−2 ) + Vt−1
+                                   ..
+                                    .
+                                  = (Ft−1 · · · F1 )X1 + (Ft−1 · · · F2 )V1 + · · · + Ft−1 Vt−2 + Vt−1
+                                  = ft (X1 , V1 , . . . , Vt−1 )                                           (9.1.3)
+===================== BROCKWELL2016 PDF 270 =====================
+             9.1   State-Space Representations                                                                261
+
+
+                   and
+                           Yt = gt (X1 , V1 , . . . , Vt−1 , Wt ).                                        (9.1.4)
+
+                   Remark 4. From Remark 3 and the assumptions on the noise terms, it is clear that
+                           E Vt X′s = 0,           E Vt Y′s = 0,          1 ≤ s ≤ t,
+                   and
+                           E Wt X′s = 0,         1 ≤ s ≤ t,            E(Wt Y′s ) = 0,   1 ≤ s < t.             
+
+
+Definition 9.1.1    A time series {Yt } has a state-space representation if there exists a state-space
+                    model for {Yt } as specified by equations (9.1.1) and (9.1.2).
+
+
+                         As already indicated, it is possible to find a state-space representation for a large
+                   number of time-series (and other) models. It is clear also from the definition that
+                   neither {Xt } nor {Yt } is necessarily stationary. The beauty of a state-space representa-
+                   tion, when one can be found, lies in the simple structure of the state equation (9.1.2),
+                   which permits relatively simple analysis of the process {Xt }. The behavior of {Yt }
+                   is then easy to determine from that of {Xt } using the observation equation (9.1.1).
+                   If the sequence {X1 , V1 , V2 , . . .} is independent, then {Xt } has the Markov property;
+                   i.e., the distribution of Xt+1 given Xt , . . . , X1 is the same as the distribution of Xt+1
+                   given Xt . This is a property possessed by many physical systems, provided that we
+                   include sufficiently many components in the specification of the state Xt (for example,
+                   we may choose the state vector in such a way that Xt includes components of Xt−1 for
+                   each t).
+
+ Example 9.1.1     An AR(1) Process
+
+                   Let {Yt } be the causal AR(1) process given by
+                           Yt = φYt−1 + Zt ,       {Zt } ∼ WN 0, σ 2 .                                     (9.1.5)
+                   In this case, a state-space representation for {Yt } is easy to construct. We can, for
+                   example, define a sequence of state variables Xt by
+                           Xt+1 = φXt + Vt ,       t = 1, 2, . . . ,                                       (9.1.6)
+                                             ∞    j
+                   where X1 = Y1 =           j=0 φ Z1−j and Vt       = Zt+1 . The process {Yt } then satisfies the
+                   observation equation
+                           Yt = Xt ,
+                   which has the form (9.1.1) with Gt = 1 and Wt = 0.
+                                                                                                                
+
+ Example 9.1.2     An ARMA(1,1) Process
+
+                   Let {Yt } be the causal and invertible ARMA(1,1) process satisfying the equations
+                           Yt = φYt−1 + Zt + θZt−1 ,          {Zt } ∼ WN 0, σ 2 .                          (9.1.7)
+                   Although the existence of a state-space representation for {Yt } is not obvious, we can
+                   find one by observing that
+                                                  
+                                                 Xt−1
+                           Yt = θ(B)Xt = θ 1              ,                                         (9.1.8)
+                                                     Xt
+===================== BROCKWELL2016 PDF 322 =====================
+314      Chapter 10   Forecasting Techniques
+
+
+10.2 The Holt–Winters Algorithm
+                      10.2.1 The Algorithm
+                      Given observations Y1 , Y2 , . . . , Yn from the “trend plus noise” model (1.5.2), the
+                      exponential smoothing recursions (1.5.7) allowed us to compute estimates m̂t of
+                      the trend at times t = 1, 2, . . . , n. If the series is stationary, then mt is constant and the
+                      exponential smoothing forecast of Yn+h based on the observations Y1 , . . . , Yn is
+                               Pn Yn+h = m̂n ,       h = 1, 2, . . . .                                       (10.2.1)
+                          If the data have a (nonconstant) trend, then a natural generalization of the forecast
+                      function (10.2.1) that takes this into account is
+                               Pn Yn+h = ân + b̂n h,       h = 1, 2, . . . ,                                (10.2.2)
+                      where ân and b̂n can be thought of as estimates of the “level” an and “slope” bn of
+                      the trend function at time n. Holt (1957) suggested a recursive scheme for computing
+                      the quantities ân and b̂n in (10.2.2). Denoting by Ŷn+1 the one-step forecast Pn Yn+1 , we
+                      have from (10.2.2)
+                               Ŷn+1 = ân + b̂n .
+                      Now, as in exponential smoothing, we suppose that the estimated level at time n + 1
+                      is a linear combination of the observed value at time n + 1 and the forecast value at
+                      time n + 1. Thus,
+                               ân+1 = αYn+1 + (1 − α) ân + b̂n .                                           (10.2.3)
+                      We can then estimate the slope at time n + 1 as a linear combination of ân+1 − ân and
+                      the estimated slope b̂n at time n. Thus,
+                              b̂n+1 = β ân+1 − ân + (1 − β)b̂n .                              (10.2.4)
+                      In order to solve the recursions (10.2.3) and (10.2.4) we need initial conditions.
+                      A natural choice is to set
+                               â2 = Y2                                                                      (10.2.5)
+                      and
+                               b̂2 = Y2 − Y1 .                                                               (10.2.6)
+                      Then (10.2.3) and (10.2.4) can be solved successively for âi and b̂i , i = 3, . . . , n, and
+                      the predictors Pn Yn+h found from (10.2.2).
+                          The forecasts depend on the “smoothing parameters” α and β. These can either
+                      be prescribed arbitrarily (with values between 0 and 1) or chosen in a more systematic
+                      way to minimize the sum of squares of the one-step errors ni=3 (Yi −Pi−1 Yi )2 , obtained
+
+
+        Table 10.1    Predicted and observed values of the accidental deaths series for t = 73, . . . , 78
+
+                      t                               73           74            75     76           77            78
+
+                      Observed Yt                7798           7406            8363   8460       9217         9316
+                      Predicted by ARAR          8168           7196            7982   8284       9144         9465
+                      Predicted by (6.5.8)       8441           7704            8549   8885       9843        10,279
+                      Predicted by (6.5.9)       8345           7619            8356   8742       9795        10,179
+

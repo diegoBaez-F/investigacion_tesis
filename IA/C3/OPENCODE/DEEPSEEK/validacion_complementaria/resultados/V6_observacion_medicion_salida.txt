@@ -1,0 +1,33 @@
+== A. Estado al cierre frente a observación promediada ==
+  cierre = 34.715177646858   media = 45.284822353142
+  media por cuadratura = 45.284822353142   |diff| = 7.105e-15
+  media - cierre = 10.569644706 ug m-3
+  cierres: 34.715177647 25.413411329 21.991482735
+  medias : 45.284822353 29.301766317 23.421928595
+  lambda=0: cierre = Ck+b*dt = 16.000000000; media = Ck+b*dt/2 = 13.000000000
+  [OK] estado al cierre y promedio coinciden con las fórmulas y con los valores registrados; difieren entre sí.
+
+== B. Error de medición: residual, regresor y atenuación ==
+  Cov(residual, Y_k): muestra = -0.225023; teoría = -a Var(nu) = -0.225000
+  pendiente OLS: muestra = 0.720316; teoría atenuada = 0.720000; a = 0.9
+  con sigma_nu=0: pendiente = 0.900218 (teoría 0.9)
+  con realimentación c=-0.5: Cov(residual,Y_k) = -0.350897; teoría (c-a)Var(nu) = -0.350000
+  [OK] la identidad -a Var(nu) y la atenuación requieren independencia/ortogonalidad; la realimentación las rompe.
+
+== C. OPCIONAL: promedios de bloque de un AR(1) y ARMA(1,1) ==
+  phi = 0.8, m = 12, phi^m = 0.068719476736
+  gamma_y(ell) = 0.491310966 0.120456030 0.008277675 0.000568838
+  gamma(2)/gamma(1) = 0.068719476736
+  gamma(3)/gamma(2) = 0.068719476736
+  gamma(4)/gamma(3) = 0.068719476736
+  gamma(1)/gamma(0) = 0.245172686912 != A = 0.068719476736 => no es AR(1) simple
+  ajuste AR(1): b_OLS = 0.245761 (frente a A = 0.068719)
+  Corr(resid_OLS, Y_(k-1)) = 3.373e-13 (ortogonal por construcción)
+  autocorrelación del residuo_OLS: lag1 = 0.0113, lag2 = -0.0452 (no es blanco)
+  Corr((Y_k - A Y_(k-1)), Y_(k-1)) = 0.1797 (no nula)
+  [OK] bajo estas condiciones el promedio de bloque es ARMA(1,1).
+  Precisión: el residual de la proyección AR(1) SÍ es ortogonal a Y_(k-1);
+  lo que no es blanco es ese residual y lo que se correlaciona con Y_(k-1)
+  es la innovación del AR(1) con coeficiente A. Ampliación opcional: no decide C3.
+
+TODAS LAS COMPROBACIONES DE V6-B PASARON.
