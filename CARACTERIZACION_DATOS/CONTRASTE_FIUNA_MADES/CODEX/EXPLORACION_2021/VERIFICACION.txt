@@ -1,0 +1,13 @@
+Estación 1: huella y marcas cotejadas
+Estación 2: huella y marcas cotejadas
+Estación 3: huella y marcas cotejadas
+Estación 4: huella y marcas cotejadas
+Estación 5: huella y marcas cotejadas
+Estación 6: huella y marcas cotejadas
+Estación 7: huella y marcas cotejadas
+Estación 8: huella y marcas cotejadas
+Estación 9: huella y marcas cotejadas
+Estación 10: huella y marcas cotejadas
+Estación 11: huella y marcas cotejadas
+Conteos de MADES validados para ambos tratamientos.
+Inspección visual de las 13 páginas de figuras: niveles, cocientes y ventanas.
