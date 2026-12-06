@@ -1,0 +1,52 @@
+Estacion10 2019
+Estacion11 2019
+Estacion2 2019
+Estacion3 2019
+Estacion4 2019
+Estacion5 2019
+Estacion6 2019
+Estacion7 2019
+Estacion8 2019
+Estacion9 2019
+Estacion1 2020
+Estacion10 2020
+Estacion11 2020
+Estacion2 2020
+Estacion3 2020
+Estacion4 2020
+Estacion5 2020
+Estacion6 2020
+Estacion7 2020
+Estacion8 2020
+Estacion9 2020
+Estacion1 2021
+Estacion10 2021
+Estacion11 2021
+Estacion2 2021
+Estacion3 2021
+Estacion4 2021
+Estacion5 2021
+Estacion6 2021
+Estacion7 2021
+Estacion8 2021
+Estacion9 2021
+{
+  "python": "3.11.14",
+  "pandas": "2.3.3",
+  "numpy": "2.4.1",
+  "pytz": "2023.4",
+  "tables": {
+    "parse_errors_publicado": 2,
+    "parse_errors_detalle": 216,
+    "insumos": 41,
+    "duplicados": 2005,
+    "flujo": 32,
+    "parseo": 192,
+    "fechas_descartadas": 699,
+    "ceros_y_igualdades": 128,
+    "retrocesos": 72,
+    "tokens_no_numericos": 94,
+    "periodicidad_2020": 79,
+    "transiciones": 120
+  }
+}

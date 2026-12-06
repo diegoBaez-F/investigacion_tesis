@@ -1,0 +1,30 @@
+Control de bins: media con datos posteriores a la etiqueta, vacío y cero diferenciados.
+Huellas y tamaños de insumos verificados después del cotejo.
+Balances, duplicados, retrocesos y periodicidad julio–septiembre verificados.
+anio                       2019     2020     2021
+crudos                   772771   972287  1155945
+local_invalida                0       34       38
+utc_invalida_con_local      120      243      264
+duplicados_descartados      949     2710      597
+marcas_retenidas         771702   969300  1155046
+filas_publicadas         774330  1159488  1156320
+bins_vacios                2628   190188     1274
+bandera_ausente            2628   190188     1274
+bandera_con_numero            0        0        0
+reporte_ausencias          2628   190188     1274
+solo_reporte                  0        0        0
+filas_distintas_exactas       0        0        0
+
+Total
+crudos                     2901003
+local_invalida                  72
+utc_invalida_con_local         627
+duplicados_descartados        4256
+marcas_retenidas           2896048
+filas_publicadas           3090138
+bins_vacios                 194090
+bandera_ausente             194090
+bandera_con_numero               0
+reporte_ausencias           194090
+solo_reporte                     0
+filas_distintas_exactas          0
