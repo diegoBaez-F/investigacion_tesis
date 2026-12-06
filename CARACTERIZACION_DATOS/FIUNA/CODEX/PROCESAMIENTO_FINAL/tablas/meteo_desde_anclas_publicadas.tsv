@@ -1,0 +1,3 @@
+estacion	columna	n	comparables	diferencias_exactas	diferencias_tolerancia	diferencias_nulos	diferencia_maxima	primer_horario	ultimo_horario	n_horas
+Estacion11	TEMPERATURE	286105	286105	0	0	0	0.0	2019-04-13 16:00:00+00:00	2022-01-01 02:00:00+00:00	23843
+Estacion11	RELATIVE_HUMIDITY	286105	286105	0	0	0	0.0	2019-04-13 16:00:00+00:00	2022-01-01 02:00:00+00:00	23843

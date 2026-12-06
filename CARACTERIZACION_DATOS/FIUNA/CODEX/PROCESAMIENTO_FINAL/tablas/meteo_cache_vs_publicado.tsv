@@ -1,0 +1,5 @@
+estacion	columna	n	comparables	diferencias_exactas	diferencias_tolerancia	diferencias_nulos	diferencia_maxima	anio
+Estacion11	TEMPERATURE	75588	75588	0	0	0	0.0	2019
+Estacion11	TEMPERATURE	105361	105361	0	0	0	0.0	2020
+Estacion11	RELATIVE_HUMIDITY	75588	75588	5675	5675	0	1.0	2019
+Estacion11	RELATIVE_HUMIDITY	105361	105361	9482	9482	0	2.5	2020

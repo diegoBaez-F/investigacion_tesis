@@ -1,0 +1,55 @@
+Estacion10
+Estacion11
+Estacion2
+Estacion3
+Estacion4
+Estacion5
+Estacion6
+Estacion7
+Estacion8
+Estacion9
+Estacion1
+{
+  "filas": 3090138,
+  "filas_cambiadas_de_posicion": 3010950,
+  "python": "3.11.14",
+  "pandas": "2.3.3",
+  "numpy": "2.4.1",
+  "pytz": "2023.4",
+  "campos_publicados": [
+    "DATETIME_UTC",
+    "STATION_CODE",
+    "MP1",
+    "MP2.5",
+    "MP10",
+    "MP2.5_INTERPOLATED",
+    "MP10_INTERPOLATED",
+    "MP2.5_CORRECTED",
+    "MP10_CORRECTED",
+    "TEMPERATURE",
+    "TEMPERATURE_INTERPOLATED",
+    "RELATIVE_HUMIDITY",
+    "RELATIVE_HUMIDITY_INTERPOLATED",
+    "ATMOSPHERIC_PRESSURE",
+    "ATMOSPHERIC_PRESSURE_INTERPOLATED",
+    "BATTERY_LEVEL",
+    "AQI_PM2.5",
+    "AQI_PM10",
+    "CATEGORIA_AQI_PM10",
+    "CATEGORIA_AQI_PM2.5"
+  ],
+  "tablas": [
+    "correccion_y_aqi",
+    "cotejo_columnas",
+    "ejemplos_series",
+    "granulometria_anual",
+    "huecos_mayores_3h",
+    "huecos_por_duracion",
+    "insumos",
+    "meteo_cache_vs_publicado",
+    "meteo_desde_anclas_publicadas",
+    "periodicidad_2020",
+    "reconstrucciones_anuales",
+    "transiciones"
+  ]
+}

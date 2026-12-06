@@ -1,0 +1,45 @@
+Huellas de insumos, regla de huecos, soporte temporal de la media, AQI y conteo de reconstrucción comprobados.
+                      nulos_intermedio  suplementados  interpolados  nulos_final
+variable                                                                        
+ATMOSPHERIC_PRESSURE            465274              0        154682       310592
+MP10                            194184              0        169713        24471
+MP2.5                           194091              0        169620        24471
+RELATIVE_HUMIDITY               465274         286105        154698        24471
+TEMPERATURE                     465274         286105        154698        24471
+
+Por año:
+                           nulos_intermedio  suplementados  interpolados  nulos_final
+anio variable                                                                        
+2019 ATMOSPHERIC_PRESSURE             78035              0          2442        75593
+     MP10                              2628              0          2628            0
+     MP2.5                             2628              0          2628            0
+     RELATIVE_HUMIDITY                78035          75588          2447            0
+     TEMPERATURE                      78035          75588          2447            0
+2020 ATMOSPHERIC_PRESSURE            280964              0        151085       129879
+     MP10                            190241              0        165770        24471
+     MP2.5                           190188              0        165717        24471
+     RELATIVE_HUMIDITY               280964         105408        151085        24471
+     TEMPERATURE                     280964         105408        151085        24471
+2021 ATMOSPHERIC_PRESSURE            106275              0          1155       105120
+     MP10                              1315              0          1315            0
+     MP2.5                             1275              0          1275            0
+     RELATIVE_HUMIDITY               106275         105109          1166            0
+     TEMPERATURE                     106275         105109          1166            0
+
+Por carácter temporal de la interpolación:
+                      reconstruidos  con_ancla_posterior
+variable                                                
+ATMOSPHERIC_PRESSURE         154682               154682
+MP10                         169713               169713
+MP2.5                        169620               169620
+RELATIVE_HUMIDITY            154698               154687
+TEMPERATURE                  154698               154687
+
+Cotejo numérico:
+                                            n  diferencias_exactas  diferencias_tolerancia  diferencias_nulos  diferencia_maxima
+modo                                                                                                                            
+base observable                            32                    0                       0                  0       0.000000e+00
+condicionado meteorologia publicada   1144484                    0                       0                  0       0.000000e+00
+independiente                        53905758                   50                       0                  0       5.421011e-20
+
+Inspección visual completada en las cinco páginas de figuras.
