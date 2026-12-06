@@ -1,0 +1,2 @@
+Huella original, grilla, conteos y ceros cotejados.
+{'mes': 'anual', 'pares': 7182, 'pares_no_negativos': 7042, 'pares_positivos': 7027, 'inversiones': 145, 'inversiones_no_negativas': 128, 'inversiones_positivas': 124, 'iguales': 9, 'iguales_positivos': 5, 'ambos_cero': 4, 'solo_pm25': 0, 'solo_pm10': 19, 'sin_ambas_mediciones': 1559, 'delta_min': -46.80000000000001, 'delta_p50': 14.15, 'delta_max': 350.5}

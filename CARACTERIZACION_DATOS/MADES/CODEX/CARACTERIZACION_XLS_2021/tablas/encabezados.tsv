@@ -1,0 +1,9 @@
+columna	alias	encabezado_1	encabezado_2	encabezado_3	formatos_en_datos
+A	marca			Date	dd\-mmm\-yyyy\ hh:mm
+B	CO	MADES_PARAGUAY	CO		General
+C	NO2	MADES_PARAGUAY	NO2		General
+D	OZONE	MADES_PARAGUAY	OZONE		General
+E	PM10	MADES_PARAGUAY	PM10		General
+F	PM25	MADES_PARAGUAY	PM25		General
+G	SO2_G	MADES_PARAGUAY	SO2		General
+H	SO2_H	MADES_PARAGUAY	SO2	UG/M3	General

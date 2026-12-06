@@ -1,0 +1,14 @@
+variable	tipo_celda	n
+CO	numero	7049
+CO	blanco_formateado	1711
+NO2	numero	7231
+NO2	blanco_formateado	1529
+OZONE	numero	7116
+OZONE	blanco_formateado	1644
+PM10	numero	7201
+PM10	blanco_formateado	1559
+PM25	numero	7182
+PM25	blanco_formateado	1578
+SO2_G	blanco_formateado	8760
+SO2_H	numero	6981
+SO2_H	blanco_formateado	1779
