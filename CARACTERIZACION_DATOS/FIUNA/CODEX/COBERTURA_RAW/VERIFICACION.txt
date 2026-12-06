@@ -1,0 +1,1 @@
+Controles aprobados: {'filas': 2901003, 'filas_con_marca_valida': 2900931, 'filas_sin_marca_valida': 72, 'marcas_validas_unicas': 2896675, 'registros_excedentes_repetidos': 4256, 'ausentes_reticula': 193583, 'huecos': 49170}
