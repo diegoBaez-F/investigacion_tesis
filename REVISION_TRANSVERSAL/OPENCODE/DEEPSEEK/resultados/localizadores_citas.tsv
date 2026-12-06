@@ -1,0 +1,406 @@
+archivo	linea	comando	nota	clave
+aprendizaje_profundo_secuencial	7	parencite	[cap.~7]	prince2023c5
+aprendizaje_profundo_secuencial	17	parencite	[\S\S~10.2 y 10.7]	goodfellow2016c5
+aprendizaje_profundo_secuencial	43	parencites		hochreiter1997c5
+aprendizaje_profundo_secuencial	43	parencites	[\S~10.10]	goodfellow2016c5
+aprendizaje_profundo_secuencial	45	parencite	[\S~2.3, ecs.~(5)--(8)]	cho2014c5
+aprendizaje_profundo_secuencial	53	parencite	[\S\S~3.2--3.4]	bai2018c5
+aprendizaje_profundo_secuencial	56	parencite	[\S~3.1]	bahdanau2015c5
+aprendizaje_profundo_secuencial	65	parencite	[\S~3.2.1]	vaswani2017c5
+aprendizaje_profundo_secuencial	70	parencite	[\S\S~3.1--3.2]	vaswani2017c5
+aprendizaje_profundo_secuencial	93	parencite	[\S~3.2.2, pp.~4--5]	vaswani2017c5
+aprendizaje_profundo_secuencial	97	parencite	[\S~3]	ba2016c5
+aprendizaje_profundo_secuencial	106	parencites	[\S~3.1]	vaswani2017c5
+aprendizaje_profundo_secuencial	106	parencites	[\S\S~2--3]	xiong2020c5
+aprendizaje_profundo_secuencial	111	parencite	[\S~3.1]	nie2023c5
+aprendizaje_profundo_secuencial	111	parencite	[\S~3.1]	liu2024c5
+aprendizaje_profundo_secuencial	120	parencite	[\S~3 y apéndice A.8]	kim2022c5
+aprendizaje_profundo_secuencial	126	parencite	[\S\S~3--5]	lim2020tft
+aprendizaje_profundo_secuencial	130	parencite		zeng2023c5
+aprendizaje_profundo_secuencial	130	parencite		oreshkin2020c5
+aprendizaje_profundo_secuencial	130	parencite		challu2023c5
+aprendizaje_supervisado_ensambles	28	parencite	[\S\S~2--3, pp.~4--6]	lim2020tft
+aprendizaje_supervisado_ensambles	41	parencite	[\S\S~9.2.2--9.2.3, pp.~307--310]	hastie2009c3
+aprendizaje_supervisado_ensambles	50	parencite	[\S~9.2.2, pp.~307--308]	hastie2009c3
+aprendizaje_supervisado_ensambles	57	parencite	[\S\S~1.1, 4 y 11, pp.~6, 11--12 y 25--26]	breiman2001rf
+aprendizaje_supervisado_ensambles	57	parencite	[\S\S~8.7 y 15.2, pp.~282--283 y 587--588]	hastie2009c3
+aprendizaje_supervisado_ensambles	72	parencite	[\S\S~15.2 y 15.4.1, pp.~588 y 597--598]	hastie2009c3
+aprendizaje_supervisado_ensambles	96	parencite	[\S~3.1, p.~11]	breiman2001rf
+aprendizaje_supervisado_ensambles	112	parencite	[\S\S~2--4 y 5, pp.~1191--1196 y 1203]	friedman2001gbm
+aprendizaje_supervisado_ensambles	117	parencite	[\S\S~4.1--4.2, pp.~1194--1196]	friedman2001gbm
+aprendizaje_supervisado_ensambles	132	parencite	[\S\S~2.1--2.3, ecs.~(1)--(7)]	chen2016xgboost
+fundamentos_probabilisticos_pronostico	6	cite	[Sección~3, ec.~(1), pp.~5--6 de la versión consultada]	lim2020tft
+fundamentos_probabilisticos_pronostico	14	cite	[Sección~2.1, p.~40]	brockwell2016
+fundamentos_probabilisticos_pronostico	39	cite	[Secciones~1.3 y 1.7, pp.~15 y 38]	durrett2019
+fundamentos_probabilisticos_pronostico	41	cite	[Secciones~10.1--10.2, p.~93]	williams1991
+fundamentos_probabilisticos_pronostico	53	cite	[Sección~10.6, p.~96]	williams1991
+fundamentos_probabilisticos_pronostico	132	cite	[Sección~3.3, p.~21 de la versión consultada]	gneiting2010point
+fundamentos_probabilisticos_pronostico	144	cite	[Sección~2, p.~4 de la versión consultada]	lim2020tft
+fundamentos_probabilisticos_pronostico	152	cite	[Sección~3.3.1, p.~91]	brockwell2016
+fundamentos_probabilisticos_pronostico	175	cite	[Sección~2.1, ecs.~(5)--(6), pp.~10--11 de la versión consultada]	gneiting2010point
+fundamentos_probabilisticos_pronostico	203	cite	[Sección~3.3, ec.~(24), p.~21 de la versión consultada]	gneiting2010point
+fundamentos_probabilisticos_pronostico	221	cite	[Sección~7.8.1, p.~322, ecs.~(7.61a)--(7.61b)]	wilks2006
+fundamentos_probabilisticos_pronostico	269	cite	[Secciones~2.1--2.2, pp.~360--361, ecs.~(6)--(7)]	gneitingraftery2007
+fundamentos_probabilisticos_pronostico	280	cites	[Sección~3.1, ej.~1 y tabla~1, pp.~363 y 365]	gneitingraftery2007
+fundamentos_probabilisticos_pronostico	280	cites	[Sección~7.4.2, p.~284, ec.~(7.34)]	wilks2006
+fundamentos_probabilisticos_pronostico	310	cite	[Secciones~2.1 y 4.1, ec.~(19), pp.~360 y 365]	gneitingraftery2007
+fundamentos_probabilisticos_pronostico	317	cites	[Sección~4.2, pp.~366--367, ecs.~(20)--(21)]	gneitingraftery2007
+fundamentos_probabilisticos_pronostico	317	cites	[Sección~7.5.1, pp.~302--303, ecs.~(7.50a)--(7.50b)]	wilks2006
+fundamentos_probabilisticos_pronostico	378	cite	[Sección~6.1, p.~370, ec.~(42)]	gneitingraftery2007
+generalizacion_modelos_referencia	16	cite	[Secciones~7.2 y 7.4, pp.~219--222 y 228--229]	hastie2009c3
+generalizacion_modelos_referencia	41	cite	[Sección~7.3, ec.~(7.9), p.~223]	hastie2009c3
+generalizacion_modelos_referencia	43	cite	[Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]	hastie2009c3
+generalizacion_modelos_referencia	53	cite	[Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]	wilks2006
+generalizacion_modelos_referencia	64	cite	[p.~364, ec.~(8.40)]	wilks2006
+generalizacion_modelos_referencia	84	cite	[Sección~7.1.4, p.~259]	wilks2006
+generalizacion_modelos_referencia	84	cite	[Secciones~1.5.1 y 10.2.1, pp.~23 y 314]	brockwell2016
+generalizacion_modelos_referencia	138	cite	[Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]	shumway2011
+integracion_validacion	8	parencite	[pp.~200--202]	reichstein2019c7
+integracion_validacion	17	parencite	[pp.~6784, 6805]	menut2021c7
+integracion_validacion	21	parencite	[pp.~1203--1205]	glahnlowry1972c7
+integracion_validacion	44	parencite	[seccs.~2.3--2.6 y 3.1--3.3]	willard2023c7
+integracion_validacion	55	parencite	[seccs.~2--4]	raissi2019c7
+integracion_validacion	73	parencite		gneitingraftery2007
+integracion_validacion	96	textcite	[seccs.~4.1--4.4]	tashman2000c7
+integracion_validacion	100	textcite	[secc.~3]	bergmeir2018c7
+integracion_validacion	115	textcite	[secc.~1.1]	dieboldmariano1995c7
+integracion_validacion	115	parencite		clarkwest2005c7
+integracion_validacion	123	parencite	[secc.~2]	lerch2017c7
+integracion_validacion	131	parencite	[p.~286]	wilks2006
+integracion_validacion	138	parencite	[secc.~6.2]	thorarinschuhen2018c7
+integracion_validacion	157	parencite	[seccs.~1--2]	shmueli2010c7
+integracion_validacion	159	parencite	[seccs.~2.3--2.5]	strobl2008c7
+marco_teorico	7	cite		seinfeld2016
+marco_teorico	7	cite		vallero2008
+marco_teorico	7	cite		seinfeld2016
+marco_teorico	7	cite		vallero2008
+marco_teorico	7	cite		seinfeld2016
+marco_teorico	9	cite		seinfeld2016
+marco_teorico	9	cite		seinfeld2016
+marco_teorico	9	cite		seinfeld2016
+marco_teorico	9	cite		vallero2008
+marco_teorico	11	cite		seinfeld2016
+marco_teorico	11	cite		seinfeld2016
+marco_teorico	13	cite		seinfeld2016
+marco_teorico	13	cite		seinfeld2016
+marco_teorico	15	cite		vallero2008
+marco_teorico	15	cite		seinfeld2016
+marco_teorico	15	cite		vallero2008
+marco_teorico	15	cite		seinfeld2016
+marco_teorico	15	cite		vallero2008
+marco_teorico	17	cite		seinfeld2016
+marco_teorico	17	cite		vallero2008
+marco_teorico	17	cite		seinfeld2016
+marco_teorico	17	cite		vallero2008
+marco_teorico	17	cite		seinfeld2016
+marco_teorico	17	cite		vallero2008
+marco_teorico	17	cite		seinfeld2016
+marco_teorico	17	cite		vallero2008
+marco_teorico	17	cite		vallero2008
+marco_teorico	19	cite	[Secciones~2.1 y~10.2, pp.~19 y~409--410]	seinfeld2016
+marco_teorico	19	cite		seinfeld2016
+marco_teorico	19	cite		vallero2008
+marco_teorico	21	cite		seinfeld2016
+marco_teorico	21	cite		seinfeld2016
+marco_teorico	33	cite		seinfeld2016
+marco_teorico	38	cite		seinfeld2016
+marco_teorico	43	cite	[Sección~2.1, pp.~19--22]	seinfeld2016
+marco_teorico	47	cite	[Sección~2.1, pp.~19--20]	seinfeld2016
+marco_teorico	52	cite		seinfeld2016
+marco_teorico	54	cite		seinfeld2016
+marco_teorico	59	cite		seinfeld2016
+marco_teorico	61	cite		seinfeld2016
+marco_teorico	63	cite		seinfeld2016
+marco_teorico	63	cite		vallero2008
+marco_teorico	63	cite		seinfeld2016
+marco_teorico	63	cite		seinfeld2016
+marco_teorico	65	cite		seinfeld2016
+marco_teorico	70	cite	[Figura~1.4, p.~15]	seinfeld2016
+marco_teorico	76	cite	[Tabla~1.1, p.~16]	seinfeld2016
+marco_teorico	97	cite		seinfeld2016
+marco_teorico	97	cite		vallero2008
+marco_teorico	97	cite		seinfeld2016
+marco_teorico	97	cite		vallero2008
+marco_teorico	97	cite		vallero2008
+marco_teorico	97	cite		seinfeld2016
+marco_teorico	97	cite		vallero2008
+marco_teorico	99	cite		vallero2008
+marco_teorico	99	cite		seinfeld2016
+marco_teorico	99	cite		vallero2008
+marco_teorico	101	cite		seinfeld2016
+marco_teorico	101	cite		vallero2008
+marco_teorico	101	cite		vallero2008
+marco_teorico	103	cite		vallero2008
+marco_teorico	115	cite		vallero2008
+marco_teorico	130	cite		vallero2008
+marco_teorico	135	cite	[Figura~8.3, p.~269]	vallero2008
+marco_teorico	139	cite		vallero2008
+marco_teorico	141	cite		vallero2008
+marco_teorico	143	cite		vallero2008
+marco_teorico	150	cite		seinfeld2016
+marco_teorico	150	cite		vallero2008
+marco_teorico	150	cite		seinfeld2016
+marco_teorico	150	cite		vallero2008
+marco_teorico	150	cite		vallero2008
+marco_teorico	152	cite		seinfeld2016
+marco_teorico	165	cite		seinfeld2016
+marco_teorico	167	cite		seinfeld2016
+marco_teorico	177	cite		seinfeld2016
+marco_teorico	184	cite		seinfeld2016
+marco_teorico	184	cite		vallero2008
+marco_teorico	184	cite		seinfeld2016
+marco_teorico	189	cite	[Figura~8.10, p.~342]	seinfeld2016
+marco_teorico	193	cite		seinfeld2016
+marco_teorico	193	cite		seinfeld2016
+marco_teorico	193	cite		seinfeld2016
+marco_teorico	193	cite		seinfeld2016
+marco_teorico	193	cite		seinfeld2016
+marco_teorico	193	cite		vallero2008
+marco_teorico	195	cite		seinfeld2016
+marco_teorico	195	cite		vallero2008
+marco_teorico	195	cite		seinfeld2016
+marco_teorico	195	cite		seinfeld2016
+marco_teorico	195	cite		vallero2008
+marco_teorico	197	cite		seinfeld2016
+marco_teorico	197	cite		vallero2008
+marco_teorico	197	cite		seinfeld2016
+marco_teorico	197	cite		seinfeld2016
+marco_teorico	197	cite		seinfeld2016
+marco_teorico	197	cite		seinfeld2016
+marco_teorico	197	cite		seinfeld2016
+marco_teorico	197	cite		seinfeld2016
+marco_teorico	199	cite		seinfeld2016
+marco_teorico	199	cite		vallero2008
+marco_teorico	199	cite		seinfeld2016
+marco_teorico	199	cite		seinfeld2016
+marco_teorico	201	cite		seinfeld2016
+marco_teorico	201	cite		vallero2008
+marco_teorico	201	cite		seinfeld2016
+marco_teorico	201	cite		seinfeld2016
+marco_teorico	203	cite		seinfeld2016
+marco_teorico	203	cite		vallero2008
+marco_teorico	203	cite		seinfeld2016
+marco_teorico	207	cite	[Tabla~8.7, p.~353]	seinfeld2016
+marco_teorico	243	cite	[pp.~53–54, 342–343, 352, 354]	seinfeld2016
+marco_teorico	244	cite	[pp.~52, 346, 352, 410]	seinfeld2016
+marco_teorico	245	cite	[pp.~53, 352]	seinfeld2016
+marco_teorico	249	cite		seinfeld2016
+marco_teorico	249	cite		seinfeld2016
+marco_teorico	249	cite		seinfeld2016
+marco_teorico	249	cite		vallero2008
+marco_teorico	251	cite		seinfeld2016
+marco_teorico	251	cite		vallero2008
+marco_teorico	251	cite		seinfeld2016
+marco_teorico	251	cite		seinfeld2016
+marco_teorico	251	cite		seinfeld2016
+marco_teorico	251	cite		vallero2008
+marco_teorico	253	cite		seinfeld2016
+marco_teorico	258	cite		seinfeld2016
+marco_teorico	260	cite		seinfeld2016
+marco_teorico	260	cite		seinfeld2016
+marco_teorico	268	cite		seinfeld2016
+marco_teorico	270	cite		seinfeld2016
+marco_teorico	270	cite		seinfeld2016
+marco_teorico	278	cite		seinfeld2016
+marco_teorico	278	cite		vallero2008
+marco_teorico	285	cite	[Secciones~9.1--9.3 y~9.7]	seinfeld2016
+marco_teorico	289	cite		seinfeld2016
+marco_teorico	293	cite		seinfeld2016
+marco_teorico	298	cite		seinfeld2016
+marco_teorico	298	cite		vallero2008
+marco_teorico	300	cite		seinfeld2016
+marco_teorico	300	cite		seinfeld2016
+marco_teorico	305	cite		seinfeld2016
+marco_teorico	305	cite		seinfeld2016
+marco_teorico	305	cite		seinfeld2016
+marco_teorico	305	cite		vallero2008
+marco_teorico	305	cite		seinfeld2016
+marco_teorico	313	cite		seinfeld2016
+marco_teorico	313	cite		seinfeld2016
+marco_teorico	315	cite	[Sección~13.2, p.~538]	seinfeld2016
+marco_teorico	322	cite	[Secciones~12.1 y~13.2]	seinfeld2016
+marco_teorico	324	cite	[p.~498]	seinfeld2016
+marco_teorico	331	cite	[ecuación~12.43, p.~502]	seinfeld2016
+marco_teorico	347	cite	[Sección~13.3, pp.~553--554]	seinfeld2016
+marco_teorico	356	cite	[p.~554]	seinfeld2016
+marco_teorico	360	cite	[Sección~10.2, pp.~409--410]	seinfeld2016
+marco_teorico	365	cite	[Figura~10.4, p.~410]	seinfeld2016
+marco_teorico	371	cite	[pp.~573--575 y~605--607]	seinfeld2016
+marco_teorico	373	cite	[pp.~605--607]	seinfeld2016
+marco_teorico	375	cite	[pp.~575 y~605]	seinfeld2016
+marco_teorico	377	cite	[ecuación~13.86, pp.~559--560]	seinfeld2016
+marco_teorico	386	cite	[ecuaciones~13.61 y~13.86, pp.~553 y~559]	seinfeld2016
+marco_teorico	399	cite	[Tabla~13.4, p.~559]	seinfeld2016
+marco_teorico	473	cite	[Sección~II.C.1, nota~23, p.~58014]	usepa2016fr
+marco_teorico	492	cite	[pp.~464--465]	vallero2008
+marco_teorico	494	cite	[pp.~465--466]	vallero2008
+marco_teorico	494	cite	[p.~617]	finlaysonpitts2000
+marco_teorico	494	cite	[pp.~9--10 y~51]	wmo2016aerosol
+marco_teorico	507	cite	[p.~10]	wmo2016aerosol
+marco_teorico	524	cite	[p.~9]	wmo2016aerosol
+marco_teorico	533	cite	[p.~488]	vallero2008
+marco_teorico	533	cite	[apartados~1.1, 2.1--2.2 y~12.1]	usepa2025appL
+marco_teorico	533	cite	[p.~612]	finlaysonpitts2000
+marco_teorico	560	cite	[p.~488]	vallero2008
+marco_teorico	560	cite	[apartado~8.2]	usepa2025appL
+marco_teorico	562	cite	[pp.~409--410 y~605--607]	seinfeld2016
+marco_teorico	564	cite	[pp.~612--613, ecuaciones~(S) y~(T)]	finlaysonpitts2000
+marco_teorico	585	cite	[p.~613]	finlaysonpitts2000
+marco_teorico	597	cite	[p.~1.3-20]	usepa1999io13
+marco_teorico	608	cite	[pp.~1.3-3 y~1.3-5]	usepa1999io13
+marco_teorico	608	cite	[pp.~27--28]	wmo2016aerosol
+marco_teorico	610	cite	[pp.~488--489]	vallero2008
+marco_teorico	619	cite	[Sección~2.1, pp.~29--30, ec.~(2.1)]	holton2004
+marco_teorico	619	cite	[Sección~3.1, pp.~63--65, ecs.~(3.5), (3.12) y (3.13)]	jacobson2005
+marco_teorico	631	cite	[Sección~2.5, pp.~42--44, ecs.~(2.30) y (2.31)]	holton2004
+marco_teorico	639	cite	[pp.~44--45, ec.~(2.32)]	holton2004
+marco_teorico	657	cite	[pp.~45--46, ecs.~(2.33) y (2.34)]	holton2004
+marco_teorico	659	cite	[Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]	jacobson2005
+marco_teorico	661	cite	[p.~67, ecs.~(3.24)--(3.26)]	jacobson2005
+marco_teorico	668	cite	[Sección~3.3, p.~68, ecs.~(3.30)--(3.32)]	jacobson2005
+marco_teorico	723	cite	[Sección~1.6, pp.~19--20, ecs.~(1.17)--(1.18)]	holton2004
+marco_teorico	725	cite	[Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]	holton2004
+marco_teorico	744	cite	[pp.~50--51, ecs.~(2.43)--(2.46)]	holton2004
+marco_teorico	756	cite	[pp.~51--52, ecs.~(2.47)--(2.49)]	holton2004
+marco_teorico	756	cite	[p.~106, ec.~(3.114)]	wallacehobbs2006
+marco_teorico	767	cite	[Sección~2.7.3, pp.~51--53, ecs.~(2.49)--(2.52)]	holton2004
+marco_teorico	779	cite	[pp.~65--67 y~80, ecs.~(3.15)--(3.16) y~(3.59)--(3.60)]	wallacehobbs2006
+marco_teorico	789	cite	[Sección~3.2, p.~69, ecs.~(3.23)--(3.25)]	wallacehobbs2006
+marco_teorico	791	cite	[p.~671, ecs.~(16.43)--(16.46)]	seinfeld2016
+marco_teorico	821	cite	[pp.~97--99, ecs.~(3.92)--(3.97)]	wallacehobbs2006
+marco_teorico	831	cite	[Sección~3.5.1]	wallacehobbs2006
+marco_teorico	831	cite	[Sección~16.3.2, pp.~671--673]	seinfeld2016
+marco_teorico	838	cite	[p.~7, ecs.~(1.5.1a)--(1.5.1c)]	stull1988
+marco_teorico	854	cite	[ejercicios~3.50--3.51, pp.~106--107, y~3.63, p.~110]	wallacehobbs2006
+marco_teorico	854	cite	[pp.~676--677, ecs.~(16.66)--(16.73)]	seinfeld2016
+marco_teorico	856	cite	[Sección~3.6.3, pp.~91--93]	wallacehobbs2006
+marco_teorico	867	cite	[Sección~9.3.5, pp.~396--398]	wallacehobbs2006
+marco_teorico	873	cite	[Sección~2.2, pp.~33--34, ecs.~(2.5)--(2.8)]	holton2004
+marco_teorico	883	cite	[Secciones~2.3--2.4, pp.~37--41]	holton2004
+marco_teorico	886	cite	[Ec.~(2.23), p.~40, y Sección~3.1.1, pp.~57--58]	holton2004
+marco_teorico	905	cite	[Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]	holton2004
+marco_teorico	918	cite	[Sección~3.3, pp.~68--71]	holton2004
+marco_teorico	923	cite	[Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]	holton2004
+marco_teorico	939	cite	[Sección~3.4, pp.~73--74]	holton2004
+marco_teorico	942	cite	[Sección~5.3.1, pp.~123--125, ecs.~(5.20)--(5.23)]	holton2004
+marco_teorico	969	cite	[Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]	holton2004
+marco_teorico	974	cite	[p.~291, ecs.~(7.32)--(7.34)]	wallacehobbs2006
+marco_teorico	976	cite	[p.~59, ec.~(3.5)]	holton2004
+marco_teorico	992	cite	[Sección~9.2.1, pp.~269--273]	holton2004
+marco_teorico	992	cite	[Sección~8.1.2, pp.~319--322]	wallacehobbs2006
+marco_teorico	994	cite	[pp.~70--71, figs.~8--9]	vera2006salljex
+marco_teorico	996	cite	[Secciones~2--4, figs.~4, 5 y~9]	wangfu2004sallj
+marco_teorico	996	cite	[Sección~4.2, fig.~7]	insel2010andes
+marco_teorico	996	cite	[Sección~12.5, pp.~520--526]	stull1988
+marco_teorico	1002	cite	[Sección~9.1.3, pp.~379--380]	wallacehobbs2006
+marco_teorico	1004	cite	[Secciones~2.1 y 2.2, pp.~29--33, fig.~2.2]	stull1988
+marco_teorico	1014	cite	[Secciones~2.4.2 y 2.4.3, pp.~37--42]	stull1988
+marco_teorico	1016	cite	[Sección~2.4.1, pp.~35--37]	stull1988
+marco_teorico	1026	cite	[versión de autor, p.~7, ec.~(9), y p.~8, ec.~(20)]	aluie2013
+marco_teorico	1060	cite	[pp.~71--72, ecs.~(3.43)--(3.49)]	jacobson2005
+marco_teorico	1079	cites	[p.~123, ec.~(5.19) y nota~3]	holton2004
+marco_teorico	1079	cites	[p.~90, ec.~(3.4.3c)]	stull1988
+marco_teorico	1081	cite	[Sección~10.7.1, p.~428, ecs.~(10.7.1a)--(10.7.1c)]	stull1988
+marco_teorico	1081	cite	[p.~120, nota~2]	holton2004
+marco_teorico	1084	cite	[Sección~9.1.5, pp.~382--383, ecs.~(9.10)--(9.12)]	wallacehobbs2006
+marco_teorico	1096	cites	[Sección~6.4.1, pp.~203--204, ec.~(6.4.1b)]	stull1988
+marco_teorico	1096	cites	[Sección~16.4.3, pp.~690--692, ecs.~(16.110) y (16.111)]	seinfeld2016
+marco_teorico	1098	cite	[pp.~765 y 768--769, ecs.~(18.4) y (18.12)]	seinfeld2016
+marco_teorico	1101	cite	[Sección~5.3.2, p.~125]	holton2004
+marco_teorico	1112	cite	[pp.~209--210 y Sección~6.8, p.~225]	stull1988
+marco_teorico	1122	cite	[versión de autor, pp.~4--5, ecs.~(6)--(7), y p.~7, ecs.~(9)--(12)]	aluie2013
+marco_teorico	1130	cite	[Secciones~1.1 y 1.6, pp.~2--3 y 9--17]	stull1988
+marco_teorico	1132	cite	[Secciones~11.2.1 y 11.3.1, pp.~450 y 473--474, fig.~11.29]	stull1988
+marco_teorico	1134	cite	[p.~540]	vallero2008
+marco_teorico	1137	cites	[Sección~5.2, pp.~120--122, ecs.~(5.14)--(5.15)]	holton2004
+marco_teorico	1137	cites	[Sección~5.1, pp.~151--152, ecs.~(5.1a--b)]	stull1988
+marco_teorico	1160	cite	[p.~243, ec.~(8.39)]	jacobson2005
+marco_teorico	1160	cites	[p.~122]	holton2004
+marco_teorico	1160	cites	[Sección~5.6, pp.~175--177]	stull1988
+marco_teorico	1174	cite	[pp.~241--242, ecs.~(8.32)--(8.34)]	jacobson2005
+marco_teorico	1176	cite	[pp.~695--696, ecs.~(16.124) y (16.127)]	seinfeld2016
+marco_teorico	1176	cites	[pp.~180--181, ecs.~(5.7a--c)]	stull1988
+marco_teorico	1176	cites	[pp.~383--384, ecs.~(9.14) y (9.16)]	wallacehobbs2006
+marco_teorico	1179	cites	[pp.~9--17, fig.~1.7]	stull1988
+marco_teorico	1179	cites	[pp.~398--399, fig.~9.21]	wallacehobbs2006
+marco_teorico	1193	cite	[p.~457, ecs.~(11.2.3a--c)]	stull1988
+marco_teorico	1201	cites	[p.~457, ecs.~(11.2.3a--c)]	stull1988
+marco_teorico	1201	cites	[pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]	wallacehobbs2006
+marco_teorico	1203	cite	[Sección~11.4.2, p.~478, ecs.~(11.4.2a--b)]	stull1988
+marco_teorico	1206	cite	[Sección~12.5.3, pp.~523--526]	stull1988
+marco_teorico	1219	cite	[Sección~12.5.2, pp.~522--523]	stull1988
+marco_teorico	1287	cite	[pp.~1016--1017, ecs.~(25.10)--(25.14)]	seinfeld2016
+marco_teorico	1324	cites	[Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]	holton2004
+marco_teorico	1324	cites	[Secciones~18.6.1 y 18.7.1, pp.~772 y 778--780]	seinfeld2016
+marco_teorico	1355	cite	[Secciones~18.4.1 y 18.8, pp.~767--769 y 783--784]	seinfeld2016
+marco_teorico	1377	cite	[pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]	seinfeld2016
+marco_teorico	1381	cite	[Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]	seinfeld2016
+marco_teorico	1393	cites	[Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]	seinfeld2016
+marco_teorico	1393	cites	[Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]	hanna1982dispersion
+marco_teorico	1415	cite	[Sección~5-2, pp.~37--38, ec.~(5.10)]	hanna1982dispersion
+marco_teorico	1419	cites	[p.~783, ecs.~(18.80)--(18.81)]	seinfeld2016
+marco_teorico	1419	cites	[p.~37, ecs.~(5.7)--(5.8)]	hanna1982dispersion
+marco_teorico	1433	cite	[p.~37]	hanna1982dispersion
+marco_teorico	1444	cite	[Sección~5-4, p.~39, ecs.~(5.16)--(5.17)]	hanna1982dispersion
+marco_teorico	1444	cite	[Sección~1.4, pp.~5--7]	stull1988
+marco_teorico	1457	cites	[Sección~18.7.1, pp.~778--780, figs.~18.1--18.2]	seinfeld2016
+marco_teorico	1457	cites	[Secciones~6-1--6-2, pp.~41--42, fig.~6.1 y tabla~6.1]	hanna1982dispersion
+marco_teorico	1481	cite	[Secciones~6-2--6-3, pp.~41--42, ecs.~(6.5)--(6.8)]	hanna1982dispersion
+marco_teorico	1486	cite	[Sección~8.1.4, pp.~334--335, figs.~8.29--8.30]	wallacehobbs2006
+marco_teorico	1490	cite	[Sección~8.1.4, p.~334]	wallacehobbs2006
+marco_teorico	1492	cites	[Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]	seinfeld2016
+marco_teorico	1492	cites	[Capítulo~22, Sección~II.D, p.~587]	vallero2008
+marco_teorico	1499	cites	[pp.~70--71, figs.~8--9]	vera2006salljex
+marco_teorico	1499	cites	[Sección~4, pp.~1252--1255, figs.~5 y~9]	wangfu2004sallj
+marco_teorico	1499	cites	[Secciones~4.1--4.2, fig.~7]	insel2010andes
+marco_teorico	1550	cite	[Sección~24.5, p.~981, ecs.~(24.24)--(24.25)]	seinfeld2016
+marco_teorico	1555	cite	[Secciones~2--3, pp.~3387--3390, ecs.~(1)--(5) y figs.~2--4]	freitas2007plumerise
+marco_teorico	1555	cite	[pp.~3388 y~3392--3395, tabla~1, figs.~7--8 y secciones~5.1--5.2]	freitas2007plumerise
+marco_teorico	1584	cite	[Secciones~19.1--19.2 y~19.4.2, pp.~829--832 y~836--837]	seinfeld2016
+marco_teorico	1592	cite	[Secciones~19.1 y~19.7, pp.~829--830 y~851--852]	seinfeld2016
+marco_teorico	1601	cite	[Sección~25.4, p.~1026]	seinfeld2016
+marco_teorico	1603	cite	[Secciones~20.1 y~20.3--20.4, pp.~856--858 y~868--874, fig.~20.1]	seinfeld2016
+marco_teorico	1612	cite	[Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]	seinfeld2016
+marco_teorico	1632	cite	[Sección~20.3, pp.~869--873, ecs.~(20.50)--(20.52) y fig.~20.7]	seinfeld2016
+preentrenamiento_transferencia	6	textcite	[seccs.~2.2--2.3]	PanYang2010
+preentrenamiento_transferencia	32	parencite	[secc.~4.1]	Hu2022LoRA
+preentrenamiento_transferencia	58	parencite	[secc.~3.1]	Ansari2024Chronos
+preentrenamiento_transferencia	77	parencite	[seccs.~3.2--3.3]	Ansari2024Chronos
+preentrenamiento_transferencia	95	parencite	[secc.~3]	Goswami2024MOMENT
+preentrenamiento_transferencia	108	parencite	[seccs.~3.1--3.3]	Ansari2024Chronos
+preentrenamiento_transferencia	108	parencite	[seccs.~3.1--3.4]	Ansari2025Chronos2
+preentrenamiento_transferencia	110	textcite	[seccs.~4--5]	Das2024TimesFM
+preentrenamiento_transferencia	110	parencite		GoogleTimesFM10Card
+preentrenamiento_transferencia	112	parencite	[secc.~3.1]	Woo2024Moirai
+preentrenamiento_transferencia	112	textcite	[seccs.~2--3]	Ekambaram2024TTM
+procesos_estocasticos	31	cites	[Secciones~1.2--1.3]	shumway2011
+procesos_estocasticos	31	cites	[Sección~1.3]	brockwell2016
+procesos_estocasticos	31	cites	[Sección~2.1 y teorema A.3.1]	durrett2019
+procesos_estocasticos	43	cite	[Secciones~10.1--10.2, p.~93]	williams1991
+procesos_estocasticos	46	cite	[Sección~1.4, pp.~17--21]	shumway2011
+procesos_estocasticos	58	cite	[Sección~1.5, pp.~22--24 y 27--28]	shumway2011
+procesos_estocasticos	69	cites	[Sección~1.7, pp.~33--35]	shumway2011
+procesos_estocasticos	69	cites	[Sección~8.2, pp.~232--234]	brockwell2016
+procesos_estocasticos	82	cite	[Sección~2.1, teorema~2.1.1, pp.~41--42]	brockwell2016
+procesos_estocasticos	104	cites	[Secciones~1.4--1.5, pp.~20 y 24--25]	shumway2011
+procesos_estocasticos	104	cites	[Sección~11.6.1, pp.~402--403]	hsieh2023
+procesos_estocasticos	116	cite	[Sección~15.4, pp.~346--347]	vonstorch1999
+procesos_estocasticos	134	cites	[Sección~4.1, pp.~205--207]	durrett2019
+procesos_estocasticos	134	cites	[Sección~9.2, p.~84]	williams1991
+procesos_estocasticos	134	cite	[Secciones~10.1--10.2, p.~93]	williams1991
+procesos_estocasticos	146	cite	[Sección~4.1.2, pp.~210--213]	durrett2019
+procesos_estocasticos	148	cite	[Sección~4.1.3, teoremas~4.1.16--4.1.18, pp.~214--215]	durrett2019
+procesos_estocasticos	167	cite	[Apéndice~B.1, pp.~527--528]	shumway2011
+procesos_estocasticos	169	cite	[Teorema~4.1.15, p.~213]	durrett2019
+procesos_estocasticos	181	cite	[Sección~2.7, pp.~63--64, ecs.~(2.7.13)--(2.7.15)]	brockwell1987
+procesos_estocasticos	195	cite	[Apéndice~A.5.4, p.~649]	boydvandenberghe2004
+procesos_estocasticos	203	cite	[Sección~2.7, pp.~64--65]	brockwell1987
+procesos_estocasticos	205	cite	[Sección~2.7, ejemplo~2.7.1, pp.~64--65]	brockwell1987
+procesos_estocasticos	210	cite	[Ejemplo~2.7.1, pp.~64--65]	brockwell1987
+procesos_estocasticos	232	cite	[Sección~6.1, pp.~331--334]	durrett2019
+procesos_estocasticos	241	cite	[Sección~6.2, teorema~6.2.1 y ejercicio~6.2.1, pp.~335--339]	durrett2019
+procesos_estocasticos	255	cite	[Sección~3.1, pp.~46--47]	hamilton1994
+procesos_estocasticos	257	cite	[Sección~1.6, ec.~(1.33), p.~28]	shumway2011
+procesos_estocasticos	259	cite	[Sección~1.6, pp.~28--30, ecs.~(1.34)--(1.35)]	shumway2011
+procesos_estocasticos	294	cite	[Secciones~6.1--6.2, pp.~333--335]	durrett2019
+procesos_estocasticos	310	cite	[Sección~6.1, pp.~331--333]	durrett2019

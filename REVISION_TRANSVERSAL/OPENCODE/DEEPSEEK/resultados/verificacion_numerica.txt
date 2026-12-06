@@ -1,0 +1,125 @@
+==============================================================================
+C1. Promedio por caudal y autocorrelación de W_n
+==============================================================================
+OK  | promedio ponderado por caudal: calculado=25 declarado=25
+OK  | promedio por duración: calculado=20 declarado=20
+OK  | E[A^2]: calculado=2.5 declarado=2.5
+OK  | cov poblacional desfase 0: calculado=5 declarado=5
+OK  | cov poblacional desfase 1: calculado=2.5 declarado=2.5
+OK  | autocorrelación poblacional desfase 1: calculado=0.5 declarado=0.5
+OK  | Var(V_n): calculado=1.25 declarado=1.25
+OK  | autocorr muestral límite para Theta=1/2: calculado=0.4 declarado=0.4
+==============================================================================
+C2. Brier, calibración, CRPS, KL
+==============================================================================
+OK  | Brier p=0.3 q=0.2: calculado=0.17 declarado=0.17
+OK  | Brier p=0.7 q=0.9: calculado=0.13 declarado=0.13
+OK  | Brier constante 1/2: calculado=0.25 declarado=0.25
+OK  | Brier condicionado: calculado=0.1875 declarado=0.1875
+OK  | E|X-3|: calculado=1.5 declarado=1.5
+OK  | 0.5 E|X-X'|: calculado=0.75 declarado=0.75
+OK  | CRPS y=3: calculado=0.75 declarado=0.75
+OK  | CRPS y=2: calculado=0.25 declarado=0.25
+OK  | CRPS cola y=0: calculado=2 declarado=2
+OK  | KL((1,0)||(1/2,1/2)): calculado=0.6931471806 declarado=0.6931471806
+==============================================================================
+C3. AR(1), tamaño efectivo, caja
+==============================================================================
+OK  | V_N AR(1) N=2 phi=3/4: calculado=0.875 declarado=0.875
+OK  | Cov(Z3, mean): calculado=0.65625 declarado=0.65625
+OK  | riesgo empírico: calculado=0.125 declarado=0.125
+OK  | riesgo copia independiente: calculado=1.875 declarado=1.875
+OK  | riesgo continuación: calculado=0.5625 declarado=0.5625
+OK  | riesgo AR(1) óptimo: calculado=0.4375 declarado=0.4375
+OK  | kappa_N N=24 phi=0.99: calculado=22.18446617 declarado=22.18446617
+OK  | kappa_N N=10 phi=0.5: calculado=2.600390625 declarado=2.600390625
+OK  | kappa_N N=5 phi=-0.3: calculado=0.60964 declarado=0.60964
+OK  | N_ef N=24 phi=0.99: calculado=1.081838067 declarado=1.08
+OK  | N_ef asintótico N=24 phi=0.99: calculado=0.1206030151 declarado=0.12
+OK  | escala H/vd en días: calculado=3.858024691 declarado=3.858
+OK  | semivida en días: calculado=2.674178937 declarado=2.674
+==============================================================================
+C4. Árboles, bosques, boosting
+==============================================================================
+OK  | ganancia SSE: calculado=10.8 declarado=10.8
+OK  | Var media bosque: calculado=0.37 declarado=0.37
+OK  | (1-1/n)^m n=m=100: calculado=0.3660323413 declarado=0.3660323413
+OK  | log((1+e^2)/2): calculado=1.43378083 declarado=1.434
+F1 = [0.5 0.5 1.  1. ]
+F2 = [0.25 0.75 0.75 1.25]
+==============================================================================
+C5. Nilpotencia, campo receptivo, atención, PatchTST
+==============================================================================
+autovalores BA = [0. 4.]
+OK  | campo receptivo k=2,dil=1..2^(m-1), m=4: calculado=16 declarado=16
+soporte dos capas dil 2 y 4: [0, 2, 4, 6]
+OK  | PatchTST nº parches L=100,P=16,S=8 con relleno: calculado=12 declarado=12
+==============================================================================
+C6. LoRA, objetivos, mezclas, pesos
+==============================================================================
+OK  | LoRA 3x3 r=2 parámetros: calculado=12 declarado=12
+OK  | LoRA 3x3 r=2 vs matriz: calculado=9 declarado=9
+OK  | dimensión rango r: calculado=8 declarado=8
+OK  | E[L/N]: calculado=2 declarado=2
+OK  | E[L]/E[N]: calculado=3 declarado=3
+OK  | Var suma mezcla común: calculado=1 declarado=1
+OK  | Var suma producto: calculado=0.5 declarado=0.5
+OK  | E[w*l]: calculado=0.75 declarado=0.75
+OK  | E[Z/w]: calculado=0.5 declarado=0.5
+==============================================================================
+C7. Valor de información, productos, varianza pareada
+==============================================================================
+OK  | Brier con S: calculado=0.125 declarado=0.125
+OK  | Brier sin S: calculado=0.1875 declarado=0.1875
+OK  | ganancia Brier: calculado=0.0625 declarado=0.0625
+OK  | Var Y dado S: calculado=2.5 declarado=2.5
+OK  | riesgo medio base b=0.0: calculado=1.5 declarado=1.5
+OK  | riesgo medio ampliado b=0.0: calculado=2 declarado=2
+OK  | diferencia b=0.0: calculado=-0.5 declarado=-0.5
+OK  | riesgo medio base b=0.5: calculado=1.75 declarado=1.75
+OK  | riesgo medio ampliado b=0.5: calculado=2 declarado=2
+OK  | diferencia b=0.5: calculado=-0.25 declarado=-0.25
+OK  | riesgo medio base b=1.0: calculado=2.5 declarado=2.5
+OK  | riesgo medio ampliado b=1.0: calculado=2 declarado=2
+OK  | diferencia b=1.0: calculado=0.5 declarado=0.5
+OK  | Var media pérdidas N=5: calculado=2.24 declarado=2.24
+OK  | sin covarianza N=5: calculado=1.6 declarado=1.6
+OK  | Var media pérdidas N=20: calculado=0.59 declarado=0.59
+OK  | sin covarianza N=20: calculado=0.4 declarado=0.4
+OK  | ganancia global estratos: calculado=-0.5 declarado=-0.5
+Interacción Y=XZ: ganancias individuales 0, conjunta 1, J=1
+==============================================================================
+Atmósfera. Sedimentación, coagulación, LCL, caja, Taylor, cizalladura
+==============================================================================
+xi=0.5: sigma2/(sigmaV^2 TL^2)=0.213061, pendiente log=1.846742
+xi=1.0: sigma2/(sigmaV^2 TL^2)=0.735759, pendiente log=1.718282
+xi=2.0: sigma2/(sigmaV^2 TL^2)=2.270671, pendiente log=1.523188
+xi=10.0: sigma2/(sigmaV^2 TL^2)=18.000091, pendiente log=1.111055
+OK  | Taylor xi=2 fracción de 2xi: calculado=0.5676676416 declarado=0.5677
+OK  | Taylor xi=2 pendiente log: calculado=1.523188312 declarado=1.52
+OK  | Taylor xi=10 K/Kinf: calculado=0.9999546001 declarado=0.99995
+OK  | Taylor xi=10 acumulada: calculado=0.90000454 declarado=0.9
+OK  | Var X cizalladura: calculado=9.333333333 declarado=9.333333333
+OK  | Cov XZ cizalladura: calculado=4 declarado=4
+OK  | correlación asintótica: calculado=0.8660254038 declarado=0.8660254038
+OK  | K_cis S=1,H=1,Kz=1: calculado=0.008333333333 declarado=0.008333333333
+OK  | relajación H^2/(pi^2 Kz): calculado=0.1013211836 declarado=0.1013211836
+OK  | tiempo de tránsito en horas: calculado=15 declarado=15
+OK  | exposición seca: calculado=0.162 declarado=0.162
+OK  | exposición húmeda: calculado=0.648 declarado=0.648
+OK  | supervivencia total: calculado=0.4448580662 declarado=0.444858
+OK  | supervivencia solo húmeda: calculado=0.5230909131 declarado=0.523091
+OK  | cociente con volumen duplicado: calculado=0.2224290331 declarado=0.222429
+OK  | Jensen dos ramas: calculado=0.5415712083 declarado=0.541571
+OK  | exposición media: calculado=0.81 declarado=0.81
+OK  | flujo neto 36/4: calculado=-48 declarado=-48
+OK  | flujo neto 30/10: calculado=0 declarado=0
+OK  | flujo neto 4/36: calculado=208 declarado=208
+OK  | flujo bruto caso medio: calculado=120 declarado=120
+OK  | velocidad efectiva caso inferior: calculado=-2.4 declarado=-2.4
+OK  | velocidad efectiva caso superior: calculado=10.4 declarado=10.4
+OK  | escala deposición H/vd: calculado=3.858024691 declarado=3.858
+OK  | semivida deposición: calculado=2.674178937 declarado=2.674
+==============================================================================
+Fin de la verificación
+==============================================================================

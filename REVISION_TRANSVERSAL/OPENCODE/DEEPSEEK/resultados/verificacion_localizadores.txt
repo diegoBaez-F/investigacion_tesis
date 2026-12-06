@@ -1,0 +1,784 @@
+==============================================================================
+Verificación automática de localizadores bibliográficos (capítulo 2)
+==============================================================================
+Comprueba la existencia del localizador citado, no el respaldo de la afirmación.
+OK      hallado en las páginas citadas (capa de texto)
+OK-OCR  hallado en las páginas citadas mediante OCR
+CERCA   la sección encabeza en una página anterior próxima a las citadas
+DOC     localizador sin páginas: sección hallada en el documento
+REV     no hallado por este procedimiento: requiere revisión directa
+MAPA    páginas citadas sin correspondencia con el archivo local
+
+------------------------------------------------------------------------------
+seinfeld2016  [LOCAL: texto; 1149 págs. PDF; mapa de encabezados: 1067 págs.; desplazamiento fijo: -28; encabezados discrepantes: 0]
+    OK      sección 2.1 encabeza en p. [19]   [Secciones~2.1 y~10.2, pp.~19 y~409--410]
+    OK      sección 10.2 encabeza en p. [409]   [Secciones~2.1 y~10.2, pp.~19 y~409--410]
+    OK      sección 2.1 encabeza en p. [19]   [Sección~2.1, pp.~19--22]
+    OK      sección 2.1 encabeza en p. [19]   [Sección~2.1, pp.~19--20]
+    (solo páginas, figuras o tablas) [Figura~1.4, p.~15]  -> pp. [15]
+    (solo páginas, figuras o tablas) [Tabla~1.1, p.~16]  -> pp. [16]
+    (solo páginas, figuras o tablas) [Figura~8.10, p.~342]  -> pp. [342]
+    (solo páginas, figuras o tablas) [Tabla~8.7, p.~353]  -> pp. [353]
+    (solo páginas, figuras o tablas) [pp.~53–54, 342–343, 352, 354]  -> pp. [53, 54, 342, 343, 352, 354]
+    (solo páginas, figuras o tablas) [pp.~52, 346, 352, 410]  -> pp. [52, 346, 352, 410]
+    (solo páginas, figuras o tablas) [pp.~53, 352]  -> pp. [53, 352]
+    DOC     sección 9.1 en PDF [13, 65, 390]   [Secciones~9.1--9.3 y~9.7]
+    DOC     sección 9.3 en PDF [13, 400]   [Secciones~9.1--9.3 y~9.7]
+    DOC     sección 9.7 en PDF [14, 297, 416]   [Secciones~9.1--9.3 y~9.7]
+    OK      sección 13.2 encabeza en p. [538]   [Sección~13.2, p.~538]
+    DOC     sección 12.1 en PDF [15, 521, 1133]   [Secciones~12.1 y~13.2]
+    DOC     sección 13.2 en PDF [16, 566, 673]   [Secciones~12.1 y~13.2]
+    (solo páginas, figuras o tablas) [p.~498]  -> pp. [498]
+    (solo páginas, figuras o tablas) [ecuación~12.43, p.~502]  -> pp. [502]
+    CERCA   sección 13.3 encabeza en la página impresa 544, 9 páginas antes de p. 553   [Sección~13.3, pp.~553--554]
+    (solo páginas, figuras o tablas) [p.~554]  -> pp. [554]
+    OK      sección 10.2 encabeza en p. [409]   [Sección~10.2, pp.~409--410]
+    (solo páginas, figuras o tablas) [Figura~10.4, p.~410]  -> pp. [410]
+    (solo páginas, figuras o tablas) [pp.~573--575 y~605--607]  -> pp. [573, 574, 575, 605, 606, 607]
+    (solo páginas, figuras o tablas) [pp.~605--607]  -> pp. [605, 606, 607]
+    (solo páginas, figuras o tablas) [pp.~575 y~605]  -> pp. [575, 605]
+    (solo páginas, figuras o tablas) [ecuación~13.86, pp.~559--560]  -> pp. [559, 560]
+    (solo páginas, figuras o tablas) [ecuaciones~13.61 y~13.86, pp.~553 y~559]  -> pp. [553, 559]
+    (solo páginas, figuras o tablas) [Tabla~13.4, p.~559]  -> pp. [559]
+    (solo páginas, figuras o tablas) [pp.~409--410 y~605--607]  -> pp. [409, 410, 605, 606, 607]
+    OK      ec. (16.43) en p. [671]   [p.~671, ecs.~(16.43)--(16.46)]
+    OK      ec. (16.44) en p. [671]   [p.~671, ecs.~(16.43)--(16.46)]
+    OK      ec. (16.45) en p. [671]   [p.~671, ecs.~(16.43)--(16.46)]
+    OK      ec. (16.46) en p. [671]   [p.~671, ecs.~(16.43)--(16.46)]
+    OK      sección 16.3.2 encabeza en p. [671]   [Sección~16.3.2, pp.~671--673]
+    OK      ec. (16.66) en p. [676]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.67) en p. [676]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.68) en p. [676, 677]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.69) en p. [676]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.70) en p. [676, 677]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.71) en p. [676]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.72) en p. [677]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.73) en p. [677]   [pp.~676--677, ecs.~(16.66)--(16.73)]
+    OK      ec. (16.110) en p. [691, 692]   [Sección~16.4.3, pp.~690--692, ecs.~(16.110) y (16.111)]
+    OK      ec. (16.111) en p. [691, 692]   [Sección~16.4.3, pp.~690--692, ecs.~(16.110) y (16.111)]
+    OK      sección 16.4.3 encabeza en p. [690]   [Sección~16.4.3, pp.~690--692, ecs.~(16.110) y (16.111)]
+    OK      ec. (18.4) en p. [765, 768]   [pp.~765 y 768--769, ecs.~(18.4) y (18.12)]
+    OK      ec. (18.12) en p. [769]   [pp.~765 y 768--769, ecs.~(18.4) y (18.12)]
+    OK      ec. (16.124) en p. [696]   [pp.~695--696, ecs.~(16.124) y (16.127)]
+    OK      ec. (16.127) en p. [696]   [pp.~695--696, ecs.~(16.124) y (16.127)]
+    OK      ec. (25.10) en p. [1016]   [pp.~1016--1017, ecs.~(25.10)--(25.14)]
+    OK      ec. (25.11) en p. [1016, 1017]   [pp.~1016--1017, ecs.~(25.10)--(25.14)]
+    OK      ec. (25.12) en p. [1017]   [pp.~1016--1017, ecs.~(25.10)--(25.14)]
+    OK      ec. (25.13) en p. [1017]   [pp.~1016--1017, ecs.~(25.10)--(25.14)]
+    OK      ec. (25.14) en p. [1017]   [pp.~1016--1017, ecs.~(25.10)--(25.14)]
+    OK      sección 18.6.1 encabeza en p. [772]   [Secciones~18.6.1 y 18.7.1, pp.~772 y 778--780]
+    OK      sección 18.7.1 encabeza en p. [778]   [Secciones~18.6.1 y 18.7.1, pp.~772 y 778--780]
+    OK      sección 18.4.1 encabeza en p. [767]   [Secciones~18.4.1 y 18.8, pp.~767--769 y 783--784]
+    OK      sección 18.8 encabeza en p. [783]   [Secciones~18.4.1 y 18.8, pp.~767--769 y 783--784]
+    OK      ec. (18.9) en p. [767, 768]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (18.10) en p. [768]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (18.11) en p. [768]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (18.12) en p. [769]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.48) en p. [1026]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.49) en p. [1027]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.50) en p. [1027]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.51) en p. [1027, 1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.52) en p. [1027]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.53) en p. [1027]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.54) en p. [1027, 1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.55) en p. [1027]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.56) en p. [1027]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.57) en p. [1027, 1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.58) en p. [1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.59) en p. [1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.60) en p. [1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.61) en p. [1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.62) en p. [1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.63) en p. [1028, 1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.64) en p. [1028, 1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.65) en p. [1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.66) en p. [1028, 1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.67) en p. [1028]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.68) en p. [1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.69) en p. [1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.70) en p. [1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.71) en p. [1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.72) en p. [1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    OK      ec. (25.73) en p. [1029]   [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    REV     ec. (18.5) no hallada en pp. [766, 767]   [Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]
+    OK      ec. (18.6) en p. [766]   [Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]
+    OK      ec. (18.7) en p. [766]   [Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]
+    OK      ec. (18.8) en p. [767]   [Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]
+    OK      sección 18.2 encabeza en p. [766]   [Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]
+    OK      sección 18.3 encabeza en p. [767]   [Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]
+    OK      ec. (18.66) en p. [781]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.67) en p. [781]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.68) en p. [781]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK      ec. (18.69) en p. [781]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK      ec. (18.70) en p. [781]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK      ec. (18.71) en p. [782]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    REV     ec. (18.72) no hallada en pp. [780, 781, 782, 783]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.73) en p. [782]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.74) en p. [782]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK      ec. (18.75) en p. [782]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    REV     ec. (18.76) no hallada en pp. [780, 781, 782, 783]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.77) en p. [782]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.78) en p. [783]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.79) en p. [783]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.80) en p. [783]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.81) en p. [783]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK      sección 18.7.2 encabeza en p. [780]   [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    OK-OCR  ec. (18.80) en p. [783]   [p.~783, ecs.~(18.80)--(18.81)]
+    OK-OCR  ec. (18.81) en p. [783]   [p.~783, ecs.~(18.80)--(18.81)]
+    OK      sección 18.7.1 encabeza en p. [778]   [Sección~18.7.1, pp.~778--780, figs.~18.1--18.2]
+    OK      ec. (25.39) en p. [1024]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.40) en p. [1024]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.41) en p. [1024]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.42) en p. [1024]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.43) en p. [1025]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.44) en p. [1025]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.45) en p. [1025]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.46) en p. [1025]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (25.47) en p. [1026]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      sección 25.4 encabeza en p. [1024]   [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    OK      ec. (24.24) en p. [981]   [Sección~24.5, p.~981, ecs.~(24.24)--(24.25)]
+    OK      ec. (24.25) en p. [981]   [Sección~24.5, p.~981, ecs.~(24.24)--(24.25)]
+    OK      sección 24.5 encabeza en p. [981]   [Sección~24.5, p.~981, ecs.~(24.24)--(24.25)]
+    OK      sección 19.1 encabeza en p. [829]   [Secciones~19.1--19.2 y~19.4.2, pp.~829--832 y~836--837]
+    OK      sección 19.2 encabeza en p. [830]   [Secciones~19.1--19.2 y~19.4.2, pp.~829--832 y~836--837]
+    OK      sección 19.4.2 encabeza en p. [836]   [Secciones~19.1--19.2 y~19.4.2, pp.~829--832 y~836--837]
+    OK      sección 19.1 encabeza en p. [829]   [Secciones~19.1 y~19.7, pp.~829--830 y~851--852]
+    OK      sección 19.7 encabeza en p. [851]   [Secciones~19.1 y~19.7, pp.~829--830 y~851--852]
+    CERCA   sección 25.4 encabeza en la página impresa 1024, 2 páginas antes de p. 1026   [Sección~25.4, p.~1026]
+    OK      sección 20.1 encabeza en p. [856]   [Secciones~20.1 y~20.3--20.4, pp.~856--858 y~868--874, fig.~20.1]
+    OK      sección 20.3 encabeza en p. [868]   [Secciones~20.1 y~20.3--20.4, pp.~856--858 y~868--874, fig.~20.1]
+    OK      sección 20.4 encabeza en p. [873]   [Secciones~20.1 y~20.3--20.4, pp.~856--858 y~868--874, fig.~20.1]
+    OK      ec. (20.58) en p. [872]   [Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]
+    OK      ec. (20.59) en p. [873]   [Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]
+    OK      ec. (20.60) en p. [873]   [Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]
+    OK      ec. (20.61) en p. [873]   [Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]
+    CERCA   sección 20.3 encabeza en la página impresa 868, 4 páginas antes de p. 872   [Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]
+    OK      ec. (20.50) en p. [869, 871, 872]   [Sección~20.3, pp.~869--873, ecs.~(20.50)--(20.52) y fig.~20.7]
+    OK      ec. (20.51) en p. [870, 871, 872]   [Sección~20.3, pp.~869--873, ecs.~(20.50)--(20.52) y fig.~20.7]
+    OK      ec. (20.52) en p. [870, 872]   [Sección~20.3, pp.~869--873, ecs.~(20.50)--(20.52) y fig.~20.7]
+    CERCA   sección 20.3 encabeza en la página impresa 868, 1 páginas antes de p. 869   [Sección~20.3, pp.~869--873, ecs.~(20.50)--(20.52) y fig.~20.7]
+------------------------------------------------------------------------------
+vallero2008  [LOCAL: texto; 967 págs. PDF; mapa de encabezados: 813 págs.; desplazamiento fijo: -25; encabezados discrepantes: 2]
+    (solo páginas, figuras o tablas) [Figura~8.3, p.~269]  -> pp. [269]
+    (solo páginas, figuras o tablas) [pp.~464--465]  -> pp. [464, 465]
+    (solo páginas, figuras o tablas) [pp.~465--466]  -> pp. [465, 466]
+    (solo páginas, figuras o tablas) [p.~488]  -> pp. [488]
+    (solo páginas, figuras o tablas) [pp.~488--489]  -> pp. [488, 489]
+    (solo páginas, figuras o tablas) [p.~540]  -> pp. [540]
+    (solo páginas, figuras o tablas) [Capítulo~22, Sección~II.D, p.~587]  -> pp. [587]
+------------------------------------------------------------------------------
+usepa2025appL  [LOCAL: texto; 1 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 1.1 en PDF [1]   [apartados~1.1, 2.1--2.2 y~12.1]
+    DOC     sección 2.1 en PDF [1]   [apartados~1.1, 2.1--2.2 y~12.1]
+    DOC     sección 2.2 en PDF [1]   [apartados~1.1, 2.1--2.2 y~12.1]
+    REV     sección 12.1 no hallada como encabezado en el documento   [apartados~1.1, 2.1--2.2 y~12.1]
+    DOC     sección 8.2 en PDF [1]   [apartado~8.2]
+------------------------------------------------------------------------------
+usepa2016fr  [LOCAL: texto; 1 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    (solo páginas, figuras o tablas) [Sección~II.C.1, nota~23, p.~58014]  -> pp. [58014]
+------------------------------------------------------------------------------
+finlaysonpitts2000  [LOCAL: texto; 993 págs. PDF; mapa de encabezados: 586 págs.; desplazamiento fijo: -23; encabezados discrepantes: 0]
+    (solo páginas, figuras o tablas) [p.~617]  -> pp. [617]
+    (solo páginas, figuras o tablas) [p.~612]  -> pp. [612]
+    (solo páginas, figuras o tablas) [pp.~612--613, ecuaciones~(S) y~(T)]  -> pp. [612, 613]
+    (solo páginas, figuras o tablas) [p.~613]  -> pp. [613]
+------------------------------------------------------------------------------
+wmo2016aerosol  [LOCAL: texto; 103 págs. PDF; mapa de encabezados: 91 págs.; desplazamiento fijo: -9; encabezados discrepantes: 0]
+    (solo páginas, figuras o tablas) [pp.~9--10 y~51]  -> pp. [9, 10, 51]
+    (solo páginas, figuras o tablas) [p.~10]  -> pp. [10]
+    (solo páginas, figuras o tablas) [p.~9]  -> pp. [9]
+    (solo páginas, figuras o tablas) [pp.~27--28]  -> pp. [27, 28]
+------------------------------------------------------------------------------
+usepa1999io13  [LOCAL: texto; 47 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    (solo páginas, figuras o tablas) [p.~1.3-20]  -> pp. [1]
+    (solo páginas, figuras o tablas) [pp.~1.3-3 y~1.3-5]  -> pp. [1]
+------------------------------------------------------------------------------
+holton2004  [LOCAL: texto; 553 págs. PDF; mapa de encabezados: 80 págs.; desplazamiento fijo: -13; encabezados discrepantes: 0]
+    OK      ec. (2.1) en p. [30]   [Sección~2.1, pp.~29--30, ec.~(2.1)]
+    OK      sección 2.1 encabeza en p. [29]   [Sección~2.1, pp.~29--30, ec.~(2.1)]
+    OK      ec. (2.30) en p. [44]   [Sección~2.5, pp.~42--44, ecs.~(2.30) y (2.31)]
+    OK      ec. (2.31) en p. [44]   [Sección~2.5, pp.~42--44, ecs.~(2.30) y (2.31)]
+    OK      sección 2.5 encabeza en p. [42, 43]   [Sección~2.5, pp.~42--44, ecs.~(2.30) y (2.31)]
+    OK      ec. (2.32) en p. [44, 45]   [pp.~44--45, ec.~(2.32)]
+    OK      ec. (2.33) en p. [45]   [pp.~45--46, ecs.~(2.33) y (2.34)]
+    OK      ec. (2.34) en p. [46]   [pp.~45--46, ecs.~(2.33) y (2.34)]
+    OK      ec. (1.17) en p. [19, 20]   [Sección~1.6, pp.~19--20, ecs.~(1.17)--(1.18)]
+    OK      ec. (1.18) en p. [20]   [Sección~1.6, pp.~19--20, ecs.~(1.17)--(1.18)]
+    OK      sección 1.6 encabeza en p. [19]   [Sección~1.6, pp.~19--20, ecs.~(1.17)--(1.18)]
+    OK      ec. (2.37) en p. [48, 49]   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    OK      ec. (2.38) en p. [48, 49]   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    OK      ec. (2.39) en p. [49]   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    OK      ec. (2.40) en p. [49]   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    OK      ec. (2.41) en p. [49, 50]   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    OK      ec. (2.42) en p. [50]   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    CERCA   sección 2.6 encabeza en la página impresa 47, 1 páginas antes de p. 48   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    OK      sección 2.7 encabeza en p. [49]   [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    OK      ec. (2.43) en p. [50, 51]   [pp.~50--51, ecs.~(2.43)--(2.46)]
+    OK      ec. (2.44) en p. [50, 51]   [pp.~50--51, ecs.~(2.43)--(2.46)]
+    OK      ec. (2.45) en p. [51]   [pp.~50--51, ecs.~(2.43)--(2.46)]
+    OK      ec. (2.46) en p. [51]   [pp.~50--51, ecs.~(2.43)--(2.46)]
+    OK      ec. (2.47) en p. [51]   [pp.~51--52, ecs.~(2.47)--(2.49)]
+    OK      ec. (2.48) en p. [51]   [pp.~51--52, ecs.~(2.47)--(2.49)]
+    OK      ec. (2.49) en p. [51]   [pp.~51--52, ecs.~(2.47)--(2.49)]
+    OK      ec. (2.49) en p. [51]   [Sección~2.7.3, pp.~51--53, ecs.~(2.49)--(2.52)]
+    OK      ec. (2.50) en p. [52]   [Sección~2.7.3, pp.~51--53, ecs.~(2.49)--(2.52)]
+    OK      ec. (2.51) en p. [52]   [Sección~2.7.3, pp.~51--53, ecs.~(2.49)--(2.52)]
+    OK      ec. (2.52) en p. [52, 53]   [Sección~2.7.3, pp.~51--53, ecs.~(2.49)--(2.52)]
+    OK      sección 2.7.3 encabeza en p. [51]   [Sección~2.7.3, pp.~51--53, ecs.~(2.49)--(2.52)]
+    OK      ec. (2.5) en p. [33]   [Sección~2.2, pp.~33--34, ecs.~(2.5)--(2.8)]
+    OK      ec. (2.6) en p. [33]   [Sección~2.2, pp.~33--34, ecs.~(2.5)--(2.8)]
+    OK      ec. (2.7) en p. [33, 34]   [Sección~2.2, pp.~33--34, ecs.~(2.5)--(2.8)]
+    OK      ec. (2.8) en p. [34]   [Sección~2.2, pp.~33--34, ecs.~(2.5)--(2.8)]
+    OK      sección 2.2 encabeza en p. [33]   [Sección~2.2, pp.~33--34, ecs.~(2.5)--(2.8)]
+    OK      sección 2.3 encabeza en p. [37]   [Secciones~2.3--2.4, pp.~37--41]
+    OK      sección 2.4 encabeza en p. [38, 39, 41]   [Secciones~2.3--2.4, pp.~37--41]
+    OK      ec. (2.23) en p. [40, 58]   [Ec.~(2.23), p.~40, y Sección~3.1.1, pp.~57--58]
+    OK      sección 3.1.1 encabeza en p. [57]   [Ec.~(2.23), p.~40, y Sección~3.1.1, pp.~57--58]
+    OK      ec. (3.8) en p. [60]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      ec. (3.9) en p. [61, 63]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      ec. (3.10) en p. [61, 62, 63, 65, 67]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      ec. (3.15) en p. [65, 66]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      ec. (3.16) en p. [66]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      ec. (3.17) en p. [67, 68]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      sección 3.2.1 encabeza en p. [60]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      sección 3.2.5 encabeza en p. [65]   [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    OK      sección 3.3 encabeza en p. [68, 69]   [Sección~3.3, pp.~68--71]
+    OK      ec. (3.25) en p. [71]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.26) en p. [72]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.27) en p. [72, 73]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.28) en p. [72]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.29) en p. [72]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.30) en p. [72, 73, 74, 75]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.31) en p. [73]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.32) en p. [73]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.33) en p. [73]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      ec. (3.34) en p. [73]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      sección 3.4 encabeza en p. [70, 71, 73]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      sección 3.4.1 encabeza en p. [74]   [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    OK      sección 3.4 encabeza en p. [73]   [Sección~3.4, pp.~73--74]
+    OK      ec. (5.20) en p. [124]   [Sección~5.3.1, pp.~123--125, ecs.~(5.20)--(5.23)]
+    OK      ec. (5.21) en p. [124]   [Sección~5.3.1, pp.~123--125, ecs.~(5.20)--(5.23)]
+    OK      ec. (5.22) en p. [124]   [Sección~5.3.1, pp.~123--125, ecs.~(5.20)--(5.23)]
+    OK      ec. (5.23) en p. [124]   [Sección~5.3.1, pp.~123--125, ecs.~(5.20)--(5.23)]
+    OK      sección 5.3.1 encabeza en p. [123]   [Sección~5.3.1, pp.~123--125, ecs.~(5.20)--(5.23)]
+    OK      ec. (3.36) en p. [75]   [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    OK      ec. (3.37) en p. [75]   [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    OK      ec. (3.38) en p. [76]   [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    OK      ec. (3.39) en p. [76]   [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    OK      ec. (3.40) en p. [76]   [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    OK      ec. (3.41) en p. [76]   [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    OK      sección 3.5 encabeza en p. [75]   [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    OK      ec. (3.5) en p. [59]   [p.~59, ec.~(3.5)]
+    OK      sección 9.2.1 encabeza en p. [270]   [Sección~9.2.1, pp.~269--273]
+    OK      ec. (5.19) en p. [123]   [p.~123, ec.~(5.19) y nota~3]
+    (solo páginas, figuras o tablas) [p.~120, nota~2]  -> pp. [120]
+    CERCA   sección 5.3.2 encabeza en la página impresa 124, 1 páginas antes de p. 125   [Sección~5.3.2, p.~125]
+    OK      ec. (5.14) en p. [120, 121]   [Sección~5.2, pp.~120--122, ecs.~(5.14)--(5.15)]
+    OK      ec. (5.15) en p. [121]   [Sección~5.2, pp.~120--122, ecs.~(5.14)--(5.15)]
+    OK      sección 5.2 encabeza en p. [120, 121]   [Sección~5.2, pp.~120--122, ecs.~(5.14)--(5.15)]
+    (solo páginas, figuras o tablas) [p.~122]  -> pp. [122]
+    OK      ec. (3.18) en p. [68]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    OK      ec. (3.19) en p. [68]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    OK      ec. (3.20) en p. [69, 70]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    OK      ec. (3.21) en p. [69]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    OK      ec. (3.22) en p. [69]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    OK      ec. (3.23) en p. [69, 70]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    OK      ec. (3.24) en p. [70]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    OK      sección 3.3 encabeza en p. [68, 69]   [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+------------------------------------------------------------------------------
+jacobson2005  [LOCAL: texto; 829 págs. PDF; mapa de encabezados: 682 págs.; desplazamiento fijo: -16; encabezados discrepantes: 0]
+    OK      ec. (3.5) en p. [64]   [Sección~3.1, pp.~63--65, ecs.~(3.5), (3.12) y (3.13)]
+    OK      ec. (3.12) en p. [64, 65]   [Sección~3.1, pp.~63--65, ecs.~(3.5), (3.12) y (3.13)]
+    OK      ec. (3.13) en p. [65]   [Sección~3.1, pp.~63--65, ecs.~(3.5), (3.12) y (3.13)]
+    OK      sección 3.1 encabeza en p. [63]   [Sección~3.1, pp.~63--65, ecs.~(3.5), (3.12) y (3.13)]
+    OK      ec. (3.14) en p. [65]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.15) en p. [65]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.16) en p. [66]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.17) en p. [66]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.18) en p. [66]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.19) en p. [66, 67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.20) en p. [66, 67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.21) en p. [66]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.22) en p. [66, 67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.23) en p. [66, 67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.24) en p. [67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.25) en p. [67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.26) en p. [67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.27) en p. [67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.28) en p. [67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.29) en p. [67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      sección 3.2 encabeza en p. [65, 67]   [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    OK      ec. (3.24) en p. [67]   [p.~67, ecs.~(3.24)--(3.26)]
+    OK      ec. (3.25) en p. [67]   [p.~67, ecs.~(3.24)--(3.26)]
+    OK      ec. (3.26) en p. [67]   [p.~67, ecs.~(3.24)--(3.26)]
+    OK      ec. (3.30) en p. [68]   [Sección~3.3, p.~68, ecs.~(3.30)--(3.32)]
+    OK      ec. (3.31) en p. [68]   [Sección~3.3, p.~68, ecs.~(3.30)--(3.32)]
+    OK      ec. (3.32) en p. [68]   [Sección~3.3, p.~68, ecs.~(3.30)--(3.32)]
+    OK      sección 3.3 encabeza en p. [68]   [Sección~3.3, p.~68, ecs.~(3.30)--(3.32)]
+    OK      ec. (3.43) en p. [71, 72]   [pp.~71--72, ecs.~(3.43)--(3.49)]
+    OK      ec. (3.44) en p. [72]   [pp.~71--72, ecs.~(3.43)--(3.49)]
+    OK      ec. (3.45) en p. [72]   [pp.~71--72, ecs.~(3.43)--(3.49)]
+    OK      ec. (3.46) en p. [72]   [pp.~71--72, ecs.~(3.43)--(3.49)]
+    OK      ec. (3.47) en p. [72]   [pp.~71--72, ecs.~(3.43)--(3.49)]
+    OK      ec. (3.48) en p. [72]   [pp.~71--72, ecs.~(3.43)--(3.49)]
+    OK      ec. (3.49) en p. [72]   [pp.~71--72, ecs.~(3.43)--(3.49)]
+    OK      ec. (8.39) en p. [243]   [p.~243, ec.~(8.39)]
+    OK      ec. (8.32) en p. [241]   [pp.~241--242, ecs.~(8.32)--(8.34)]
+    OK      ec. (8.33) en p. [241]   [pp.~241--242, ecs.~(8.32)--(8.34)]
+    OK      ec. (8.34) en p. [242]   [pp.~241--242, ecs.~(8.32)--(8.34)]
+------------------------------------------------------------------------------
+wallacehobbs2006  [LOCAL: texto; 505 págs. PDF; mapa de encabezados: 212 págs.; desplazamiento fijo: -17; encabezados discrepantes: 9]
+    OK      ec. (3.114) en p. [106]   [p.~106, ec.~(3.114)]
+    OK      ec. (3.15) en p. [67]   [pp.~65--67 y~80, ecs.~(3.15)--(3.16) y~(3.59)--(3.60)]
+    OK      ec. (3.16) en p. [67, 80]   [pp.~65--67 y~80, ecs.~(3.15)--(3.16) y~(3.59)--(3.60)]
+    OK      ec. (3.59) en p. [80]   [pp.~65--67 y~80, ecs.~(3.15)--(3.16) y~(3.59)--(3.60)]
+    OK      ec. (3.60) en p. [80]   [pp.~65--67 y~80, ecs.~(3.15)--(3.16) y~(3.59)--(3.60)]
+    OK      ec. (3.23) en p. [69]   [Sección~3.2, p.~69, ecs.~(3.23)--(3.25)]
+    OK      ec. (3.24) en p. [69]   [Sección~3.2, p.~69, ecs.~(3.23)--(3.25)]
+    OK      ec. (3.25) en p. [69]   [Sección~3.2, p.~69, ecs.~(3.23)--(3.25)]
+    OK      sección 3.2 encabeza en p. [69]   [Sección~3.2, p.~69, ecs.~(3.23)--(3.25)]
+    OK      ec. (3.92) en p. [98, 99]   [pp.~97--99, ecs.~(3.92)--(3.97)]
+    OK      ec. (3.93) en p. [98]   [pp.~97--99, ecs.~(3.92)--(3.97)]
+    OK      ec. (3.94) en p. [98]   [pp.~97--99, ecs.~(3.92)--(3.97)]
+    OK      ec. (3.95) en p. [98, 99]   [pp.~97--99, ecs.~(3.92)--(3.97)]
+    OK      ec. (3.96) en p. [98]   [pp.~97--99, ecs.~(3.92)--(3.97)]
+    OK      ec. (3.97) en p. [99]   [pp.~97--99, ecs.~(3.92)--(3.97)]
+    DOC     sección 3.5.1 en PDF [8, 97]   [Sección~3.5.1]
+    (solo páginas, figuras o tablas) [ejercicios~3.50--3.51, pp.~106--107, y~3.63, p.~110]  -> pp. [3, 106, 107, 110]
+    OK      sección 3.6.3 encabeza en p. [91]   [Sección~3.6.3, pp.~91--93]
+    OK      sección 9.3.5 encabeza en p. [396]   [Sección~9.3.5, pp.~396--398]
+    OK      ec. (7.32) en p. [291]   [p.~291, ecs.~(7.32)--(7.34)]
+    OK      ec. (7.33) en p. [291]   [p.~291, ecs.~(7.32)--(7.34)]
+    OK      ec. (7.34) en p. [291]   [p.~291, ecs.~(7.32)--(7.34)]
+    CERCA   sección 8.1.2 encabeza en la página impresa 318, 1 páginas antes de p. 319   [Sección~8.1.2, pp.~319--322]
+    OK      sección 9.1.3 encabeza en p. [379]   [Sección~9.1.3, pp.~379--380]
+    OK      ec. (9.10) en p. [382, 383]   [Sección~9.1.5, pp.~382--383, ecs.~(9.10)--(9.12)]
+    OK      ec. (9.11) en p. [382, 383]   [Sección~9.1.5, pp.~382--383, ecs.~(9.10)--(9.12)]
+    OK      ec. (9.12) en p. [383]   [Sección~9.1.5, pp.~382--383, ecs.~(9.10)--(9.12)]
+    OK      sección 9.1.5 encabeza en p. [382]   [Sección~9.1.5, pp.~382--383, ecs.~(9.10)--(9.12)]
+    OK      ec. (9.14) en p. [384]   [pp.~383--384, ecs.~(9.14) y (9.16)]
+    OK      ec. (9.16) en p. [384]   [pp.~383--384, ecs.~(9.14) y (9.16)]
+    (solo páginas, figuras o tablas) [pp.~398--399, fig.~9.21]  -> pp. [398, 399]
+    OK      ec. (9.27) en p. [399]   [pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]
+    OK      ec. (9.29) en p. [399]   [pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]
+    OK      ec. (9.30) en p. [399]   [pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]
+    OK      ec. (9.31) en p. [400]   [pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]
+    OK      ec. (9.32) en p. [400]   [pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]
+    OK      sección 8.1.4 encabeza en p. [334]   [Sección~8.1.4, pp.~334--335, figs.~8.29--8.30]
+    OK      sección 8.1.4 encabeza en p. [334]   [Sección~8.1.4, p.~334]
+------------------------------------------------------------------------------
+stull1988  [LOCAL: texto; 671 págs. PDF; mapa de encabezados: 565 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    OK-OCR  ec. (1.5.1a) en p. [7]   [p.~7, ecs.~(1.5.1a)--(1.5.1c)]
+    REV     ec. (1.5.1c) no hallada en pp. [7]   [p.~7, ecs.~(1.5.1a)--(1.5.1c)]
+    OK      sección 12.5 encabeza en p. [520]   [Sección~12.5, pp.~520--526]
+    OK      sección 2.1 encabeza en p. [29]   [Secciones~2.1 y 2.2, pp.~29--33, fig.~2.2]
+    OK      sección 2.2 encabeza en p. [33]   [Secciones~2.1 y 2.2, pp.~29--33, fig.~2.2]
+    OK      sección 2.4.2 encabeza en p. [37]   [Secciones~2.4.2 y 2.4.3, pp.~37--42]
+    OK      sección 2.4.3 encabeza en p. [41]   [Secciones~2.4.2 y 2.4.3, pp.~37--42]
+    OK      sección 2.4.1 encabeza en p. [35]   [Sección~2.4.1, pp.~35--37]
+    OK      ec. (3.4.3c) en p. [90]   [p.~90, ec.~(3.4.3c)]
+    REV     ec. (10.7.1a) no hallada en pp. [428]   [Sección~10.7.1, p.~428, ecs.~(10.7.1a)--(10.7.1c)]
+    REV     ec. (10.7.1c) no hallada en pp. [428]   [Sección~10.7.1, p.~428, ecs.~(10.7.1a)--(10.7.1c)]
+    CERCA   sección 10.7.1 encabeza en la página impresa 427, 1 páginas antes de p. 428   [Sección~10.7.1, p.~428, ecs.~(10.7.1a)--(10.7.1c)]
+    REV     ec. (6.4.1b) no hallada en pp. [203, 204]   [Sección~6.4.1, pp.~203--204, ec.~(6.4.1b)]
+    REV     sección 6.4.1 no hallada en ni antes de pp. [203, 204]   [Sección~6.4.1, pp.~203--204, ec.~(6.4.1b)]
+    OK      sección 6.8 encabeza en p. [225]   [pp.~209--210 y Sección~6.8, p.~225]
+    OK      sección 1.1 encabeza en p. [2]   [Secciones~1.1 y 1.6, pp.~2--3 y 9--17]
+    OK      sección 1.6 encabeza en p. [9]   [Secciones~1.1 y 1.6, pp.~2--3 y 9--17]
+    OK      sección 11.2.1 encabeza en p. [450]   [Secciones~11.2.1 y 11.3.1, pp.~450 y 473--474, fig.~11.29]
+    OK      sección 11.3.1 encabeza en p. [473]   [Secciones~11.2.1 y 11.3.1, pp.~450 y 473--474, fig.~11.29]
+    OK      sección 5.1 encabeza en p. [151]   [Sección~5.1, pp.~151--152, ecs.~(5.1a--b)]
+    OK      sección 5.6 encabeza en p. [175]   [Sección~5.6, pp.~175--177]
+    (solo páginas, figuras o tablas) [pp.~180--181, ecs.~(5.7a--c)]  -> pp. [180, 181]
+    (solo páginas, figuras o tablas) [pp.~9--17, fig.~1.7]  -> pp. [9, 10, 11, 12, 13, 14, 15, 16, 17]
+    (solo páginas, figuras o tablas) [p.~457, ecs.~(11.2.3a--c)]  -> pp. [457]
+    OK      sección 11.4.2 encabeza en p. [478]   [Sección~11.4.2, p.~478, ecs.~(11.4.2a--b)]
+    OK      sección 12.5.3 encabeza en p. [524]   [Sección~12.5.3, pp.~523--526]
+    OK      sección 12.5.2 encabeza en p. [522]   [Sección~12.5.2, pp.~522--523]
+    OK      sección 1.4 encabeza en p. [5]   [Sección~1.4, pp.~5--7]
+------------------------------------------------------------------------------
+vera2006salljex  [LOCAL: texto; 15 págs. PDF; mapa de encabezados: 9 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    (solo páginas, figuras o tablas) [pp.~70--71, figs.~8--9]  -> pp. [70, 71]
+------------------------------------------------------------------------------
+wangfu2004sallj  [LOCAL: texto; 16 págs. PDF; mapa de encabezados: 14 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 2 en PDF [2]   [Secciones~2--4, figs.~4, 5 y~9]
+    DOC     sección 4 en PDF [6]   [Secciones~2--4, figs.~4, 5 y~9]
+    OK      sección 4 encabeza en p. [1252]   [Sección~4, pp.~1252--1255, figs.~5 y~9]
+------------------------------------------------------------------------------
+insel2010andes  [LOCAL: texto; 16 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 4.2 en PDF [7]   [Sección~4.2, fig.~7]
+    DOC     sección 4.1 en PDF [5]   [Secciones~4.1--4.2, fig.~7]
+    DOC     sección 4.2 en PDF [7]   [Secciones~4.1--4.2, fig.~7]
+------------------------------------------------------------------------------
+aluie2013  [AUSENTE]  sin archivo local
+    PENDIENTE  [versión de autor, p.~7, ec.~(9), y p.~8, ec.~(20)]
+    PENDIENTE  [versión de autor, pp.~4--5, ecs.~(6)--(7), y p.~7, ecs.~(9)--(12)]
+------------------------------------------------------------------------------
+hanna1982dispersion  [LOCAL: texto; 110 págs. PDF; mapa de encabezados: 65 págs.; desplazamiento fijo: -8; encabezados discrepantes: 0]
+    OK      ec. (5.2) en p. [36]   [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    OK      ec. (5.3) en p. [37]   [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    OK      ec. (5.4) en p. [37, 38]   [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    OK      ec. (5.5) en p. [37]   [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    REV     ec. (5.6) no hallada en pp. [36, 37, 38]   [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    OK      ec. (5.7) en p. [37]   [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    REV     ec. (5.8) no hallada en pp. [36, 37, 38]   [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    OK      ec. (5.10) en p. [38]   [Sección~5-2, pp.~37--38, ec.~(5.10)]
+    OK      ec. (5.7) en p. [37]   [p.~37, ecs.~(5.7)--(5.8)]
+    REV     ec. (5.8) no hallada en pp. [37]   [p.~37, ecs.~(5.7)--(5.8)]
+    (solo páginas, figuras o tablas) [p.~37]  -> pp. [37]
+    OK-OCR  ec. (5.16) en p. [39]   [Sección~5-4, p.~39, ecs.~(5.16)--(5.17)]
+    OK      ec. (5.17) en p. [39]   [Sección~5-4, p.~39, ecs.~(5.16)--(5.17)]
+    (solo páginas, figuras o tablas) [Secciones~6-1--6-2, pp.~41--42, fig.~6.1 y tabla~6.1]  -> pp. [41, 42]
+    REV     ec. (6.5) no hallada en pp. [41, 42]   [Secciones~6-2--6-3, pp.~41--42, ecs.~(6.5)--(6.8)]
+    OK-OCR  ec. (6.6) en p. [42]   [Secciones~6-2--6-3, pp.~41--42, ecs.~(6.5)--(6.8)]
+    REV     ec. (6.7) no hallada en pp. [41, 42]   [Secciones~6-2--6-3, pp.~41--42, ecs.~(6.5)--(6.8)]
+    REV     ec. (6.8) no hallada en pp. [41, 42]   [Secciones~6-2--6-3, pp.~41--42, ecs.~(6.5)--(6.8)]
+------------------------------------------------------------------------------
+freitas2007plumerise  [AUSENTE]  sin archivo local
+    PENDIENTE  [Secciones~2--3, pp.~3387--3390, ecs.~(1)--(5) y figs.~2--4]
+    PENDIENTE  [pp.~3388 y~3392--3395, tabla~1, figs.~7--8 y secciones~5.1--5.2]
+------------------------------------------------------------------------------
+shumway2011  [LOCAL: texto; 606 págs. PDF; mapa de encabezados: 519 págs.; desplazamiento fijo: -13; encabezados discrepantes: 367]
+    OK      ec. (6.1) en p. [319]   [Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]
+    REV     ec. (6.2) no hallada en pp. [319, 320]   [Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]
+    REV     ec. (6.3) no hallada en pp. [319, 320]   [Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]
+    REV     ec. (6.4) no hallada en pp. [319, 320]   [Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]
+    OK      sección 6.1 encabeza en p. [319]   [Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]
+    DOC     sección 1.2 en PDF [10, 16, 18]   [Secciones~1.2--1.3]
+    DOC     sección 1.3 en PDF [10, 24, 26]   [Secciones~1.2--1.3]
+    OK      sección 1.4 encabeza en p. [17]   [Sección~1.4, pp.~17--21]
+    OK      sección 1.5 encabeza en p. [22, 23, 27]   [Sección~1.5, pp.~22--24 y 27--28]
+    OK      sección 1.7 encabeza en p. [33, 35]   [Sección~1.7, pp.~33--35]
+    CERCA   sección 1.4 encabeza en la página impresa 17, 3 páginas antes de p. 20   [Secciones~1.4--1.5, pp.~20 y 24--25]
+    OK      sección 1.5 encabeza en p. [25]   [Secciones~1.4--1.5, pp.~20 y 24--25]
+    (solo páginas, figuras o tablas) [Apéndice~B.1, pp.~527--528]  -> pp. [527, 528]
+    OK      ec. (1.33) en p. [28]   [Sección~1.6, ec.~(1.33), p.~28]
+    OK      sección 1.6 encabeza en p. [28]   [Sección~1.6, ec.~(1.33), p.~28]
+    OK      ec. (1.34) en p. [29]   [Sección~1.6, pp.~28--30, ecs.~(1.34)--(1.35)]
+    OK      ec. (1.35) en p. [29]   [Sección~1.6, pp.~28--30, ecs.~(1.34)--(1.35)]
+    OK      sección 1.6 encabeza en p. [28, 29]   [Sección~1.6, pp.~28--30, ecs.~(1.34)--(1.35)]
+------------------------------------------------------------------------------
+brockwell2016  [LOCAL: texto; 428 págs. PDF; mapa de encabezados: 336 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    CERCA   sección 2.1 encabeza en la página impresa 39, 1 páginas antes de p. 40   [Sección~2.1, p.~40]
+    MAPA  [Sección~3.3.1, p.~91]  -> pp. [91] sin correspondencia con el PDF local
+    CERCA   sección 1.5.1 encabeza en la página impresa 21, 2 páginas antes de p. 23   [Secciones~1.5.1 y 10.2.1, pp.~23 y 314]
+    OK      sección 10.2.1 encabeza en p. [314]   [Secciones~1.5.1 y 10.2.1, pp.~23 y 314]
+    DOC     sección 1.3 en PDF [10, 16, 21]   [Sección~1.3]
+    OK      sección 8.2 encabeza en p. [232]   [Sección~8.2, pp.~232--234]
+    OK      sección 2.1 encabeza en p. [41]   [Sección~2.1, teorema~2.1.1, pp.~41--42]
+------------------------------------------------------------------------------
+durrett2019  [LOCAL: texto; 490 págs. PDF; mapa de encabezados: 478 págs.; desplazamiento fijo: -8; encabezados discrepantes: 0]
+    OK      sección 1.3 encabeza en p. [15]   [Secciones~1.3 y 1.7, pp.~15 y 38]
+    REV     sección 1.7 no hallada en ni antes de pp. [15, 38]   [Secciones~1.3 y 1.7, pp.~15 y 38]
+    DOC     sección 2.1 en PDF [5, 51, 53]   [Sección~2.1 y teorema A.3.1]
+    OK      sección 4.1 encabeza en p. [205, 207]   [Sección~4.1, pp.~205--207]
+    OK      sección 4.1.2 encabeza en p. [210]   [Sección~4.1.2, pp.~210--213]
+    OK      sección 4.1.3 encabeza en p. [214]   [Sección~4.1.3, teoremas~4.1.16--4.1.18, pp.~214--215]
+    (solo páginas, figuras o tablas) [Teorema~4.1.15, p.~213]  -> pp. [213]
+    OK      sección 6.1 encabeza en p. [331, 333]   [Sección~6.1, pp.~331--334]
+    OK      sección 6.2 encabeza en p. [335, 337]   [Sección~6.2, teorema~6.2.1 y ejercicio~6.2.1, pp.~335--339]
+    OK      sección 6.1 encabeza en p. [333]   [Secciones~6.1--6.2, pp.~333--335]
+    OK      sección 6.2 encabeza en p. [335]   [Secciones~6.1--6.2, pp.~333--335]
+    OK      sección 6.1 encabeza en p. [331, 333]   [Sección~6.1, pp.~331--333]
+------------------------------------------------------------------------------
+williams1991  [LOCAL: texto; 265 págs. PDF; mapa de encabezados: 118 págs.; desplazamiento fijo: -14; encabezados discrepantes: 0]
+    OK      sección 10.1 encabeza en p. [93]   [Secciones~10.1--10.2, p.~93]
+    OK      sección 10.2 encabeza en p. [93]   [Secciones~10.1--10.2, p.~93]
+    OK      sección 10.6 encabeza en p. [96]   [Sección~10.6, p.~96]
+    OK      sección 9.2 encabeza en p. [84]   [Sección~9.2, p.~84]
+------------------------------------------------------------------------------
+hsieh2023  [LOCAL: texto; 649 págs. PDF; mapa de encabezados: 607 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    OK      sección 11.6.1 encabeza en p. [402]   [Sección~11.6.1, pp.~402--403]
+------------------------------------------------------------------------------
+vonstorch1999  [LOCAL: texto; 495 págs. PDF; mapa de encabezados: 365 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    OK      sección 15.4 encabeza en p. [346]   [Sección~15.4, pp.~346--347]
+------------------------------------------------------------------------------
+brockwell1987  [LOCAL: OCR; 530 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    MAPA  [Sección~2.7, pp.~63--64, ecs.~(2.7.13)--(2.7.15)]  -> pp. [63, 64] sin correspondencia con el PDF local
+    MAPA  [Sección~2.7, pp.~64--65]  -> pp. [64, 65] sin correspondencia con el PDF local
+    MAPA  [Sección~2.7, ejemplo~2.7.1, pp.~64--65]  -> pp. [64, 65] sin correspondencia con el PDF local
+    (solo páginas, figuras o tablas) [Ejemplo~2.7.1, pp.~64--65]  -> pp. [64, 65]
+------------------------------------------------------------------------------
+boydvandenberghe2004  [LOCAL: texto; 714 págs. PDF; mapa de encabezados: 643 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    (solo páginas, figuras o tablas) [Apéndice~A.5.4, p.~649]  -> pp. [649]
+------------------------------------------------------------------------------
+hamilton1994  [LOCAL: OCR; 813 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    MAPA  [Sección~3.1, pp.~46--47]  -> pp. [46, 47] sin correspondencia con el PDF local
+------------------------------------------------------------------------------
+lim2020tft  [LOCAL: texto; 27 págs. PDF; mapa de encabezados: 24 págs.; desplazamiento fijo: 0; encabezados discrepantes: 0]
+    DOC     sección 3 en PDF [3, 5, 6]   [\S\S~3--5]
+    DOC     sección 5 en PDF [5, 7, 12]   [\S\S~3--5]
+    OK      sección 2 encabeza en p. [6]   [\S\S~2--3, pp.~4--6]
+    OK      sección 3 encabeza en p. [5, 6]   [\S\S~2--3, pp.~4--6]
+    OK      ec. (1) en p. [5]   [Sección~3, ec.~(1), pp.~5--6 de la versión consultada]
+    OK      sección 3 encabeza en p. [5, 6]   [Sección~3, ec.~(1), pp.~5--6 de la versión consultada]
+    CERCA   sección 2 encabeza en la página impresa 3, 1 páginas antes de p. 4   [Sección~2, p.~4 de la versión consultada]
+------------------------------------------------------------------------------
+gneiting2010point  [LOCAL: texto; 38 págs. PDF; mapa de encabezados: 31 págs.; desplazamiento fijo: 0; encabezados discrepantes: 0]
+    OK      sección 3.3 encabeza en p. [21]   [Sección~3.3, p.~21 de la versión consultada]
+    OK      ec. (5) en p. [10]   [Sección~2.1, ecs.~(5)--(6), pp.~10--11 de la versión consultada]
+    OK      ec. (6) en p. [10, 11]   [Sección~2.1, ecs.~(5)--(6), pp.~10--11 de la versión consultada]
+    OK      sección 2.1 encabeza en p. [10]   [Sección~2.1, ecs.~(5)--(6), pp.~10--11 de la versión consultada]
+    OK      ec. (24) en p. [21]   [Sección~3.3, ec.~(24), p.~21 de la versión consultada]
+    OK      sección 3.3 encabeza en p. [21]   [Sección~3.3, ec.~(24), p.~21 de la versión consultada]
+------------------------------------------------------------------------------
+wilks2006  [LOCAL: texto; 649 págs. PDF; mapa de encabezados: 573 págs.; desplazamiento fijo: -19; encabezados discrepantes: 0]
+    OK      ec. (7.61a) en p. [322]   [Sección~7.8.1, p.~322, ecs.~(7.61a)--(7.61b)]
+    OK      ec. (7.61b) en p. [322]   [Sección~7.8.1, p.~322, ecs.~(7.61a)--(7.61b)]
+    CERCA   sección 7.8.1 encabeza en la página impresa 321, 1 páginas antes de p. 322   [Sección~7.8.1, p.~322, ecs.~(7.61a)--(7.61b)]
+    OK      ec. (7.34) en p. [284]   [Sección~7.4.2, p.~284, ec.~(7.34)]
+    OK      sección 7.4.2 encabeza en p. [284]   [Sección~7.4.2, p.~284, ec.~(7.34)]
+    OK      ec. (7.50a) en p. [302]   [Sección~7.5.1, pp.~302--303, ecs.~(7.50a)--(7.50b)]
+    OK      ec. (7.50b) en p. [302]   [Sección~7.5.1, pp.~302--303, ecs.~(7.50a)--(7.50b)]
+    OK      sección 7.5.1 encabeza en p. [302]   [Sección~7.5.1, pp.~302--303, ecs.~(7.50a)--(7.50b)]
+    OK      ec. (5.12) en p. [144]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    REV     ec. (5.13) no hallada en pp. [144, 363, 364]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      ec. (8.36) en p. [363]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      ec. (8.37) en p. [363]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      ec. (8.38) en p. [364]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      ec. (8.39) en p. [364]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      ec. (8.40) en p. [364]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      ec. (8.41) en p. [364]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    CERCA   sección 5.2.4 encabeza en la página impresa 143, 1 páginas antes de p. 144   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      sección 8.3.5 encabeza en p. [363]   [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    OK      ec. (8.40) en p. [364]   [p.~364, ec.~(8.40)]
+    OK      sección 7.1.4 encabeza en p. [259]   [Sección~7.1.4, p.~259]
+    (solo páginas, figuras o tablas) [p.~286]  -> pp. [286]
+------------------------------------------------------------------------------
+gneitingraftery2007  [LOCAL: texto; 20 págs. PDF; mapa de encabezados: 17 págs.; desplazamiento fijo: 358; encabezados discrepantes: 0]
+    OK      ec. (6) en p. [361]   [Secciones~2.1--2.2, pp.~360--361, ecs.~(6)--(7)]
+    OK      ec. (7) en p. [361]   [Secciones~2.1--2.2, pp.~360--361, ecs.~(6)--(7)]
+    OK      sección 2.1 encabeza en p. [360]   [Secciones~2.1--2.2, pp.~360--361, ecs.~(6)--(7)]
+    OK      sección 2.2 encabeza en p. [361]   [Secciones~2.1--2.2, pp.~360--361, ecs.~(6)--(7)]
+    CERCA   sección 3.1 encabeza en la página impresa 362, 1 páginas antes de p. 363   [Sección~3.1, ej.~1 y tabla~1, pp.~363 y 365]
+    OK      ec. (19) en p. [365]   [Secciones~2.1 y 4.1, ec.~(19), pp.~360 y 365]
+    OK      sección 2.1 encabeza en p. [360]   [Secciones~2.1 y 4.1, ec.~(19), pp.~360 y 365]
+    OK      sección 4.1 encabeza en p. [365]   [Secciones~2.1 y 4.1, ec.~(19), pp.~360 y 365]
+    OK      ec. (20) en p. [367]   [Sección~4.2, pp.~366--367, ecs.~(20)--(21)]
+    OK      ec. (21) en p. [367]   [Sección~4.2, pp.~366--367, ecs.~(20)--(21)]
+    OK      sección 4.2 encabeza en p. [366]   [Sección~4.2, pp.~366--367, ecs.~(20)--(21)]
+    OK      ec. (42) en p. [370]   [Sección~6.1, p.~370, ec.~(42)]
+    OK      sección 6.1 encabeza en p. [370]   [Sección~6.1, p.~370, ec.~(42)]
+------------------------------------------------------------------------------
+hastie2009c3  [LOCAL: texto; 764 págs. PDF; mapa de encabezados: 623 págs.; desplazamiento fijo: -19; encabezados discrepantes: 1]
+    OK      sección 9.2.2 encabeza en p. [307]   [\S\S~9.2.2--9.2.3, pp.~307--310]
+    OK      sección 9.2.3 encabeza en p. [308]   [\S\S~9.2.2--9.2.3, pp.~307--310]
+    OK      sección 9.2.2 encabeza en p. [307]   [\S~9.2.2, pp.~307--308]
+    OK      sección 8.7 encabeza en p. [282, 283]   [\S\S~8.7 y 15.2, pp.~282--283 y 587--588]
+    OK      sección 15.2 encabeza en p. [587]   [\S\S~8.7 y 15.2, pp.~282--283 y 587--588]
+    CERCA   sección 15.2 encabeza en la página impresa 587, 1 páginas antes de p. 588   [\S\S~15.2 y 15.4.1, pp.~588 y 597--598]
+    OK      sección 15.4.1 encabeza en p. [597]   [\S\S~15.2 y 15.4.1, pp.~588 y 597--598]
+    OK      sección 7.2 encabeza en p. [219, 221]   [Secciones~7.2 y 7.4, pp.~219--222 y 228--229]
+    OK      sección 7.4 encabeza en p. [228, 229]   [Secciones~7.2 y 7.4, pp.~219--222 y 228--229]
+    OK      ec. (7.9) en p. [223]   [Sección~7.3, ec.~(7.9), p.~223]
+    OK      sección 7.3 encabeza en p. [223]   [Sección~7.3, ec.~(7.9), p.~223]
+    OK      ec. (3.41) en p. [63, 64]   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    OK      ec. (3.42) en p. [63, 64]   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    OK      ec. (3.43) en p. [64]   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    OK      ec. (3.44) en p. [64]   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    OK      ec. (3.45) en p. [64, 66]   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    OK      ec. (3.46) en p. [66]   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    OK      ec. (3.47) en p. [66]   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    CERCA   sección 3.4.1 encabeza en la página impresa 61, 2 páginas antes de p. 63   [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+------------------------------------------------------------------------------
+breiman2001rf  [LOCAL: texto; 28 págs. PDF; mapa de encabezados: 26 págs.; desplazamiento fijo: 4; encabezados discrepantes: 0]
+    CERCA   sección 1.1 encabeza en la página impresa 5, 1 páginas antes de p. 6   [\S\S~1.1, 4 y 11, pp.~6, 11--12 y 25--26]
+    OK      sección 4 encabeza en p. [11, 12]   [\S\S~1.1, 4 y 11, pp.~6, 11--12 y 25--26]
+    OK      sección 11 encabeza en p. [11, 12, 25]   [\S\S~1.1, 4 y 11, pp.~6, 11--12 y 25--26]
+    OK      sección 3.1 encabeza en p. [11]   [\S~3.1, p.~11]
+------------------------------------------------------------------------------
+friedman2001gbm  [LOCAL: texto; 44 págs. PDF; mapa de encabezados: 44 págs.; desplazamiento fijo: 1188; encabezados discrepantes: 0]
+    OK      sección 2 encabeza en p. [1191, 1193, 1194]   [\S\S~2--4 y 5, pp.~1191--1196 y 1203]
+    OK      sección 4 encabeza en p. [1194]   [\S\S~2--4 y 5, pp.~1191--1196 y 1203]
+    OK      sección 5 encabeza en p. [1203]   [\S\S~2--4 y 5, pp.~1191--1196 y 1203]
+    OK      sección 4.1 encabeza en p. [1194]   [\S\S~4.1--4.2, pp.~1194--1196]
+    OK      sección 4.2 encabeza en p. [1194]   [\S\S~4.1--4.2, pp.~1194--1196]
+------------------------------------------------------------------------------
+chen2016xgboost  [LOCAL: texto; 13 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    REV     ec. (1) no hallada en pp. []   [\S\S~2.1--2.3, ecs.~(1)--(7)]
+    REV     ec. (7) no hallada en pp. []   [\S\S~2.1--2.3, ecs.~(1)--(7)]
+    DOC     sección 2.1 en PDF [2]   [\S\S~2.1--2.3, ecs.~(1)--(7)]
+    DOC     sección 2.3 en PDF [3]   [\S\S~2.1--2.3, ecs.~(1)--(7)]
+------------------------------------------------------------------------------
+goodfellow2016c5  [LOCAL: texto; 801 págs. PDF; mapa de encabezados: 728 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 10.2 en PDF [6, 394]   [\S\S~10.2 y 10.7]
+    DOC     sección 10.7 en PDF [6, 417]   [\S\S~10.2 y 10.7]
+    DOC     sección 10.10 en PDF [6, 424]   [\S~10.10]
+------------------------------------------------------------------------------
+prince2023c5  [LOCAL: texto; 541 págs. PDF; mapa de encabezados: 497 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 7 en PDF [5, 6, 21]   [cap.~7]
+------------------------------------------------------------------------------
+cho2014c5  [AUSENTE]  sin archivo local
+    PENDIENTE  [\S~2.3, ecs.~(5)--(8)]
+------------------------------------------------------------------------------
+bai2018c5  [LOCAL: texto; 14 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3.2 en PDF [3]   [\S\S~3.2--3.4]
+    DOC     sección 3.4 en PDF [4]   [\S\S~3.2--3.4]
+------------------------------------------------------------------------------
+bahdanau2015c5  [LOCAL: texto; 15 págs. PDF; mapa de encabezados: 14 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3.1 en PDF [3]   [\S~3.1]
+------------------------------------------------------------------------------
+vaswani2017c5  [LOCAL: texto; 11 págs. PDF; mapa de encabezados: 8 págs.; desplazamiento fijo: 0; encabezados discrepantes: 0]
+    DOC     sección 3.2.1 en PDF [3]   [\S~3.2.1]
+    DOC     sección 3.1 en PDF [2]   [\S\S~3.1--3.2]
+    DOC     sección 3.2 en PDF [3]   [\S\S~3.1--3.2]
+    OK      sección 3.2.2 encabeza en p. [4]   [\S~3.2.2, pp.~4--5]
+    DOC     sección 3.1 en PDF [2]   [\S~3.1]
+------------------------------------------------------------------------------
+nie2023c5  [LOCAL: texto; 24 págs. PDF; mapa de encabezados: 20 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3.1 en PDF [3]   [\S~3.1]
+------------------------------------------------------------------------------
+liu2024c5  [LOCAL: texto; 29 págs. PDF; mapa de encabezados: 18 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3.1 en PDF [3]   [\S~3.1]
+------------------------------------------------------------------------------
+kim2022c5  [LOCAL: texto; 25 págs. PDF; mapa de encabezados: 21 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3 en PDF [3, 12, 21]   [\S~3 y apéndice A.8]
+------------------------------------------------------------------------------
+ba2016c5  [AUSENTE]  sin archivo local
+    PENDIENTE  [\S~3]
+------------------------------------------------------------------------------
+xiong2020c5  [AUSENTE]  sin archivo local
+    PENDIENTE  [\S\S~2--3]
+------------------------------------------------------------------------------
+PanYang2010  [LOCAL: texto; 15 págs. PDF; mapa de encabezados: 10 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 2.2 en PDF [2]   [seccs.~2.2--2.3]
+    DOC     sección 2.3 en PDF [3]   [seccs.~2.2--2.3]
+------------------------------------------------------------------------------
+Hu2022LoRA  [LOCAL: texto; 13 págs. PDF; mapa de encabezados: 12 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 4.1 en PDF [4]   [secc.~4.1]
+------------------------------------------------------------------------------
+Ansari2024Chronos  [LOCAL: OCR; 172 págs. PDF; mapa de encabezados: 36 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3.1 en PDF [5]   [secc.~3.1]
+    DOC     sección 3.2 en PDF [6]   [seccs.~3.2--3.3]
+    DOC     sección 3.3 en PDF [6]   [seccs.~3.2--3.3]
+    DOC     sección 3.1 en PDF [5]   [seccs.~3.1--3.3]
+    DOC     sección 3.3 en PDF [6]   [seccs.~3.1--3.3]
+------------------------------------------------------------------------------
+Ansari2025Chronos2  [LOCAL: texto; 31 págs. PDF; mapa de encabezados: 30 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3.1 en PDF [4, 9, 24]   [seccs.~3.1--3.4]
+    DOC     sección 3.4 en PDF [6, 30]   [seccs.~3.1--3.4]
+------------------------------------------------------------------------------
+Das2024TimesFM  [LOCAL: texto; 20 págs. PDF; mapa de encabezados: 18 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 4 en PDF [2, 4, 5]   [seccs.~4--5]
+    DOC     sección 5 en PDF [5, 6]   [seccs.~4--5]
+------------------------------------------------------------------------------
+Woo2024Moirai  [LOCAL: texto; 25 págs. PDF; mapa de encabezados: 22 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3.1 en PDF [3]   [secc.~3.1]
+------------------------------------------------------------------------------
+Ekambaram2024TTM  [LOCAL: texto; 35 págs. PDF; mapa de encabezados: 29 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 2 en PDF [2, 3, 7]   [seccs.~2--3]
+    DOC     sección 3 en PDF [2, 3, 4]   [seccs.~2--3]
+------------------------------------------------------------------------------
+Goswami2024MOMENT  [LOCAL: texto; 38 págs. PDF; mapa de encabezados: 31 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3 en PDF [3, 8, 20]   [secc.~3]
+------------------------------------------------------------------------------
+reichstein2019c7  [LOCAL: texto; 10 págs. PDF; mapa de encabezados: 0 págs.; desplazamiento fijo: 194; encabezados discrepantes: 0]
+    (solo páginas, figuras o tablas) [pp.~200--202]  -> pp. [200, 201, 202]
+------------------------------------------------------------------------------
+menut2021c7  [AUSENTE]  sin archivo local
+    PENDIENTE  [pp.~6784, 6805]
+------------------------------------------------------------------------------
+glahnlowry1972c7  [AUSENTE]  sin archivo local
+    PENDIENTE  [pp.~1203--1205]
+------------------------------------------------------------------------------
+willard2023c7  [LOCAL: texto; 35 págs. PDF; mapa de encabezados: 34 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 2.3 en PDF [4, 6]   [seccs.~2.3--2.6 y 3.1--3.3]
+    DOC     sección 2.6 en PDF [4, 7]   [seccs.~2.3--2.6 y 3.1--3.3]
+    DOC     sección 3.1 en PDF [11]   [seccs.~2.3--2.6 y 3.1--3.3]
+    DOC     sección 3.3 en PDF [15]   [seccs.~2.3--2.6 y 3.1--3.3]
+------------------------------------------------------------------------------
+raissi2019c7  [LOCAL: texto; 22 págs. PDF; mapa de encabezados: 20 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 2 en PDF [2, 6, 8]   [seccs.~2--4]
+    DOC     sección 4 en PDF [7, 11, 15]   [seccs.~2--4]
+------------------------------------------------------------------------------
+tashman2000c7  [LOCAL: texto; 14 págs. PDF; mapa de encabezados: 7 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 4.1 en PDF [4, 5]   [seccs.~4.1--4.4]
+    DOC     sección 4.4 en PDF [5]   [seccs.~4.1--4.4]
+------------------------------------------------------------------------------
+bergmeir2018c7  [LOCAL: texto; 18 págs. PDF; mapa de encabezados: 16 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 3 en PDF [3, 4, 14]   [secc.~3]
+------------------------------------------------------------------------------
+dieboldmariano1995c7  [LOCAL: texto; 12 págs. PDF; mapa de encabezados: 5 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 1.1 en PDF [3]   [secc.~1.1]
+------------------------------------------------------------------------------
+lerch2017c7  [LOCAL: texto; 22 págs. PDF; mapa de encabezados: 20 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 2 en PDF [2, 3, 4]   [secc.~2]
+------------------------------------------------------------------------------
+thorarinschuhen2018c7  [AUSENTE]  sin archivo local
+    PENDIENTE  [secc.~6.2]
+------------------------------------------------------------------------------
+shmueli2010c7  [LOCAL: texto; 22 págs. PDF; mapa de encabezados: 15 págs.; desplazamiento fijo: ninguno; encabezados discrepantes: 0]
+    DOC     sección 1 en PDF [1, 4, 18]   [seccs.~1--2]
+    DOC     sección 2 en PDF [4, 5, 6]   [seccs.~1--2]
+------------------------------------------------------------------------------
+strobl2008c7  [AUSENTE]  sin archivo local
+    PENDIENTE  [seccs.~2.3--2.5]
+==============================================================================
+Resumen por fuente (elementos comprobados: ecuaciones y secciones)
+==============================================================================
+  seinfeld2016               OK  105  OK-OCR  11  CERCA   4  DOC   5  REV   3  MAPA  0   (48 localizadores)  texto
+  vallero2008                OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 7 localizadores)  texto
+  usepa2025appL              OK    0  OK-OCR   0  CERCA   0  DOC   4  REV   1  MAPA  0   ( 2 localizadores)  texto
+  usepa2016fr                OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  texto
+  finlaysonpitts2000         OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 4 localizadores)  texto
+  wmo2016aerosol             OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 4 localizadores)  texto
+  usepa1999io13              OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 2 localizadores)  texto
+  holton2004                 OK   87  OK-OCR   0  CERCA   2  DOC   0  REV   0  MAPA  0   (26 localizadores)  texto
+  jacobson2005               OK   39  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 7 localizadores)  texto
+  wallacehobbs2006           OK   34  OK-OCR   0  CERCA   1  DOC   1  REV   0  MAPA  0   (17 localizadores)  texto
+  stull1988                  OK   18  OK-OCR   1  CERCA   1  DOC   0  REV   5  MAPA  0   (20 localizadores)  texto
+  vera2006salljex            OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  texto
+  wangfu2004sallj            OK    1  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 2 localizadores)  texto
+  insel2010andes             OK    0  OK-OCR   0  CERCA   0  DOC   3  REV   0  MAPA  0   ( 2 localizadores)  texto
+  aluie2013                  OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 2 localizadores)  AUSENTE
+  hanna1982dispersion        OK    8  OK-OCR   2  CERCA   0  DOC   0  REV   6  MAPA  0   ( 7 localizadores)  texto
+  freitas2007plumerise       OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 2 localizadores)  AUSENTE
+  shumway2011                OK   11  OK-OCR   0  CERCA   1  DOC   2  REV   3  MAPA  0   ( 9 localizadores)  texto
+  brockwell2016              OK    3  OK-OCR   0  CERCA   2  DOC   1  REV   0  MAPA  1   ( 6 localizadores)  texto
+  durrett2019                OK    9  OK-OCR   0  CERCA   0  DOC   1  REV   1  MAPA  0   (10 localizadores)  texto
+  williams1991               OK    4  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 3 localizadores)  texto
+  hsieh2023                  OK    1  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  texto
+  vonstorch1999              OK    1  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  texto
+  brockwell1987              OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  3   ( 4 localizadores)  OCR
+  boydvandenberghe2004       OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  texto
+  hamilton1994               OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  1   ( 1 localizadores)  OCR
+  lim2020tft                 OK    4  OK-OCR   0  CERCA   1  DOC   2  REV   0  MAPA  0   ( 4 localizadores)  texto
+  gneiting2010point          OK    6  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 3 localizadores)  texto
+  wilks2006                  OK   17  OK-OCR   0  CERCA   2  DOC   0  REV   1  MAPA  0   ( 7 localizadores)  texto
+  gneitingraftery2007        OK   12  OK-OCR   0  CERCA   1  DOC   0  REV   0  MAPA  0   ( 5 localizadores)  texto
+  hastie2009c3               OK   17  OK-OCR   0  CERCA   2  DOC   0  REV   0  MAPA  0   ( 7 localizadores)  texto
+  breiman2001rf              OK    3  OK-OCR   0  CERCA   1  DOC   0  REV   0  MAPA  0   ( 2 localizadores)  texto
+  friedman2001gbm            OK    5  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 2 localizadores)  texto
+  chen2016xgboost            OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   2  MAPA  0   ( 1 localizadores)  texto
+  goodfellow2016c5           OK    0  OK-OCR   0  CERCA   0  DOC   3  REV   0  MAPA  0   ( 2 localizadores)  texto
+  prince2023c5               OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  cho2014c5                  OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  AUSENTE
+  bai2018c5                  OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  bahdanau2015c5             OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  vaswani2017c5              OK    1  OK-OCR   0  CERCA   0  DOC   4  REV   0  MAPA  0   ( 4 localizadores)  texto
+  nie2023c5                  OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  liu2024c5                  OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  kim2022c5                  OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  ba2016c5                   OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  AUSENTE
+  xiong2020c5                OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  AUSENTE
+  PanYang2010                OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  Hu2022LoRA                 OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  Ansari2024Chronos          OK    0  OK-OCR   0  CERCA   0  DOC   5  REV   0  MAPA  0   ( 3 localizadores)  OCR
+  Ansari2025Chronos2         OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  Das2024TimesFM             OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  Woo2024Moirai              OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  Ekambaram2024TTM           OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  Goswami2024MOMENT          OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  reichstein2019c7           OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  texto
+  menut2021c7                OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  AUSENTE
+  glahnlowry1972c7           OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  AUSENTE
+  willard2023c7              OK    0  OK-OCR   0  CERCA   0  DOC   4  REV   0  MAPA  0   ( 1 localizadores)  texto
+  raissi2019c7               OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  tashman2000c7              OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  bergmeir2018c7             OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  dieboldmariano1995c7       OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  lerch2017c7                OK    0  OK-OCR   0  CERCA   0  DOC   1  REV   0  MAPA  0   ( 1 localizadores)  texto
+  thorarinschuhen2018c7      OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  AUSENTE
+  shmueli2010c7              OK    0  OK-OCR   0  CERCA   0  DOC   2  REV   0  MAPA  0   ( 1 localizadores)  texto
+  strobl2008c7               OK    0  OK-OCR   0  CERCA   0  DOC   0  REV   0  MAPA  0   ( 1 localizadores)  AUSENTE
+  TOTAL                      OK  386  OK-OCR  14  CERCA  18  DOC  66  REV  22  MAPA  5  PENDIENTE 11

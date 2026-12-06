@@ -1,0 +1,198 @@
+==============================================================================
+1. Archivos examinados
+==============================================================================
+  02_aprendizaje_profundo_secuencial.tex             130 líneas    21272 caracteres
+  02_aprendizaje_supervisado_ensambles.tex           153 líneas    22678 caracteres
+  02_fundamentos_probabilisticos_pronostico.tex      378 líneas    56930 caracteres
+  02_generalizacion_modelos_referencia.tex           140 líneas    19267 caracteres
+  02_integracion_validacion.tex                      169 líneas    33611 caracteres
+  02_marco_teorico.tex                              1670 líneas   284275 caracteres
+  02_preentrenamiento_transferencia.tex              149 líneas    26996 caracteres
+  02_procesos_estocasticos.tex                       312 líneas    43122 caracteres
+  Total capítulo 2: 3101 líneas, 508151 caracteres
+
+==============================================================================
+2. Etiquetas y referencias cruzadas (todos los capítulos)
+==============================================================================
+  Etiquetas definidas en capitulos/*.tex: 256
+  Etiquetas duplicadas: 0 
+  Claves referenciadas distintas: 147; referencias totales: 284
+  Referencias sin etiqueta definida: 0 
+  Etiquetas definidas y nunca referenciadas: 109
+    de sección/subsección: 7 -> ['sec:aprendizaje_series_temporales', 'subsec:aprendizaje_supervisado_ensambles', 'subsec:c3_generalizacion_referencias', 'sec:c7_integracion_validacion', 'cap:marco_teorico', 'subsec:c6_transferencia', 'sec:fundamentos_pronostico']
+    de ecuación: 102
+    de figura/tabla: 0 -> []
+    otras: 0
+
+==============================================================================
+3. Numeración de ecuaciones (capitulos/02_marco_teorico.aux)
+==============================================================================
+  Ecuaciones con etiqueta en el aux: 214
+  Secuencia: (2.1) a (2.214)
+  Continua desde 2.1: True; números ausentes: []; repetidos: []
+  Entornos equation en las fuentes: 212; bloques aligned internos: 63
+
+==============================================================================
+4. Referencias numéricas escritas a mano del tipo (2.nnn)
+==============================================================================
+  02_generalizacion_modelos_referencia.tex:34  (2.156)
+  02_marco_teorico.tex:619  (2.1)
+  02_marco_teorico.tex:631  (2.30)
+  02_marco_teorico.tex:631  (2.31)
+  02_marco_teorico.tex:639  (2.32)
+  02_marco_teorico.tex:657  (2.33)
+  02_marco_teorico.tex:657  (2.34)
+  02_marco_teorico.tex:725  (2.37)
+  02_marco_teorico.tex:725  (2.42)
+  02_marco_teorico.tex:744  (2.43)
+  02_marco_teorico.tex:744  (2.46)
+  02_marco_teorico.tex:756  (2.47)
+  02_marco_teorico.tex:756  (2.49)
+  02_marco_teorico.tex:767  (2.49)
+  02_marco_teorico.tex:767  (2.52)
+  02_marco_teorico.tex:873  (2.5)
+  02_marco_teorico.tex:873  (2.8)
+  02_marco_teorico.tex:886  (2.23)
+  Total: 18
+  Nota: los números (a.b) entre paréntesis que citan ecuaciones de libros se excluyeron
+  automáticamente salvo coincidencia casual con una ecuación propia.
+
+==============================================================================
+5. Figuras y tablas
+==============================================================================
+  \includegraphics en el capítulo 2: 27
+    OK  figuras/fig_c5_soporte_mascara.pdf  ['02_aprendizaje_profundo_secuencial.tex']
+    OK  figuras/fig_c4_arbol_potenciacion.pdf  ['02_aprendizaje_supervisado_ensambles.tex']
+    OK  figuras/fig_02_relojes_pronostico.pdf  ['02_fundamentos_probabilisticos_pronostico.tex']
+    OK  figuras/fig_02_marginales_acoplamientos.pdf  ['02_fundamentos_probabilisticos_pronostico.tex']
+    OK  figuras/fig_02_perdidas_decisiones.pdf  ['02_fundamentos_probabilisticos_pronostico.tex']
+    OK  figuras/fig_02_representaciones_crps.pdf  ['02_fundamentos_probabilisticos_pronostico.tex']
+    OK  figuras/fig_c3_riesgo_dependencia.pdf  ['02_generalizacion_modelos_referencia.tex']
+    OK  figuras/fig_c3_caja_observacion.pdf  ['02_generalizacion_modelos_referencia.tex']
+    OK  figuras/fig_c7_riesgos_informacion.pdf  ['02_integracion_validacion.tex']
+    OK  figuras/fig_02_conservacion_masa.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_escalas_seinfeld.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_promediado_temporal.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_modos_aerosol_seinfeld.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_velocidad_sedimentacion.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_higroscopicidad_seinfeld.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_seleccion_granulometrica.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_estabilidad_vertical.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_balances_viento.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_flujo_turbulento.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_ciclo_capa_limite.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_caja_mezcla_aerosol.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_curvas_flujo.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_dispersion_taylor.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_02_solapamiento_vertical.pdf  ['02_marco_teorico.tex']
+    OK  figuras/fig_c6_cuantizacion.pdf  ['02_preentrenamiento_transferencia.tex']
+    OK  figuras/fig_02_dependencia_temporal.pdf  ['02_procesos_estocasticos.tex']
+    OK  figuras/fig_02_prediccion_afin_condicional.pdf  ['02_procesos_estocasticos.tex']
+  Archivos PDF en figuras/: 27
+  Entornos figure: 27; table: 3
+
+==============================================================================
+6. Variantes de notación para PM2.5 en el capítulo 2
+==============================================================================
+  \text{PM}_{2{,}5}       23   (aprendizaje_supervisado_ensambles.tex:1, fundamentos_probabilisticos_pronostico.tex:1, marco_teorico.tex:21)
+  \mathrm{PM}_{2{,}5}      1   (generalizacion_modelos_referencia.tex:1)
+  \mathrm{PM}_{2,5}        1   (integracion_validacion.tex:1)
+  PM$_{2{,}5}$             2   (aprendizaje_profundo_secuencial.tex:2)
+  PM$_{2,5}$               2   (preentrenamiento_transferencia.tex:2)
+  Total de ocurrencias: 29
+  Ocurrencias que no usan \text{PM}_{2{,}5} (archivo:línea, contexto):
+    aprendizaje_profundo_secuencial.tex:126  PM$_{2{,}5}$ requiere 
+    aprendizaje_profundo_secuencial.tex:130  PM$_{2{,}5}$, el desem
+    aprendizaje_supervisado_ensambles.tex:8  PM}_{2{,}5}$, primero 
+    fundamentos_probabilisticos_pronostico.tex:378  PM}_{2{,}5}$ antes de 
+    generalizacion_modelos_referencia.tex:7  PM}_{2{,}5}\), interes
+    integracion_validacion.tex:4  PM}_{2,5}\). Su utilid
+    marco_teorico.tex:130  PM}_{2{,}5}$ de seis h
+    marco_teorico.tex:135  PM}_{2{,}5}$]{Efecto d
+    marco_teorico.tex:135  PM}_{2{,}5}$ a lo larg
+    marco_teorico.tex:143  PM}_{2{,}5}$, no guard
+    marco_teorico.tex:195  PM}_{2{,}5}$ o el $\te
+    marco_teorico.tex:195  PM}_{10}$, no aíslan e
+    marco_teorico.tex:435  PM}_{2{,}5}$ ideal. Un
+    marco_teorico.tex:435  PM}_{2{,}5}}^{\text{id
+    marco_teorico.tex:435  PM}_{2{,}5}}^{\text{se
+    marco_teorico.tex:459  PM}},
+    marco_teorico.tex:461  PM}}.
+    marco_teorico.tex:466  PM}}}{\mathrm{d}t}
+    marco_teorico.tex:467  PM,ent}}-F_{\text{PM,s
+    marco_teorico.tex:467  PM,sal}})+E_{\text{PM}
+    marco_teorico.tex:467  PM}}+G_{\text{PM}}
+    marco_teorico.tex:467  PM}}
+    marco_teorico.tex:468  PM,s}}+D_{\text{PM,h}}
+    marco_teorico.tex:468  PM,h}}).
+    marco_teorico.tex:473  PM}_{2{,}5}$, el corte
+    marco_teorico.tex:490  PM}_{2{,}5}}^{\text{id
+    marco_teorico.tex:490  PM}_{2{,}5}}^{\text{se
+    marco_teorico.tex:490  PM}_{2{,}5}$ no basta 
+    marco_teorico.tex:539  PM}_{2{,}5}}^{\text{se
+    marco_teorico.tex:546  PM}_{2{,}5}}^{\text{se
+    marco_teorico.tex:554  PM}_{2{,}5}}^{\text{se
+    marco_teorico.tex:555  PM}_{2{,}5}}^{\text{se
+    marco_teorico.tex:867  PM}_{2{,}5}$, la estra
+    marco_teorico.tex:998  PM}_{2{,}5}$ en un rec
+    marco_teorico.tex:1555  PM}_{2{,}5}$ también s
+    marco_teorico.tex:1657  PM}_{2{,}5}$ depende a
+    marco_teorico.tex:1659  PM}_{2{,}5}$, estos me
+    preentrenamiento_transferencia.tex:4  PM$_{2,5}$, interesa d
+    preentrenamiento_transferencia.tex:135  PM$_{2,5}$, los episod
+
+==============================================================================
+7. Espaciado antes del signo de porcentaje en el capítulo 2
+==============================================================================
+  ~\%         15   (marco_teorico.tex:15)
+  \,\%         2   (marco_teorico.tex:2)
+  total \%    18   (marco_teorico.tex:17, preentrenamiento_transferencia.tex:1)
+  Sin espacio antes: 1
+    sin espacio: preentrenamiento_transferencia.tex:112  ...hot} del artículo usa entre el 5 y el 10\% de...
+
+==============================================================================
+8. Delimitadores matemáticos y órdenes de cita por archivo
+==============================================================================
+  aprendizaje_profundo_secuencial.tex            $..$: 138  \(..\):   0  \[..\]: 0  citas: 16 {'parencite': 14, 'parencites': 2}
+  aprendizaje_supervisado_ensambles.tex          $..$: 124  \(..\):   0  \[..\]: 0  citas: 10 {'parencite': 10}
+  fundamentos_probabilisticos_pronostico.tex     $..$: 520  \(..\):   2  \[..\]: 1  citas: 16 {'cite': 14, 'cites': 2}
+  generalizacion_modelos_referencia.tex          $..$:   0  \(..\): 120  \[..\]: 2  citas:  8 {'cite': 8}
+  integracion_validacion.tex                     $..$:   0  \(..\): 247  \[..\]: 6  citas: 15 {'parencite': 12, 'textcite': 3}
+  marco_teorico.tex                              $..$:1479  \(..\):   0  \[..\]: 2  citas:246 {'cite': 233, 'cites': 13}
+  preentrenamiento_transferencia.tex             $..$:   2  \(..\): 126  \[..\]: 0  citas: 11 {'textcite': 3, 'parencite': 8}
+  procesos_estocasticos.tex                      $..$: 357  \(..\):   0  \[..\]: 1  citas: 26 {'cites': 4, 'cite': 22}
+
+==============================================================================
+9. Citas consecutivas no agrupadas en el capítulo 2
+==============================================================================
+  fundamentos_probabilisticos_pronostico.tex:203  } \cite[Sección~3.3, ec.~(24), p.~21 de la versión consultada]{
+  marco_teorico.tex:619  } \cite[Sección~3.1, pp.~63--65, ecs.~(3.5), (3.12) y (3.13)]{
+  marco_teorico.tex:756  } \cite[p.~106, ec.~(3.114)]{
+  marco_teorico.tex:831  } \cite[Sección~16.3.2, pp.~671--673]{
+  marco_teorico.tex:854  } \cite[pp.~676--677, ecs.~(16.66)--(16.73)]{
+  marco_teorico.tex:1415  } \cite[Sección~5-2, pp.~37--38, ec.~(5.10)]{
+  Total: 6
+
+==============================================================================
+10. Cobertura de la bibliografía
+==============================================================================
+  Entradas en referencias.bib: 71; claves duplicadas: []
+  Claves citadas en capitulos/*.tex: 71
+  Citadas y ausentes en .bib: []
+  En .bib y nunca citadas: []
+  Citadas solo fuera del capítulo 2: []
+  Tipos de entrada: {'book': 21, 'legislation': 2, 'report': 4, 'article': 24, 'online': 6, 'inproceedings': 13, 'incollection': 1}
+  Entradas sin campos básicos: [('lim2020tft', ['url']), ('gneiting2010point', ['url']), ('chen2016xgboost', ['url']), ('prince2023c5', ['publisher']), ('bai2018c5', ['url']), ('ba2016c5', ['url'])]
+
+==============================================================================
+11. Términos de dependencia temporal en el capítulo 2 (ocurrencias)
+==============================================================================
+  desfase        38
+  rezago          1
+  retardo         4
+  rezag           2
+  lag            10
+  horizonte      41
+  ventana        48
+  erg[oó]dic     26
+  estacionar     44

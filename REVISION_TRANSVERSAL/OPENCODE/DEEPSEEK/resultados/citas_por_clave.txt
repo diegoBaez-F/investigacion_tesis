@@ -1,0 +1,478 @@
+==============================================================================
+Citas del capítulo 2 por clave bibliográfica
+==============================================================================
+Comandos de cita con grupos: 405 pares (nota, clave); claves distintas: 71
+Pares con localizador explícito: 263; sin localizador: 142
+Claves citadas y ausentes en referencias.bib: []
+
+------------------------------------------------------------------------------
+seinfeld2016  [LOCAL]  139 citas
+    [Secciones~2.1 y~10.2, pp.~19 y~409--410]
+    [Sección~2.1, pp.~19--22]
+    [Sección~2.1, pp.~19--20]
+    [Figura~1.4, p.~15]
+    [Tabla~1.1, p.~16]
+    [Figura~8.10, p.~342]
+    [Tabla~8.7, p.~353]
+    [pp.~53–54, 342–343, 352, 354]
+    [pp.~52, 346, 352, 410]
+    [pp.~53, 352]
+    [Secciones~9.1--9.3 y~9.7]
+    [Sección~13.2, p.~538]
+    [Secciones~12.1 y~13.2]
+    [p.~498]
+    [ecuación~12.43, p.~502]
+    [Sección~13.3, pp.~553--554]
+    [p.~554]
+    [Sección~10.2, pp.~409--410]
+    [Figura~10.4, p.~410]
+    [pp.~573--575 y~605--607]
+    [pp.~605--607]
+    [pp.~575 y~605]
+    [ecuación~13.86, pp.~559--560]
+    [ecuaciones~13.61 y~13.86, pp.~553 y~559]
+    [Tabla~13.4, p.~559]
+    [pp.~409--410 y~605--607]
+    [p.~671, ecs.~(16.43)--(16.46)]
+    [Sección~16.3.2, pp.~671--673]
+    [pp.~676--677, ecs.~(16.66)--(16.73)]
+    [Sección~16.4.3, pp.~690--692, ecs.~(16.110) y (16.111)]
+    [pp.~765 y 768--769, ecs.~(18.4) y (18.12)]
+    [pp.~695--696, ecs.~(16.124) y (16.127)]
+    [pp.~1016--1017, ecs.~(25.10)--(25.14)]
+    [Secciones~18.6.1 y 18.7.1, pp.~772 y 778--780]
+    [Secciones~18.4.1 y 18.8, pp.~767--769 y 783--784]
+    [pp.~767--769, ecs.~(18.9)--(18.12), y pp.~1026--1029, ecs.~(25.48)--(25.73)]
+    [Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]
+    [Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]
+    [p.~783, ecs.~(18.80)--(18.81)]
+    [Sección~18.7.1, pp.~778--780, figs.~18.1--18.2]
+    [Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]
+    [Sección~24.5, p.~981, ecs.~(24.24)--(24.25)]
+    [Secciones~19.1--19.2 y~19.4.2, pp.~829--832 y~836--837]
+    [Secciones~19.1 y~19.7, pp.~829--830 y~851--852]
+    [Sección~25.4, p.~1026]
+    [Secciones~20.1 y~20.3--20.4, pp.~856--858 y~868--874, fig.~20.1]
+    [Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]
+    [Sección~20.3, pp.~869--873, ecs.~(20.50)--(20.52) y fig.~20.7]
+    archivos: marco_teorico(139)
+------------------------------------------------------------------------------
+vallero2008  [LOCAL]  52 citas
+    [Figura~8.3, p.~269]
+    [pp.~464--465]
+    [pp.~465--466]
+    [p.~488]
+    [pp.~488--489]
+    [p.~540]
+    [Capítulo~22, Sección~II.D, p.~587]
+    archivos: marco_teorico(52)
+------------------------------------------------------------------------------
+usepa2025appL  [LOCAL]  2 citas
+    [apartados~1.1, 2.1--2.2 y~12.1]
+    [apartado~8.2]
+    archivos: marco_teorico(2)
+------------------------------------------------------------------------------
+usepa2016fr  [LOCAL]  1 citas
+    [Sección~II.C.1, nota~23, p.~58014]
+    archivos: marco_teorico(1)
+------------------------------------------------------------------------------
+finlaysonpitts2000  [LOCAL]  4 citas
+    [p.~617]
+    [p.~612]
+    [pp.~612--613, ecuaciones~(S) y~(T)]
+    [p.~613]
+    archivos: marco_teorico(4)
+------------------------------------------------------------------------------
+wmo2016aerosol  [LOCAL]  4 citas
+    [pp.~9--10 y~51]
+    [p.~10]
+    [p.~9]
+    [pp.~27--28]
+    archivos: marco_teorico(4)
+------------------------------------------------------------------------------
+usepa1999io13  [LOCAL]  2 citas
+    [p.~1.3-20]
+    [pp.~1.3-3 y~1.3-5]
+    archivos: marco_teorico(2)
+------------------------------------------------------------------------------
+holton2004  [LOCAL]  26 citas
+    [Sección~2.1, pp.~29--30, ec.~(2.1)]
+    [Sección~2.5, pp.~42--44, ecs.~(2.30) y (2.31)]
+    [pp.~44--45, ec.~(2.32)]
+    [pp.~45--46, ecs.~(2.33) y (2.34)]
+    [Sección~1.6, pp.~19--20, ecs.~(1.17)--(1.18)]
+    [Secciones~2.6--2.7, pp.~48--50, ecs.~(2.37)--(2.42)]
+    [pp.~50--51, ecs.~(2.43)--(2.46)]
+    [pp.~51--52, ecs.~(2.47)--(2.49)]
+    [Sección~2.7.3, pp.~51--53, ecs.~(2.49)--(2.52)]
+    [Sección~2.2, pp.~33--34, ecs.~(2.5)--(2.8)]
+    [Secciones~2.3--2.4, pp.~37--41]
+    [Ec.~(2.23), p.~40, y Sección~3.1.1, pp.~57--58]
+    [Secciones~3.2.1 y~3.2.5, pp.~60--68, ecs.~(3.8)--(3.10) y~(3.15)--(3.17)]
+    [Sección~3.3, pp.~68--71]
+    [Secciones~3.4--3.4.1, pp.~70--75, ecs.~(3.25)--(3.34)]
+    [Sección~3.4, pp.~73--74]
+    [Sección~5.3.1, pp.~123--125, ecs.~(5.20)--(5.23)]
+    [Sección~3.5, pp.~75--76, ecs.~(3.36)--(3.41)]
+    [p.~59, ec.~(3.5)]
+    [Sección~9.2.1, pp.~269--273]
+    [p.~123, ec.~(5.19) y nota~3]
+    [p.~120, nota~2]
+    [Sección~5.3.2, p.~125]
+    [Sección~5.2, pp.~120--122, ecs.~(5.14)--(5.15)]
+    [p.~122]
+    [Sección~3.3, pp.~68--71, ecs.~(3.18)--(3.24)]
+    archivos: marco_teorico(26)
+------------------------------------------------------------------------------
+jacobson2005  [LOCAL]  7 citas
+    [Sección~3.1, pp.~63--65, ecs.~(3.5), (3.12) y (3.13)]
+    [Sección~3.2, pp.~65--67, ecs.~(3.14)--(3.29)]
+    [p.~67, ecs.~(3.24)--(3.26)]
+    [Sección~3.3, p.~68, ecs.~(3.30)--(3.32)]
+    [pp.~71--72, ecs.~(3.43)--(3.49)]
+    [p.~243, ec.~(8.39)]
+    [pp.~241--242, ecs.~(8.32)--(8.34)]
+    archivos: marco_teorico(7)
+------------------------------------------------------------------------------
+wallacehobbs2006  [LOCAL]  17 citas
+    [p.~106, ec.~(3.114)]
+    [pp.~65--67 y~80, ecs.~(3.15)--(3.16) y~(3.59)--(3.60)]
+    [Sección~3.2, p.~69, ecs.~(3.23)--(3.25)]
+    [pp.~97--99, ecs.~(3.92)--(3.97)]
+    [Sección~3.5.1]
+    [ejercicios~3.50--3.51, pp.~106--107, y~3.63, p.~110]
+    [Sección~3.6.3, pp.~91--93]
+    [Sección~9.3.5, pp.~396--398]
+    [p.~291, ecs.~(7.32)--(7.34)]
+    [Sección~8.1.2, pp.~319--322]
+    [Sección~9.1.3, pp.~379--380]
+    [Sección~9.1.5, pp.~382--383, ecs.~(9.10)--(9.12)]
+    [pp.~383--384, ecs.~(9.14) y (9.16)]
+    [pp.~398--399, fig.~9.21]
+    [pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]
+    [Sección~8.1.4, pp.~334--335, figs.~8.29--8.30]
+    [Sección~8.1.4, p.~334]
+    archivos: marco_teorico(17)
+------------------------------------------------------------------------------
+stull1988  [LOCAL]  21 citas
+    [p.~7, ecs.~(1.5.1a)--(1.5.1c)]
+    [Sección~12.5, pp.~520--526]
+    [Secciones~2.1 y 2.2, pp.~29--33, fig.~2.2]
+    [Secciones~2.4.2 y 2.4.3, pp.~37--42]
+    [Sección~2.4.1, pp.~35--37]
+    [p.~90, ec.~(3.4.3c)]
+    [Sección~10.7.1, p.~428, ecs.~(10.7.1a)--(10.7.1c)]
+    [Sección~6.4.1, pp.~203--204, ec.~(6.4.1b)]
+    [pp.~209--210 y Sección~6.8, p.~225]
+    [Secciones~1.1 y 1.6, pp.~2--3 y 9--17]
+    [Secciones~11.2.1 y 11.3.1, pp.~450 y 473--474, fig.~11.29]
+    [Sección~5.1, pp.~151--152, ecs.~(5.1a--b)]
+    [Sección~5.6, pp.~175--177]
+    [pp.~180--181, ecs.~(5.7a--c)]
+    [pp.~9--17, fig.~1.7]
+    [p.~457, ecs.~(11.2.3a--c)]
+    [Sección~11.4.2, p.~478, ecs.~(11.4.2a--b)]
+    [Sección~12.5.3, pp.~523--526]
+    [Sección~12.5.2, pp.~522--523]
+    [Sección~1.4, pp.~5--7]
+    archivos: marco_teorico(21)
+------------------------------------------------------------------------------
+vera2006salljex  [LOCAL]  2 citas
+    [pp.~70--71, figs.~8--9]
+    archivos: marco_teorico(2)
+------------------------------------------------------------------------------
+wangfu2004sallj  [LOCAL]  2 citas
+    [Secciones~2--4, figs.~4, 5 y~9]
+    [Sección~4, pp.~1252--1255, figs.~5 y~9]
+    archivos: marco_teorico(2)
+------------------------------------------------------------------------------
+insel2010andes  [LOCAL]  2 citas
+    [Sección~4.2, fig.~7]
+    [Secciones~4.1--4.2, fig.~7]
+    archivos: marco_teorico(2)
+------------------------------------------------------------------------------
+aluie2013  [AUSENTE]  2 citas
+    [versión de autor, p.~7, ec.~(9), y p.~8, ec.~(20)]
+    [versión de autor, pp.~4--5, ecs.~(6)--(7), y p.~7, ecs.~(9)--(12)]
+    archivos: marco_teorico(2)
+------------------------------------------------------------------------------
+hanna1982dispersion  [LOCAL]  7 citas
+    [Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]
+    [Sección~5-2, pp.~37--38, ec.~(5.10)]
+    [p.~37, ecs.~(5.7)--(5.8)]
+    [p.~37]
+    [Sección~5-4, p.~39, ecs.~(5.16)--(5.17)]
+    [Secciones~6-1--6-2, pp.~41--42, fig.~6.1 y tabla~6.1]
+    [Secciones~6-2--6-3, pp.~41--42, ecs.~(6.5)--(6.8)]
+    archivos: marco_teorico(7)
+------------------------------------------------------------------------------
+freitas2007plumerise  [AUSENTE]  2 citas
+    [Secciones~2--3, pp.~3387--3390, ecs.~(1)--(5) y figs.~2--4]
+    [pp.~3388 y~3392--3395, tabla~1, figs.~7--8 y secciones~5.1--5.2]
+    archivos: marco_teorico(2)
+------------------------------------------------------------------------------
+shumway2011  [LOCAL]  9 citas
+    [Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]
+    [Secciones~1.2--1.3]
+    [Sección~1.4, pp.~17--21]
+    [Sección~1.5, pp.~22--24 y 27--28]
+    [Sección~1.7, pp.~33--35]
+    [Secciones~1.4--1.5, pp.~20 y 24--25]
+    [Apéndice~B.1, pp.~527--528]
+    [Sección~1.6, ec.~(1.33), p.~28]
+    [Sección~1.6, pp.~28--30, ecs.~(1.34)--(1.35)]
+    archivos: generalizacion_modelos_referencia(1), procesos_estocasticos(8)
+------------------------------------------------------------------------------
+brockwell2016  [LOCAL]  6 citas
+    [Sección~2.1, p.~40]
+    [Sección~3.3.1, p.~91]
+    [Secciones~1.5.1 y 10.2.1, pp.~23 y 314]
+    [Sección~1.3]
+    [Sección~8.2, pp.~232--234]
+    [Sección~2.1, teorema~2.1.1, pp.~41--42]
+    archivos: fundamentos_probabilisticos_pronostico(2), generalizacion_modelos_referencia(1), procesos_estocasticos(3)
+------------------------------------------------------------------------------
+durrett2019  [LOCAL]  10 citas
+    [Secciones~1.3 y 1.7, pp.~15 y 38]
+    [Sección~2.1 y teorema A.3.1]
+    [Sección~4.1, pp.~205--207]
+    [Sección~4.1.2, pp.~210--213]
+    [Sección~4.1.3, teoremas~4.1.16--4.1.18, pp.~214--215]
+    [Teorema~4.1.15, p.~213]
+    [Sección~6.1, pp.~331--334]
+    [Sección~6.2, teorema~6.2.1 y ejercicio~6.2.1, pp.~335--339]
+    [Secciones~6.1--6.2, pp.~333--335]
+    [Sección~6.1, pp.~331--333]
+    archivos: fundamentos_probabilisticos_pronostico(1), procesos_estocasticos(9)
+------------------------------------------------------------------------------
+williams1991  [LOCAL]  5 citas
+    [Secciones~10.1--10.2, p.~93]
+    [Sección~10.6, p.~96]
+    [Sección~9.2, p.~84]
+    archivos: fundamentos_probabilisticos_pronostico(2), procesos_estocasticos(3)
+------------------------------------------------------------------------------
+hsieh2023  [LOCAL]  1 citas
+    [Sección~11.6.1, pp.~402--403]
+    archivos: procesos_estocasticos(1)
+------------------------------------------------------------------------------
+vonstorch1999  [LOCAL]  1 citas
+    [Sección~15.4, pp.~346--347]
+    archivos: procesos_estocasticos(1)
+------------------------------------------------------------------------------
+brockwell1987  [LOCAL]  4 citas
+    [Sección~2.7, pp.~63--64, ecs.~(2.7.13)--(2.7.15)]
+    [Sección~2.7, pp.~64--65]
+    [Sección~2.7, ejemplo~2.7.1, pp.~64--65]
+    [Ejemplo~2.7.1, pp.~64--65]
+    archivos: procesos_estocasticos(4)
+------------------------------------------------------------------------------
+boydvandenberghe2004  [LOCAL]  1 citas
+    [Apéndice~A.5.4, p.~649]
+    archivos: procesos_estocasticos(1)
+------------------------------------------------------------------------------
+hamilton1994  [LOCAL]  1 citas
+    [Sección~3.1, pp.~46--47]
+    archivos: procesos_estocasticos(1)
+------------------------------------------------------------------------------
+lim2020tft  [LOCAL]  4 citas
+    [\S\S~3--5]
+    [\S\S~2--3, pp.~4--6]
+    [Sección~3, ec.~(1), pp.~5--6 de la versión consultada]
+    [Sección~2, p.~4 de la versión consultada]
+    archivos: aprendizaje_profundo_secuencial(1), aprendizaje_supervisado_ensambles(1), fundamentos_probabilisticos_pronostico(2)
+------------------------------------------------------------------------------
+gneiting2010point  [LOCAL]  3 citas
+    [Sección~3.3, p.~21 de la versión consultada]
+    [Sección~2.1, ecs.~(5)--(6), pp.~10--11 de la versión consultada]
+    [Sección~3.3, ec.~(24), p.~21 de la versión consultada]
+    archivos: fundamentos_probabilisticos_pronostico(3)
+------------------------------------------------------------------------------
+wilks2006  [LOCAL]  7 citas
+    [Sección~7.8.1, p.~322, ecs.~(7.61a)--(7.61b)]
+    [Sección~7.4.2, p.~284, ec.~(7.34)]
+    [Sección~7.5.1, pp.~302--303, ecs.~(7.50a)--(7.50b)]
+    [Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]
+    [p.~364, ec.~(8.40)]
+    [Sección~7.1.4, p.~259]
+    [p.~286]
+    archivos: fundamentos_probabilisticos_pronostico(3), generalizacion_modelos_referencia(3), integracion_validacion(1)
+------------------------------------------------------------------------------
+gneitingraftery2007  [LOCAL]  6 citas
+    [Secciones~2.1--2.2, pp.~360--361, ecs.~(6)--(7)]
+    [Sección~3.1, ej.~1 y tabla~1, pp.~363 y 365]
+    [Secciones~2.1 y 4.1, ec.~(19), pp.~360 y 365]
+    [Sección~4.2, pp.~366--367, ecs.~(20)--(21)]
+    [Sección~6.1, p.~370, ec.~(42)]
+    archivos: fundamentos_probabilisticos_pronostico(5), integracion_validacion(1)
+------------------------------------------------------------------------------
+hastie2009c3  [LOCAL]  7 citas
+    [\S\S~9.2.2--9.2.3, pp.~307--310]
+    [\S~9.2.2, pp.~307--308]
+    [\S\S~8.7 y 15.2, pp.~282--283 y 587--588]
+    [\S\S~15.2 y 15.4.1, pp.~588 y 597--598]
+    [Secciones~7.2 y 7.4, pp.~219--222 y 228--229]
+    [Sección~7.3, ec.~(7.9), p.~223]
+    [Sección~3.4.1, ecs.~(3.41)--(3.47), pp.~63--66]
+    archivos: aprendizaje_supervisado_ensambles(4), generalizacion_modelos_referencia(3)
+------------------------------------------------------------------------------
+breiman2001rf  [LOCAL]  2 citas
+    [\S\S~1.1, 4 y 11, pp.~6, 11--12 y 25--26]
+    [\S~3.1, p.~11]
+    archivos: aprendizaje_supervisado_ensambles(2)
+------------------------------------------------------------------------------
+friedman2001gbm  [LOCAL]  2 citas
+    [\S\S~2--4 y 5, pp.~1191--1196 y 1203]
+    [\S\S~4.1--4.2, pp.~1194--1196]
+    archivos: aprendizaje_supervisado_ensambles(2)
+------------------------------------------------------------------------------
+chen2016xgboost  [LOCAL]  1 citas
+    [\S\S~2.1--2.3, ecs.~(1)--(7)]
+    archivos: aprendizaje_supervisado_ensambles(1)
+------------------------------------------------------------------------------
+goodfellow2016c5  [LOCAL]  2 citas
+    [\S\S~10.2 y 10.7]
+    [\S~10.10]
+    archivos: aprendizaje_profundo_secuencial(2)
+------------------------------------------------------------------------------
+prince2023c5  [LOCAL]  1 citas
+    [cap.~7]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+hochreiter1997c5  [LOCAL]  1 citas
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+cho2014c5  [AUSENTE]  1 citas
+    [\S~2.3, ecs.~(5)--(8)]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+bai2018c5  [LOCAL]  1 citas
+    [\S\S~3.2--3.4]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+bahdanau2015c5  [LOCAL]  1 citas
+    [\S~3.1]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+vaswani2017c5  [LOCAL]  4 citas
+    [\S~3.2.1]
+    [\S\S~3.1--3.2]
+    [\S~3.2.2, pp.~4--5]
+    [\S~3.1]
+    archivos: aprendizaje_profundo_secuencial(4)
+------------------------------------------------------------------------------
+nie2023c5  [LOCAL]  1 citas
+    [\S~3.1]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+liu2024c5  [LOCAL]  1 citas
+    [\S~3.1]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+kim2022c5  [LOCAL]  1 citas
+    [\S~3 y apéndice A.8]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+zeng2023c5  [LOCAL]  1 citas
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+oreshkin2020c5  [AUSENTE]  1 citas
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+challu2023c5  [AUSENTE]  1 citas
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+ba2016c5  [AUSENTE]  1 citas
+    [\S~3]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+xiong2020c5  [AUSENTE]  1 citas
+    [\S\S~2--3]
+    archivos: aprendizaje_profundo_secuencial(1)
+------------------------------------------------------------------------------
+PanYang2010  [LOCAL]  1 citas
+    [seccs.~2.2--2.3]
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+Hu2022LoRA  [LOCAL]  1 citas
+    [secc.~4.1]
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+Ansari2024Chronos  [LOCAL]  3 citas
+    [secc.~3.1]
+    [seccs.~3.2--3.3]
+    [seccs.~3.1--3.3]
+    archivos: preentrenamiento_transferencia(3)
+------------------------------------------------------------------------------
+Ansari2025Chronos2  [LOCAL]  1 citas
+    [seccs.~3.1--3.4]
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+Das2024TimesFM  [LOCAL]  1 citas
+    [seccs.~4--5]
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+GoogleTimesFM10Card  [AUSENTE]  1 citas
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+Woo2024Moirai  [LOCAL]  1 citas
+    [secc.~3.1]
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+Ekambaram2024TTM  [LOCAL]  1 citas
+    [seccs.~2--3]
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+Goswami2024MOMENT  [LOCAL]  1 citas
+    [secc.~3]
+    archivos: preentrenamiento_transferencia(1)
+------------------------------------------------------------------------------
+reichstein2019c7  [LOCAL]  1 citas
+    [pp.~200--202]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+menut2021c7  [AUSENTE]  1 citas
+    [pp.~6784, 6805]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+glahnlowry1972c7  [AUSENTE]  1 citas
+    [pp.~1203--1205]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+willard2023c7  [LOCAL]  1 citas
+    [seccs.~2.3--2.6 y 3.1--3.3]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+raissi2019c7  [LOCAL]  1 citas
+    [seccs.~2--4]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+tashman2000c7  [LOCAL]  1 citas
+    [seccs.~4.1--4.4]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+bergmeir2018c7  [LOCAL]  1 citas
+    [secc.~3]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+dieboldmariano1995c7  [LOCAL]  1 citas
+    [secc.~1.1]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+clarkwest2005c7  [AUSENTE]  1 citas
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+lerch2017c7  [LOCAL]  1 citas
+    [secc.~2]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+thorarinschuhen2018c7  [AUSENTE]  1 citas
+    [secc.~6.2]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+shmueli2010c7  [LOCAL]  1 citas
+    [seccs.~1--2]
+    archivos: integracion_validacion(1)
+------------------------------------------------------------------------------
+strobl2008c7  [AUSENTE]  1 citas
+    [seccs.~2.3--2.5]
+    archivos: integracion_validacion(1)
