@@ -1,0 +1,9 @@
+CM-01: suma del diseño escalar al cuadrado = 1; P(sin señal) = 0.367695
+CM-03: df = 13/10; varianza total = 89/100; optimismo medio = 13/10
+CM-03: rangos espectrales = 51/50, 1734/1667
+CM-04: n = 8, n_ef(U) = 8, n_ef(U²) = 1
+CM-05: n=10, p=100, exceso sin señal=0.112360, con señal=1.012360
+CM-05: n=100, p=10000, exceso sin señal=0.010102, con señal=1.000102
+CM-05: n=1000, p=1000000, exceso sin señal=0.001001, con señal=1.000001
+CM-07: para p=20 sin señal, el exceso sube de 5/14 a 10/9 al crecer n de 5 a 10.
+CM-06: la representación X1 conserva el blanco fuente y pierde toda la señal objetivo X2.
