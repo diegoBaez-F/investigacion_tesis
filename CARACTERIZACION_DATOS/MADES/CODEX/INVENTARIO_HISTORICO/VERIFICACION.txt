@@ -1,0 +1,4 @@
+Parquet auditados por familia: {'parquet_historico': 194, 'parquet_pm10_adicional': 6, 'parquet_derivado': 6}
+Filas fechadas 2019–2021 en esos Parquet: 0
+Entradas ZIP idénticas a su copia extraída: 9 / 9
+XLS 2021: {'estacion': 'MADES_PARAGUAY (libro legado)', 'fuente': 'XLS legado', 'anio': 2021, 'filas_horarias': 8760, 'pm25_numericos': 7182, 'pm25_horas_vacias': 1578, 'pm25_negativos': 134, 'pm25_ceros': 11, 'pm25_positivos': 7037, 'pm25_dias_con_numericos': 304, 'pm10_numericos': 7201, 'pm10_horas_vacias': 1559, 'pm10_negativos': 28, 'pm10_ceros': 13, 'pm10_positivos': 7160, 'pm10_dias_con_numericos': 304, 'pares_numericos': 7182, 'pares_no_negativos': 7042, 'dias_con_ambos': 304}

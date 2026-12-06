@@ -1,0 +1,4 @@
+estacion	fuente	anio	filas_horarias	pm25_numericos	pm25_horas_vacias	pm25_negativos	pm25_ceros	pm25_positivos	pm25_dias_con_numericos	pm10_numericos	pm10_horas_vacias	pm10_negativos	pm10_ceros	pm10_positivos	pm10_dias_con_numericos	pares_numericos	pares_no_negativos	dias_con_ambos
+MADES_PARAGUAY (libro legado)	sin libro localizado	2019	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MADES_PARAGUAY (libro legado)	sin libro localizado	2020	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+MADES_PARAGUAY (libro legado)	XLS legado	2021	8760	7182	1578	134	11	7037	304	7201	1559	28	13	7160	304	7182	7042	304
