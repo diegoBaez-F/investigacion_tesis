@@ -6,7 +6,7 @@
 - **Autoría de agentes:** redacción original (`4076ce0`) elaborada por **Gemini 4 Carbon High**; refinamiento integral conforme a la revisión de Codex (`39496b1`) ejecutado por **Antigravity Hydrogen Medium**. Se conserva `NEON/` como nombre histórico del directorio.
 - **Revisión independiente atendida:** `ESTADO_DEL_ARTE/REDACCION/SECCION_05/CODEX/REVISION_INDEPENDIENTE/REVISION_CIENTIFICA_INDEPENDIENTE_EA_03_05.md` y `REGISTRO_HALLAZGOS_EA_03_05.tsv` (`39496b1`), resolviendo los 15 hallazgos `R35-01` a `R35-15`.
 - **Bases verificadas:** `/home/dbaez/tesis_maestria` en `be5d502` (no modificado) e `/home/dbaez/investigacion_tesis` en `83383e1` / `1f7cba2`.
-- **Política y conteo bibliográfico:** la versión refinada utiliza exactamente **40 claves bibliográficas distintas** (todas ya presentes entre las 125 claves de `bibliografia/referencias.bib`; no se requirió crear `REFERENCIAS_PROPUESTAS_EA_03_05.bib`).
+- **Política y conteo bibliográfico:** la versión refinada utiliza exactamente **39 claves bibliográficas distintas** (todas ya presentes entre las 125 claves de `bibliografia/referencias.bib`; no se requirió crear `REFERENCIAS_PROPUESTAS_EA_03_05.bib`).
 
 ## 2. Resolución de los hallazgos `R35-01` a `R35-15`
 
