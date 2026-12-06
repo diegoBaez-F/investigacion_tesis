@@ -1,0 +1,17 @@
+Cotejo de enteros y control de secuencias: correctos
+ceros_PM1 36044
+ceros_PM10 34689
+ceros_PM25 34689
+fechadas 2900931
+filas_vacias 72
+inversiones_PM1_PM10 0
+inversiones_PM1_PM25 0
+inversiones_PM25_PM10 0
+negativos_PM1 0
+negativos_PM10 0
+negativos_PM25 0
+no_numericos_PM1 1
+no_numericos_PM10 95
+no_numericos_PM25 1
+tripletas 2900836
+tripletas_invertidas 0
