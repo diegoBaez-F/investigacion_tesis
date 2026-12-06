@@ -1,0 +1,11 @@
+episodio	estacion	ancla	motivo	foco
+E2-JUN20	2	2020-06-25 00:00	Compresión inicial de D10 en junio de 2020, con retícula incompleta.	1
+E2-ENE	2	2021-01-23 00:00	Primer bloque de varios días con mayoría de igualdades positivas de D10 en 2021.	0
+E2-MAR	2	2021-03-13 00:00	Inicio del tramo calendario con mayoría persistente de igualdades positivas de D10.	1
+E2-JUN21	2	2021-06-06 00:00	Inicio del primer tramo de al menos cuatro días con 90 % o más de igualdades positivas de D10.	0
+E3-SEP	3	2021-09-13 12:35	Transición intradiaria anterior al primer cero triple de 2021.	1
+E4-ABR	4	2020-04-20 00:00	Compresión de D10 observable de forma sostenida en la segunda mitad de abril.	1
+E6-MAR	6	2021-03-27 15:00	Transición intradiaria hacia concentraciones bajas y separación casi nula.	1
+E11-AGO	11	2021-08-25 00:00	Primer episodio de niveles y separaciones bajos examinado del final de 2021.	0
+E11-OCT	11	2021-10-01 00:00	Descenso de niveles al comenzar el último trimestre de 2021.	1
+E11-DIC	11	2021-12-17 00:00	Bloque corto con mayoría de igualdades gruesas positivas sobre niveles ya bajos.	0

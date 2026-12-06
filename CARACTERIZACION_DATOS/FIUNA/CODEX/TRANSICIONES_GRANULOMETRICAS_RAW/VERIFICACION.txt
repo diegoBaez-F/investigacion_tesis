@@ -1,0 +1,23 @@
+D25 conteo de diferencias positivas de hasta 11 milésimas: {9: 11800, 10: 14111, 11: 9205}
+D10 conteo de diferencias positivas de hasta 11 milésimas: {9: 14536, 10: 60133, 11: 15347}
+Cotejos independiente, interanual y de ponderación aprobados.
+D10_ambas_cero 34689
+D10_ambas_positivas 2866147
+D10_diferencia_1_milli 0
+D10_diferencia_2_a_10_milli 74669
+D10_diferencias_negativas 0
+D10_iguales 284759
+D10_iguales_positivas 250070
+D10_n 2900836
+D25_ambas_cero 34689
+D25_ambas_positivas 2864886
+D25_diferencia_1_milli 0
+D25_diferencia_2_a_10_milli 25911
+D25_diferencias_negativas 0
+D25_iguales 132332
+D25_iguales_positivas 97643
+D25_n 2900930
+filas_fechadas 2900931
+triples_ceros 34689
+triples_iguales_positivas 97635
+tripletas 2900836
