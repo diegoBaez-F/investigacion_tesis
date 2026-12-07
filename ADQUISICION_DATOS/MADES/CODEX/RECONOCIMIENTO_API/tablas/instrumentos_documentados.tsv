@@ -1,0 +1,10 @@
+estacion	ficha	descripcion	red	fuente
+1	https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu	Thermo Fisher - Parque Guasú	MADES	MADES
+2	https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion	Oizom - Costanera. Estación indicativa	MADES	MADES
+3	https://calidadaire.mades.gov.py/estaciones/3/villa-elisa	Oizom - Villa Elisa. Estación indicativa	MADES	MADES
+5	https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35	Oizom - Itaipú Km 3,5. Estación indicativa	ITAIPU	Itaipú Binacional
+6	https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura	Oizom - Itaipú Piscicultura. Estación indicativa	ITAIPU	Itaipú Binacional
+7	https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi	Oizom - Itaipú Tati Yupi. Estación indicativa	ITAIPU	Itaipú Binacional
+8	https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria	Asunción Kunak AirPro 2 material particulado. Estación indicativa	MADES	N/A
+9	https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion	Asunción Kunak AirPro 3 material particulado. Estación indicativa	MADES	N/A
+10	https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor	Asunción Kunak AirPro 4. Estación indicativa	MADES	N/A

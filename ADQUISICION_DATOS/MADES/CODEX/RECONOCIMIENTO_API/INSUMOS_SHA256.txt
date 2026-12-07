@@ -1,0 +1,2 @@
+39ee2c3bf20f9c65b03a8284d37d4ca2101b688bad147edc83e955c3ba363000  /home/dbaez/tesis/projects/anteproyecto/22_mades_download.ipynb
+7bc5ea1235bfa2159135ab8c33563f62fd14f48bd8741cbd74215c87e5d13568  /home/dbaez/pm25_ml_experiment/01_data_raw/stations_metadata/mades_api/mades_stations.json

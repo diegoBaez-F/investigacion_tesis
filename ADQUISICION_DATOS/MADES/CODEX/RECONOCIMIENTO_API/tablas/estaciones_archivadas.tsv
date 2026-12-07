@@ -1,0 +1,7 @@
+id	name	type	station_code	city	department	latitude	longitude	is_active	is_collecting_data	is_under_maintenance
+8	Asunción	kunak	0325360702	Asunción	Capital	-25.264746	-57.545956	True	True	False
+9	Asunción	kunak	0325360703	Asunción	Capital	-25.26479	-57.54601	True	True	False
+10	Asunción Parque guasu	kunak	0325400771	Asunción	Capital	-25.264727	-57.54596	True	True	False
+2	Costanera de Asunción	oizom	IC08P0002	Asunción	Capital	-25.2727704	-57.6110113	True	True	False
+1	Estación de referencia Parque Guasú	thermofisher	lvaFyatDnok8Ew	Asunción	Capital	-25.265044343941	-57.546558602878	True	True	True
+3	Villa Elisa	oizom	IC08P0003	Villa Elisa	Central	-25.37689873	-57.58475205	True	True	False

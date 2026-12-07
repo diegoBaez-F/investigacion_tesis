@@ -1,0 +1,1845 @@
+[
+  {
+    "parameter_name": "aqi",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2025-11-29 21:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-09-02 01:26:03",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-11-29 21:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "aqi_epa",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:00:00",
+        "data_to": "2026-12-07 00:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:00",
+        "data_to": "2026-12-01 23:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:00",
+        "data_to": "2026-12-07 00:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "aqi_pm",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "barometic_pressure",
+    "stations": [
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-11-16 15:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "battery",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:00:20",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:23",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:58",
+        "data_to": "2026-12-07 00:01:25"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "battery_voltage",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-11-15 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "ch20",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "ch3hs",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "ch4",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "cl2",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "co",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "co_8h",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "co2",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "dew_point",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      }
+    ]
+  },
+  {
+    "parameter_name": "h2s",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "heat_index",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      }
+    ]
+  },
+  {
+    "parameter_name": "leq",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-05-29 13:40:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "light",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "lmax",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2023-11-23 19:00:00",
+        "data_to": "2025-08-18 23:55:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2025-08-18 23:55:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "lmin",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2023-11-23 19:00:00",
+        "data_to": "2025-08-18 23:55:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2025-08-18 23:55:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "nh3",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "no",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "no2",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "no2_1h",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "nox",
+    "stations": [
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "o2",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "o3",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "o3_8h",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2023-11-23 19:00:00",
+        "data_to": "2025-08-18 23:55:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2025-08-18 23:55:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm1",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:09:09",
+        "data_to": "2026-12-06 23:58:26"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:02",
+        "data_to": "2026-12-06 23:55:08"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:45",
+        "data_to": "2026-12-06 23:57:13"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm10",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:09:09",
+        "data_to": "2026-12-06 23:58:26"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:02",
+        "data_to": "2026-12-06 23:55:08"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:45",
+        "data_to": "2026-12-06 23:57:13"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm10_24h",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm100",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-11-15 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm25",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:09:09",
+        "data_to": "2026-12-06 23:58:26"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:02",
+        "data_to": "2026-12-06 23:55:08"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:45",
+        "data_to": "2026-12-06 23:57:13"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm25_24h",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pm4",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:09:09",
+        "data_to": "2026-12-06 23:58:26"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:02",
+        "data_to": "2026-12-06 23:55:08"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:45",
+        "data_to": "2026-12-06 23:57:13"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pressure",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-05-29 13:40:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "pressure_inside",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-11-15 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "rain",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "rainfall",
+    "stations": [
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-11-16 15:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "relative_humidity",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-11-16 15:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "relative_humidity_inside",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-11-15 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "so2",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "so2_24h",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2025-09-01 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-12-23 23:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "temperature",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-11-16 15:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 11:55:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-11-30 12:10:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "temperature_inside",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2025-11-15 00:00:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "tpc",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:09:09",
+        "data_to": "2026-12-06 23:58:26"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:02",
+        "data_to": "2026-12-06 23:55:08"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:45",
+        "data_to": "2026-12-06 23:57:13"
+      }
+    ]
+  },
+  {
+    "parameter_name": "tsp",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:09:09",
+        "data_to": "2026-12-06 23:58:26"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:00:02",
+        "data_to": "2026-12-06 23:55:08"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:00:45",
+        "data_to": "2026-12-06 23:57:13"
+      }
+    ]
+  },
+  {
+    "parameter_name": "tvoc",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "uv_index",
+    "stations": [
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-11-16 15:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2025-11-13 02:40:00"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2023-12-19 12:25:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-19 12:15:00",
+        "data_to": "2025-11-27 20:50:00"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-12-02 14:25:00",
+        "data_to": "2025-12-03 09:50:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "wind_direction",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-21 13:50:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2024-01-10 14:20:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-20 15:00:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-12-02 14:25:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "wind_speed",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      },
+      {
+        "id": 2,
+        "name": "Costanera de Asunción",
+        "data_from": "2004-12-31 21:10:00",
+        "data_to": "2026-09-15 14:00:00"
+      },
+      {
+        "id": 1,
+        "name": "Estación de referencia Parque Guasú",
+        "data_from": "2025-12-22 02:00:00",
+        "data_to": "2026-12-06 20:00:00"
+      },
+      {
+        "id": 5,
+        "name": "Itaipú Km 3,5",
+        "data_from": "2023-12-21 13:50:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 6,
+        "name": "Itaipú Piscicultura",
+        "data_from": "2024-01-10 14:20:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 7,
+        "name": "Itaipú Tati Yupi",
+        "data_from": "2023-12-20 15:00:00",
+        "data_to": "2026-03-06 20:03:02"
+      },
+      {
+        "id": 3,
+        "name": "Villa Elisa",
+        "data_from": "2023-12-02 14:25:00",
+        "data_to": "2026-12-06 21:00:00"
+      }
+    ]
+  },
+  {
+    "parameter_name": "wind_speed_max",
+    "stations": [
+      {
+        "id": 10,
+        "name": "Asunción Parque guasu Sensor",
+        "data_from": "2025-12-01 03:02:26",
+        "data_to": "2026-12-07 00:02:38"
+      },
+      {
+        "id": 9,
+        "name": "Av. Costanera José Asunción López, Asunción",
+        "data_from": "2025-12-01 03:03:26",
+        "data_to": "2026-12-06 23:59:27"
+      },
+      {
+        "id": 8,
+        "name": "Av. Mcal. López UNA Facultad de Ingeniería",
+        "data_from": "2025-12-01 03:04:01",
+        "data_to": "2026-12-07 00:01:25"
+      }
+    ]
+  }
+]

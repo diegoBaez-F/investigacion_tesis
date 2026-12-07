@@ -1,0 +1,420 @@
+estacion	parametro	escenario	filas	ventanas_anuales	paginas_min
+1	aqi	conteo público	7154	2	72
+1	aqi_pm	conteo público	5510	2	56
+1	barometic_pressure	densidad pública mediana de la estación	7438	2	75
+1	barometic_pressure	denso horario para pares sin conteo	7910	2	80
+1	barometic_pressure	denso 5 min para pares sin conteo	94909	2	950
+1	co	conteo público	7764	2	78
+1	co_8h	densidad pública mediana de la estación	7853	2	79
+1	co_8h	denso horario para pares sin conteo	8351	2	84
+1	co_8h	denso 5 min para pares sin conteo	100201	2	1003
+1	no	conteo público	7896	2	79
+1	no2	conteo público	7896	2	79
+1	no2_1h	densidad pública mediana de la estación	7853	2	79
+1	no2_1h	denso horario para pares sin conteo	8351	2	84
+1	no2_1h	denso 5 min para pares sin conteo	100201	2	1003
+1	nox	densidad pública mediana de la estación	7895	2	79
+1	nox	denso horario para pares sin conteo	8395	2	84
+1	nox	denso 5 min para pares sin conteo	100729	2	1008
+1	o3	conteo público	7890	2	79
+1	o3_8h	densidad pública mediana de la estación	7853	2	79
+1	o3_8h	denso horario para pares sin conteo	8351	2	84
+1	o3_8h	denso 5 min para pares sin conteo	100201	2	1003
+1	pm10	conteo público	7894	2	79
+1	pm10_24h	densidad pública mediana de la estación	7853	2	79
+1	pm10_24h	denso horario para pares sin conteo	8351	2	84
+1	pm10_24h	denso 5 min para pares sin conteo	100201	2	1003
+1	pm25	conteo público	7894	2	79
+1	pm25_24h	densidad pública mediana de la estación	7853	2	79
+1	pm25_24h	denso horario para pares sin conteo	8351	2	84
+1	pm25_24h	denso 5 min para pares sin conteo	100201	2	1003
+1	rainfall	densidad pública mediana de la estación	7438	2	75
+1	rainfall	denso horario para pares sin conteo	7910	2	80
+1	rainfall	denso 5 min para pares sin conteo	94909	2	950
+1	relative_humidity	conteo público	6161	2	62
+1	so2	conteo público	7896	2	79
+1	so2_24h	densidad pública mediana de la estación	7853	2	79
+1	so2_24h	denso horario para pares sin conteo	8351	2	84
+1	so2_24h	denso 5 min para pares sin conteo	100201	2	1003
+1	temperature	conteo público	6161	2	62
+1	uv_index	densidad pública mediana de la estación	7438	2	75
+1	uv_index	denso horario para pares sin conteo	7910	2	80
+1	uv_index	denso 5 min para pares sin conteo	94909	2	950
+1	wind_direction	conteo público	7897	2	79
+1	wind_speed	conteo público	7897	2	79
+2	aqi	conteo público	4783	2	48
+2	aqi_pm	conteo público	17271	23	173
+2	battery	densidad pública mediana de la estación	198532	23	1986
+2	battery	denso horario para pares sin conteo	190265	23	1903
+2	battery	denso 5 min para pares sin conteo	2283179	23	22832
+2	battery_voltage	densidad pública mediana de la estación	198532	23	1986
+2	battery_voltage	denso horario para pares sin conteo	190265	23	1903
+2	battery_voltage	denso 5 min para pares sin conteo	2283179	23	22832
+2	ch20	densidad pública mediana de la estación	198532	23	1986
+2	ch20	denso horario para pares sin conteo	190265	23	1903
+2	ch20	denso 5 min para pares sin conteo	2283179	23	22832
+2	ch3hs	densidad pública mediana de la estación	198532	23	1986
+2	ch3hs	denso horario para pares sin conteo	190265	23	1903
+2	ch3hs	denso 5 min para pares sin conteo	2283179	23	22832
+2	ch4	densidad pública mediana de la estación	198532	23	1986
+2	ch4	denso horario para pares sin conteo	190265	23	1903
+2	ch4	denso 5 min para pares sin conteo	2283179	23	22832
+2	cl2	densidad pública mediana de la estación	198532	23	1986
+2	cl2	denso horario para pares sin conteo	190265	23	1903
+2	cl2	denso 5 min para pares sin conteo	2283179	23	22832
+2	co	conteo público	198327	23	1984
+2	co2	conteo público	199199	23	1992
+2	co_8h	conteo público	4684	2	47
+2	h2s	densidad pública mediana de la estación	198532	23	1986
+2	h2s	denso horario para pares sin conteo	190265	23	1903
+2	h2s	denso 5 min para pares sin conteo	2283179	23	22832
+2	leq	densidad pública mediana de la estación	195801	23	1959
+2	leq	denso horario para pares sin conteo	187649	23	1877
+2	leq	denso 5 min para pares sin conteo	2251783	23	22518
+2	light	densidad pública mediana de la estación	198532	23	1986
+2	light	denso horario para pares sin conteo	190265	23	1903
+2	light	denso 5 min para pares sin conteo	2283179	23	22832
+2	lmax	densidad pública mediana de la estación	15883	3	159
+2	lmax	denso horario para pares sin conteo	15221	3	153
+2	lmax	denso 5 min para pares sin conteo	182652	3	1827
+2	lmin	densidad pública mediana de la estación	15883	3	159
+2	lmin	denso horario para pares sin conteo	15221	3	153
+2	lmin	denso 5 min para pares sin conteo	182652	3	1827
+2	nh3	densidad pública mediana de la estación	198532	23	1986
+2	nh3	denso horario para pares sin conteo	190265	23	1903
+2	nh3	denso 5 min para pares sin conteo	2283179	23	22832
+2	no	conteo público	199199	23	1992
+2	no2	conteo público	199199	23	1992
+2	no2_1h	conteo público	4872	2	49
+2	o2	densidad pública mediana de la estación	198532	23	1986
+2	o2	denso horario para pares sin conteo	190265	23	1903
+2	o2	denso 5 min para pares sin conteo	2283179	23	22832
+2	o3	conteo público	199199	23	1992
+2	o3_8h	conteo público	4850	2	49
+2	pm	densidad pública mediana de la estación	15883	3	159
+2	pm	denso horario para pares sin conteo	15221	3	153
+2	pm	denso 5 min para pares sin conteo	182652	3	1827
+2	pm1	conteo público	199199	23	1992
+2	pm10	conteo público	199199	23	1992
+2	pm100	conteo público	34119	23	342
+2	pm10_24h	conteo público	4876	2	49
+2	pm25	conteo público	199199	23	1992
+2	pm25_24h	conteo público	4876	2	49
+2	pressure	conteo público	183155	23	1832
+2	pressure_inside	densidad pública mediana de la estación	198532	23	1986
+2	pressure_inside	denso horario para pares sin conteo	190265	23	1903
+2	pressure_inside	denso 5 min para pares sin conteo	2283179	23	22832
+2	rain	densidad pública mediana de la estación	198532	23	1986
+2	rain	denso horario para pares sin conteo	190265	23	1903
+2	rain	denso 5 min para pares sin conteo	2283179	23	22832
+2	relative_humidity	conteo público	199199	23	1992
+2	relative_humidity_inside	densidad pública mediana de la estación	198532	23	1986
+2	relative_humidity_inside	denso horario para pares sin conteo	190265	23	1903
+2	relative_humidity_inside	denso 5 min para pares sin conteo	2283179	23	22832
+2	so2	conteo público	199199	23	1992
+2	so2_24h	conteo público	4876	2	49
+2	temperature	conteo público	199200	23	1992
+2	temperature_inside	densidad pública mediana de la estación	198532	23	1986
+2	temperature_inside	denso horario para pares sin conteo	190265	23	1903
+2	temperature_inside	denso 5 min para pares sin conteo	2283179	23	22832
+2	tvoc	densidad pública mediana de la estación	198532	23	1986
+2	tvoc	denso horario para pares sin conteo	190265	23	1903
+2	tvoc	denso 5 min para pares sin conteo	2283179	23	22832
+2	uv_index	densidad pública mediana de la estación	198532	23	1986
+2	uv_index	denso horario para pares sin conteo	190265	23	1903
+2	uv_index	denso 5 min para pares sin conteo	2283179	23	22832
+2	wind_direction	conteo público	198531	23	1986
+2	wind_speed	conteo público	198912	23	1990
+3	aqi	conteo público	8214	2	83
+3	aqi_pm	conteo público	23844	4	239
+3	battery	densidad pública mediana de la estación	222872	4	2229
+3	battery	denso horario para pares sin conteo	26457	4	265
+3	battery	denso 5 min para pares sin conteo	317483	4	3175
+3	battery_voltage	densidad pública mediana de la estación	78217	2	783
+3	battery_voltage	denso horario para pares sin conteo	9286	2	93
+3	battery_voltage	denso 5 min para pares sin conteo	111421	2	1115
+3	co	conteo público	222862	4	2229
+3	co2	conteo público	231234	4	2313
+3	co_8h	conteo público	6101	2	62
+3	leq	densidad pública mediana de la estación	222872	4	2229
+3	leq	denso horario para pares sin conteo	26457	4	265
+3	leq	denso 5 min para pares sin conteo	317483	4	3175
+3	light	densidad pública mediana de la estación	222872	4	2229
+3	light	denso horario para pares sin conteo	26457	4	265
+3	light	denso 5 min para pares sin conteo	317483	4	3175
+3	lmax	densidad pública mediana de la estación	126864	3	1269
+3	lmax	denso horario para pares sin conteo	15060	3	151
+3	lmax	denso 5 min para pares sin conteo	180718	3	1808
+3	lmin	densidad pública mediana de la estación	126864	3	1269
+3	lmin	denso horario para pares sin conteo	15060	3	151
+3	lmin	denso 5 min para pares sin conteo	180718	3	1808
+3	no	conteo público	231234	4	2313
+3	no2	conteo público	231234	4	2313
+3	no2_1h	conteo público	8337	2	84
+3	o3	conteo público	231234	4	2313
+3	o3_8h	conteo público	8338	2	84
+3	pm	densidad pública mediana de la estación	126864	3	1269
+3	pm	denso horario para pares sin conteo	15060	3	151
+3	pm	denso 5 min para pares sin conteo	180718	3	1808
+3	pm1	conteo público	231234	4	2313
+3	pm10	conteo público	231234	4	2313
+3	pm100	conteo público	54895	2	549
+3	pm10_24h	conteo público	8341	2	84
+3	pm25	conteo público	231234	4	2313
+3	pm25_24h	conteo público	8341	2	84
+3	pressure	conteo público	231234	4	2313
+3	pressure_inside	densidad pública mediana de la estación	78217	2	783
+3	pressure_inside	denso horario para pares sin conteo	9286	2	93
+3	pressure_inside	denso 5 min para pares sin conteo	111421	2	1115
+3	relative_humidity	conteo público	231234	4	2313
+3	relative_humidity_inside	densidad pública mediana de la estación	78217	2	783
+3	relative_humidity_inside	denso horario para pares sin conteo	9286	2	93
+3	relative_humidity_inside	denso 5 min para pares sin conteo	111421	2	1115
+3	so2	conteo público	231234	4	2313
+3	so2_24h	conteo público	8341	2	84
+3	temperature	conteo público	231234	4	2313
+3	temperature_inside	densidad pública mediana de la estación	78217	2	783
+3	temperature_inside	denso horario para pares sin conteo	9286	2	93
+3	temperature_inside	denso 5 min para pares sin conteo	111421	2	1115
+3	uv_index	densidad pública mediana de la estación	147954	3	1480
+3	uv_index	denso horario para pares sin conteo	17564	3	176
+3	uv_index	denso 5 min para pares sin conteo	210762	3	2108
+3	wind_direction	conteo público	214635	4	2147
+3	wind_speed	conteo público	215623	4	2157
+5	aqi	conteo público	4484	2	45
+5	aqi_pm	conteo público	19142	4	192
+5	battery	densidad pública mediana de la estación	224168	4	2242
+5	battery	denso horario para pares sin conteo	19401	4	195
+5	battery	denso 5 min para pares sin conteo	232802	4	2329
+5	co	conteo público	230471	4	2305
+5	co2	conteo público	224167	4	2242
+5	co_8h	conteo público	4490	2	45
+5	leq	densidad pública mediana de la estación	224168	4	2242
+5	leq	denso horario para pares sin conteo	19401	4	195
+5	leq	denso 5 min para pares sin conteo	232802	4	2329
+5	light	densidad pública mediana de la estación	224168	4	2242
+5	light	denso horario para pares sin conteo	19401	4	195
+5	light	denso 5 min para pares sin conteo	232802	4	2329
+5	lmax	densidad pública mediana de la estación	224168	4	2242
+5	lmax	denso horario para pares sin conteo	19401	4	195
+5	lmax	denso 5 min para pares sin conteo	232802	4	2329
+5	lmin	densidad pública mediana de la estación	224168	4	2242
+5	lmin	denso horario para pares sin conteo	19401	4	195
+5	lmin	denso 5 min para pares sin conteo	232802	4	2329
+5	no	conteo público	230471	4	2305
+5	no2	conteo público	230471	4	2305
+5	no2_1h	conteo público	4482	2	45
+5	o3	conteo público	230471	4	2305
+5	o3_8h	conteo público	4490	2	45
+5	pm	densidad pública mediana de la estación	224168	4	2242
+5	pm	denso horario para pares sin conteo	19401	4	195
+5	pm	denso 5 min para pares sin conteo	232802	4	2329
+5	pm1	conteo público	230471	4	2305
+5	pm10	conteo público	230471	4	2305
+5	pm10_24h	conteo público	4502	2	46
+5	pm25	conteo público	230471	4	2305
+5	pm25_24h	conteo público	4502	2	46
+5	pressure	conteo público	224167	4	2242
+5	relative_humidity	conteo público	230471	4	2305
+5	so2	conteo público	230471	4	2305
+5	so2_24h	conteo público	4502	2	46
+5	temperature	conteo público	230471	4	2305
+5	uv_index	densidad pública mediana de la estación	192624	3	1927
+5	uv_index	denso horario para pares sin conteo	16671	3	167
+5	uv_index	denso 5 min para pares sin conteo	200044	3	2001
+5	wind_direction	conteo público	218919	4	2190
+5	wind_speed	conteo público	218919	4	2190
+6	aqi	conteo público	4484	2	45
+6	aqi_pm	conteo público	18660	4	187
+6	battery	densidad pública mediana de la estación	224699	4	2247
+6	battery	denso horario para pares sin conteo	19400	4	194
+6	battery	denso 5 min para pares sin conteo	232796	4	2328
+6	co	conteo público	224698	4	2247
+6	co2	conteo público	224698	4	2247
+6	co_8h	conteo público	4490	2	45
+6	leq	densidad pública mediana de la estación	224699	4	2247
+6	leq	denso horario para pares sin conteo	19400	4	194
+6	leq	denso 5 min para pares sin conteo	232796	4	2328
+6	light	densidad pública mediana de la estación	224699	4	2247
+6	light	denso horario para pares sin conteo	19400	4	194
+6	light	denso 5 min para pares sin conteo	232796	4	2328
+6	lmax	densidad pública mediana de la estación	224699	4	2247
+6	lmax	denso horario para pares sin conteo	19400	4	194
+6	lmax	denso 5 min para pares sin conteo	232796	4	2328
+6	lmin	densidad pública mediana de la estación	224699	4	2247
+6	lmin	denso horario para pares sin conteo	19400	4	194
+6	lmin	denso 5 min para pares sin conteo	232796	4	2328
+6	no	conteo público	224698	4	2247
+6	no2	conteo público	224698	4	2247
+6	no2_1h	conteo público	4482	2	45
+6	o3	conteo público	224698	4	2247
+6	o3_8h	conteo público	4490	2	45
+6	pm	densidad pública mediana de la estación	224699	4	2247
+6	pm	denso horario para pares sin conteo	19400	4	194
+6	pm	denso 5 min para pares sin conteo	232796	4	2328
+6	pm1	conteo público	224698	4	2247
+6	pm10	conteo público	224698	4	2247
+6	pm10_24h	conteo público	4502	2	46
+6	pm25	conteo público	224698	4	2247
+6	pm25_24h	conteo público	4502	2	46
+6	pressure	conteo público	224698	4	2247
+6	relative_humidity	conteo público	224698	4	2247
+6	so2	conteo público	224698	4	2247
+6	so2_24h	conteo público	4502	2	46
+6	temperature	conteo público	224698	4	2247
+6	uv_index	densidad pública mediana de la estación	224699	4	2247
+6	uv_index	denso horario para pares sin conteo	19400	4	194
+6	uv_index	denso 5 min para pares sin conteo	232796	4	2328
+6	wind_direction	conteo público	176792	3	1768
+6	wind_speed	conteo público	176792	3	1768
+7	aqi	conteo público	4484	2	45
+7	aqi_pm	conteo público	19068	4	191
+7	battery	densidad pública mediana de la estación	227429	4	2275
+7	battery	denso horario para pares sin conteo	19400	4	194
+7	battery	denso 5 min para pares sin conteo	232798	4	2328
+7	co	conteo público	227475	4	2275
+7	co2	conteo público	227475	4	2275
+7	co_8h	conteo público	4490	2	45
+7	leq	densidad pública mediana de la estación	227429	4	2275
+7	leq	denso horario para pares sin conteo	19400	4	194
+7	leq	denso 5 min para pares sin conteo	232798	4	2328
+7	light	densidad pública mediana de la estación	227429	4	2275
+7	light	denso horario para pares sin conteo	19400	4	194
+7	light	denso 5 min para pares sin conteo	232798	4	2328
+7	lmax	densidad pública mediana de la estación	227429	4	2275
+7	lmax	denso horario para pares sin conteo	19400	4	194
+7	lmax	denso 5 min para pares sin conteo	232798	4	2328
+7	lmin	densidad pública mediana de la estación	227429	4	2275
+7	lmin	denso horario para pares sin conteo	19400	4	194
+7	lmin	denso 5 min para pares sin conteo	232798	4	2328
+7	no	conteo público	227382	4	2274
+7	no2	conteo público	227475	4	2275
+7	no2_1h	conteo público	4482	2	45
+7	o3	conteo público	227475	4	2275
+7	o3_8h	conteo público	4490	2	45
+7	pm	densidad pública mediana de la estación	227429	4	2275
+7	pm	denso horario para pares sin conteo	19400	4	194
+7	pm	denso 5 min para pares sin conteo	232798	4	2328
+7	pm1	conteo público	227475	4	2275
+7	pm10	conteo público	227475	4	2275
+7	pm10_24h	conteo público	4502	2	46
+7	pm25	conteo público	227475	4	2275
+7	pm25_24h	conteo público	4502	2	46
+7	pressure	conteo público	227475	4	2275
+7	relative_humidity	conteo público	227475	4	2275
+7	so2	conteo público	227475	4	2275
+7	so2_24h	conteo público	4502	2	46
+7	temperature	conteo público	227475	4	2275
+7	uv_index	densidad pública mediana de la estación	199584	3	1996
+7	uv_index	denso horario para pares sin conteo	17025	3	171
+7	uv_index	denso 5 min para pares sin conteo	204296	3	2043
+7	wind_direction	conteo público	215710	4	2158
+7	wind_speed	conteo público	215710	4	2158
+8	aqi	densidad pública mediana de la estación	35652	2	357
+8	aqi	denso horario para pares sin conteo	8901	2	90
+8	aqi	denso 5 min para pares sin conteo	106801	2	1069
+8	aqi_epa	densidad pública mediana de la estación	35656	2	357
+8	aqi_epa	denso horario para pares sin conteo	8902	2	90
+8	aqi_epa	denso 5 min para pares sin conteo	106813	2	1069
+8	aqi_pm	conteo público	6968	2	70
+8	battery	densidad pública mediana de la estación	35656	2	357
+8	battery	denso horario para pares sin conteo	8902	2	90
+8	battery	denso 5 min para pares sin conteo	106813	2	1069
+8	co_8h	densidad pública mediana de la estación	35656	2	357
+8	co_8h	denso horario para pares sin conteo	8902	2	90
+8	co_8h	denso 5 min para pares sin conteo	106813	2	1069
+8	dew_point	conteo público	69893	2	699
+8	heat_index	conteo público	69893	2	699
+8	no2_1h	densidad pública mediana de la estación	35656	2	357
+8	no2_1h	denso horario para pares sin conteo	8902	2	90
+8	no2_1h	denso 5 min para pares sin conteo	106813	2	1069
+8	o3_8h	densidad pública mediana de la estación	35656	2	357
+8	o3_8h	denso horario para pares sin conteo	8902	2	90
+8	o3_8h	denso 5 min para pares sin conteo	106813	2	1069
+8	pm1	conteo público	35650	2	357
+8	pm10	conteo público	35650	2	357
+8	pm10_24h	conteo público	4721	2	48
+8	pm25	conteo público	35651	2	357
+8	pm25_24h	conteo público	4721	2	48
+8	pm4	conteo público	35635	2	357
+8	pressure	conteo público	69892	2	699
+8	relative_humidity	conteo público	69893	2	699
+8	so2_24h	densidad pública mediana de la estación	35656	2	357
+8	so2_24h	denso horario para pares sin conteo	8902	2	90
+8	so2_24h	denso 5 min para pares sin conteo	106813	2	1069
+8	temperature	conteo público	69893	2	699
+8	tpc	conteo público	35635	2	357
+8	tsp	conteo público	35636	2	357
+8	wind_direction	conteo público	69891	2	699
+8	wind_speed	conteo público	69891	2	699
+8	wind_speed_max	conteo público	69891	2	699
+9	aqi	densidad pública mediana de la estación	36272	2	363
+9	aqi	denso horario para pares sin conteo	8901	2	90
+9	aqi	denso 5 min para pares sin conteo	106801	2	1069
+9	aqi_epa	densidad pública mediana de la estación	35783	2	358
+9	aqi_epa	denso horario para pares sin conteo	8781	2	88
+9	aqi_epa	denso 5 min para pares sin conteo	105361	2	1054
+9	aqi_pm	conteo público	6567	2	66
+9	battery	densidad pública mediana de la estación	36276	2	363
+9	battery	denso horario para pares sin conteo	8901	2	90
+9	battery	denso 5 min para pares sin conteo	106812	2	1069
+9	co_8h	densidad pública mediana de la estación	36276	2	363
+9	co_8h	denso horario para pares sin conteo	8902	2	90
+9	co_8h	denso 5 min para pares sin conteo	106813	2	1069
+9	dew_point	conteo público	74820	2	749
+9	heat_index	conteo público	74817	2	749
+9	no2_1h	densidad pública mediana de la estación	36276	2	363
+9	no2_1h	denso horario para pares sin conteo	8902	2	90
+9	no2_1h	denso 5 min para pares sin conteo	106813	2	1069
+9	o3_8h	densidad pública mediana de la estación	36276	2	363
+9	o3_8h	denso horario para pares sin conteo	8902	2	90
+9	o3_8h	denso 5 min para pares sin conteo	106813	2	1069
+9	pm1	conteo público	36271	2	363
+9	pm10	conteo público	36271	2	363
+9	pm10_24h	conteo público	5747	2	58
+9	pm25	conteo público	36271	2	363
+9	pm25_24h	conteo público	5747	2	58
+9	pm4	conteo público	36249	2	363
+9	pressure	conteo público	74822	2	749
+9	relative_humidity	conteo público	74820	2	749
+9	so2_24h	densidad pública mediana de la estación	36276	2	363
+9	so2_24h	denso horario para pares sin conteo	8902	2	90
+9	so2_24h	denso 5 min para pares sin conteo	106813	2	1069
+9	temperature	conteo público	74870	2	749
+9	tpc	conteo público	36248	2	363
+9	tsp	conteo público	36249	2	363
+9	wind_direction	conteo público	74821	2	749
+9	wind_speed	conteo público	74867	2	749
+9	wind_speed_max	conteo público	74820	2	749
+10	aqi	conteo público	6579	2	66
+10	aqi_epa	densidad pública mediana de la estación	33124	2	332
+10	aqi_epa	denso horario para pares sin conteo	8902	2	90
+10	aqi_epa	denso 5 min para pares sin conteo	106813	2	1069
+10	aqi_pm	conteo público	6608	2	67
+10	battery	densidad pública mediana de la estación	33125	2	332
+10	battery	denso horario para pares sin conteo	8902	2	90
+10	battery	denso 5 min para pares sin conteo	106813	2	1069
+10	co	conteo público	73420	2	735
+10	co_8h	conteo público	6005	2	61
+10	dew_point	conteo público	75077	2	751
+10	heat_index	conteo público	75044	2	751
+10	no2	conteo público	73434	2	735
+10	no2_1h	conteo público	6521	2	66
+10	o3	conteo público	73419	2	735
+10	o3_8h	conteo público	6004	2	61
+10	pm1	conteo público	33125	2	332
+10	pm10	conteo público	33114	2	332
+10	pm10_24h	conteo público	4095	2	41
+10	pm25	conteo público	33111	2	332
+10	pm25_24h	conteo público	4095	2	41
+10	pm4	conteo público	32903	2	330
+10	pressure	conteo público	75060	2	751
+10	relative_humidity	conteo público	75101	2	752
+10	so2	conteo público	73424	2	735
+10	so2_24h	conteo público	5511	2	56
+10	temperature	conteo público	75107	2	752
+10	tpc	conteo público	33097	2	331
+10	tsp	conteo público	32905	2	330
+10	wind_direction	conteo público	67663	2	677
+10	wind_speed	conteo público	67702	2	678
+10	wind_speed_max	conteo público	67710	2	678

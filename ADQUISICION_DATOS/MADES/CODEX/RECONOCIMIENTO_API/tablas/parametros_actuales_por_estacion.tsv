@@ -1,0 +1,264 @@
+parametro	estacion	nombre	inicio	fin	unidad	resolucion_documentada	en_listado_activo	intervalo_observado_s	procedencia_intervalo	n_archivos_historicos
+aqi	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-12-06 20:00:00			True			0
+aqi	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-12-06 20:00:00			True			0
+aqi	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-12-06 20:00:00			True			0
+aqi	2	Costanera de Asunción	2025-11-29 21:00:00	2026-12-06 20:00:00			True	3600.0	muestra exacta actual	0
+aqi	1	Estación de referencia Parque Guasú	2025-09-02 01:26:03	2026-12-06 20:00:00			True			0
+aqi	5	Itaipú Km 3,5	2025-09-01 00:00:00	2026-12-06 20:00:00			True			0
+aqi	6	Itaipú Piscicultura	2025-09-01 00:00:00	2026-12-06 20:00:00			True			0
+aqi	7	Itaipú Tati Yupi	2025-09-01 00:00:00	2026-12-06 20:00:00			True			0
+aqi	3	Villa Elisa	2025-11-29 21:00:00	2026-12-06 20:00:00			True			0
+aqi_epa	10	Asunción Parque guasu Sensor	2025-12-01 03:00:00	2026-12-07 00:00:00			True			0
+aqi_epa	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:00	2026-12-01 23:00:00			True			0
+aqi_epa	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:00	2026-12-07 00:00:00			True			0
+aqi_pm	10	Asunción Parque guasu Sensor	2025-12-01 03:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	2	Costanera de Asunción	2004-12-31 21:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	5	Itaipú Km 3,5	2023-12-19 11:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	6	Itaipú Piscicultura	2023-12-19 12:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	7	Itaipú Tati Yupi	2023-12-19 12:00:00	2026-12-06 20:00:00			True			0
+aqi_pm	3	Villa Elisa	2023-11-30 12:00:00	2026-12-06 20:00:00			True			0
+barometic_pressure	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-11-16 15:00:00			True			0
+battery	10	Asunción Parque guasu Sensor	2025-12-01 03:00:20	2026-12-07 00:02:38			True			0
+battery	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:23	2026-12-06 23:59:27			True			0
+battery	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:58	2026-12-07 00:01:25			True			0
+battery	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+battery	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+battery	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+battery	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+battery	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True			0
+battery_voltage	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+battery_voltage	3	Villa Elisa	2025-11-15 00:00:00	2026-12-06 21:00:00			True			0
+ch20	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+ch3hs	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+ch4	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+cl2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+co	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+co	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	300.0	muestra exacta actual	3
+co	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True	3600.0	parquet histórico de la serie	1
+co	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+co	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+co	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+co	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+co_8h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+co_8h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+co_8h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+co_8h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+co_8h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+co_8h	5	Itaipú Km 3,5	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+co_8h	6	Itaipú Piscicultura	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+co_8h	7	Itaipú Tati Yupi	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+co_8h	3	Villa Elisa	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+co2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+co2	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+co2	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+co2	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+co2	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True			0
+dew_point	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+dew_point	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True	286.0	parquet histórico de la serie	1
+dew_point	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True	300.0	parquet histórico de la serie	1
+h2s	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+heat_index	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True			0
+heat_index	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True			0
+heat_index	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True			0
+leq	2	Costanera de Asunción	2004-12-31 21:10:00	2026-05-29 13:40:00			True			0
+leq	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+leq	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+leq	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+leq	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True			0
+light	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+light	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+light	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+light	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+light	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True			0
+lmax	2	Costanera de Asunción	2023-11-23 19:00:00	2025-08-18 23:55:00			True			0
+lmax	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+lmax	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+lmax	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+lmax	3	Villa Elisa	2023-11-30 12:10:00	2025-08-18 23:55:00			True			0
+lmin	2	Costanera de Asunción	2023-11-23 19:00:00	2025-08-18 23:55:00			True			0
+lmin	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+lmin	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+lmin	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+lmin	3	Villa Elisa	2023-11-30 12:10:00	2025-08-18 23:55:00			True			0
+nh3	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+no	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+no	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True			0
+no	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+no	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+no	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+no	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True			0
+no2	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+no2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	300.0	muestra exacta actual	3
+no2	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True	3600.0	parquet histórico de la serie	1
+no2	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+no2	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+no2	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+no2	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+no2_1h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+no2_1h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+no2_1h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+no2_1h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+no2_1h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+no2_1h	5	Itaipú Km 3,5	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+no2_1h	6	Itaipú Piscicultura	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+no2_1h	7	Itaipú Tati Yupi	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+no2_1h	3	Villa Elisa	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+nox	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True			0
+o2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+o3	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+o3	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	300.0	muestra exacta actual	3
+o3	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True	3600.0	parquet histórico de la serie	1
+o3	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+o3	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+o3	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+o3	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+o3_8h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+o3_8h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+o3_8h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+o3_8h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+o3_8h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+o3_8h	5	Itaipú Km 3,5	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+o3_8h	6	Itaipú Piscicultura	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+o3_8h	7	Itaipú Tati Yupi	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+o3_8h	3	Villa Elisa	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+pm	2	Costanera de Asunción	2023-11-23 19:00:00	2025-08-18 23:55:00			True			0
+pm	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+pm	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+pm	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+pm	3	Villa Elisa	2023-11-30 12:10:00	2025-08-18 23:55:00			True			0
+pm1	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-12-06 23:58:26			True			0
+pm1	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-12-06 23:55:08			True			0
+pm1	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-12-06 23:57:13			True			0
+pm1	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+pm1	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+pm1	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+pm1	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+pm1	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True			0
+pm10	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-12-06 23:58:26			True			0
+pm10	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-12-06 23:55:08			True			0
+pm10	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-12-06 23:57:13			True			0
+pm10	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+pm10	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True			0
+pm10	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+pm10	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+pm10	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+pm10	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	muestra exacta actual	0
+pm10_24h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	5	Itaipú Km 3,5	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	6	Itaipú Piscicultura	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	7	Itaipú Tati Yupi	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+pm10_24h	3	Villa Elisa	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+pm100	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+pm100	3	Villa Elisa	2025-11-15 00:00:00	2026-12-06 21:00:00			True			0
+pm25	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-12-06 23:58:26			True	600.0	parquet histórico de la serie	1
+pm25	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-12-06 23:55:08			True	600.0	parquet histórico de la serie	1
+pm25	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-12-06 23:57:13			True	600.0	muestra exacta actual	1
+pm25	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	600.0	muestra exacta actual	4
+pm25	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True	3600.0	muestra exacta actual	1
+pm25	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+pm25	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+pm25	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+pm25	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+pm25_24h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	5	Itaipú Km 3,5	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	6	Itaipú Piscicultura	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	7	Itaipú Tati Yupi	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+pm25_24h	3	Villa Elisa	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+pm4	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-12-06 23:58:26			True			0
+pm4	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-12-06 23:55:08			True			0
+pm4	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-12-06 23:57:13			True			0
+pressure	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+pressure	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True	286.0	parquet histórico de la serie	1
+pressure	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True	300.0	parquet histórico de la serie	1
+pressure	2	Costanera de Asunción	2004-12-31 21:10:00	2026-05-29 13:40:00			True	300.0	parquet histórico de la serie	3
+pressure	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+pressure	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+pressure	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+pressure	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+pressure_inside	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+pressure_inside	3	Villa Elisa	2025-11-15 00:00:00	2026-12-06 21:00:00			True			0
+rain	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+rainfall	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-11-16 15:00:00			True			0
+relative_humidity	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+relative_humidity	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True	286.0	parquet histórico de la serie	1
+relative_humidity	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True	300.0	parquet histórico de la serie	1
+relative_humidity	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	300.0	muestra exacta actual	3
+relative_humidity	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-11-16 15:00:00			True	3600.0	parquet histórico de la serie	1
+relative_humidity	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+relative_humidity	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+relative_humidity	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+relative_humidity	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+relative_humidity_inside	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+relative_humidity_inside	3	Villa Elisa	2025-11-15 00:00:00	2026-12-06 21:00:00			True			0
+so2	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True			0
+so2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+so2	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True			0
+so2	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True			0
+so2	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+so2	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True			0
+so2	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True			0
+so2_24h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+so2_24h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+so2_24h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-12-06 21:00:00			True			0
+so2_24h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+so2_24h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+so2_24h	5	Itaipú Km 3,5	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+so2_24h	6	Itaipú Piscicultura	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+so2_24h	7	Itaipú Tati Yupi	2025-09-01 00:00:00	2026-12-06 21:00:00			True			0
+so2_24h	3	Villa Elisa	2025-12-23 23:00:00	2026-12-06 21:00:00			True			0
+temperature	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+temperature	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True	286.0	parquet histórico de la serie	1
+temperature	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True	300.0	parquet histórico de la serie	1
+temperature	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	300.0	muestra exacta actual	3
+temperature	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-11-16 15:00:00			True	3600.0	parquet histórico de la serie	1
+temperature	5	Itaipú Km 3,5	2023-12-19 11:55:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+temperature	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+temperature	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+temperature	3	Villa Elisa	2023-11-30 12:10:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+temperature_inside	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+temperature_inside	3	Villa Elisa	2025-11-15 00:00:00	2026-12-06 21:00:00			True			0
+tpc	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-12-06 23:58:26			True			0
+tpc	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-12-06 23:55:08			True			0
+tpc	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-12-06 23:57:13			True			0
+tsp	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-12-06 23:58:26			True			0
+tsp	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-12-06 23:55:08			True			0
+tsp	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-12-06 23:57:13			True			0
+tvoc	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+uv_index	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True			0
+uv_index	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-11-16 15:00:00			True			0
+uv_index	5	Itaipú Km 3,5	2023-12-19 12:25:00	2025-11-13 02:40:00			True			0
+uv_index	6	Itaipú Piscicultura	2023-12-19 12:25:00	2026-03-06 20:03:02			True			0
+uv_index	7	Itaipú Tati Yupi	2023-12-19 12:15:00	2025-11-27 20:50:00			True			0
+uv_index	3	Villa Elisa	2023-12-02 14:25:00	2025-12-03 09:50:00			True			0
+wind_direction	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+wind_direction	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True	286.0	parquet histórico de la serie	1
+wind_direction	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True	300.0	parquet histórico de la serie	1
+wind_direction	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	300.0	parquet histórico de la serie	3
+wind_direction	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True	3600.0	parquet histórico de la serie	1
+wind_direction	5	Itaipú Km 3,5	2023-12-21 13:50:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+wind_direction	6	Itaipú Piscicultura	2024-01-10 14:20:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	2
+wind_direction	7	Itaipú Tati Yupi	2023-12-20 15:00:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+wind_direction	3	Villa Elisa	2023-12-02 14:25:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+wind_speed	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True	299.0	parquet histórico de la serie	1
+wind_speed	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True	286.0	parquet histórico de la serie	1
+wind_speed	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True	300.0	parquet histórico de la serie	1
+wind_speed	2	Costanera de Asunción	2004-12-31 21:10:00	2026-09-15 14:00:00			True	300.0	muestra exacta actual	3
+wind_speed	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-12-06 20:00:00			True	3600.0	parquet histórico de la serie	1
+wind_speed	5	Itaipú Km 3,5	2023-12-21 13:50:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+wind_speed	6	Itaipú Piscicultura	2024-01-10 14:20:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	2
+wind_speed	7	Itaipú Tati Yupi	2023-12-20 15:00:00	2026-03-06 20:03:02			True	300.0	parquet histórico de la serie	3
+wind_speed	3	Villa Elisa	2023-12-02 14:25:00	2026-12-06 21:00:00			True	300.0	parquet histórico de la serie	3
+wind_speed_max	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-12-07 00:02:38			True			0
+wind_speed_max	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-12-06 23:59:27			True			0
+wind_speed_max	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-12-07 00:01:25			True			0

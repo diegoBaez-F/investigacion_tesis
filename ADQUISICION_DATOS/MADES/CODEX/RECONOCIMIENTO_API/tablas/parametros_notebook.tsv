@@ -1,0 +1,171 @@
+parametro	estacion	nombre	inicio	fin
+aqi	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-07-15 15:00:00
+aqi	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-07-15 15:00:00
+aqi	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-07-15 15:00:00
+aqi	2	Costanera de Asunción	2025-11-29 21:00:00	2026-07-15 15:00:00
+aqi	1	Estación de referencia Parque Guasú	2025-09-02 01:26:03	2026-07-15 15:00:00
+aqi	3	Villa Elisa	2025-11-29 21:00:00	2026-07-15 15:00:00
+aqi_epa	10	Asunción Parque guasu Sensor	2025-12-01 03:00:00	2026-07-01 05:00:00
+aqi_epa	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:00	2026-05-08 07:00:00
+aqi_epa	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:00	2026-07-15 18:00:00
+barometic_pressure	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+battery	10	Asunción Parque guasu Sensor	2025-12-01 03:00:20	2026-07-15 17:57:05
+battery	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:23	2026-07-15 17:53:32
+battery	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:58	2026-07-15 18:01:17
+battery	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+battery	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+battery_voltage	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+battery_voltage	3	Villa Elisa	2025-11-15 00:00:00	2026-07-15 15:00:00
+ch20	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+ch3hs	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+ch4	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+cl2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+co	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+co	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+co	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+co	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+co_8h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-07-15 15:00:00
+co_8h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-07-15 15:00:00
+co_8h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-07-15 15:00:00
+co_8h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-07-15 15:00:00
+co_8h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-07-15 15:00:00
+co_8h	3	Villa Elisa	2025-12-23 23:00:00	2026-07-15 15:00:00
+co2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+co2	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+dew_point	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+dew_point	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+dew_point	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17
+h2s	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+heat_index	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+heat_index	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+heat_index	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17
+leq	2	Costanera de Asunción	2004-12-31 21:10:00	2026-05-29 13:40:00
+leq	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+light	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+light	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+lmax	2	Costanera de Asunción	2023-11-23 19:00:00	2025-08-18 23:55:00
+lmax	3	Villa Elisa	2023-11-30 12:10:00	2025-08-18 23:55:00
+lmin	2	Costanera de Asunción	2023-11-23 19:00:00	2025-08-18 23:55:00
+lmin	3	Villa Elisa	2023-11-30 12:10:00	2025-08-18 23:55:00
+nh3	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+no	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+no	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+no	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+no2	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+no2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+no2	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+no2	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+no2_1h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-07-15 15:00:00
+no2_1h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-07-15 15:00:00
+no2_1h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-07-15 15:00:00
+no2_1h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-07-15 15:00:00
+no2_1h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-07-15 15:00:00
+no2_1h	3	Villa Elisa	2025-12-23 23:00:00	2026-07-15 15:00:00
+nox	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+o2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+o3	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+o3	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+o3	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+o3	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+o3_8h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-07-15 15:00:00
+o3_8h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-07-15 15:00:00
+o3_8h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-07-15 15:00:00
+o3_8h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-07-15 15:00:00
+o3_8h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-07-15 15:00:00
+o3_8h	3	Villa Elisa	2025-12-23 23:00:00	2026-07-15 15:00:00
+pm	2	Costanera de Asunción	2023-11-23 19:00:00	2025-08-18 23:55:00
+pm	3	Villa Elisa	2023-11-30 12:10:00	2025-08-18 23:55:00
+pm1	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-07-15 17:52:54
+pm1	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-07-15 17:49:13
+pm1	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-07-15 17:56:56
+pm1	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+pm1	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+pm10	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-07-15 17:52:54
+pm10	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-07-15 17:49:13
+pm10	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-07-15 17:56:56
+pm10	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+pm10	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+pm10	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+pm10_24h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-07-15 15:00:00
+pm10_24h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-07-15 15:00:00
+pm10_24h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-07-15 15:00:00
+pm10_24h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-07-15 15:00:00
+pm10_24h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-07-15 15:00:00
+pm10_24h	3	Villa Elisa	2025-12-23 23:00:00	2026-07-15 15:00:00
+pm100	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+pm100	3	Villa Elisa	2025-11-15 00:00:00	2026-07-15 15:00:00
+pm25	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-07-15 17:52:54
+pm25	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-07-15 17:49:13
+pm25	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-07-15 17:56:56
+pm25	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+pm25	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+pm25	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+pm25_24h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-07-15 15:00:00
+pm25_24h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-07-15 15:00:00
+pm25_24h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-07-15 15:00:00
+pm25_24h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-07-15 15:00:00
+pm25_24h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-07-15 15:00:00
+pm25_24h	3	Villa Elisa	2025-12-23 23:00:00	2026-07-15 15:00:00
+pm4	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-07-15 17:52:54
+pm4	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-07-15 17:49:13
+pm4	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-07-15 17:56:56
+pressure	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+pressure	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+pressure	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17
+pressure	2	Costanera de Asunción	2004-12-31 21:10:00	2026-05-29 13:40:00
+pressure	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+pressure_inside	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+pressure_inside	3	Villa Elisa	2025-11-15 00:00:00	2026-07-15 15:00:00
+rain	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+rainfall	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+relative_humidity	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+relative_humidity	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+relative_humidity	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17
+relative_humidity	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+relative_humidity	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+relative_humidity	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+relative_humidity_inside	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+relative_humidity_inside	3	Villa Elisa	2025-11-15 00:00:00	2026-07-15 15:00:00
+so2	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+so2	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+so2	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+so2	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+so2_24h	10	Asunción Parque guasu Sensor	2025-12-01 00:00:00	2026-07-15 15:00:00
+so2_24h	9	Av. Costanera José Asunción López, Asunción	2025-12-01 00:00:00	2026-07-15 15:00:00
+so2_24h	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 00:00:00	2026-07-15 15:00:00
+so2_24h	2	Costanera de Asunción	2025-12-23 23:00:00	2026-07-15 15:00:00
+so2_24h	1	Estación de referencia Parque Guasú	2025-12-23 23:00:00	2026-07-15 15:00:00
+so2_24h	3	Villa Elisa	2025-12-23 23:00:00	2026-07-15 15:00:00
+temperature	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+temperature	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+temperature	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17
+temperature	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+temperature	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+temperature	3	Villa Elisa	2023-11-30 12:10:00	2026-07-15 15:00:00
+temperature_inside	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+temperature_inside	3	Villa Elisa	2025-11-15 00:00:00	2026-07-15 15:00:00
+tpc	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-07-15 17:52:54
+tpc	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-07-15 17:49:13
+tpc	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-07-15 17:56:56
+tsp	10	Asunción Parque guasu Sensor	2025-12-01 03:09:09	2026-07-15 17:52:54
+tsp	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:00:02	2026-07-15 17:49:13
+tsp	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:00:45	2026-07-15 17:56:56
+tvoc	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+uv_index	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+uv_index	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+uv_index	3	Villa Elisa	2023-12-02 14:25:00	2025-12-03 09:50:00
+wind_direction	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+wind_direction	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+wind_direction	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17
+wind_direction	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+wind_direction	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+wind_direction	3	Villa Elisa	2023-12-02 14:25:00	2026-07-15 15:00:00
+wind_speed	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+wind_speed	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+wind_speed	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17
+wind_speed	2	Costanera de Asunción	2004-12-31 21:10:00	2026-07-15 14:10:00
+wind_speed	1	Estación de referencia Parque Guasú	2025-12-22 02:00:00	2026-07-15 14:00:00
+wind_speed	3	Villa Elisa	2023-12-02 14:25:00	2026-07-15 15:00:00
+wind_speed_max	10	Asunción Parque guasu Sensor	2025-12-01 03:02:26	2026-07-15 17:57:05
+wind_speed_max	9	Av. Costanera José Asunción López, Asunción	2025-12-01 03:03:26	2026-07-15 17:53:32
+wind_speed_max	8	Av. Mcal. López UNA Facultad de Ingeniería	2025-12-01 03:04:01	2026-07-15 18:01:17

@@ -1,0 +1,4 @@
+Verificado: 9 estaciones, 53 parámetros, 263 pares, 160 filas de muestra.
+Verificado: orden y continuidad de la muestra paginada y filtros preservados.
+Verificado: 185 conteos públicos cotejados, 18.576.089 registros.
+Verificado: no aparece ningún valor literal de credencial del notebook en el expediente.

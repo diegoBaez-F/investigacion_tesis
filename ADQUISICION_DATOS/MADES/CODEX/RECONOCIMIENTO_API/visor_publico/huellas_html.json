@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://calidadaire.mades.gov.py/",
+    "utc": "2026-12-07T00:09:50.219634+00:00",
+    "sha256": "07e9118dae5dcf0681dde5fe6069463f908a561843fb55d0841f457c51fa232c",
+    "bytes": 43148
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "utc": "2026-12-07T00:09:52.080404+00:00",
+    "sha256": "9c25ee11140e74ab4dd0af0ff10b6047de341a252a12a71a54d50b60738b988c",
+    "bytes": 50476
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "utc": "2026-12-07T00:09:53.920729+00:00",
+    "sha256": "251f693aff4c89145a209e2aad169030735fd36f4e629394a9f954e91f3780ea",
+    "bytes": 55477
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "utc": "2026-12-07T00:09:55.426958+00:00",
+    "sha256": "49bf98832a2ad0699d7510499b8dcd334e5a3c90b8ca3f67120b7abaf453d37d",
+    "bytes": 56508
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "utc": "2026-12-07T00:09:56.950040+00:00",
+    "sha256": "4365df64801756f92e1ca8bf4d1862d8b4ada6148fb0957d1be2fe70f8d6df66",
+    "bytes": 54804
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "utc": "2026-12-07T00:09:58.791407+00:00",
+    "sha256": "bb8606270e50e405544db06340ef01395dff93605d267e93d671287059784c5d",
+    "bytes": 54864
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "utc": "2026-12-07T00:10:00.293431+00:00",
+    "sha256": "f66d617ad0b6db60f588afebd4c1049ef3e7c18d616edbf99c366dfbe1a2c25e",
+    "bytes": 54834
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "utc": "2026-12-07T00:10:01.841550+00:00",
+    "sha256": "7d04835997dc32371de5b27e438b57da1ba509b8cf7fd124362bfc52daddf62c",
+    "bytes": 51833
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "utc": "2026-12-07T00:10:03.321705+00:00",
+    "sha256": "e80b157b6e4fdf6080db75a774f9a41c7b659560a3d44d861de5100282f498bc",
+    "bytes": 51854
+  },
+  {
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "utc": "2026-12-07T00:10:04.843530+00:00",
+    "sha256": "931849deb71ffb5a5876eabed551e0069142970a857a793b4cc05753d531edc2",
+    "bytes": 58526
+  }
+]

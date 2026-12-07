@@ -1,0 +1,512 @@
+{
+  "origen_autenticacion": "notebook histórico, celda 1",
+  "solicitudes": [
+    {
+      "etiqueta": "control_sin_clave",
+      "ruta": "/stations",
+      "autenticada": false,
+      "fecha_utc": "2026-12-07T00:06:58.866344+00:00",
+      "estado": 401,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "59"
+      }
+    },
+    {
+      "etiqueta": "catalogo_estaciones",
+      "ruta": "/stations",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:07:00.167711+00:00",
+      "estado": 200,
+      "bytes": 2375,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "58"
+      },
+      "claves": [
+        "data"
+      ],
+      "filas": 9
+    },
+    {
+      "etiqueta": "catalogo_parametros",
+      "ruta": "/parameters",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:07:01.469115+00:00",
+      "estado": null,
+      "tipo_error": "TimeoutError"
+    },
+    {
+      "etiqueta": "control_sin_clave",
+      "ruta": "/stations",
+      "autenticada": false,
+      "fecha_utc": "2026-12-07T00:09:07.326489+00:00",
+      "estado": 401,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "58"
+      }
+    },
+    {
+      "etiqueta": "catalogo_parametros",
+      "ruta": "/parameters",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:07.328990+00:00",
+      "estado": 200,
+      "bytes": 32639,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "59"
+      },
+      "claves": [
+        "data"
+      ],
+      "filas": 53
+    },
+    {
+      "etiqueta": "catalogo_estaciones",
+      "ruta": "/stations",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:08.626802+00:00",
+      "estado": 200,
+      "bytes": 2375,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "57"
+      },
+      "claves": [
+        "data"
+      ],
+      "filas": 9
+    },
+    {
+      "etiqueta": "detalle_10",
+      "ruta": "/stations/10",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:09.928266+00:00",
+      "estado": 200,
+      "bytes": 266,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "56"
+      },
+      "claves": [
+        "data"
+      ]
+    },
+    {
+      "etiqueta": "detalle_2",
+      "ruta": "/stations/2",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:11.229675+00:00",
+      "estado": 200,
+      "bytes": 260,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "55"
+      },
+      "claves": [
+        "data"
+      ]
+    },
+    {
+      "etiqueta": "detalle_1",
+      "ruta": "/stations/1",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:12.531114+00:00",
+      "estado": 200,
+      "bytes": 301,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "54"
+      },
+      "claves": [
+        "data"
+      ]
+    },
+    {
+      "etiqueta": "detalle_4",
+      "ruta": "/stations/4",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:13.832492+00:00",
+      "estado": 404,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "53"
+      }
+    },
+    {
+      "etiqueta": "muestra_2_pm25_2024-12-21",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:15.133975+00:00",
+      "consulta": {
+        "parameter_name": "pm25",
+        "date_from": "2024-12-21",
+        "date_to": "2024-12-21",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1499,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "52"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "control_cursor",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:16.435615+00:00",
+      "consulta": {
+        "parameter_name": "pm25",
+        "date_from": "2024-12-21",
+        "date_to": "2024-12-21",
+        "per_page": 12
+      },
+      "cursor_presente": true,
+      "estado": 200,
+      "bytes": 1732,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "51"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_3_pm10_2024-12-21",
+      "ruta": "/stations/3/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:17.737131+00:00",
+      "consulta": {
+        "parameter_name": "pm10",
+        "date_from": "2024-12-21",
+        "date_to": "2024-12-21",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1511,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "50"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_2_temperature_2025-05-10",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:19.038687+00:00",
+      "consulta": {
+        "parameter_name": "temperature",
+        "date_from": "2025-05-10",
+        "date_to": "2025-05-10",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1596,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "49"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_2_relative_humidity_2025-05-10",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:20.340278+00:00",
+      "consulta": {
+        "parameter_name": "relative_humidity",
+        "date_from": "2025-05-10",
+        "date_to": "2025-05-10",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1667,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "48"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_2_co_2025-05-10",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:21.641522+00:00",
+      "consulta": {
+        "parameter_name": "co",
+        "date_from": "2025-05-10",
+        "date_to": "2025-05-10",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1476,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "47"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_2_no2_2025-05-10",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:22.943052+00:00",
+      "consulta": {
+        "parameter_name": "no2",
+        "date_from": "2025-05-10",
+        "date_to": "2025-05-10",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1500,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "46"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_2_o3_2025-05-10",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:24.244521+00:00",
+      "consulta": {
+        "parameter_name": "o3",
+        "date_from": "2025-05-10",
+        "date_to": "2025-05-10",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1487,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "45"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_2_wind_speed_2025-05-10",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:25.545868+00:00",
+      "consulta": {
+        "parameter_name": "wind_speed",
+        "date_from": "2025-05-10",
+        "date_to": "2025-05-10",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1569,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "44"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_1_pm25_2026-03-28",
+      "ruta": "/stations/1/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:26.847455+00:00",
+      "consulta": {
+        "parameter_name": "pm25",
+        "date_from": "2026-03-28",
+        "date_to": "2026-03-28",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1637,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "43"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_8_pm25_2025-12-02",
+      "ruta": "/stations/8/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:28.148765+00:00",
+      "consulta": {
+        "parameter_name": "pm25",
+        "date_from": "2025-12-02",
+        "date_to": "2025-12-02",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1508,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "42"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_4_pm25_2025-05-10",
+      "ruta": "/stations/4/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:29.449536+00:00",
+      "consulta": {
+        "parameter_name": "pm25",
+        "date_from": "2025-05-10",
+        "date_to": "2025-05-10",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1501,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "41"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    },
+    {
+      "etiqueta": "muestra_2_pm25_2004-12-31",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:30.751040+00:00",
+      "consulta": {
+        "parameter_name": "pm25",
+        "date_from": "2004-12-31",
+        "date_to": "2004-12-31",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 562,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "40"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 4
+    },
+    {
+      "etiqueta": "muestra_2_aqi_2026-03-24",
+      "ruta": "/stations/2/data",
+      "autenticada": true,
+      "fecha_utc": "2026-12-07T00:09:32.052581+00:00",
+      "consulta": {
+        "parameter_name": "aqi",
+        "date_from": "2026-03-24",
+        "date_to": "2026-03-24",
+        "per_page": 12
+      },
+      "cursor_presente": false,
+      "estado": 200,
+      "bytes": 1473,
+      "headers": {
+        "Content-Type": "application/json",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "39"
+      },
+      "claves": [
+        "data",
+        "links",
+        "meta"
+      ],
+      "filas": 12
+    }
+  ]
+}

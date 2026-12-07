@@ -1,0 +1,884 @@
+[
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "Nombre": "Thermo Fisher - Parque Guasú",
+    "Ciudad": "Asunción",
+    "Departamento": "Capital",
+    "Red": "MADES",
+    "Fuente Datos": "MADES",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "CO"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "NO₂"
+      },
+      "o3": {
+        "texto": "O₃"
+      },
+      "so2": {
+        "texto": "SO₂"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "Nombre": "Oizom - Costanera. Estación indicativa",
+    "Ciudad": "Asunción",
+    "Departamento": "Capital",
+    "Red": "MADES",
+    "Fuente Datos": "MADES",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "CO"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "NO₂"
+      },
+      "o3": {
+        "texto": "O₃"
+      },
+      "so2": {
+        "texto": "SO₂"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "Nombre": "Oizom - Villa Elisa. Estación indicativa",
+    "Ciudad": "Villa Elisa",
+    "Departamento": "Central",
+    "Red": "MADES",
+    "Fuente Datos": "MADES",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "CO"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "NO₂"
+      },
+      "o3": {
+        "texto": "O₃"
+      },
+      "so2": {
+        "texto": "SO₂"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "Nombre": "Oizom - Itaipú Km 3,5. Estación indicativa",
+    "Ciudad": "Ciudad del Este",
+    "Departamento": "Alto Paraná",
+    "Red": "ITAIPU",
+    "Fuente Datos": "Itaipú Binacional",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "CO"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "NO₂"
+      },
+      "o3": {
+        "texto": "O₃"
+      },
+      "so2": {
+        "texto": "SO₂"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "Nombre": "Oizom - Itaipú Piscicultura. Estación indicativa",
+    "Ciudad": "Hernandarias",
+    "Departamento": "Alto Paraná",
+    "Red": "ITAIPU",
+    "Fuente Datos": "Itaipú Binacional",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "CO"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "NO₂"
+      },
+      "o3": {
+        "texto": "O₃"
+      },
+      "so2": {
+        "texto": "SO₂"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "Nombre": "Oizom - Itaipú Tati Yupi. Estación indicativa",
+    "Ciudad": "Hernandarias",
+    "Departamento": "Alto Paraná",
+    "Red": "ITAIPU",
+    "Fuente Datos": "Itaipú Binacional",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "CO"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "NO₂"
+      },
+      "o3": {
+        "texto": "O₃"
+      },
+      "so2": {
+        "texto": "SO₂"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "Nombre": "Asunción Kunak AirPro 2 material particulado. Estación indicativa",
+    "Ciudad": "Asunción",
+    "Departamento": "Capital",
+    "Red": "MADES",
+    "Fuente Datos": "N/A",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "Monóxido de Carbono (CO)"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "Dióxido de Nitrógeno (NO₂)"
+      },
+      "o3": {
+        "texto": "Ozono (O₃)"
+      },
+      "so2": {
+        "texto": "Dióxido de Azufre (SO₂)"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "Nombre": "Asunción Kunak AirPro 3 material particulado. Estación indicativa",
+    "Ciudad": "Asunción",
+    "Departamento": "Capital",
+    "Red": "MADES",
+    "Fuente Datos": "N/A",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "Monóxido de Carbono (CO)"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "Dióxido de Nitrógeno (NO₂)"
+      },
+      "o3": {
+        "texto": "Ozono (O₃)"
+      },
+      "so2": {
+        "texto": "Dióxido de Azufre (SO₂)"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "Nombre": "Asunción Kunak AirPro 4. Estación indicativa",
+    "Ciudad": "Asunción",
+    "Departamento": "Capital",
+    "Red": "MADES",
+    "Fuente Datos": "N/A",
+    "opciones": {
+      "aqi_pm": {
+        "texto": "ICA - Material Particulado (MP₂.₅ y MP₁₀)"
+      },
+      "aqi": {
+        "texto": "ICA - Todos los parámetros (incluye gases)"
+      },
+      "co": {
+        "texto": "CO"
+      },
+      "co2": {
+        "texto": "Dióxido de Carbono (CO₂)"
+      },
+      "no": {
+        "texto": "Óxido Nítrico (NO)"
+      },
+      "no2": {
+        "texto": "NO₂"
+      },
+      "o3": {
+        "texto": "O₃"
+      },
+      "so2": {
+        "texto": "SO₂"
+      },
+      "pm1": {
+        "texto": "Material Particulado 1 (PM₁)"
+      },
+      "pm25": {
+        "texto": "PM₂.₅"
+      },
+      "pm4": {
+        "texto": "Material Particulado 4 (PM₄)"
+      },
+      "pm10": {
+        "texto": "PM₁₀"
+      },
+      "pm100": {
+        "texto": "Material Particulado 100 (PM₁₀₀)"
+      },
+      "tsp": {
+        "texto": "Partículas Totales en Suspensión (TSP)"
+      },
+      "tpc": {
+        "texto": "Conteo Total de Partículas (TPC)"
+      },
+      "temperature": {
+        "texto": "Temperatura"
+      },
+      "relative_humidity": {
+        "texto": "Humedad Relativa"
+      },
+      "pressure": {
+        "texto": "Presión Atmosférica"
+      },
+      "dew_point": {
+        "texto": "Punto de Rocío"
+      },
+      "heat_index": {
+        "texto": "Índice de Calor"
+      },
+      "wind_speed": {
+        "texto": "Velocidad del Viento"
+      },
+      "wind_speed_max": {
+        "texto": "Velocidad del Viento Máxima"
+      },
+      "wind_direction": {
+        "texto": "Dirección del Viento"
+      },
+      "pm25_24h": {
+        "texto": "PM₂.₅ - Promedio 24h"
+      },
+      "pm10_24h": {
+        "texto": "PM₁₀ - Promedio 24h"
+      },
+      "o3_8h": {
+        "texto": "O₃ - Promedio 8h"
+      },
+      "no2_1h": {
+        "texto": "NO₂ - Promedio 1h"
+      },
+      "so2_24h": {
+        "texto": "SO₂ - Promedio 24h"
+      },
+      "co_8h": {
+        "texto": "CO - Promedio 8h"
+      }
+    }
+  }
+]

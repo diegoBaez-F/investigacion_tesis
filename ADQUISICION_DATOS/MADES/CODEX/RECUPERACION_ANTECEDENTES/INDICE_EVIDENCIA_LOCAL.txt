@@ -1,0 +1,88 @@
+NB tesis/projects/anteproyecto/20_mades.ipynb cells 84 hash 833f082f2f81be26fad0513f73ab8e4ecc82efae57c57710b910f8b5998fd283 mtime 1774731656.565529
+  22 32 dominio
+  33 49 dominio,paginacion
+  60 83 rate
+  64 101 paginacion
+  66 95 paginacion
+  69 115 dominio,paginacion
+NB tesis/projects/anteproyecto/21_mades2.ipynb cells 47 hash 7f4265b05ea58ae586efdc802a03e16341bb0f40d9890612c88694556d9831cf mtime 1774739127.2608674
+  1 8 dominio
+  13 37 paginacion
+  19 42 dominio,paginacion
+  23 48 dominio,paginacion
+  29 56 paginacion
+  35 66 dominio,paginacion,salida
+NB tesis/projects/anteproyecto/22_mades_download.ipynb cells 16 hash 39ee2c3bf20f9c65b03a8284d37d4ca2101b688bad147edc83e955c3ba363000 mtime 1784139747.8135943
+  1 9 dominio,paginacion,rate,salida
+  11 24 dominio,paginacion,rate,salida
+  12 30 dominio
+  13 43 dominio,ip,paginacion,tls_vhost,salida
+  14 3 dominio,ip,tls_vhost
+  15 4 dominio,ip,paginacion,rate,control,tls_vhost
+NB tesis/projects/anteproyecto/.ipynb_checkpoints/20_mades-checkpoint.ipynb cells 1 hash a2dc562e2b292aae453901a00d5b79eade4cc46f0000a7141c6710f7e860b4d3 mtime 1774723841.2056592
+NB tesis/projects/anteproyecto/.ipynb_checkpoints/21_mades2-checkpoint.ipynb cells 1 hash cb0d70ff83b404b34fb0a242c5c19207c17a442c8914a7dca871a4a6d0638a8a mtime 1774731559.404951
+NB tesis/projects/anteproyecto/.ipynb_checkpoints/22_mades_download-checkpoint.ipynb cells 12 hash 1f792a5e57263989caab1090e3713de201d6dffb38b83f5995047facbbe5e578 mtime 1774794087.277414
+  1 9 dominio,paginacion,rate,salida
+  11 24 dominio,paginacion,rate,salida
+logs scan: .bash_history n= 1
+  (674, [])
+logs scan: jupyter_mades.log n= 5
+ipython sources 58 /home/dbaez/.ipython/profile_default/history.sqlite
+101 32 2026-03-28 15:50:28.306012 None dominio
+101 34 2026-03-28 15:50:28.306012 None dominio
+101 35 2026-03-28 15:50:28.306012 None dominio
+101 46 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 49 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 103 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 104 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 105 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 107 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 111 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 112 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 113 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 114 2026-03-28 15:50:28.306012 None dominio,paginacion
+101 115 2026-03-28 15:50:28.306012 None dominio,paginacion
+102 1 2026-03-28 17:59:13.850228 None dominio
+102 4 2026-03-28 17:59:13.850228 None dominio
+102 5 2026-03-28 17:59:13.850228 None dominio,paginacion
+102 6 2026-03-28 17:59:13.850228 None dominio
+102 8 2026-03-28 17:59:13.850228 None dominio
+102 41 2026-03-28 17:59:13.850228 None dominio,paginacion
+102 42 2026-03-28 17:59:13.850228 None dominio,paginacion
+102 46 2026-03-28 17:59:13.850228 None dominio,paginacion
+102 48 2026-03-28 17:59:13.850228 None dominio,paginacion
+102 66 2026-03-28 17:59:13.850228 None dominio,paginacion,salida
+103 1 2026-03-28 19:35:21.537770 None dominio,paginacion,salida
+103 2 2026-03-28 19:35:21.537770 None dominio,paginacion,salida
+103 3 2026-03-28 19:35:21.537770 None dominio,paginacion,salida
+103 4 2026-03-28 19:35:21.537770 None dominio,paginacion,salida
+103 5 2026-03-28 19:35:21.537770 None dominio,paginacion,salida
+103 6 2026-03-28 19:35:21.537770 None dominio,paginacion,salida
+103 7 2026-03-28 19:35:21.537770 None dominio,paginacion,salida
+103 8 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 9 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 22 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 23 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 24 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 25 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 26 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 27 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 28 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 29 2026-03-28 19:35:21.537770 None dominio,paginacion,rate,salida
+103 30 2026-03-28 19:35:21.537770 None dominio
+103 31 2026-03-28 19:35:21.537770 None dominio
+103 32 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,salida
+103 33 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,salida
+103 34 2026-03-28 19:35:21.537770 None ip,tls_vhost
+103 35 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost
+103 36 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost
+103 37 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost,salida
+103 38 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost,salida
+103 39 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost,salida
+103 40 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost,salida
+103 41 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost,salida
+103 42 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost,salida
+103 43 2026-03-28 19:35:21.537770 None dominio,ip,paginacion,tls_vhost,salida
+184 2 2026-07-15 15:08:25.801951 None dominio,entorno
+184 3 2026-07-15 15:08:25.801951 None dominio,ip,tls_vhost
+184 4 2026-07-15 15:08:25.801951 None dominio,ip,paginacion,rate,control,tls_vhost

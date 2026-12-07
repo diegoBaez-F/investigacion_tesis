@@ -1,0 +1,16 @@
+Estaciones históricas notebook/JSON y actuales: 10 6 9
+Parámetros históricos/actuales: 52 53
+Pares históricos/actuales: 170 263
+Parquet y filas: 194 10007229 bytes 103071886
+Bytes por fila de Parquet histórico y HTTP proxy: 10.299742915846135 125.66666666666667
+denso 1 hora {'filas_estimadas': 9420671, 'paginas_min_densas': 94346, 'paginas_max_densas': 95473, 'bytes_parquet_proxy': 97030470, 'bytes_http_proxy': 1183864315}
+denso 5 minutos {'filas_estimadas': 113046422, 'paginas_min_densas': 1130623, 'paginas_max_densas': 1131750, 'bytes_parquet_proxy': 1164349097, 'bytes_http_proxy': 14206167050}
+denso 1 minuto {'filas_estimadas': 565231304, 'paginas_min_densas': 5652452, 'paginas_max_densas': 5653579, 'bytes_parquet_proxy': 5821737088, 'bytes_http_proxy': 71030733910}
+Pares cotejados API–visor: 185 solo API: 78 solo visor: 0
+Número de filas en los conteos públicos cotejados: 18576089
+conteo público filas 18576089 mínimo páginas 185839
+densidad pública mediana de la estación filas 10251274 mínimo páginas 102549
+denso horario para pares sin conteo filas 4083652 mínimo páginas 40876
+denso 5 min para pares sin conteo filas 49003357 mínimo páginas 490075
+Pares con alguna diferencia API–visor >= 1 min (sin conversión): 113
+Sin correspondencia pública: aqi,aqi_epa,barometic_pressure,battery,battery_voltage,ch20,ch3hs,ch4,cl2,co_8h,h2s,leq,light,lmax,lmin,nh3,no2_1h,nox,o2,o3_8h,pm,pm10_24h,pm25_24h,pressure_inside,rain,rainfall,relative_humidity_inside,so2_24h,temperature_inside,tvoc,uv_index

@@ -1,0 +1,275 @@
+id	parametro	estado	archivos	filas	primera_marca_local	ultima_marca_local	inicio_catalogo	fin_catalogo	catalogo_fin_posterior_por_fecha_escrita	archivos_locales
+1	aqi	catalogado_sin_parquet_local	0	0			2025-09-02 01:26:03	2026-12-06 20:00:00		
+1	aqi_pm	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-12-06 20:00:00		
+1	barometic_pressure	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-11-16 15:00:00		
+1	co	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-12-06 20:00:00	True	/home/dbaez/tesis/data/mades/raw/1/co_2025.parquet
+1	co_8h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+1	no	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-12-06 20:00:00		
+1	no2	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-12-06 20:00:00	True	/home/dbaez/tesis/data/mades/raw/1/no2_2025.parquet
+1	no2_1h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+1	nox	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-12-06 20:00:00		
+1	o3	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-12-06 20:00:00	True	/home/dbaez/tesis/data/mades/raw/1/o3_2025.parquet
+1	o3_8h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+1	pm10	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-12-06 20:00:00		
+1	pm10_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+1	pm25	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-12-06 20:00:00	True	/home/dbaez/tesis/data/mades/raw/1/pm25_2025.parquet
+1	pm25_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+1	rainfall	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-11-16 15:00:00		
+1	relative_humidity	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-11-16 15:00:00	True	/home/dbaez/tesis/data/mades/raw/1/relative_humidity_2025.parquet
+1	so2	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-12-06 20:00:00		
+1	so2_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+1	temperature	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-11-16 15:00:00	True	/home/dbaez/tesis/data/mades/raw/1/temperature_2025.parquet
+1	uv_index	catalogado_sin_parquet_local	0	0			2025-12-22 02:00:00	2026-11-16 15:00:00		
+1	wind_direction	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-12-06 20:00:00	True	/home/dbaez/tesis/data/mades/raw/1/wind_direction_2025.parquet
+1	wind_speed	con_copia_local	1	238	2025-12-22 02:00:00-03:00	2025-12-31 23:00:00-03:00	2025-12-22 02:00:00	2026-12-06 20:00:00	True	/home/dbaez/tesis/data/mades/raw/1/wind_speed_2025.parquet
+2	aqi	catalogado_sin_parquet_local	0	0			2025-11-29 21:00:00	2026-12-06 20:00:00		
+2	aqi_pm	catalogado_sin_parquet_local	0	0			2004-12-31 21:00:00	2026-12-06 20:00:00		
+2	battery	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	battery_voltage	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	ch20	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	ch3hs	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	ch4	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	cl2	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	co	con_copia_local	3	170713	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/co_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/co_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/co_2025.parquet
+2	co2	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	co_8h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+2	h2s	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	leq	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-05-29 13:40:00		
+2	light	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	lmax	catalogado_sin_parquet_local	0	0			2023-11-23 19:00:00	2025-08-18 23:55:00		
+2	lmin	catalogado_sin_parquet_local	0	0			2023-11-23 19:00:00	2025-08-18 23:55:00		
+2	nh3	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	no	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	no2	con_copia_local	3	171036	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/no2_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/no2_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/no2_2025.parquet
+2	no2_1h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+2	o2	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	o3	con_copia_local	3	171036	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/o3_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/o3_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/o3_2025.parquet
+2	o3_8h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+2	pm	catalogado_sin_parquet_local	0	0			2023-11-23 19:00:00	2025-08-18 23:55:00		
+2	pm1	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	pm10	con_copia_local	1	6840	2024-12-01 00:00:00-03:00	2024-12-31 23:55:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/pm25_ml_experiment/01_data_raw/mades/pm10/station_02/pm10_2024_12.parquet
+2	pm100	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	pm10_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+2	pm25	con_copia_local	4	171037	2004-12-31 21:10:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/pm25_2004.parquet | /home/dbaez/tesis/data/mades/raw/2/pm25_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/pm25_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/pm25_2025.parquet
+2	pm25_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+2	pressure	con_copia_local	3	168345	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-05-29 13:40:00	True	/home/dbaez/tesis/data/mades/raw/2/pressure_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/pressure_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/pressure_2025.parquet
+2	pressure_inside	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	rain	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	relative_humidity	con_copia_local	3	171036	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/relative_humidity_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/relative_humidity_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/relative_humidity_2025.parquet
+2	relative_humidity_inside	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	so2	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	so2_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+2	temperature	con_copia_local	3	171036	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/temperature_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/temperature_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/temperature_2025.parquet
+2	temperature_inside	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	tvoc	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	uv_index	catalogado_sin_parquet_local	0	0			2004-12-31 21:10:00	2026-09-15 14:00:00		
+2	wind_direction	con_copia_local	3	170372	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/wind_direction_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/wind_direction_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/wind_direction_2025.parquet
+2	wind_speed	con_copia_local	3	170753	2023-11-23 19:00:00-03:00	2025-12-31 23:50:00-03:00	2004-12-31 21:10:00	2026-09-15 14:00:00	True	/home/dbaez/tesis/data/mades/raw/2/wind_speed_2023.parquet | /home/dbaez/tesis/data/mades/raw/2/wind_speed_2024.parquet | /home/dbaez/tesis/data/mades/raw/2/wind_speed_2025.parquet
+3	aqi	catalogado_sin_parquet_local	0	0			2025-11-29 21:00:00	2026-12-06 20:00:00		
+3	aqi_pm	catalogado_sin_parquet_local	0	0			2023-11-30 12:00:00	2026-12-06 20:00:00		
+3	battery	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2026-12-06 21:00:00		
+3	battery_voltage	catalogado_sin_parquet_local	0	0			2025-11-15 00:00:00	2026-12-06 21:00:00		
+3	co	con_copia_local	3	181449	2023-11-30 12:10:00-03:00	2025-12-31 23:50:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/co_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/co_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/co_2025.parquet
+3	co2	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2026-12-06 21:00:00		
+3	co_8h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+3	leq	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2026-12-06 21:00:00		
+3	light	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2026-12-06 21:00:00		
+3	lmax	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2025-08-18 23:55:00		
+3	lmin	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2025-08-18 23:55:00		
+3	no	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2026-12-06 21:00:00		
+3	no2	con_copia_local	3	182301	2023-11-30 12:10:00-03:00	2025-12-31 23:50:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/no2_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/no2_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/no2_2025.parquet
+3	no2_1h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+3	o3	con_copia_local	3	182301	2023-11-30 12:10:00-03:00	2025-12-31 23:50:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/o3_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/o3_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/o3_2025.parquet
+3	o3_8h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+3	pm	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2025-08-18 23:55:00		
+3	pm1	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2026-12-06 21:00:00		
+3	pm10	con_copia_local	1	8927	2024-12-01 00:00:00-03:00	2024-12-31 23:55:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/pm25_ml_experiment/01_data_raw/mades/pm10/station_03/pm10_2024_12.parquet
+3	pm100	catalogado_sin_parquet_local	0	0			2025-11-15 00:00:00	2026-12-06 21:00:00		
+3	pm10_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+3	pm25	con_copia_local	3	182301	2023-11-30 12:10:00-03:00	2025-12-31 23:50:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/pm25_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/pm25_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/pm25_2025.parquet
+3	pm25_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+3	pressure	con_copia_local	3	182301	2023-11-30 12:10:00-03:00	2025-12-31 23:50:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/pressure_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/pressure_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/pressure_2025.parquet
+3	pressure_inside	catalogado_sin_parquet_local	0	0			2025-11-15 00:00:00	2026-12-06 21:00:00		
+3	relative_humidity	con_copia_local	3	182301	2023-11-30 12:10:00-03:00	2025-12-31 23:50:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/relative_humidity_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/relative_humidity_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/relative_humidity_2025.parquet
+3	relative_humidity_inside	catalogado_sin_parquet_local	0	0			2025-11-15 00:00:00	2026-12-06 21:00:00		
+3	so2	catalogado_sin_parquet_local	0	0			2023-11-30 12:10:00	2026-12-06 21:00:00		
+3	so2_24h	catalogado_sin_parquet_local	0	0			2025-12-23 23:00:00	2026-12-06 21:00:00		
+3	temperature	con_copia_local	3	182301	2023-11-30 12:10:00-03:00	2025-12-31 23:50:00-03:00	2023-11-30 12:10:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/temperature_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/temperature_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/temperature_2025.parquet
+3	temperature_inside	catalogado_sin_parquet_local	0	0			2025-11-15 00:00:00	2026-12-06 21:00:00		
+3	uv_index	catalogado_sin_parquet_local	0	0			2023-12-02 14:25:00	2025-12-03 09:50:00		
+3	wind_direction	con_copia_local	3	165702	2023-12-02 14:25:00-03:00	2025-12-31 23:50:00-03:00	2023-12-02 14:25:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/wind_direction_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/wind_direction_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/wind_direction_2025.parquet
+3	wind_speed	con_copia_local	3	166690	2023-12-02 14:25:00-03:00	2025-12-31 23:50:00-03:00	2023-12-02 14:25:00	2026-12-06 21:00:00	True	/home/dbaez/tesis/data/mades/raw/3/wind_speed_2023.parquet | /home/dbaez/tesis/data/mades/raw/3/wind_speed_2024.parquet | /home/dbaez/tesis/data/mades/raw/3/wind_speed_2025.parquet
+4	co	solo_local_sin_catalogo	3	151192	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/co_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/co_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/co_2025.parquet
+4	no2	solo_local_sin_catalogo	3	151603	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/no2_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/no2_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/no2_2025.parquet
+4	o3	solo_local_sin_catalogo	3	151603	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/o3_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/o3_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/o3_2025.parquet
+4	pm10	solo_local_sin_catalogo	1	8927	2024-12-01 00:00:00-03:00	2024-12-31 23:55:00-03:00				/home/dbaez/pm25_ml_experiment/01_data_raw/mades/pm10/station_04/pm10_2024_12.parquet
+4	pm25	solo_local_sin_catalogo	3	151603	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/pm25_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/pm25_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/pm25_2025.parquet
+4	pressure	solo_local_sin_catalogo	3	151120	2023-11-28 18:30:00-03:00	2025-12-23 01:40:00-03:00				/home/dbaez/tesis/data/mades/raw/4/pressure_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/pressure_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/pressure_2025.parquet
+4	rain	solo_local_sin_catalogo	1	483	2025-12-23 01:50:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/rain_2025.parquet
+4	relative_humidity	solo_local_sin_catalogo	3	151603	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/relative_humidity_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/relative_humidity_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/relative_humidity_2025.parquet
+4	temperature	solo_local_sin_catalogo	3	151603	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/temperature_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/temperature_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/temperature_2025.parquet
+4	wind_direction	solo_local_sin_catalogo	3	149301	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/wind_direction_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/wind_direction_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/wind_direction_2025.parquet
+4	wind_speed	solo_local_sin_catalogo	3	150019	2023-11-28 18:30:00-03:00	2025-12-26 17:20:00-03:00				/home/dbaez/tesis/data/mades/raw/4/wind_speed_2023.parquet | /home/dbaez/tesis/data/mades/raw/4/wind_speed_2024.parquet | /home/dbaez/tesis/data/mades/raw/4/wind_speed_2025.parquet
+5	aqi	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 20:00:00		
+5	aqi_pm	catalogado_sin_parquet_local	0	0			2023-12-19 11:00:00	2026-12-06 20:00:00		
+5	battery	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	co	con_copia_local	3	210743	2023-12-19 11:55:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/co_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/co_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/co_2025.parquet
+5	co2	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	co_8h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+5	leq	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	light	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	lmax	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	lmin	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	no	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	no2	con_copia_local	3	210743	2023-12-19 11:55:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/no2_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/no2_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/no2_2025.parquet
+5	no2_1h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+5	o3	con_copia_local	3	210743	2023-12-19 11:55:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/o3_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/o3_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/o3_2025.parquet
+5	o3_8h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+5	pm	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	pm1	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	pm10	con_copia_local	1	8922	2024-12-01 00:00:00-03:00	2024-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/pm25_ml_experiment/01_data_raw/mades/pm10/station_05/pm10_2024_12.parquet
+5	pm10_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+5	pm25	con_copia_local	3	210743	2023-12-19 11:55:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/pm25_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/pm25_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/pm25_2025.parquet
+5	pm25_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+5	pressure	con_copia_local	3	204439	2023-12-19 11:55:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/pressure_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/pressure_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/pressure_2025.parquet
+5	relative_humidity	con_copia_local	3	210743	2023-12-19 11:55:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/relative_humidity_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/relative_humidity_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/relative_humidity_2025.parquet
+5	so2	catalogado_sin_parquet_local	0	0			2023-12-19 11:55:00	2026-03-06 20:03:02		
+5	so2_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+5	temperature	con_copia_local	3	210743	2023-12-19 11:55:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 11:55:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/temperature_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/temperature_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/temperature_2025.parquet
+5	uv_index	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2025-11-13 02:40:00		
+5	wind_direction	con_copia_local	3	199191	2023-12-21 13:50:00-03:00	2025-12-31 23:55:00-03:00	2023-12-21 13:50:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/wind_direction_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/wind_direction_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/wind_direction_2025.parquet
+5	wind_speed	con_copia_local	3	199191	2023-12-21 13:50:00-03:00	2025-12-31 23:55:00-03:00	2023-12-21 13:50:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/5/wind_speed_2023.parquet | /home/dbaez/tesis/data/mades/raw/5/wind_speed_2024.parquet | /home/dbaez/tesis/data/mades/raw/5/wind_speed_2025.parquet
+6	aqi	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 20:00:00		
+6	aqi_pm	catalogado_sin_parquet_local	0	0			2023-12-19 12:00:00	2026-12-06 20:00:00		
+6	battery	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	co	con_copia_local	3	204973	2023-12-19 12:25:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/co_2023.parquet | /home/dbaez/tesis/data/mades/raw/6/co_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/co_2025.parquet
+6	co2	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	co_8h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+6	leq	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	light	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	lmax	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	lmin	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	no	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	no2	con_copia_local	3	204973	2023-12-19 12:25:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/no2_2023.parquet | /home/dbaez/tesis/data/mades/raw/6/no2_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/no2_2025.parquet
+6	no2_1h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+6	o3	con_copia_local	3	204973	2023-12-19 12:25:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/o3_2023.parquet | /home/dbaez/tesis/data/mades/raw/6/o3_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/o3_2025.parquet
+6	o3_8h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+6	pm	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	pm1	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	pm10	con_copia_local	1	8927	2024-12-01 00:00:00-03:00	2024-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/pm25_ml_experiment/01_data_raw/mades/pm10/station_06/pm10_2024_12.parquet
+6	pm10_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+6	pm25	con_copia_local	3	204973	2023-12-19 12:25:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/pm25_2023.parquet | /home/dbaez/tesis/data/mades/raw/6/pm25_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/pm25_2025.parquet
+6	pm25_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+6	pressure	con_copia_local	3	204973	2023-12-19 12:25:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/pressure_2023.parquet | /home/dbaez/tesis/data/mades/raw/6/pressure_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/pressure_2025.parquet
+6	relative_humidity	con_copia_local	3	204973	2023-12-19 12:25:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/relative_humidity_2023.parquet | /home/dbaez/tesis/data/mades/raw/6/relative_humidity_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/relative_humidity_2025.parquet
+6	so2	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	so2_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+6	temperature	con_copia_local	3	204973	2023-12-19 12:25:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:25:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/temperature_2023.parquet | /home/dbaez/tesis/data/mades/raw/6/temperature_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/temperature_2025.parquet
+6	uv_index	catalogado_sin_parquet_local	0	0			2023-12-19 12:25:00	2026-03-06 20:03:02		
+6	wind_direction	con_copia_local	2	157069	2024-01-10 14:20:00-03:00	2025-12-31 23:55:00-03:00	2024-01-10 14:20:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/wind_direction_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/wind_direction_2025.parquet
+6	wind_speed	con_copia_local	2	157069	2024-01-10 14:20:00-03:00	2025-12-31 23:55:00-03:00	2024-01-10 14:20:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/6/wind_speed_2024.parquet | /home/dbaez/tesis/data/mades/raw/6/wind_speed_2025.parquet
+7	aqi	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 20:00:00		
+7	aqi_pm	catalogado_sin_parquet_local	0	0			2023-12-19 12:00:00	2026-12-06 20:00:00		
+7	battery	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	co	con_copia_local	3	207759	2023-12-19 12:15:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/co_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/co_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/co_2025.parquet
+7	co2	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	co_8h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+7	leq	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	light	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	lmax	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	lmin	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	no	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	no2	con_copia_local	3	207759	2023-12-19 12:15:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/no2_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/no2_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/no2_2025.parquet
+7	no2_1h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+7	o3	con_copia_local	3	207759	2023-12-19 12:15:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/o3_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/o3_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/o3_2025.parquet
+7	o3_8h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+7	pm	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	pm1	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	pm10	con_copia_local	1	8928	2024-12-01 00:00:00-03:00	2024-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/pm25_ml_experiment/01_data_raw/mades/pm10/station_07/pm10_2024_12.parquet
+7	pm10_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+7	pm25	con_copia_local	3	207759	2023-12-19 12:15:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/pm25_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/pm25_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/pm25_2025.parquet
+7	pm25_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+7	pressure	con_copia_local	3	207759	2023-12-19 12:15:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/pressure_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/pressure_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/pressure_2025.parquet
+7	relative_humidity	con_copia_local	3	207759	2023-12-19 12:15:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/relative_humidity_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/relative_humidity_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/relative_humidity_2025.parquet
+7	so2	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2026-03-06 20:03:02		
+7	so2_24h	catalogado_sin_parquet_local	0	0			2025-09-01 00:00:00	2026-12-06 21:00:00		
+7	temperature	con_copia_local	3	207759	2023-12-19 12:15:00-03:00	2025-12-31 23:55:00-03:00	2023-12-19 12:15:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/temperature_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/temperature_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/temperature_2025.parquet
+7	uv_index	catalogado_sin_parquet_local	0	0			2023-12-19 12:15:00	2025-11-27 20:50:00		
+7	wind_direction	con_copia_local	3	195994	2023-12-20 15:00:00-03:00	2025-12-31 23:55:00-03:00	2023-12-20 15:00:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/wind_direction_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/wind_direction_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/wind_direction_2025.parquet
+7	wind_speed	con_copia_local	3	195994	2023-12-20 15:00:00-03:00	2025-12-31 23:55:00-03:00	2023-12-20 15:00:00	2026-03-06 20:03:02	True	/home/dbaez/tesis/data/mades/raw/7/wind_speed_2023.parquet | /home/dbaez/tesis/data/mades/raw/7/wind_speed_2024.parquet | /home/dbaez/tesis/data/mades/raw/7/wind_speed_2025.parquet
+8	aqi	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 20:00:00		
+8	aqi_epa	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:00	2026-12-07 00:00:00		
+8	aqi_pm	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:00	2026-12-06 20:00:00		
+8	battery	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:58	2026-12-07 00:01:25		
+8	co_8h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+8	dew_point	con_copia_local	1	1922	2025-12-01 03:04:01-03:00	2025-12-31 08:08:22-03:00	2025-12-01 03:04:01	2026-12-07 00:01:25	True	/home/dbaez/tesis/data/mades/raw/8/dew_point_2025.parquet
+8	heat_index	catalogado_sin_parquet_local	0	0			2025-12-01 03:04:01	2026-12-07 00:01:25		
+8	no2_1h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+8	o3_8h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+8	pm1	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:45	2026-12-06 23:57:13		
+8	pm10	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:45	2026-12-06 23:57:13		
+8	pm10_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+8	pm25	con_copia_local	1	962	2025-12-01 03:00:45-03:00	2025-12-31 08:05:17-03:00	2025-12-01 03:00:45	2026-12-06 23:57:13	True	/home/dbaez/tesis/data/mades/raw/8/pm25_2025.parquet
+8	pm25_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+8	pm4	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:45	2026-12-06 23:57:13		
+8	pressure	con_copia_local	1	1921	2025-12-01 03:04:01-03:00	2025-12-31 08:08:22-03:00	2025-12-01 03:04:01	2026-12-07 00:01:25	True	/home/dbaez/tesis/data/mades/raw/8/pressure_2025.parquet
+8	relative_humidity	con_copia_local	1	1922	2025-12-01 03:04:01-03:00	2025-12-31 08:08:22-03:00	2025-12-01 03:04:01	2026-12-07 00:01:25	True	/home/dbaez/tesis/data/mades/raw/8/relative_humidity_2025.parquet
+8	so2_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+8	temperature	con_copia_local	1	1922	2025-12-01 03:04:01-03:00	2025-12-31 08:08:22-03:00	2025-12-01 03:04:01	2026-12-07 00:01:25	True	/home/dbaez/tesis/data/mades/raw/8/temperature_2025.parquet
+8	tpc	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:45	2026-12-06 23:57:13		
+8	tsp	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:45	2026-12-06 23:57:13		
+8	wind_direction	con_copia_local	1	1922	2025-12-01 03:04:01-03:00	2025-12-31 08:08:22-03:00	2025-12-01 03:04:01	2026-12-07 00:01:25	True	/home/dbaez/tesis/data/mades/raw/8/wind_direction_2025.parquet
+8	wind_speed	con_copia_local	1	1922	2025-12-01 03:04:01-03:00	2025-12-31 08:08:22-03:00	2025-12-01 03:04:01	2026-12-07 00:01:25	True	/home/dbaez/tesis/data/mades/raw/8/wind_speed_2025.parquet
+8	wind_speed_max	catalogado_sin_parquet_local	0	0			2025-12-01 03:04:01	2026-12-07 00:01:25		
+9	aqi	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 20:00:00		
+9	aqi_epa	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:00	2026-12-01 23:00:00		
+9	aqi_pm	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:00	2026-12-06 20:00:00		
+9	battery	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:23	2026-12-06 23:59:27		
+9	co_8h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+9	dew_point	con_copia_local	1	1922	2025-12-01 03:03:26-03:00	2025-12-31 08:07:34-03:00	2025-12-01 03:03:26	2026-12-06 23:59:27	True	/home/dbaez/tesis/data/mades/raw/9/dew_point_2025.parquet
+9	heat_index	catalogado_sin_parquet_local	0	0			2025-12-01 03:03:26	2026-12-06 23:59:27		
+9	no2_1h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+9	o3_8h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+9	pm1	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:02	2026-12-06 23:55:08		
+9	pm10	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:02	2026-12-06 23:55:08		
+9	pm10_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+9	pm25	con_copia_local	1	961	2025-12-01 03:00:02-03:00	2025-12-31 08:03:33-03:00	2025-12-01 03:00:02	2026-12-06 23:55:08	True	/home/dbaez/tesis/data/mades/raw/9/pm25_2025.parquet
+9	pm25_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+9	pm4	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:02	2026-12-06 23:55:08		
+9	pressure	con_copia_local	1	1922	2025-12-01 03:03:26-03:00	2025-12-31 08:07:34-03:00	2025-12-01 03:03:26	2026-12-06 23:59:27	True	/home/dbaez/tesis/data/mades/raw/9/pressure_2025.parquet
+9	relative_humidity	con_copia_local	1	1922	2025-12-01 03:03:26-03:00	2025-12-31 08:07:34-03:00	2025-12-01 03:03:26	2026-12-06 23:59:27	True	/home/dbaez/tesis/data/mades/raw/9/relative_humidity_2025.parquet
+9	so2_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+9	temperature	con_copia_local	1	1922	2025-12-01 03:03:26-03:00	2025-12-31 08:07:34-03:00	2025-12-01 03:03:26	2026-12-06 23:59:27	True	/home/dbaez/tesis/data/mades/raw/9/temperature_2025.parquet
+9	tpc	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:02	2026-12-06 23:55:08		
+9	tsp	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:02	2026-12-06 23:55:08		
+9	wind_direction	con_copia_local	1	1922	2025-12-01 03:03:26-03:00	2025-12-31 08:07:34-03:00	2025-12-01 03:03:26	2026-12-06 23:59:27	True	/home/dbaez/tesis/data/mades/raw/9/wind_direction_2025.parquet
+9	wind_speed	con_copia_local	1	1922	2025-12-01 03:03:26-03:00	2025-12-31 08:07:34-03:00	2025-12-01 03:03:26	2026-12-06 23:59:27	True	/home/dbaez/tesis/data/mades/raw/9/wind_speed_2025.parquet
+9	wind_speed_max	catalogado_sin_parquet_local	0	0			2025-12-01 03:03:26	2026-12-06 23:59:27		
+10	aqi	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 20:00:00		
+10	aqi_epa	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:00	2026-12-07 00:00:00		
+10	aqi_pm	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:00	2026-12-06 20:00:00		
+10	battery	catalogado_sin_parquet_local	0	0			2025-12-01 03:00:20	2026-12-07 00:02:38		
+10	co	con_copia_local	1	1548	2025-12-01 03:02:26-03:00	2025-12-31 07:07:46-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/co_2025.parquet
+10	co_8h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+10	dew_point	con_copia_local	1	1548	2025-12-01 03:02:26-03:00	2025-12-31 07:07:46-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/dew_point_2025.parquet
+10	heat_index	catalogado_sin_parquet_local	0	0			2025-12-01 03:02:26	2026-12-07 00:02:38		
+10	no2	con_copia_local	1	1550	2025-12-01 03:02:26-03:00	2025-12-31 07:07:46-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/no2_2025.parquet
+10	no2_1h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+10	o3	con_copia_local	1	1548	2025-12-01 03:02:26-03:00	2025-12-31 07:07:46-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/o3_2025.parquet
+10	o3_8h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+10	pm1	catalogado_sin_parquet_local	0	0			2025-12-01 03:09:09	2026-12-06 23:58:26		
+10	pm10	catalogado_sin_parquet_local	0	0			2025-12-01 03:09:09	2026-12-06 23:58:26		
+10	pm10_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+10	pm25	con_copia_local	1	768	2025-12-01 03:09:09-03:00	2025-12-31 07:04:06-03:00	2025-12-01 03:09:09	2026-12-06 23:58:26	True	/home/dbaez/tesis/data/mades/raw/10/pm25_2025.parquet
+10	pm25_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+10	pm4	catalogado_sin_parquet_local	0	0			2025-12-01 03:09:09	2026-12-06 23:58:26		
+10	pressure	con_copia_local	1	1534	2025-12-01 03:02:26-03:00	2025-12-31 07:02:45-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/pressure_2025.parquet
+10	relative_humidity	con_copia_local	1	1546	2025-12-01 03:02:26-03:00	2025-12-31 07:07:46-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/relative_humidity_2025.parquet
+10	so2	catalogado_sin_parquet_local	0	0			2025-12-01 03:02:26	2026-12-07 00:02:38		
+10	so2_24h	catalogado_sin_parquet_local	0	0			2025-12-01 00:00:00	2026-12-06 21:00:00		
+10	temperature	con_copia_local	1	1549	2025-12-01 03:02:26-03:00	2025-12-31 07:07:46-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/temperature_2025.parquet
+10	tpc	catalogado_sin_parquet_local	0	0			2025-12-01 03:09:09	2026-12-06 23:58:26		
+10	tsp	catalogado_sin_parquet_local	0	0			2025-12-01 03:09:09	2026-12-06 23:58:26		
+10	wind_direction	con_copia_local	1	1533	2025-12-01 03:02:26-03:00	2025-12-31 07:02:45-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/wind_direction_2025.parquet
+10	wind_speed	con_copia_local	1	1545	2025-12-01 03:02:26-03:00	2025-12-31 07:07:46-03:00	2025-12-01 03:02:26	2026-12-07 00:02:38	True	/home/dbaez/tesis/data/mades/raw/10/wind_speed_2025.parquet
+10	wind_speed_max	catalogado_sin_parquet_local	0	0			2025-12-01 03:02:26	2026-12-07 00:02:38		

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Gases",
+    "Variable": "CO",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,764",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Gases",
+    "Variable": "NO",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,896",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Gases",
+    "Variable": "NO₂",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,896",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Gases",
+    "Variable": "O₃",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,890",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Gases",
+    "Variable": "SO₂",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,896",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,894",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,894",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "16/11/2026 15:00",
+    "Registros": "6,161",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "16/11/2026 15:00",
+    "Registros": "6,161",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,897",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "7,897",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "22/12/2025 02:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "5,510",
+    "Estado": "Actual"
+  },
+  {
+    "id": 1,
+    "url": "https://calidadaire.mades.gov.py/estaciones/1/estacion-de-referencia-parque-guasu",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (todos)",
+    "Desde": "02/09/2025 01:26",
+    "Hasta": "29/11/2026 03:00",
+    "Registros": "7,154",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Gases",
+    "Variable": "CO",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "198,327",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Gases",
+    "Variable": "CO₂",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Gases",
+    "Variable": "NO",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Gases",
+    "Variable": "NO₂",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Gases",
+    "Variable": "O₃",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Gases",
+    "Variable": "SO₂",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀₀",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "34,119",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,200",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "199,199",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "29/05/2026 13:40",
+    "Registros": "183,155",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "198,912",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "31/12/2004 21:10",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "198,531",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "31/12/2004 21:00",
+    "Hasta": "29/05/2026 13:00",
+    "Registros": "17,271",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (todos)",
+    "Desde": "30/11/2025 01:00",
+    "Hasta": "31/07/2026 09:00",
+    "Registros": "4,783",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "15/09/2026 15:00",
+    "Registros": "4,876",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "15/09/2026 15:00",
+    "Registros": "4,876",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "O₃ (Prom. 8h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "15/09/2026 15:00",
+    "Registros": "4,850",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "NO₂ (Prom. 1h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "15/09/2026 14:00",
+    "Registros": "4,872",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "SO₂ (Prom. 24h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "15/09/2026 15:00",
+    "Registros": "4,876",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 2,
+    "url": "https://calidadaire.mades.gov.py/estaciones/2/costanera-de-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "CO (Prom. 8h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "15/09/2026 15:00",
+    "Registros": "4,684",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Gases",
+    "Variable": "CO",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "222,862",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Gases",
+    "Variable": "CO₂",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Gases",
+    "Variable": "NO",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Gases",
+    "Variable": "NO₂",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Gases",
+    "Variable": "O₃",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Gases",
+    "Variable": "SO₂",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀₀",
+    "Desde": "15/11/2025 00:00",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "54,895",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "30/11/2023 12:10",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "231,234",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "02/12/2023 14:25",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "215,623",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "02/12/2023 14:25",
+    "Hasta": "06/12/2026 19:50",
+    "Registros": "214,635",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "30/11/2023 12:00",
+    "Hasta": "06/12/2026 19:00",
+    "Registros": "23,844",
+    "Estado": "Reciente"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (todos)",
+    "Desde": "30/11/2025 00:00",
+    "Hasta": "06/12/2026 19:00",
+    "Registros": "8,214",
+    "Estado": "Reciente"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "8,341",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "8,341",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "O₃ (Prom. 8h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "8,338",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "NO₂ (Prom. 1h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "8,337",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "SO₂ (Prom. 24h)",
+    "Desde": "23/12/2025 23:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "8,341",
+    "Estado": "Actual"
+  },
+  {
+    "id": 3,
+    "url": "https://calidadaire.mades.gov.py/estaciones/3/villa-elisa",
+    "categoria": "Índices y Promedios",
+    "Variable": "CO (Prom. 8h)",
+    "Desde": "24/12/2025 05:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,101",
+    "Estado": "Actual"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Gases",
+    "Variable": "CO",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Gases",
+    "Variable": "CO₂",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,167",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Gases",
+    "Variable": "NO",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Gases",
+    "Variable": "NO₂",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Gases",
+    "Variable": "O₃",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Gases",
+    "Variable": "SO₂",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "230,471",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "19/12/2023 11:55",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,167",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "21/12/2023 13:50",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "218,919",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "21/12/2023 13:50",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "218,919",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "19/12/2023 11:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "19,142",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (todos)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "4,484",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "O₃ (Prom. 8h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 01:00",
+    "Registros": "4,490",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "NO₂ (Prom. 1h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "4,482",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "SO₂ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 5,
+    "url": "https://calidadaire.mades.gov.py/estaciones/5/itaipu-km-35",
+    "categoria": "Índices y Promedios",
+    "Variable": "CO (Prom. 8h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 01:00",
+    "Registros": "4,490",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Gases",
+    "Variable": "CO",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Gases",
+    "Variable": "CO₂",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Gases",
+    "Variable": "NO",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Gases",
+    "Variable": "NO₂",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Gases",
+    "Variable": "O₃",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Gases",
+    "Variable": "SO₂",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "19/12/2023 12:25",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "224,698",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "10/01/2024 14:20",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "176,792",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "10/01/2024 14:20",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "176,792",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "19/12/2023 12:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "18,660",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (todos)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "4,484",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "O₃ (Prom. 8h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 01:00",
+    "Registros": "4,490",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "NO₂ (Prom. 1h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "4,482",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "SO₂ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 6,
+    "url": "https://calidadaire.mades.gov.py/estaciones/6/itaipu-piscicultura",
+    "categoria": "Índices y Promedios",
+    "Variable": "CO (Prom. 8h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 01:00",
+    "Registros": "4,490",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Gases",
+    "Variable": "CO",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Gases",
+    "Variable": "CO₂",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Gases",
+    "Variable": "NO",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,382",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Gases",
+    "Variable": "NO₂",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Gases",
+    "Variable": "O₃",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Gases",
+    "Variable": "SO₂",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "19/12/2023 12:15",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "227,475",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "20/12/2023 15:00",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "215,710",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "20/12/2023 15:00",
+    "Hasta": "06/03/2026 20:03",
+    "Registros": "215,710",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "19/12/2023 12:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "19,068",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (todos)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "4,484",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "O₃ (Prom. 8h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 01:00",
+    "Registros": "4,490",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "NO₂ (Prom. 1h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "06/03/2026 20:00",
+    "Registros": "4,482",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "SO₂ (Prom. 24h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 13:00",
+    "Registros": "4,502",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 7,
+    "url": "https://calidadaire.mades.gov.py/estaciones/7/itaipu-tati-yupi",
+    "categoria": "Índices y Promedios",
+    "Variable": "CO (Prom. 8h)",
+    "Desde": "01/09/2025 00:00",
+    "Hasta": "07/03/2026 01:00",
+    "Registros": "4,490",
+    "Estado": "Desactualizado"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:57",
+    "Registros": "35,650",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:57",
+    "Registros": "35,651",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Material Particulado",
+    "Variable": "PM₄",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:57",
+    "Registros": "35,635",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:57",
+    "Registros": "35,650",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Material Particulado",
+    "Variable": "TSP",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:57",
+    "Registros": "35,636",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Material Particulado",
+    "Variable": "TPC",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:57",
+    "Registros": "35,635",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,893",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,893",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,892",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Punto de Rocío",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,893",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Índice de Calor",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,893",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,891",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Vel. Viento Máx.",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,891",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "01/12/2025 03:04",
+    "Hasta": "06/12/2026 23:01",
+    "Registros": "69,891",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,968",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "08/05/2026 19:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "4,721",
+    "Estado": "Actual"
+  },
+  {
+    "id": 8,
+    "url": "https://calidadaire.mades.gov.py/estaciones/8/av-mcal-lopez-una-facultad-de-ingenieria",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "08/05/2026 19:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "4,721",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:55",
+    "Registros": "36,271",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:55",
+    "Registros": "36,271",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₄",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:55",
+    "Registros": "36,249",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:55",
+    "Registros": "36,271",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "TSP",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:55",
+    "Registros": "36,249",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Material Particulado",
+    "Variable": "TPC",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 22:55",
+    "Registros": "36,248",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,870",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,820",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,822",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Punto de Rocío",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,820",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Índice de Calor",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,817",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,867",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Vel. Viento Máx.",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,820",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "01/12/2025 03:03",
+    "Hasta": "06/12/2026 22:59",
+    "Registros": "74,821",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,567",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "26/02/2026 23:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "5,747",
+    "Estado": "Actual"
+  },
+  {
+    "id": 9,
+    "url": "https://calidadaire.mades.gov.py/estaciones/9/av-costanera-jose-asuncion-lopez-asuncion",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "26/02/2026 23:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "5,747",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Gases",
+    "Variable": "CO",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "73,420",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Gases",
+    "Variable": "NO₂",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "73,434",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Gases",
+    "Variable": "O₃",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "73,419",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Gases",
+    "Variable": "SO₂",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "73,424",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁",
+    "Desde": "01/12/2025 03:09",
+    "Hasta": "06/12/2026 22:58",
+    "Registros": "33,125",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Material Particulado",
+    "Variable": "PM₂.₅",
+    "Desde": "01/12/2025 03:09",
+    "Hasta": "06/12/2026 22:58",
+    "Registros": "33,111",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Material Particulado",
+    "Variable": "PM₄",
+    "Desde": "01/12/2025 03:09",
+    "Hasta": "06/12/2026 22:58",
+    "Registros": "32,903",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Material Particulado",
+    "Variable": "PM₁₀",
+    "Desde": "01/12/2025 03:09",
+    "Hasta": "06/12/2026 22:58",
+    "Registros": "33,114",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Material Particulado",
+    "Variable": "TSP",
+    "Desde": "01/12/2025 03:09",
+    "Hasta": "06/12/2026 22:58",
+    "Registros": "32,905",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Material Particulado",
+    "Variable": "TPC",
+    "Desde": "01/12/2025 03:09",
+    "Hasta": "06/12/2026 22:58",
+    "Registros": "33,097",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Temperatura",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "75,107",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Humedad Relativa",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "75,101",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Presión Atmosférica",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "75,060",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Punto de Rocío",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "75,077",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Índice de Calor",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "75,044",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Vel. del Viento",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "67,702",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Vel. Viento Máx.",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "67,710",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Meteorología",
+    "Variable": "Dir. del Viento",
+    "Desde": "01/12/2025 03:02",
+    "Hasta": "06/12/2026 23:02",
+    "Registros": "67,663",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (MP)",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,608",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "ICA (todos)",
+    "Desde": "01/12/2025 03:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,579",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₂.₅ (Prom. 24h)",
+    "Desde": "08/05/2026 14:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "4,095",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "PM₁₀ (Prom. 24h)",
+    "Desde": "08/05/2026 14:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "4,095",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "O₃ (Prom. 8h)",
+    "Desde": "01/12/2025 07:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,004",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "NO₂ (Prom. 1h)",
+    "Desde": "01/12/2025 04:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,521",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "SO₂ (Prom. 24h)",
+    "Desde": "26/02/2026 19:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "5,511",
+    "Estado": "Actual"
+  },
+  {
+    "id": 10,
+    "url": "https://calidadaire.mades.gov.py/estaciones/10/asuncion-parque-guasu-sensor",
+    "categoria": "Índices y Promedios",
+    "Variable": "CO (Prom. 8h)",
+    "Desde": "01/12/2025 07:00",
+    "Hasta": "06/12/2026 20:00",
+    "Registros": "6,005",
+    "Estado": "Actual"
+  }
+]

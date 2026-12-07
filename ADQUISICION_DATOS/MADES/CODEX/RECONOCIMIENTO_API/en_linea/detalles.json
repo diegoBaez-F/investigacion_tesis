@@ -1,0 +1,83 @@
+[
+  {
+    "id": 10,
+    "name": "Asunción Parque guasu Sensor",
+    "type": "kunak",
+    "station_code": "0325400771",
+    "city": "Asunción",
+    "department": "Capital",
+    "latitude": -25.264727,
+    "longitude": -57.54596,
+    "is_active": true,
+    "is_collecting_data": true,
+    "is_under_maintenance": false,
+    "campos_disponibles": [
+      "city",
+      "department",
+      "id",
+      "is_active",
+      "is_collecting_data",
+      "is_under_maintenance",
+      "latitude",
+      "longitude",
+      "name",
+      "station_code",
+      "type"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Costanera de Asunción",
+    "type": "oizom",
+    "station_code": "IC08P0002",
+    "city": "Asunción",
+    "department": "Capital",
+    "latitude": -25.2727704,
+    "longitude": -57.6110113,
+    "is_active": true,
+    "is_collecting_data": true,
+    "is_under_maintenance": false,
+    "campos_disponibles": [
+      "city",
+      "department",
+      "id",
+      "is_active",
+      "is_collecting_data",
+      "is_under_maintenance",
+      "latitude",
+      "longitude",
+      "name",
+      "station_code",
+      "type"
+    ]
+  },
+  {
+    "id": 1,
+    "name": "Estación de referencia Parque Guasú",
+    "type": "thermofisher",
+    "station_code": "lvaFyatDnok8Ew",
+    "city": "Asunción",
+    "department": "Capital",
+    "latitude": -25.265044343941,
+    "longitude": -57.546558602878,
+    "is_active": true,
+    "is_collecting_data": true,
+    "is_under_maintenance": false,
+    "campos_disponibles": [
+      "city",
+      "department",
+      "id",
+      "is_active",
+      "is_collecting_data",
+      "is_under_maintenance",
+      "latitude",
+      "longitude",
+      "name",
+      "station_code",
+      "type"
+    ]
+  },
+  {
+    "campos_disponibles": []
+  }
+]
