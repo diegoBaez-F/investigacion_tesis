@@ -1,0 +1,68 @@
+grupo	archivo	existe	igual	estacion	anio	validas	perdida_civil	duplicados_civil	duplicados_candidato	filas_movidas_candidato	retrocesos_candidato
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion2.csv	True	True	Estacion2	2019.0	74303.0	12.0	84.0	84.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion3.csv	True	True	Estacion3	2019.0	77232.0	12.0	58.0	58.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion4.csv	True	True	Estacion4	2019.0	78995.0	12.0	106.0	106.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion5.csv	True	True	Estacion5	2019.0	77205.0	12.0	80.0	80.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion6.csv	True	True	Estacion6	2019.0	77193.0	12.0	61.0	61.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion7.csv	True	True	Estacion7	2019.0	77175.0	12.0	114.0	114.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion8.csv	True	True	Estacion8	2019.0	77179.0	12.0	89.0	89.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion9.csv	True	True	Estacion9	2019.0	78988.0	12.0	142.0	142.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion10.csv	True	True	Estacion10	2019.0	79002.0	12.0	135.0	135.0	0.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2019/Estacion11.csv	True	True	Estacion11	2019.0	75499.0	12.0	80.0	86.0	0.0	1.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion1.csv	True	True	Estacion1	2020.0	89924.0	23.0	19.0	7.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion2.csv	True	True	Estacion2	2020.0	90574.0	22.0	29.0	17.0	24.0	2.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion3.csv	True	True	Estacion3	2020.0	90480.0	22.0	32.0	20.0	24.0	2.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion4.csv	True	True	Estacion4	2020.0	90579.0	22.0	40.0	28.0	24.0	3.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion5.csv	True	True	Estacion5	2020.0	90534.0	22.0	34.0	22.0	24.0	3.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion6.csv	True	True	Estacion6	2020.0	90566.0	22.0	40.0	28.0	24.0	3.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion7.csv	True	True	Estacion7	2020.0	78783.0	22.0	29.0	17.0	24.0	3.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion8.csv	True	True	Estacion8	2020.0	90426.0	22.0	44.0	32.0	24.0	4.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion9.csv	True	True	Estacion9	2020.0	90321.0	22.0	77.0	65.0	24.0	6.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion10.csv	True	True	Estacion10	2020.0	77018.0	22.0	116.0	104.0	24.0	8.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2020/Estacion11.csv	True	True	Estacion11	2020.0	93048.0	22.0	2250.0	2238.0	24.0	3.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion1.csv	True	True	Estacion1	2021.0	104874.0	24.0	33.0	9.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion2.csv	True	True	Estacion2	2021.0	105098.0	24.0	59.0	35.0	24.0	1.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion3.csv	True	True	Estacion3	2021.0	105098.0	24.0	46.0	22.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion4.csv	True	True	Estacion4	2021.0	105077.0	24.0	43.0	19.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion5.csv	True	True	Estacion5	2021.0	105089.0	24.0	47.0	23.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion6.csv	True	True	Estacion6	2021.0	105088.0	24.0	40.0	16.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion7.csv	True	True	Estacion7	2021.0	105105.0	24.0	48.0	24.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion8.csv	True	True	Estacion8	2021.0	105093.0	24.0	37.0	13.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion9.csv	True	True	Estacion9	2021.0	105096.0	24.0	45.0	21.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion10.csv	True	True	Estacion10	2021.0	105130.0	24.0	65.0	41.0	24.0	0.0
+fiuna_raw_csv	/home/dbaez/pm25_ml_experiment/01_data_raw/published/dib_mendeley_pm25_2019_2021/unzip/Metropolitan Asunci├│n Air Quality Monitoring Proce/data/raw/Datos 2021/Estacion11.csv	True	True	Estacion11	2021.0	105159.0	24.0	134.0	110.0	24.0	0.0
+fiuna_metadata	/home/dbaez/pm25_ml_experiment/01_data_raw/stations_metadata/fiuna/stations_master.csv	True	True								
+dinac_meteostat_raw	/home/dbaez/tesis/data/dinac/raw/dinac_meteostat_asu_2019_2020_hourly.csv	True	True								
+dinac_meteostat_raw	/home/dbaez/tesis/data/dinac/raw/dinac_meteostat_asu_2019_2025_hourly.csv	True	True								
+dinac_meteostat_raw	/home/dbaez/tesis/data/dinac/raw/export.xlsx	True	True								
+dinac_meteostat_raw	/home/dbaez/tesis/data/dinac/raw/Untitled.ipynb	True	True								
+meteostat_sin_modelo	/home/dbaez/tesis/data/meteostat_2019_2020/estaciones/86218_2019_2020.csv.gz	True	True								
+codigo_adquisicion	/home/dbaez/tesis/scripts/dinac/download_meteostat.py	True	True								
+codigo_adquisicion	/home/dbaez/pm25_ml_experiment/09_scripts/acquisition/download/download_meteostat_asu_hourly.py	True	True								
+codigo_adquisicion	/home/dbaez/pm25_ml_experiment/09_scripts/curation/curate_dinac_meteostat_asu_hourly.py	True	True								
+codigo_adquisicion	/home/dbaez/tesis/scripts/dinac/download_meteostat_dominio.py	True	True								
+codigo_adquisicion	/home/dbaez/tesis/scripts/era5/download_surface.py	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_01.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_02.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_03.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_04.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_05.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_06.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_07.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_08.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_09.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_10.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_11.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_12.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_01.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_02.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_03.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_04.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_05.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_06.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_07.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_08.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_09.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_10.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_11.nc	True	True								
+era5_surface_nc	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_12.nc	True	True								

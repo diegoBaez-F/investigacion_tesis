@@ -1,0 +1,4 @@
+evento	estacion	utc_min	utc_max	grupos	archivo
+E119	Estacion11	2020-10-26 22:00:00	2020-10-26 23:15:00	12	figuras/01_secuencia_superpuesta.pdf
+E052	Estacion11	2019-10-08 15:15:00	2019-10-08 15:40:00	6	figuras/02_ajuste_horario.pdf
+E003	Estacion11	2019-06-24 03:50:00	2019-06-24 03:50:00	1	figuras/03_caso_aislado.pdf

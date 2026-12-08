@@ -1,0 +1,93 @@
+esquema	hipotesis	variable	n_comun	sesgo_crudo	rmse_crudo	rmse_eval	mae_eval	pearson_r	spearman_rho	delta_rmse_vs_efectiva	ic95_inf_delta_rmse	ic95_sup_delta_rmse	prob_efectiva_mejor
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+2	pres	14139	-3.1907	3.3788	1.1115	0.8613	0.9774	0.9727	0.5593			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+3	pres	14139	-3.1908	3.276	0.7422	0.5618	0.99	0.9877	0.19			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+4	pres	14139	-3.1914	3.2431	0.5771	0.4396	0.994	0.992	0.0249			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+5	pres	14139	-3.1923	3.2881	0.7878	0.6034	0.9887	0.9847	0.2356			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Asuncion	pres	14139	-3.1914	3.2391	0.5541	0.4179	0.9945	0.9926	0.0019			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Efectiva	pres	14139	-3.1907	3.2382	0.5522	0.4161	0.9945	0.9927	0.0			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+2	dpres	13430	0.0005	0.6151	0.6151	0.4663	0.4631	0.4777	0.1843			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+3	dpres	13430	0.0002	0.4861	0.4861	0.3486	0.666	0.6972	0.0553			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+4	dpres	13430	-0.0003	0.4463	0.4463	0.3062	0.7191	0.7612	0.0155			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+5	dpres	13430	-0.0	0.5226	0.5226	0.3766	0.6126	0.6432	0.0918			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Asuncion	dpres	13430	0.0002	0.4313	0.4313	0.2947	0.7378	0.7787	0.0005			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Efectiva	dpres	13430	0.0002	0.4308	0.4308	0.2942	0.7385	0.7795	0.0			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+2	temp	14139	2.1113	3.5285	2.8272	2.1871	0.9149	0.9082	0.9431			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+3	temp	14139	2.1097	3.0534	2.2073	1.6999	0.9489	0.9447	0.3232			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+4	temp	14139	2.1112	2.8848	1.9658	1.5186	0.9599	0.9573	0.0817			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+5	temp	14139	2.1111	3.0536	2.2063	1.6955	0.9489	0.9461	0.3222			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Asuncion	temp	14139	2.1112	2.8325	1.8884	1.4726	0.9631	0.9595	0.0043			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Efectiva	temp	14139	2.111	2.8295	1.8841	1.4697	0.9633	0.9597	0.0			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+2	dtemp	13430	0.0012	1.5529	1.5529	1.0412	0.427	0.5586	0.166			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+3	dtemp	13430	0.0045	1.4539	1.4539	0.9749	0.4974	0.6503	0.067			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+4	dtemp	13430	0.0047	1.4876	1.4876	1.0034	0.4718	0.633	0.1007			
+exacto_00_dedup_first_Est04_vs_ERA5	H_UTC+5	dtemp	13430	0.0034	1.489	1.489	1.009	0.4707	0.5799	0.1021			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Asuncion	dtemp	13430	0.0049	1.3889	1.3889	0.9409	0.5396	0.6606	0.002			
+exacto_00_dedup_first_Est04_vs_ERA5	H_Efectiva	dtemp	13430	0.0052	1.3869	1.3869	0.9393	0.5409	0.6618	0.0			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+2	pres	14139	-3.1907	3.3788	1.1115	0.8613	0.9774	0.9727	0.5593			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+3	pres	14139	-3.1908	3.276	0.7422	0.5618	0.99	0.9877	0.19			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+4	pres	14139	-3.1914	3.2431	0.5771	0.4396	0.994	0.992	0.0249			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+5	pres	14139	-3.1923	3.2881	0.7878	0.6034	0.9887	0.9847	0.2356			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Asuncion	pres	14139	-3.1914	3.2391	0.5541	0.4179	0.9945	0.9926	0.0019			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Efectiva	pres	14139	-3.1907	3.2382	0.5522	0.4161	0.9945	0.9927	0.0			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+2	dpres	13430	0.0005	0.6151	0.6151	0.4663	0.4631	0.4777	0.1843			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+3	dpres	13430	0.0002	0.4861	0.4861	0.3486	0.666	0.6972	0.0553			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+4	dpres	13430	-0.0003	0.4463	0.4463	0.3062	0.7191	0.7612	0.0155			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+5	dpres	13430	-0.0	0.5226	0.5226	0.3766	0.6126	0.6432	0.0918			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Asuncion	dpres	13430	0.0002	0.4313	0.4313	0.2947	0.7378	0.7787	0.0005			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Efectiva	dpres	13430	0.0002	0.4308	0.4308	0.2942	0.7385	0.7795	0.0			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+2	temp	14139	2.1113	3.5285	2.8272	2.1871	0.9149	0.9082	0.9431			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+3	temp	14139	2.1097	3.0534	2.2073	1.6999	0.9489	0.9447	0.3232			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+4	temp	14139	2.1112	2.8848	1.9658	1.5186	0.9599	0.9573	0.0817			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+5	temp	14139	2.1111	3.0536	2.2063	1.6955	0.9489	0.9461	0.3222			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Asuncion	temp	14139	2.1112	2.8325	1.8884	1.4726	0.9631	0.9595	0.0043			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Efectiva	temp	14139	2.111	2.8295	1.8841	1.4697	0.9633	0.9597	0.0			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+2	dtemp	13430	0.0012	1.5529	1.5529	1.0412	0.427	0.5586	0.166			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+3	dtemp	13430	0.0045	1.4539	1.4539	0.9749	0.4973	0.6503	0.067			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+4	dtemp	13430	0.0047	1.4875	1.4875	1.0034	0.4718	0.633	0.1006			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_UTC+5	dtemp	13430	0.0034	1.489	1.489	1.009	0.4707	0.5799	0.1021			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Asuncion	dtemp	13430	0.0049	1.3889	1.3889	0.9409	0.5396	0.6606	0.002			
+exacto_00_dedup_mean_Est04_vs_ERA5	H_Efectiva	dtemp	13430	0.0052	1.3869	1.3869	0.9393	0.5409	0.6618	0.0			
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+2	dpres	4131	-0.0004	0.5705	0.5705	0.4568	0.4612	0.4458				
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+3	dpres	4131	-0.0003	0.4171	0.4171	0.3241	0.7118	0.7106				
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+4	dpres	4131	-0.0	0.3177	0.3177	0.2346	0.8328	0.8391				
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+5	dpres	4131	0.0004	0.3927	0.3927	0.2998	0.7445	0.7485				
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+2	dtemp	4131	-0.0017	1.3843	1.3843	0.9291	0.3855	0.5139				
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+3	dtemp	4131	-0.0003	1.2856	1.2856	0.8559	0.4709	0.6283				
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+4	dtemp	4131	0.0009	1.13	1.13	0.7803	0.5925	0.6614				
+media_centrada_[-30m,+25m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+5	dtemp	4131	0.0004	1.144	1.144	0.7881	0.5823	0.6258				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+2	dpres	3963	-0.0	0.4897	0.4897	0.3608	0.6253	0.6572				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+3	dpres	3963	-0.0007	0.3858	0.3858	0.2636	0.7675	0.8084				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+4	dpres	3963	-0.0012	0.4275	0.4275	0.3053	0.7144	0.7521				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+5	dpres	3963	-0.0002	0.5598	0.5598	0.4289	0.5098	0.5235				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+2	dtemp	3963	0.0037	1.3102	1.3102	0.91	0.5649	0.6593				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+3	dtemp	3963	0.0019	1.307	1.307	0.902	0.5674	0.7035				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+4	dtemp	3963	0.0031	1.5125	1.5125	1.0334	0.4214	0.6397				
+media_centrada_[-30m,+25m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+5	dtemp	3963	0.0025	1.556	1.556	1.0597	0.3863	0.5458				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+2	dpres	4130	0.0004	0.6429	0.6429	0.5196	0.3135	0.2942				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+3	dpres	4130	0.0001	0.492	0.492	0.3911	0.5979	0.5872				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+4	dpres	4130	0.0002	0.3497	0.3497	0.2655	0.7969	0.799				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+5	dpres	4130	0.0008	0.3339	0.3339	0.2497	0.8149	0.82				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+2	dtemp	4130	-0.0022	1.4596	1.4596	0.9779	0.3139	0.4382				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+3	dtemp	4130	-0.0028	1.3233	1.3233	0.8891	0.439	0.5782				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+4	dtemp	4130	-0.0009	1.2335	1.2335	0.8254	0.5133	0.6545				
+media_izquierda_[00m,+55m]_R1_2019_inv_Est04_vs_ERA5	H_UTC+5	dtemp	4130	-0.0004	1.0693	1.0693	0.7468	0.6359	0.6579				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+2	dpres	3963	-0.0001	0.5614	0.5614	0.4317	0.506	0.5284				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+3	dpres	3963	-0.0004	0.4247	0.4247	0.3013	0.7173	0.753				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+4	dpres	3963	-0.0008	0.3862	0.3862	0.2656	0.7663	0.8052				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+5	dpres	3963	-0.0006	0.4885	0.4885	0.3635	0.6261	0.6544				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+2	dtemp	3963	0.0045	1.4262	1.4262	0.9909	0.4873	0.5986				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+3	dtemp	3963	0.0037	1.2627	1.2627	0.8697	0.5981	0.6951				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+4	dtemp	3963	0.0036	1.4298	1.4298	0.9847	0.4859	0.6747				
+media_izquierda_[00m,+55m]_R2_19_20_ver_Est04_vs_ERA5	H_UTC+5	dtemp	3963	0.0025	1.5594	1.5594	1.0561	0.3882	0.5934				
+Est03_2019_sin_filtrar_52382hPa_vs_DINAC	H_UTC+2	pres	6428	-16.1291	16.1754	1.2233	0.9612	0.9754	0.9714	0.5392			
+Est03_2019_sin_filtrar_52382hPa_vs_DINAC	H_UTC+3	pres	6428	-16.1274	16.1512	0.8763	0.6749	0.9874	0.9852	0.1922			
+Est03_2019_sin_filtrar_52382hPa_vs_DINAC	H_UTC+4	pres	6428	-16.1262	16.1405	0.6802	0.5135	0.9924	0.9908	-0.0039			
+Est03_2019_sin_filtrar_52382hPa_vs_DINAC	H_UTC+5	pres	6428	-16.1253	16.1471	0.8382	0.6408	0.9884	0.9859	0.1541			
+Est03_2019_sin_filtrar_52382hPa_vs_DINAC	H_Asuncion	pres	6428	-16.1276	16.1423	0.6868	0.5175	0.9922	0.9908	0.0027			
+Est03_2019_sin_filtrar_52382hPa_vs_DINAC	H_Efectiva	pres	6428	-16.127	16.1415	0.6841	0.5155	0.9923	0.9908	0.0			
+Est03_2019_excluyendo_unico_52382hPa_vs_DINAC	H_UTC+2	pres	6428	-16.1291	16.1754	1.2233	0.9612	0.9754	0.9714	0.5392			
+Est03_2019_excluyendo_unico_52382hPa_vs_DINAC	H_UTC+3	pres	6428	-16.1274	16.1512	0.8763	0.6749	0.9874	0.9852	0.1922			
+Est03_2019_excluyendo_unico_52382hPa_vs_DINAC	H_UTC+4	pres	6428	-16.1262	16.1405	0.6802	0.5135	0.9924	0.9908	-0.0039			
+Est03_2019_excluyendo_unico_52382hPa_vs_DINAC	H_UTC+5	pres	6428	-16.1253	16.1471	0.8382	0.6408	0.9884	0.9859	0.1541			
+Est03_2019_excluyendo_unico_52382hPa_vs_DINAC	H_Asuncion	pres	6428	-16.1276	16.1423	0.6868	0.5175	0.9922	0.9908	0.0027			
+Est03_2019_excluyendo_unico_52382hPa_vs_DINAC	H_Efectiva	pres	6428	-16.127	16.1415	0.6841	0.5155	0.9923	0.9908	0.0			

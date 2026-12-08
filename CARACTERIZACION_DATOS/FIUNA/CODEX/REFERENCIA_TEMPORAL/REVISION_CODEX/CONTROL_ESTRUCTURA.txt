@@ -1,0 +1,38 @@
+                     existe       igual      
+                        sum count   sum count
+grupo                                        
+codigo_adquisicion        5     5     5     5
+dinac_meteostat_raw       4     4     4     4
+era5_surface_nc          24    24    24    24
+fiuna_metadata            1     1     1     1
+fiuna_raw_csv            32    32    32    32
+meteostat_sin_modelo      1     1     1     1
+perdida_civil            627.0
+duplicados_civil        4256.0
+duplicados_candidato    3866.0
+retrocesos_candidato      39.0
+dtype: float64
+min    1006.659
+max    3795.760
+Name: candidato, dtype: float64
+evento                  aplicado
+otono_2020_enmascarado  True        11
+otono_2021              True        11
+primavera_2019          False        1
+                        True        10
+primavera_2020          True        11
+primavera_2021          True        11
+dtype: int64
+estacion
+Estacion1      39
+Estacion10    168
+Estacion11    158
+Estacion2      75
+Estacion3      62
+Estacion4      55
+Estacion5      68
+Estacion6      50
+Estacion7      82
+Estacion8      85
+Estacion9      44
+dtype: int64

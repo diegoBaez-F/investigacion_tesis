@@ -1,0 +1,4 @@
+figura	estacion	anio	n	utc_inicial	diferencia_id	primera_A	ultima_A	primera_B	ultima_B
+figuras/01_fila_repetida.pdf	Estacion4	2019	1	2019-11-05 08:45:00	1	62707	62707	62708	62708
+figuras/02_secuencia_de_13.pdf	Estacion10	2020	13	2020-09-18 10:00:00	13	64680	64692	64693	64705
+figuras/03_secuencia_de_9.pdf	Estacion8	2020	9	2020-11-03 23:25:00	10	74203	74211	74212	74220

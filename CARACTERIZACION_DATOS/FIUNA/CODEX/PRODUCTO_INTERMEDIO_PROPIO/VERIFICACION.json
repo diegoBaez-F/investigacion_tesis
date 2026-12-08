@@ -1,0 +1,22 @@
+{
+  "fuentes": 32,
+  "filas_fisicas": 2901003,
+  "observaciones_cotejadas": 2900931,
+  "nulos_en_campos_B": 813816,
+  "decisiones": {
+    "racha_indeterminada": 2247,
+    "consolidacion_completa": 1432,
+    "compensacion_horaria": 534,
+    "consolidacion_parcial": 191,
+    "normalizacion_pm10": 94,
+    "fila_vacia": 72,
+    "racha_dos_anclas": 33
+  },
+  "reticula": {
+    "posiciones": 3090138,
+    "observadas": 2897064,
+    "vacias": 193074,
+    "observadas_con_algun_campo_nulo": 271272
+  },
+  "archivos_identicos_sha256": 65
+}

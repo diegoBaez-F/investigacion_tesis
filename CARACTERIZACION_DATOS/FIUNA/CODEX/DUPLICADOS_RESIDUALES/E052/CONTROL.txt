@@ -1,0 +1,8 @@
+SHA-256 CSV: b4dc91dd37e1400bab2c3f31c645327a3a62dffc13d730c54e91dff887e31ef6
+Filas con marca modificada: 6
+Excedentes en el CSV anual: 86 → 80
+Huecos de la retícula recuperados: 6
+Huecos nuevos: 0
+Pasos negativos en la ventana local: 1 → 0
+Ancla estacional conservada: 51213
+Control satisfactorio.

@@ -1,0 +1,86 @@
+{
+  "version": "fiuna_intermedio_propio_v1",
+  "python": "3.11.14",
+  "pandas": "2.3.3",
+  "numpy": "2.4.1",
+  "pyarrow": "18.1.0",
+  "totales": {
+    "filas_fisicas": 2901003,
+    "vacias": 72,
+    "filas_con_contenido": 2900931,
+    "pm10_normalizados": 94,
+    "compensadas": 534,
+    "bloques": 23,
+    "rachas": 40,
+    "filas_rachas_asignadas": 33,
+    "rachas_asignadas": 4,
+    "B": 2897064,
+    "B_vinculadas": 1620,
+    "C_fisicas": 2247,
+    "C_representantes_numericos": 2244,
+    "completas": 1432,
+    "parciales_B": 188,
+    "parciales_C": 3
+  },
+  "reticula": {
+    "posiciones": 3090138,
+    "observadas": 2897064,
+    "vacias": 193074,
+    "observadas_con_algun_campo_nulo": 271272
+  },
+  "diferencias_expectativas": {},
+  "insumos": {
+    "fuentes": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/REFERENCIA_TEMPORAL/tablas/insumos_fuentes.tsv",
+      "sha256": "560ee65c1fc04de8540d2f3d3f618d11febf1276fe2bd90bfa1ddeddb7d3f429"
+    },
+    "bloques": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/REFERENCIA_TEMPORAL/tablas/bloques_compensatorios_22.tsv",
+      "sha256": "2b78ecff8beca8723a294d739493cb4eb5233d0b9aa550260db11f534c96df15"
+    },
+    "eventos": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/REFERENCIA_TEMPORAL/tablas/ajustes_estacionales_red.tsv",
+      "sha256": "4bd15cc6c85ab74dc2d2e94d793d7fcde925844f3015ebc3d29a28284e24335e"
+    },
+    "pm10": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/VALORES_AMBIGUOS_PM10/REGISTROS_AMBIGUOS.tsv",
+      "sha256": "573a47079ac166cb33d7efe59599a94fb4a8f3e162c617c1eeaa1071a5b6e601"
+    },
+    "vacios": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/FECHAS_AUSENTES/FILAS_SIN_FECHA.tsv",
+      "sha256": "25f531496be3b3e5f2dea490fda6111740a5ac5213b458eae025c006b35861eb"
+    },
+    "identicos": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/DUPLICADOS_IDENTICOS/FILAS_COINCIDENTES.tsv",
+      "sha256": "c57367d6c9b8a9e13e6e71e79ca110937339d2d80877e845e06517270f1da7d6"
+    },
+    "residuales": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/DUPLICADOS_RESIDUALES/PARES.tsv",
+      "sha256": "b3529b125a45a252b3e56c6aee1b145de1fe2927e3193542cfa68dceb62664a5"
+    },
+    "e052": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/DUPLICADOS_RESIDUALES/E052/COLISIONES_Y_HUECOS_E052.tsv",
+      "sha256": "19dd88fd77157a853774e77788e7d1a1b159c7852a71023bebef86b1f180ecf2"
+    },
+    "rachas": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/MARCAS_TEMPORALES_REPETIDAS/GRUPOS.tsv",
+      "sha256": "b5f5caa0594eb6d5a7cf91781f170a440443450ff91dd41296722ca453386b7d"
+    },
+    "filas_rachas": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/MARCAS_TEMPORALES_REPETIDAS/REGISTROS.tsv",
+      "sha256": "12869264cd69c8bb11bb36c08064574787290d07ca35eb895987db5d861de8df"
+    },
+    "m032": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/MARCAS_TEMPORALES_REPETIDAS/IGUALDADES_PARCIALES.tsv",
+      "sha256": "a395cf0b86f7bad3c3abee0752ab177b09fddddab6cd0281d23b4facb047b298"
+    },
+    "auditar_estructura": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/REFERENCIA_TEMPORAL/REVISION_CODEX/auditar_estructura.py",
+      "sha256": "9cf8e903530b8a9f16505ac8c59bdbaa0233ee053b4d53ec1a16848f1861131b"
+    },
+    "estudiar_duplicados": {
+      "ruta": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/DUPLICADOS_IDENTICOS/estudiar_duplicados.py",
+      "sha256": "d23bba3a3485cae91fe3bd0ea76342bf80eece670a123ebe84b5241045f2bf9f"
+    }
+  }
+}

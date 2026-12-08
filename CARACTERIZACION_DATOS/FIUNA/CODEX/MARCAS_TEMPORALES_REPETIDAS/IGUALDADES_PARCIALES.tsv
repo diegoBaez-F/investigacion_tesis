@@ -1,0 +1,4 @@
+grupo	n_filas	lineas	ids	campos_ausentes
+M032	2	79789,79792	156156,156159	temp,hum,pres
+M032	2	79790,79793	156157,156160	temp,hum,pres
+M032	2	79791,79794	156158,156161	temp,hum,pres

@@ -1,0 +1,36 @@
+# Inventario y Procedencia de Fuentes — Referencia Temporal FIUNA (2019–2021)
+
+Registro verificable de las fuentes observacionales, productos de reanálisis y scripts de adquisición empleados en el estudio exploratorio de la referencia temporal efectiva de la red FIUNA. Todas las rutas, tamaños en bytes y sumas SHA-256 completas obran en `tablas/insumos_fuentes.tsv` (67 artefactos auditados en modo de solo lectura) y `tablas/procedencia_meteostat.tsv`.
+
+## 1. Procedencia de la referencia meteorológica DINAC / Meteostat
+
+### 1.1 Archivos inspeccionados en `/home/dbaez/tesis/data/dinac/raw/`
+
+| Archivo | Tamaño (B) | SHA-256 | Cobertura efectiva | Naturaleza verificada |
+|---|---:|---|---|---|
+| `dinac_meteostat_asu_2019_2020_hourly.csv` | 753.384 | `4ff0b1e8fb96592a3204dd4a3f10d4e6ec50938ec128cb54f69dc4defaa859bd` | `2019-01-01 00:00` a `2020-12-31 23:00` (`17.544` filas) | Serie horaria generada el `2026-02-10` por `/home/dbaez/tesis/scripts/dinac/download_meteostat.py`. Columnas: `time,temp,wspd,wdir,prcp,pres`. Sin nulos en `temp` ni `pres`; `18` nulos en `wdir`; `17.542` nulos en `prcp`. |
+| `dinac_meteostat_asu_2019_2025_hourly.csv` | 2.729.983 | `a7ec9fbe02631b490eadfdcfde61140e5444b28625309f1339e3fe5df76028d1` | `2019-01-01 00:00` a `2025-12-31 23:00` (`61.368` filas; `26.304` en 2019–2021) | Serie horaria generada el `2026-06-09` por `/home/dbaez/pm25_ml_experiment/09_scripts/acquisition/download/download_meteostat_asu_hourly.py` y curada en `03_data_curated/dinac_meteostat_asu_hourly.parquet` por `curate_dinac_meteostat_asu_hourly.py`. Cero nulos en `temp` y `pres` durante 2019–2021. |
+| `export.xlsx` | 168.524 | `299cd1f3bf17605eef94b8bf542632d23ad0eb0fcb5f29ff2e36f767321eeefe` | Diaria (`2019-01-01` en adelante) | Exportación web diaria (`tavg,tmin,tmax,prcp,...,pres`), no utilizable para contraste horario. |
+| `Untitled.ipynb` | 72 | `4a62b68a633d79c53a6fd8893e8ea42dcf2b9a8a3e907b1e907b1321eeefe` (ver TSV) | Sin datos | Cuaderno vacío sin celdas de código (`72` bytes). |
+
+Fuente auxiliar de control sin relleno de modelo localizada en el repositorio experimental:
+
+- `/home/dbaez/tesis/data/meteostat_2019_2020/estaciones/86218_2019_2020.csv.gz` (`SHA-256: ...` en `tablas/insumos_fuentes.tsv`), generada por `/home/dbaez/tesis/scripts/dinac/download_meteostat_dominio.py` mediante `Hourly('86218', inicio, fin, timezone='UTC', model=False).fetch()`, con `17.406` valores observados de `temp` y `17.231` de `pres` en 2019–2020.
+
+### 1.2 Propiedades documentalmente confirmadas frente a propiedades inferidas
+
+| Propiedad | Determinación | Estatus epistémico | Sustento verificable |
+|---|---|---|---|
+| Código de adquisición | `download_meteostat.py` (2019–2020) y `download_meteostat_asu_hourly.py` (2019–2025) | **Confirmado documentalmente** | Ambos scripts invocan `point = Point(-25.2399, -57.5191, 101)` y `Hourly(point, start, end).fetch()`, exportando `["temp", "wspd", "wdir", "prcp", "pres"]`. |
+| Estación y coordenadas | Punto solicitado: `-25.2399, -57.5191, 101 m` (Aeropuerto Silvio Pettirossi). Estación seleccionada en catálogo Meteostat: **`86218`** (`Asuncion / Aeropuerto`, WMO `86218`, ICAO `SGAS`, coordenadas de catálogo `-25.2667, -57.6333`, elevación `101.0 m`, distancia `11,87 km`). | **Confirmado documentalmente** | `Point.get_stations()` en radio de `35 km` y margen de `350 m` devuelve exclusivamente `86218`. Como `elevation (101.0) - alt (101) = 0`, `adjust_temp` aplica corrección térmica nula (`0,0 °C`). |
+| Versión de Meteostat | `1.6.8` instalada en `env_asu` | **Confirmado en entorno / inferido en ejecución histórica** | La reproducción sin red sobre `/home/dbaez/.meteostat/cache` con `Meteostat 1.6.8` reproduce exactamente las `17.544` filas 2019–2020 del CSV `2019–2025` (`0` diferencias en `temp` y `pres`). Entre el CSV `2019–2020` (feb-2026) y el `2019–2025` (jun-2026) existen `3` diferencias en `temp` y `186` en `pres`, todas con bandera `D` actualizadas en origen por Meteostat. |
+| Zona horaria | **UTC** (`timezone=None` en la llamada a `Hourly`) | **Confirmado documentalmente** | En `meteostat/interface/timeseries.py` (`1.6.8`), `localize()` solo convierte desde UTC si `self._timezone is not None`. Confirmado además empíricamente frente a ERA5 (mínimo RMSE exacto en desfase `0 h`: `0,671 hPa` en 2019 y `0,803 hPa` en 2020). |
+| Utilización de datos de modelos | **`model=True` por omisión** en ambos scripts | **Confirmado documentalmente (conteo exacto 2019–2020; inferido en 2021)** | La caché local de banderas para `86218` registra en **2019**: `54/8.760` h (`0,62 %`) de `temp` y `128/8.760` h (`1,46 %`) de `pres` con bandera `E` (modelo); en **2020**: `84/8.784` h (`0,96 %`) de `temp` y `185/8.784` h (`2,11 %`) de `pres` con bandera `E` (`tablas/meteostat_banderas_fuente.tsv`). Para **2021**, `model=True` consta en el script, pero la caché local carece del archivo de banderas de 2021. |
+| Unidades y heterogeneidad interna SYNOP/METAR | `temp` en `°C`, `pres` en `hPa` reducida al nivel del mar, `wspd` en `km/h`, `wdir` en grados, `prcp` en `mm` | **Unidades confirmadas; fusión QFF/QNH inferida de banderas y estructura decimal** | En las horas sinópticas `00, 03, 06, 09, 12, 15, 18, 21 UTC` predomina la bandera `B` (NOAA ISD SYNOP, `81,7–84,3 %` de presiones con cifra decimal `.1–.9`, presión reducida con temperatura ambiente `QFF`), mientras que en las 16 horas intermedias predomina `D` (`96,0–97,8 %` de enteros exactos, altímetro `QNH` de METAR truncado/redondeado a `1 hPa`). Esta fusión introduce un serrucho artificial de `~0,5–1,0 hPa` cada 3 horas en $\Delta P_{1\text{h}}$ (`tablas/meteostat_estructura_horaria.tsv`, Figura 1). |
+
+---
+
+## 2. Procedencia de ERA5 de superficie y de los CSV originales de FIUNA
+
+- **ERA5 de superficie (`/home/dbaez/tesis/data/era5/raw/surface/era5_surface_YYYY_MM.nc`)**: 24 archivos NetCDF mensuales (`2019_01` a `2020_12`; no existen archivos de 2021 en dicho directorio), descargados de `reanalysis-era5-single-levels` mediante `/home/dbaez/tesis/scripts/era5/download_surface.py`. Coordenada `valid_time` en segundos desde `1970-01-01 00:00:00 UTC` (`proleptic_gregorian`), malla regular `0,25° × 0,25°`. Variables utilizadas: `t2m` (`K`, convertida a `°C` restando `273,15`) y `sp` (`Pa`, convertida a `hPa` dividiendo por `100`, correspondiente a presión superficial **no reducida** al nivel del mar en la orografía del modelo).
+- **CSV originales de FIUNA (`data/raw/Datos 2019..2021/Estacion*.csv`)**: 32 archivos originales del depósito `10.17632/7zxs93dv42.1` (`Recalde et al., 2026`), verificados por SHA-256 contra `COBERTURA_RAW/tablas/fuentes_raw.tsv`. Las estaciones `Estacion1` a `Estacion10` registran temperatura (`°C`) y presión barométrica local sin reducir al nivel del mar (`hPa`, sensor ambiental en plataforma Libelium Smart Environment Pro, con medianas entre `996,0 hPa` en Acceso Sur y `1002,2 hPa` en Ñu Guasu, coherentes con altitudes barométricas implícitas de `90` a `144 m`; `tablas/altitud_barometrica_estaciones.tsv`). `Estacion11` (Chaco'i) carece por completo de registros crudos de temperatura y presión (`0` valores válidos), aunque conserva numeración `ID` y marcas de reloj que exhiben los mismos ajustes estacionales y compensatorios que el resto de la red. No se utilizó en ningún cálculo `PM2,5` ni `CHIMERE`.

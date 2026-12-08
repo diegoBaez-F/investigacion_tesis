@@ -1,0 +1,18 @@
+{
+  "estado": "APROBADA",
+  "csv_verificados": 32,
+  "filas_fisicas": 2901003,
+  "vacias": 72,
+  "B": 2897064,
+  "B_vinculadas": 1620,
+  "C_fisicas": 2247,
+  "C_representantes_numericos": 2244,
+  "pm10_normalizados": 94,
+  "compensadas": 534,
+  "rachas_asignadas_filas": 33,
+  "nulos_en_campos_B": 813816,
+  "reticula_posiciones": 3090138,
+  "reticula_observadas": 2897064,
+  "reticula_vacias": 193074,
+  "reticula_observadas_con_algun_campo_nulo": 271272
+}

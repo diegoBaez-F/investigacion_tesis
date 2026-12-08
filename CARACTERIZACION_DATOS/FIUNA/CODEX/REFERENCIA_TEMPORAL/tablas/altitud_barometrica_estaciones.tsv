@@ -1,0 +1,12 @@
+estacion	st_num	nombre	region	latitud	longitud	dist_aeropuerto_sgas_km	era5_lat	era5_lon	n_pres_validas_900_1060	n_pres_fuera_rango	detalle_fuera_rango	pres_media_hpa	pres_mediana_hpa	temp_media_c	dif_media_vs_dinac_slp_hpa	dif_media_vs_era5_sp_hpa	altitud_barometrica_implicita_m
+Estacion1	1	Campus de la UNA	Metropolitan Region	-25.333601	-57.513937	10.43	-25.25	-57.5	194798	0		999.066	998.4	24.531	-14.195	-2.261	122.7
+Estacion2	2	Zona Multiplaza	Metropolitan Region	-25.320145	-57.5605	9.85	-25.25	-57.5	269975	0		996.989	996.4	24.942	-16.273	-4.338	140.9
+Estacion3	3	Acceso Sur	Metropolitan Region	-25.34024	-57.584315	12.94	-25.25	-57.5	272809	1	2019:line=8095,id=8096,dt=2019-05-05 10:50:00,pres=52382.8	996.625	996.0	25.078	-16.636	-4.702	144.2
+Estacion4	4	Primero de Marzo y Perón	Metropolitan Region	-25.32837	-57.627069	14.65	-25.25	-57.75	274651	0		1001.132	1000.5	25.45	-12.129	-3.062	104.9
+Estacion5	5	Villa Morra	Central Region - Asunción	-25.295113	-57.577086	8.47	-25.25	-57.5	272828	0		1000.133	999.5	24.881	-13.128	-1.193	113.5
+Estacion6	6	Barrio Jara	Central Region - Asunción	-25.288335	-57.603299	10.03	-25.25	-57.5	272847	0		999.644	999.0	25.298	-13.617	-1.683	117.9
+Estacion7	7	San Roque	Central Region - Asunción	-25.289367	-57.62516	12.0	-25.25	-57.75	261063	0		1000.29	999.7	25.384	-12.971	-3.904	112.2
+Estacion8	8	Centro de Asunción	Central Region - Asunción	-25.286404	-57.647011	13.86	-25.25	-57.75	272698	0		1000.893	1000.3	25.015	-12.368	-3.301	106.9
+Estacion9	9	Ñu Guasu	Metropolitan Region	-25.264585	-57.547935	3.99	-25.25	-57.5	274405	0		1002.824	1002.2	24.711	-10.437	1.498	90.1
+Estacion10	10	Botánico	Metropolitan Region	-25.246474	-57.549285	3.12	-25.25	-57.5	261150	0		1001.802	1001.2	24.698	-11.459	0.475	99.0
+Estacion11	11	Chaco'i	Rural Region - Chaco	-24.95463	-57.544753	31.83	-25.0	-57.5	0	0							

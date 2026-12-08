@@ -1,0 +1,13 @@
+id	decision	evidencia	operacion	producto
+D01	Ingestión de los 32 originales	REFERENCIA_TEMPORAL/tablas/insumos_fuentes.tsv	Registrar archivo, línea, tramo de bytes, tamaño y SHA-256	A
+D02	Filas terminales vacías	FECHAS_AUSENTES/FILAS_SIN_FECHA.tsv	Registrar procedencia y excluir de la población observacional	A;E
+D03	Normalización de PM10	VALORES_AMBIGUOS_PM10/REGISTROS_AMBIGUOS.tsv	Eliminar exclusivamente el primer punto de cada token archivado	A;B;C;E
+D04	Bloques horarios compensatorios	REFERENCIA_TEMPORAL/tablas/bloques_compensatorios_22.tsv;DUPLICADOS_RESIDUALES/E052/COLISIONES_Y_HUECOS_E052.tsv	Aplicar los 23 bloques conservando marca de reloj y candidata	A;E
+D05	Anclas estacionales efectivas	REFERENCIA_TEMPORAL/tablas/ajustes_estacionales_red.tsv;REFERENCIA_TEMPORAL/REVISION_CODEX/auditar_estructura.py	Aplicar offsets por tramo con el anclaje estacional original de E052	A;E
+D06	Igualdad numérica completa	DUPLICADOS_IDENTICOS/FILAS_COINCIDENTES.tsv	Primera aparición por estación, marca y vector decimal	A;B;E
+D07	Igualdad con patrón de disponibilidad	DUPLICADOS_RESIDUALES/PARES.tsv;RETROCESOS_RESIDUALES/BALANCE.tsv	Consolidar 188 excedentes con los cuatro campos disponibles iguales	A;B;E
+D08	Igualdades parciales de M032	MARCAS_TEMPORALES_REPETIDAS/IGUALDADES_PARCIALES.tsv	Tres pares con representante numérico dentro de C, sin hora asignada	A;C;E
+D09	Cuatro rachas reconstruibles	MARCAS_TEMPORALES_REPETIDAS/GRUPOS.tsv;MARCAS_TEMPORALES_REPETIDAS/REGISTROS.tsv	Asignar 33 filas de M021/M023/M028/M030 por ID y dos anclas	A;B;D;E
+D10	Rachas indeterminadas	MARCAS_TEMPORALES_REPETIDAS/GRUPOS.tsv;MARCAS_TEMPORALES_REPETIDAS/BATERIA/README.md	Conservar todas las filas y ambas hipótesis con UTC asignada nula	A;C;E
+D11	Retícula de cinco minutos	COBERTURA_RAW/README.md;encargo del investigador	Reindexar desde la primera hasta la última asignación de cada estación	D
+D12	Alcance estructural	PROCESAMIENTO_INTERMEDIO/README.md;encargo del investigador	Construcción directa e independiente del producto publicado	A;B;C;D;E

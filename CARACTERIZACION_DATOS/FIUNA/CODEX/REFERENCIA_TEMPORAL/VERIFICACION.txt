@@ -1,0 +1,8 @@
+OK: 15 tablas TSV verificadas y no vacías.
+OK: 5 figuras PDF vectoriales verificadas.
+OK: Inventario de insumos contiene 32 CSV de FIUNA y 24 NetCDF de ERA5 con SHA-256.
+OK: 22 bloques compensatorios x 24 registros = 528 registros exactos.
+OK: Localización con America/Asuncion descarta exactamente 627 filas.
+OK: Retroceso estacional enmascarado del 23/03/2020 verificado en las 11 estaciones (d_min=5, d_id=13).
+OK: Soporte temporal común estrictamente idéntico entre las 6 hipótesis en todas las comparaciones globales.
+OK: Soporte común mensual idéntico entre las 6 hipótesis en los 33 meses evaluados.
