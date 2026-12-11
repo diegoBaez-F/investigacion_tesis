@@ -1,0 +1,328 @@
+Fragmentos de código público para cotejo estático. La numeración corresponde a cada revisión.
+
+b3540bad023b41f984cfe923112ea0a45fb5082b src/calibration_factors/utils.py
+Git blob SHA-1 c40d0a2c2d39784aaf7e3c50a4e34634ffc5852c
+ 118      # About the lambda function - humidity correction: https://amt.copernicus.org/articles/11/709/2018/
+ 119      # - for humidity < 65 = 1
+ 120      # - for 65 < humidity < 85 = humidity * 0.0121212
+ 121      # - for humidity > 85 = equation 6 in paper
+ 122
+ 123      # Note: re-check regional k is 0.2 for Paraguay -> https://sci-hub.se/https://doi.org/10.5194/acp-10-5241-2010
+ 124
+ 125      humidity_df = pd.DataFrame(humidity_readings, columns=['date', 'humidity'])
+ 126      humidity_df['C_RH'] = humidity_df['humidity'].apply(lambda x: 1 if x < 65 else (0.0121212 * x) + 1 if x < 85 else (1 + ((0.2 / 1.65) / (-1 + 100 / min(x, 90)))))
+ 133  def compute_corrected_pm_average(pm_df, humidity_df):
+ 134      '''
+ 135      Computes the corrected average PM2.5 readings.
+ 136      '''
+ 137      merged_df = pm_df.resample('1h').mean().join(humidity_df, how='left')
+ 138      merged_df['pm2_5_corrected'] = merged_df['mp2_5'] / merged_df['C_RH']
+ 139      corrected_average_pm2_5 = float(merged_df['pm2_5_corrected'].mean())
+ 174      start_cal = period - relativedelta(months = 1)
+ 175      end_cal = period
+ 176      start_usage = period + timedelta(hours = 1)
+ 177      end_usage = start_usage - timedelta(hours = 1) + relativedelta(months = 1)
+ 189      pattern_data = query_pattern_station_readings(session, pattern_station_id, start_cal, end_cal)
+ 190      station_data = query_raw_pm_readings(session, station_id, start_cal, end_cal)
+ 191
+ 192      if not pattern_data or not station_data:
+ 193          logging.warning('Pattern data or station data is missing')
+ 194          return False
+ 195
+ 196      r = len(station_data) / len(pattern_data)
+ 197      if r < 0.6:
+ 198          logging.warning(f'Station {station_id} has less than 60% of valid data during calibration period.')
+ 199          return False
+ 273      start_cal, end_cal, start_usage, end_usage = setup_calibration_date_ranges(period)
+ 274
+ 275      station_mean = get_station_avg_corrected_for_humidity(session, station_id, start_cal, end_cal)
+ 276      pattern_mean = compute_pattern_station_average_pm25(session, pattern_station_id, start_cal, end_cal)
+ 277      calibration_factor = pattern_mean/station_mean
+
+b3540bad023b41f984cfe923112ea0a45fb5082b src/features/utils.py
+Git blob SHA-1 a84cecda431ef55a947968f3df540b7aa9cdec05
+ 192      df_merged = df.join(humidity_df, how = 'left').join(calibration_df, how = 'left')
+ 193      df_merged['calibration_factor'] = df_merged['calibration_factor'].fillna(1)
+ 194      df_merged['C_RH'] = df_merged['region_humidity'].apply(lambda x: 1 if x < 65 else (0.0121212*x) + 1 if x < 85 else (1 + ((0.2/1.65)/(-1 + 100/min(x, 90)))))
+ 195
+ 196      for pm in pm_columns:
+ 197          df_merged[pm] = (df_merged[pm] / df_merged['C_RH']) * df_merged['calibration_factor']
+ 230          df = change_raw_readings_frequency(df)
+ 231
+ 232          # pm calibration
+ 233          pm_columns = ['pm1', 'pm2_5', 'pm10'] # parameters to calibrate
+ 234          start, end = get_calibration_timerange(df)
+
+b3540bad023b41f984cfe923112ea0a45fb5082b src/features/aqi.py
+Git blob SHA-1 beb9f5feb21324d302b0d1255f10b9298bea5213
+  11  def calculate_aqi_2_5_and_level(x):
+  12      if x <= 12:
+  13          return round(x * 50 / 12, 0), 1 # good
+  14      elif x <= 35.4:
+  15          return round(51 + (x - 12.1) * 49 / 23.3, 0), 2 # moderate
+  16      elif x <= 55.4:
+  17          return round(101 + (x - 35.5) * 49 / 19.9, 0), 3 # unhealthy for sensitive groups
+  18      elif x <= 150.4:
+  19          return round(151 + (x - 55.5) * 49 / 94.4, 0), 4 # unhealthy
+  20      elif x <= 250.4:
+  21          return round(201 + (x - 150.5) * 99 / 99.9, 0), 5 # very unhealthy
+  22      elif x <= 350.4:
+  23          return round(301 + (x - 250.5) * 99 / 99.9, 0), 6 # hazardous
+  24      else:
+  25          return round(401 + (x - 350.5) * 99 / 149.9, 0), 7 # beyond AQI
+  76      df.set_index('date', inplace=True)
+  77      df.sort_index(ascending=True, inplace=True)
+  78      df['pm2_5'] = df['pm2_5'].ffill()
+  79      df['pm10'] = df['pm10'].ffill()
+ 100          df['pm2_5_24h_mean'] = df['pm2_5'].rolling(window=24, min_periods=24).mean()
+ 101          df['pm10_24h_mean'] = df['pm10'].rolling(window=24, min_periods=24).mean()
+ 102
+ 103          df[['aqi_pm2_5', 'level']] = df['pm2_5_24h_mean'].apply(lambda x: pd.Series(calculate_aqi_2_5_and_level(x)))
+ 104          df['aqi_pm10'] = df['pm10_24h_mean'].apply(calculate_aqi_10)
+
+b3540bad023b41f984cfe923112ea0a45fb5082b src/features/stats.py
+Git blob SHA-1 27c71554405ef37c6208114bc303657ba20c6373
+  56      df['pm2_5'] = df['pm2_5'].ffill()
+  57      df['aqi_pm2_5'] = df['aqi_pm2_5'].ffill()
+  75      df['pm2_5_avg_6h'] = df['pm2_5'].rolling(window = 6, min_periods=6).mean()
+  76      df['pm2_5_max_6h'] = df['pm2_5'].rolling(window = 6, min_periods=6).max()
+  77      df['pm2_5_skew_6h'] = df['pm2_5'].rolling(window = 6, min_periods=6).skew()
+  78      df['pm2_5_std_6h'] = df['pm2_5'].rolling(window = 6, min_periods=6).std()
+  79
+  80      # aqi_pm2_5_max_24h = Column(Float)
+  81      df['aqi_pm2_5_max_24h'] = df['aqi_pm2_5'].rolling(window = 24, min_periods=24).max()
+  82      df['aqi_pm2_5_skew_24h'] = df['aqi_pm2_5'].rolling(window = 24, min_periods=24).skew()
+  83      df['aqi_pm2_5_std_24h'] = df['aqi_pm2_5'].rolling(window = 24, min_periods=24).std()
+
+b3540bad023b41f984cfe923112ea0a45fb5082b src/time_utils.py
+Git blob SHA-1 1a7f09f4a7a9f7f0444bbe4f0e106ca7202609fd
+   5  def convert_to_local_time(time_utc):
+   6      local_time = timezone('America/Asuncion')
+   7      utc_minus_0 = timezone('UTC')
+   8      time_utc = utc_minus_0.localize(time_utc)
+   9      time_utc_local = time_utc.astimezone(local_time)
+  10      return time_utc_local.replace(tzinfo=None)
+  11
+  12  def convert_to_utc(time_local):
+  13      local_time = timezone('America/Asuncion')
+  14      time_localized = local_time.localize(time_local)
+  15      utc_time = timezone('UTC')
+  16      time_local_utc = time_localized.astimezone(utc_time)
+  17      return time_local_utc.replace(tzinfo=None)
+
+b3540bad023b41f984cfe923112ea0a45fb5082b src/extract/utils.py
+Git blob SHA-1 cef794432a330eb1d46890e446c73e4fb0bea193
+  46  def fetch_meteostat_data(session, start, end, station_id):
+  47      logging.info('fetching meteostat data...')
+  48      latitude, longitude = fetch_weather_station_coordinates(session, station_id)
+  49      coordinates = Point(latitude, longitude, 101)
+  50      data = Hourly(coordinates, start, end).fetch()
+  51      return data
+
+b3540bad023b41f984cfe923112ea0a45fb5082b src/transform/utils.py
+Git blob SHA-1 dea91e8b7ce35f3b63698e3bbea70a5f9b60810b
+ 114                  local_date = convert_to_local_time(datetime.strptime(entry['UTC'],"%Y-%m-%dT%H:%M"))
+ 115                  if entry['Value'] != -999:
+ 116                      transformed_data_entry = {
+ 117                              'station': station_id,
+ 118                              'date': local_date,
+ 119                              'pm2_5': entry['Value']
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/transformers/transform_calibration_factors.py
+Git blob SHA-1 aa72ceb75e58941e5865974c30913fb057b051d2
+  13      end_date = df[date_column].max()
+  14      start_date = end_date - pd.DateOffset(months = 3)
+  15      df_last_3_months = df[(df[date_column] >= start_date) & (df[date_column] <= end_date)]
+  16
+  17      expected_points = pd.date_range(start=start_date, end=end_date, freq=frequency).size
+  18      actual_points = df_last_3_months.shape[0]
+  19      coverage_ratio = actual_points / expected_points
+  20
+  21      if coverage_ratio >= threshold:
+  27  def calculate_cal_factor(data):
+  28      data['C_RH'] = data['humidity'].apply(lambda x: 1 if x < 65 else (0.0121212 * x) + 1 if x < 85 else (1 + ((0.2 / 1.65) / (-1 + 100 / min(x, 90)))))
+  29      data['pm2_5_corrected'] = data['pm2_5'] / data['C_RH']
+  30      station_average = float(data['pm2_5_corrected'].mean())
+  31      pattern_average = float(data['pattern_pm2_5'].mean())
+  32      calibration_factor = pattern_average / station_average
+  33      return calibration_factor, station_average, pattern_average
+  34
+  35  def get_cal_data(data):
+  36      calibration_factor, station_average, pattern_average = calculate_cal_factor(data)
+  37      date_start_cal = min(data['date_utc'])
+  38      date_end_cal = max(data['date_utc'])
+  39      date_start_use = date_end_cal + relativedelta(hours = 1)
+  40      date_end_use = date_start_use + relativedelta(months = 1)
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/transformers/transform_fiuna_gold_frequency.py
+Git blob SHA-1 4fe241c06f5838a9d6d2601c915be399a50d6757
+  27      df['C_RH'] = df['weather_humidity'].apply(
+  28          lambda x: 1 if (x < 65 or np.isnan(x)) else
+  29                  (0.0121212 * x) + 1 if x < 85 else
+  30                  (1 + ((0.2 / 1.65) / (-1 + 100 / min(x, 90))))
+  31              )
+  32
+  33      for pm in pm_columns:
+  34          df[pm] = (df[pm] / df['C_RH']) * df['calibration_factor']
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/transformers/transform_fiuna_aqi_and_stats.py
+Git blob SHA-1 2f3e290ed7b1e2e247ff7ab7e491f172148fb2d7
+  12      if x < 1:
+  13          x = 1
+  14
+  15      if x <= 12:
+  16          return round(x * 50 / 12, 0), 1  # Good
+  17      elif x <= 35.4:
+  18          return round(51 + (x - 12.1) * 49 / 23.3, 0), 2  # Moderate
+  19      elif x <= 55.4:
+  20          return round(101 + (x - 35.5) * 49 / 19.9, 0), 3  # Unhealthy for sensitive groups
+  21      elif x <= 150.4:
+  22          return round(151 + (x - 55.5) * 49 / 94.4, 0), 4  # Unhealthy
+  75      df['pm2_5_avg_6h'] = df['pm2_5'].rolling(window=6, min_periods=1).mean()
+  76      df['pm2_5_max_6h'] = df['pm2_5'].rolling(window=6, min_periods=1).max()
+  77      df['pm2_5_skew_6h'] = df['pm2_5'].rolling(window=6, min_periods=1).skew()
+  78      df['pm2_5_std_6h'] = df['pm2_5'].rolling(window=6, min_periods=1).std()
+  79
+  80      df['aqi_pm2_5_max_24h'] = df['aqi_pm2_5'].rolling(window=24, min_periods=1).max()
+  81      df['aqi_pm2_5_skew_24h'] = df['aqi_pm2_5'].rolling(window=24, min_periods=1).skew()
+  82      df['aqi_pm2_5_std_24h'] = df['aqi_pm2_5'].rolling(window=24, min_periods=1).std()
+  83
+  84      columns_to_backfill = [
+  85          'pm2_5_avg_6h', 'pm2_5_max_6h', 'pm2_5_skew_6h', 'pm2_5_std_6h',
+  86          'aqi_pm2_5_max_24h', 'aqi_pm2_5_skew_24h', 'aqi_pm2_5_std_24h', 'aqi_pm2_5'
+  87      ]
+  88
+  89      df[columns_to_backfill] = df[columns_to_backfill].bfill().ffill()
+  90      return df
+  91
+  92  def process_data(data):
+  93      # averages for AQI
+  94      data['pm2_5_24h_mean'] = data['pm2_5'].rolling(window=24, min_periods=1).mean()
+  95      data['pm10_24h_mean'] = data['pm10'].rolling(window=24, min_periods=1).mean()
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/data_loaders/extract_data_for_calibration.sql
+Git blob SHA-1 fda51a7b7e16c4f533245c909b083c762c54c3b7
+   6          DATE_TRUNC('hour', srs.date_utc) AS date_utc,
+   7          AVG(srs.pm2_5) AS pm2_5,
+   8          srs.station_id AS station_id
+   9      FROM station_readings_silver srs
+  10      WHERE srs.station_id = '{{ block_output(parse=lambda data, vars: data[0]["station_id"]) }}'
+  11      AND srs.date_utc BETWEEN
+  12          (DATE_TRUNC('day', CAST('{{ execution_date }}' AS timestamp)) - INTERVAL '3 months')
+  13          AND DATE_TRUNC('day', CAST('{{ execution_date }}' AS timestamp))
+  14      GROUP BY DATE_TRUNC('hour', srs.date_utc), srs.station_id
+  44      sd.date_utc,
+  45      sd.station_id,
+  46      sd.pm2_5,
+  47      wd.humidity,
+  48      pd.pattern_pm2_5
+  49  FROM station_data sd
+  50  LEFT JOIN pattern_data pd
+  51      ON sd.date_utc = pd.date_utc -- Match pattern station data by date
+  52  LEFT JOIN weather_data wd
+  53      ON sd.date_utc = wd.date_localtime; -- Match weather data by date
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/pipelines/calibration_factors/triggers.yaml
+Git blob SHA-1 cafd8eb8dd47a6c96f27acc9877927c07e0cb8cf
+   6    pipeline_uuid: calibration_factors
+   7    schedule_interval: '@monthly'
+  11    start_time: 2024-11-01 00:00:00
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/data_loaders/extract_data_for_inference.sql
+Git blob SHA-1 5a8f610670d249817739d530f94265f5d918af24
+  11      srg.pm1,
+  12      srg.pm2_5,
+  13      srg.pm10,
+  14      srg.pm2_5_avg_6h,
+  15      srg.pm2_5_max_6h,
+  16      srg.pm2_5_skew_6h,
+  17      srg.pm2_5_std_6h,
+  18      srg.aqi_pm2_5,
+  19      srg.aqi_pm10,
+  20      srg.aqi_level,
+  21      srg.aqi_pm2_5_max_24h,
+  22      srg.aqi_pm2_5_skew_24h,
+  23      srg.aqi_pm2_5_std_24h,
+  24      rr.pm2_5_region_avg,
+  25      rr.pm2_5_region_max,
+  26      rr.pm2_5_region_skew,
+  27      rr.pm2_5_region_std,
+  28      rr.aqi_region_avg,
+  29      rr.aqi_region_max,
+  30      rr.aqi_region_skew,
+  31      rr.aqi_region_std,
+  32      rr.level_region_max,
+  33      wr.temperature,
+  34      wr.humidity,
+  35      wr.pressure,
+  36      wr.wind_speed,
+  37      wr.wind_dir_cos,
+  38      wr.wind_dir_sin,
+  44      region_readings rr
+  45      ON srg.date_utc = rr.date_utc
+  46  INNER JOIN
+  47      weather_readings_gold wr
+  48      ON srg.date_utc = wr.date_localtime
+  49  CROSS JOIN execution_date
+  50  WHERE
+  51      srg.station_id = {{ block_output(parse=lambda data, vars: data[0]["id"]) }}
+  52      AND srg.date_utc BETWEEN execution_date.run_date - INTERVAL '25 HOURS'
+  53                            AND execution_date.run_date - INTERVAL '1 HOURS'
+  54      AND rr.date_utc BETWEEN execution_date.run_date - INTERVAL '25 HOURS'
+  55                           AND execution_date.run_date - INTERVAL '1 HOURS'
+  56      AND wr.date_localtime BETWEEN execution_date.run_date - INTERVAL '25 HOURS'
+  57                               AND execution_date.run_date - INTERVAL '1 HOURS'
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/custom/predict_aqi_6_12_hours.py
+Git blob SHA-1 4813e01f8932ec5803c888b2d03df26543586726
+  14  def prepare_data(data):
+  15      data.drop(columns=['station_id', 'inference_run_id'], inplace=True)
+  16      run_date = pd.to_datetime(data['run_date'].iloc[0], utc=True).tz_convert(None)
+  17      data['date_utc'] = pd.to_datetime(data['date_utc'], utc=True).dt.tz_convert(None)
+  18      data = data.drop_duplicates(subset='date_utc').sort_values(by='date_utc')
+  19      min_date_utc = data['date_utc'].min()
+  20
+  21      if pd.api.types.is_datetime64tz_dtype(min_date_utc):
+  22          min_date_utc = min_date_utc.tz_convert(None)
+  23
+  24      full_range = pd.date_range(start=min_date_utc, end=run_date, freq='H')
+  25
+  26      data = data.set_index('date_utc').reindex(full_range).rename_axis('date_utc').reset_index()
+  27
+  28      data.fillna(method='ffill', inplace=True)
+  29      data.fillna(method='bfill', inplace=True)
+  30      data = data[data['date_utc'] <= run_date]
+  31      data.reset_index(drop=True, inplace=True)
+  32
+  33      if 'run_date' in data.columns:
+  34          data.drop(columns=['run_date'], inplace=True)
+  79  def predict_aqi(data, model, output_length, klogger):
+  80      try:
+  81          target = 'aqi_pm2_5'
+  82          covariates = list(data.columns.drop(['date_utc']))
+  83          ts = TimeSeries.from_dataframe(data, time_col='date_utc', value_cols=[target] + covariates, freq='h')
+  84          target_data = ts[target]
+  85          covariates_data = ts[covariates]
+  86
+  87          y_pred = model.predict(output_length, series=target_data, past_covariates=covariates_data)
+ 129                  forecast_12h = predict_aqi(pred_data, model_12h, output_length=12, klogger=klogger)
+ 130                  forecast_6h = predict_aqi(pred_data, model_6h, output_length=6, klogger=klogger)
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/transformers/transform_weather_gold.py
+Git blob SHA-1 826527968cbecb70d6c6f1285e584d701b6fb187
+  10  def convert_to_local_time(time_utc):
+  11      local_time = timezone('America/Asuncion')
+  12      time_utc_local = time_utc.astimezone(local_time)
+  13      return time_utc_local
+  23      df['date_localtime'] = df['date_utc'].apply(convert_to_local_time)
+  24      df.drop(columns = ['date_utc'], inplace = True)
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/custom/create_table_weather_readings.sql
+Git blob SHA-1 438f88d26047f42b7393ecf6fd98e508f253486a
+  39      date_localtime TIMESTAMP WITH TIME ZONE,
+
+144444f3f4941f635a8c02680560d86d2e67d8a6 etl-pipeline/custom/create_table_station_readings.sql
+Git blob SHA-1 87ade76c6592dbe19c94f860b2a9531905c731f7
+  21      date_utc TIMESTAMP WITH TIME ZONE,
+  38      date_utc TIMESTAMP WITH TIME ZONE,
+  54      UNIQUE (station_id, date_utc)
