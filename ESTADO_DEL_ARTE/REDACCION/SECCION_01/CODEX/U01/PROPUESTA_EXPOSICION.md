@@ -1,5 +1,7 @@
 # Propuesta de exposición · U01
 
+**Estado documental.** Propuesta histórica de Codex. La versión aprobada por el investigador tras el contraste independiente consta en §3.1 de la memoria y su trazabilidad se recoge en la [consolidación de U01](../../CONSOLIDACION_U01.md).
+
 Borrador para discusión del investigador. El lugar propuesto son los dos párrafos de §3.1 que presentan las publicaciones de la red FIUNA. Las citas [74] y [75] corresponden a `recalde2021eamono` y `recalde2026eadatos` en la base `0694746`.
 
 ## Texto propuesto

@@ -1,5 +1,7 @@
 # U01 · Observaciones de material particulado en Asunción y Cerrito
 
+**Actualización de cierre.** La investigación bibliográfica, la validación independiente y la discusión con el investigador están completadas. El texto aprobado de §3.1 fue incorporado. El estado y las reservas empíricas actualizadas constan en la [consolidación científica de U01](../../CONSOLIDACION_U01.md). El informe que sigue conserva el alcance y el dictamen de la auditoría inicial.
+
 Investigación de Codex sobre la base de la memoria `069474657da6d1a380081f0c9930835e3f78d751`. Pendiente de discusión con el investigador y de validación independiente.
 
 ## Fuentes y alcance
