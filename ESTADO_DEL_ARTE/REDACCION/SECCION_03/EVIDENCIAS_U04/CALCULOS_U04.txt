@@ -1,0 +1,62 @@
+Santiago: RMSE²/(1 − R²), en (µg/m³)²
+días	LSTM	ARIMA	SARIMA	Semanal
+1	235.415041	235.519066	235.201538	235.240835
+7	235.158891	235.448457	235.329947	235.240835
+14	235.448457	235.216722	235.672295	235.630372
+21	235.467250	235.524666	235.516337	235.526882
+28	235.307821	235.349536	235.206447	235.241320
+intervalo 235.158891 a 235.672295
+media 235.383136; desviación típica correspondiente 15.342201 µg/m³
+intersección por redondeo 235.320966 a 235.493645
+reducción del RMSE de LSTM, % respecto de cada comparador
+ARIMA 2.185 2.634 3.963 3.336 2.626
+SARIMA 2.685 3.481 5.004 8.975 2.917
+Semanal 46.559 22.121 18.701 17.770 19.529
+
+Pekín: recuentos y umbrales sobre el CSV de UCI
+SHA-256 4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c
+total desde el 2 de enero nominales 43800 válidas 41757 faltantes 2043 huecos 213 de 1 h 112 de >24 h 20 máximo 155
+ajuste nominales 35040 válidas 33096 faltantes 1944 huecos 178 de 1 h 92 de >24 h 20 máximo 155
+prueba nominales 8760 válidas 8661 faltantes 99 huecos 35 de 1 h 20 de >24 h 0 máximo 12
+observada: n=33096, Q1=29.0000, Q3=138.0000, media=98.843153, s=91.658871
+IQR inferior/superior -134.500000 301.500000
+z inferior/superior -176.133460 373.819766
+interpolada: n=35040, Q1=30.0000, Q3=137.0000, media=98.318550, s=90.239241
+IQR inferior/superior -130.500000 297.500000
+z inferior/superior -172.399174 369.036275
+correlación de Pearson a retardos 1/6/24 h
+pares observados: 0.963411 0.736014 0.386940
+serie interpolada: 0.964293 0.738275 0.392539
+
+Pekín: reconstrucción de la respuesta lineal del filtro Savitzky–Golay
+suma 1.000000000000, suma cuadrados 0.330434782609, peso de retardo cero 0.330434782609
+retardos de peso negativo 9 10 11 12 13 14 15 16 17 18 19
+ganancia máxima 1.6223529277, período 22.4604680749 h
+24 h: ganancia 1.6109908784, fase -0.4005796089 rad (-22.9515209506°)
+MA3 a 24 h: ganancia 0.9772838842, fase -0.2617993878 rad
+ES(0.5) a 24 h: ganancia 0.9381107837, fase -0.2452521500 rad
+sumas de cuadrados de MA3 y ES(0.5) estacionario: 1/3 para ambos
+retardo	peso
+0	+0.330434782609
+1	+0.273913043478
+2	+0.221739130435
+3	+0.173913043478
+4	+0.130434782609
+5	+0.091304347826
+6	+0.056521739130
+7	+0.026086956522
+8	+0.000000000000
+9	-0.021739130435
+10	-0.039130434783
+11	-0.052173913043
+12	-0.060869565217
+13	-0.065217391304
+14	-0.065217391304
+15	-0.060869565217
+16	-0.052173913043
+17	-0.039130434783
+18	-0.021739130435
+19	-0.000000000000
+20	+0.026086956522
+21	+0.056521739130
+22	+0.091304347826

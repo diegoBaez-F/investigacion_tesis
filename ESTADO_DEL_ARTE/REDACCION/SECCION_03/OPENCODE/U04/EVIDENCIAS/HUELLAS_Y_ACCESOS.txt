@@ -1,0 +1,22 @@
+== Dergipark, ficha del articulo 2053286 (meta tags citation_*) ==
+citation_title ['Data Preprocessing and Evaluation Pitfalls in Multivariate Time Series Forecasting']
+citation_author ['Musa Milli']
+citation_doi ['10.56850/jnse.2053286']
+citation_publication_date ['2026-12-03']
+citation_volume ['22']
+citation_issue ['2']
+citation_firstpage ['523']
+citation_lastpage ['545']
+citation_journal_title ['Journal of Naval Sciences and Engineering']
+citation_pdf_url ['/en/download/article-file/6509358']
+citation_issn ['1304-2025']
+citation_language ['en']
+
+== Accesos realizados el 2026-12-11 ==
+LACCEI PDF oficial: HTTP 200, 922267 bytes
+Dergipark ficha: HTTP 200
+Dergipark PDF editorial: HTTP 200, 1569591 bytes
+UCI dataset 381 (zip): HTTP 200, 2010658 bytes
+Zenodo API record 23096834: HTTP 200; zip 41414 bytes, md5 8390157fdaf83bf25fb9cd2d17553cd8 (igual al registrado)
+GitHub API repo, tags, commits: HTTP 200
+SINCA estacion 262: HTTP 403 (curl) y error 403 (herramienta de descarga). No se intento eludir.

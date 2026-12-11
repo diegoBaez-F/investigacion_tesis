@@ -1,0 +1,34 @@
+== Peña-Ancavil et al. (2026): Tablas 3 y 4, reconstrucciones propias ==
+h | MSE/(1-R2) por modelo (LSTM, ARIMA, SARIMA, SN) -> dispersion media del conjunto evaluado (SD)
+1 ['235.4', '235.5', '235.2', '235.2'] media 235.3 -> SD 15.34 ug/m3
+7 ['235.2', '235.4', '235.3', '235.2'] media 235.3 -> SD 15.34 ug/m3
+14 ['235.4', '235.2', '235.7', '235.6'] media 235.5 -> SD 15.35 ug/m3
+21 ['235.5', '235.5', '235.5', '235.5'] media 235.5 -> SD 15.35 ug/m3
+28 ['235.3', '235.3', '235.2', '235.2'] media 235.3 -> SD 15.34 ug/m3
+
+Diferencias comparador - LSTM (RMSE, ug/m3 ; % respecto del comparador)
+ARIMA ['0.17 (2.2%)', '0.30 (2.6%)', '0.47 (4.0%)', '0.42 (3.3%)', '0.35 (2.6%)']
+SARIMA ['0.21 (2.7%)', '0.40 (3.5%)', '0.60 (5.0%)', '1.20 (9.0%)', '0.39 (2.9%)']
+SN ['6.63 (46.6%)', '3.15 (22.1%)', '2.62 (18.7%)', '2.63 (17.8%)', '3.15 (19.5%)']
+SARIMA-ARIMA: ['+0.04', '+0.10', '+0.13', '+0.78', '+0.04']
+Deterioro h=28 vs h=1: LSTM RMSE +70.6% ; SN RMSE +13.3%
+
+== Milli (2026): cambios % recalculados desde Tabla 5 (MAE) respecto a la referencia del mismo modelo ==
+Z     {'LR': '+10.8', 'DT': '+8.3', 'RF': '+11.6', 'XGB': '+12.4', 'kNN': '-11.3', 'CNN': '+6.5', 'LSTM': '+7.7', 'GRU': '+8.0', 'ARIMAX': '+10.3', 'Prophet': '+9.5'}
+      mediana (todos) 8.9 | mediana sin ARIMAX 8.3 | min -11.3 max 12.4
+IQR   {'LR': '+35.1', 'DT': '+29.9', 'RF': '+34.7', 'XGB': '+35.0', 'kNN': '-6.7', 'CNN': '+31.0', 'LSTM': '+32.0', 'GRU': '+31.4', 'ARIMAX': '+34.2', 'Prophet': '+33.0'}
+      mediana (todos) 32.5 | mediana sin ARIMAX 32.0 | min -6.7 max 35.1
+IF    {'LR': '+3.7', 'DT': '+3.4', 'RF': '+5.4', 'XGB': '+5.0', 'kNN': '-8.6', 'CNN': '-0.4', 'LSTM': '+2.4', 'GRU': '+1.0', 'ARIMAX': '+3.4', 'Prophet': '+2.6'}
+      mediana (todos) 3.0 | mediana sin ARIMAX 2.6 | min -8.6 max 5.4
+MA    {'LR': '+12.9', 'DT': '+14.5', 'RF': '+30.2', 'XGB': '+23.2', 'kNN': '+6.7', 'CNN': '+11.8', 'LSTM': '+14.1', 'GRU': '+14.6', 'ARIMAX': '+11.3', 'Prophet': '+16.8'}
+      mediana (todos) 14.3 | mediana sin ARIMAX 14.5 | min 6.7 max 30.2
+ES    {'LR': '+10.5', 'DT': '+5.1', 'RF': '+19.2', 'XGB': '+14.5', 'kNN': '+6.1', 'CNN': '+7.2', 'LSTM': '+8.3', 'GRU': '+12.4', 'ARIMAX': '+11.3', 'Prophet': '+9.0'}
+      mediana (todos) 9.7 | mediana sin ARIMAX 9.0 | min 5.1 max 19.2
+SG    {'LR': '+81.2', 'DT': '+72.1', 'RF': '+92.7', 'XGB': '+86.8', 'kNN': '+10.9', 'CNN': '+70.5', 'LSTM': '+79.4', 'GRU': '+81.0', 'ARIMAX': '+79.8', 'Prophet': '+79.9'}
+      mediana (todos) 79.9 | mediana sin ARIMAX 79.9 | min 10.9 max 92.7
+MAin  {'LR': '+4.2', 'DT': '+22.4', 'RF': '+25.5', 'XGB': '+18.5', 'kNN': '+10.1', 'CNN': '+20.3', 'LSTM': '+7.5', 'GRU': '+9.7', 'Prophet': '+14.7'}
+      mediana (todos) 14.7 | mediana sin ARIMAX 14.7 | min 4.2 max 25.5
+ESin  {'LR': '-0.1', 'DT': '+4.1', 'RF': '+7.9', 'XGB': '+5.0', 'kNN': '+8.4', 'CNN': '+6.6', 'LSTM': '+0.8', 'GRU': '+1.2', 'Prophet': '-0.2'}
+      mediana (todos) 4.1 | mediana sin ARIMAX 4.1 | min -0.2 max 8.4
+SGin  {'LR': '+8.0', 'DT': '+42.4', 'RF': '+40.0', 'XGB': '+27.5', 'kNN': '+13.1', 'CNN': '+19.6', 'LSTM': '+10.4', 'GRU': '+10.6', 'Prophet': '+51.2'}
+      mediana (todos) 19.6 | mediana sin ARIMAX 19.6 | min 8.0 max 51.2
