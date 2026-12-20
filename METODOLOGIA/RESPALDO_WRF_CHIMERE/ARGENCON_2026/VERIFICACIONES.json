@@ -1,0 +1,198 @@
+{
+  "created_utc": "2026-11-19T13:34:12.445498+00:00",
+  "source_server": "cluster",
+  "source_project": "/opt/apps/chimere/projects/paraguay_fire_2024",
+  "period_start_inclusive_utc": "2024-09-01 00:00:00+00:00",
+  "period_end_exclusive_utc": "2024-09-17 00:00:00+00:00",
+  "files_copied": 77,
+  "source_copy_hashes_equal": true,
+  "station_diagnostics": [
+    {
+      "station_code": 1,
+      "station_name": "Estación de referencia Parque Guasú",
+      "pares_periodo": 122,
+      "inicio_utc": "2024-09-01 04:00:00+00:00",
+      "fin_utc": "2024-09-09 18:00:00+00:00",
+      "observed_equals_hourly_source": true,
+      "negative_values": 0
+    },
+    {
+      "station_code": 2,
+      "station_name": "Costanera de Asunción",
+      "pares_periodo": 98,
+      "inicio_utc": "2024-09-12 22:00:00+00:00",
+      "fin_utc": "2024-09-16 23:00:00+00:00",
+      "observed_equals_hourly_source": true,
+      "negative_values": 0
+    },
+    {
+      "station_code": 3,
+      "station_name": "Villa Elisa",
+      "pares_periodo": 299,
+      "inicio_utc": "2024-09-01 04:00:00+00:00",
+      "fin_utc": "2024-09-16 23:00:00+00:00",
+      "observed_equals_hourly_source": true,
+      "negative_values": 0
+    },
+    {
+      "station_code": 4,
+      "station_name": "Campus UNA",
+      "pares_periodo": 299,
+      "inicio_utc": "2024-09-01 04:00:00+00:00",
+      "fin_utc": "2024-09-16 23:00:00+00:00",
+      "observed_equals_hourly_source": true,
+      "negative_values": 0
+    },
+    {
+      "station_code": 5,
+      "station_name": "Itaipú Km 3.5",
+      "pares_periodo": 299,
+      "inicio_utc": "2024-09-01 04:00:00+00:00",
+      "fin_utc": "2024-09-16 23:00:00+00:00",
+      "observed_equals_hourly_source": true,
+      "negative_values": 0
+    },
+    {
+      "station_code": 6,
+      "station_name": "Itaipú Piscicultura",
+      "pares_periodo": 299,
+      "inicio_utc": "2024-09-01 04:00:00+00:00",
+      "fin_utc": "2024-09-16 23:00:00+00:00",
+      "observed_equals_hourly_source": true,
+      "negative_values": 0
+    },
+    {
+      "station_code": 7,
+      "station_name": "Itaipú Tati Yupi",
+      "pares_periodo": 299,
+      "inicio_utc": "2024-09-01 04:00:00+00:00",
+      "fin_utc": "2024-09-16 23:00:00+00:00",
+      "observed_equals_hourly_source": true,
+      "negative_values": 0
+    }
+  ],
+  "regional_diagnostics": {
+    "asuncion_central": {
+      "n": 299,
+      "max_absolute_difference_from_paired_means": 1.4210854715202004e-14,
+      "n_stations_distribution": {
+        "2": 79,
+        "3": 220
+      },
+      "missing_of_384_hours": 85,
+      "missing_runs": [
+        {
+          "start_utc": "2024-09-01 00:00:00+00:00",
+          "end_utc": "2024-09-01 03:00:00+00:00",
+          "hours": 4
+        },
+        {
+          "start_utc": "2024-09-03 00:00:00+00:00",
+          "end_utc": "2024-09-03 23:00:00+00:00",
+          "hours": 24
+        },
+        {
+          "start_utc": "2024-09-04 03:00:00+00:00",
+          "end_utc": "2024-09-04 23:00:00+00:00",
+          "hours": 21
+        },
+        {
+          "start_utc": "2024-09-05 01:00:00+00:00",
+          "end_utc": "2024-09-05 23:00:00+00:00",
+          "hours": 23
+        },
+        {
+          "start_utc": "2024-09-06 11:00:00+00:00",
+          "end_utc": "2024-09-06 23:00:00+00:00",
+          "hours": 13
+        }
+      ]
+    },
+    "itaipu": {
+      "n": 299,
+      "max_absolute_difference_from_paired_means": 1.4210854715202004e-14,
+      "n_stations_distribution": {
+        "3": 299
+      },
+      "missing_of_384_hours": 85,
+      "missing_runs": [
+        {
+          "start_utc": "2024-09-01 00:00:00+00:00",
+          "end_utc": "2024-09-01 03:00:00+00:00",
+          "hours": 4
+        },
+        {
+          "start_utc": "2024-09-03 00:00:00+00:00",
+          "end_utc": "2024-09-03 23:00:00+00:00",
+          "hours": 24
+        },
+        {
+          "start_utc": "2024-09-04 03:00:00+00:00",
+          "end_utc": "2024-09-04 23:00:00+00:00",
+          "hours": 21
+        },
+        {
+          "start_utc": "2024-09-05 01:00:00+00:00",
+          "end_utc": "2024-09-05 23:00:00+00:00",
+          "hours": 23
+        },
+        {
+          "start_utc": "2024-09-06 11:00:00+00:00",
+          "end_utc": "2024-09-06 23:00:00+00:00",
+          "hours": 13
+        }
+      ]
+    }
+  },
+  "netcdf_metadata_verification": {
+    "file": "/opt/apps/chimere/projects/paraguay_fire_2024/08_chimere_runs/chim_paraguay_fnl_cams_gfas_2024091100_24_out.nc",
+    "variable": "PM25",
+    "units": "ug/m3",
+    "dimensions": [
+      "time_counter",
+      "bottom_top",
+      "y",
+      "x"
+    ],
+    "shape": [
+      24,
+      15,
+      199,
+      219
+    ],
+    "time_counter_units": "seconds since 1900-01-01 00:00:00",
+    "first_two_times_utc": [
+      "2024-09-11 00:30:00",
+      "2024-09-11 01:30:00"
+    ],
+    "read_scope": "Sólo atributos y dos valores de coordenada temporal; sin leer campo PM25. NetCDF no incluido para mantener exportación compacta."
+  },
+  "checks": {
+    "paired_unique_hourly_timestamps": true,
+    "paired_observed_modelled_finite": true,
+    "paired_observations_equal_existing_hourly_source": true,
+    "regional_series_equal_documented_paired_mean_with_tolerance_1e-10": true,
+    "original_files_unmodified": true,
+    "interpolation_imputation_or_reprocessing": false
+  },
+  "software_diagnostics": {
+    "pandas": "3.0.5",
+    "numpy": "2.4.6",
+    "netCDF4": "1.7.4"
+  },
+  "hourly_observations_diagnostics": {
+    "rows_period": 2378,
+    "pm25_valid_period": 2194,
+    "pm25_missing_period": 184,
+    "duplicate_station_time_period": 0,
+    "pm25_valid_by_station": {
+      "1": 196,
+      "2": 98,
+      "3": 380,
+      "4": 380,
+      "5": 380,
+      "6": 380,
+      "7": 380
+    }
+  }
+}
