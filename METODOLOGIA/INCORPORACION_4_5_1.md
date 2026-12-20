@@ -40,3 +40,24 @@ Compilación XeLaTeX/Biber satisfactoria en copia aislada: 219 páginas y 141 re
 | `main_anotado.pdf` | `369287ee80d4225c4e076e602bc2cc91d54c073895ed1c4b952631696218d398` |
 
 PDF anotado personal intacto y fuera de Git.
+
+
+## Corrección editorial localizada: configuración única · 19 de diciembre de 2026
+
+El investigador confirma que los dieciséis períodos corresponden a una única configuración WRF–CHIMERE. Esta confirmación amplía la decisión anterior sobre el dominio geográfico y actualiza la presentación del diseño. Se describe una sola vez WRF 4.3.3 y CHIMERE v2023r3, dominio regional Lambert (23,5° S, 58,5° O; paralelos estándar 15° S y 30° S), espaciamiento de 9 km, definición escalonada 220 × 200 y malla común de masa 219 × 199, WRF con 44 capas atmosféricas delimitadas por 45 interfaces y techo de 50 hPa, CHIMERE con 15 capas, parámetros de primera interfaz 998 hPa y techo 300 hPa, y acoplamiento fuera de línea mediante campos meteorológicos horarios. El texto emplea la nomenclatura común aprobada por el investigador.
+
+La correspondencia documental entre las cabeceras y configuraciones de ambas campañas sigue pendiente de cotejo en cluster, incluida la proyección, geometría exacta, interfaces y coeficientes verticales. Estos cotejos corresponden a la comprobación de la configuración única confirmada por el investigador. Permanecen además los registros de inicialización meteorológica, reinicio, calentamiento y cierre temporal. La inicialización química de septiembre de 2024 a las 00:00 UTC del día 1 está documentada en ARGENCON y se conserva en el expediente; se retira su mención específica del texto de §4.5.1. El cierre del mes completo se presenta en la nota de la tabla según el período publicado. Se mantiene la discusión de la selección de episodios para §4.4.1.
+
+La campaña de septiembre de 2024 se menciona por su período, relevancia ambiental y social y evaluación en ARGENCON. Se conservan las 16 filas de la Tabla 4.4, incluida la nota sobre E03; se elimina de la nota cartográfica-temporal la cláusula que remitía a la comprobación del último archivo, preservada en este expediente. La figura A mantiene su archivo original y la figura B permanece reservada para §4.5.5.
+
+Compilación XeLaTeX/Biber satisfactoria en copia aislada, base de la memoria `bc4c7d5`: 219 páginas, 141 referencias idénticas en texto y numeración, 5 Overfull, 69 Underfull y aviso preexistente de xdvipdfmx. Se inspeccionaron las páginas impresas 200–202 (PDF 201–203). La corrección se restringe a §4.5.1 y preserva las restantes secciones, las entradas bibliográficas, filas de tabla y figura. Validación independiente diferida.
+
+| Archivo vigente | SHA-256 |
+|---|---|
+| `capitulos/03_metodologia.tex` | `b04e0cd247ddbe20f003bd3634217ae49a73e494bb5a25be32cf8cdebc404bf4` |
+| `bibliografia/referencias.bib` | `9462cee71a20bcc35f7442e4f6416ad5fca338e6f7a4466347a17eaa2e645c97` |
+| `figuras/fig_04_dominio_regional_wrf_chimere.png` | `2eb6d9d402450789358d43b1e911e1a2691e1624e1b212bfac372db95cc8dacb` |
+| `main.pdf` | `cf8685e822c5492e1e00a96220d33f982431c33e1a48f879d9d217569dea91f9` |
+| `main_anotado.pdf` | `369287ee80d4225c4e076e602bc2cc91d54c073895ed1c4b952631696218d398` |
+
+No se realizaron commits ni pushes en esta revisión. No se inició §4.5.2.
