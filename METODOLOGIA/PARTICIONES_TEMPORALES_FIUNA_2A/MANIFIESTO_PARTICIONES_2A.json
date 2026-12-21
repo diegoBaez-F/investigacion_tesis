@@ -1,0 +1,189 @@
+{
+  "esquema": "FIUNA_PARTICIONES_TEMPORALES_2A_PRELIMINAR",
+  "estado": "adopcion_preliminar_sin_entrenamiento",
+  "fecha_generacion": "2026-12-21",
+  "producto_base": "fiuna_horario_exploratorio_v1",
+  "criterio_cobertura": ">=6 observaciones validas por hora en [inicio_utc, fin_utc), sin extension temporal minima obligatoria",
+  "convencion_temporal": {
+    "referencia": "UTC (§4.6.1, ec. 4.13)",
+    "origen_tn": "Cierre (fin_utc) de la ultima hora de referencia disponible al corte",
+    "soporte_objetivo_I_nh": "[t_n + (h-1)*1h, t_n + h*1h)",
+    "horizontes_h": [
+      1,
+      3,
+      6,
+      12,
+      24
+    ],
+    "regla_causal_etiquetas": "En todo bloque [inicio_utc, fin_utc_exclusivo), t_n >= inicio_utc y t_n + h*1h <= fin_utc_exclusivo, sin margenes adicionales arbitrarios.",
+    "historia_anterior_al_origen": "Los origenes de validacion y prueba (t_n >= corte) pueden consumir legitimamente historia observada causal <= t_n anterior al corte; esto no constituye contaminacion siempre que los parametros y transformaciones se ajusten exclusivamente con etiquetas que cierran <= corte.",
+    "nota_ventana_entrada_L": "Los tamanos muestrales aqui reportados reflejan la elegibilidad base (hora de referencia y hora objetivo con pm25_cubre_6). La longitud de ventana historica L se fijara en §4.6.2 y podra acotar marginalmente los primeros origenes tras el arranque o tras huecos de E7/E10."
+  },
+  "tratamiento_Estacion1": {
+    "inicio_reticula_utc": "2020-01-01T03:00:00Z",
+    "primer_origen_tn_c6_utc": "2020-01-01T04:00:00Z",
+    "modelos_independientes_por_estacion": "Excluida de fold_1 y fold_2 (0 datos de ajuste); evaluable en fold_3 (~1.436 h ajuste ene-feb 2020) y en prueba_principal (~2.899 h ajuste ene-abr 2020).",
+    "modelos_globales_compartidos": "Opcionalmente evaluable en fold_2 como transferencia espacial (estacion no vista); reportar siempre metricas separadas para nucleo_10_estaciones y red_11_estaciones."
+  },
+  "reserva_2021": {
+    "periodo_utc": [
+      "2021-01-01T00:00:00Z",
+      "2022-01-01T00:00:00Z"
+    ],
+    "estado": "reservado_para_experimentos_complementarios_sin_compromiso",
+    "separacion_grupos": "Diferenciar explicitamente Grupo_I (6 estaciones sin colapso), Grupo_II (E4) y Grupo_III (E2, E3, E6, E11)."
+  },
+  "particiones": [
+    {
+      "id": "fold_1",
+      "rol": "entrenamiento",
+      "inicio_utc": "2019-04-01T00:00:00Z",
+      "fin_utc_exclusivo": "2019-10-29T00:00:00Z",
+      "nota": "Pliegue 1 ajuste; corte en 2019-10-29 para preservar E06 integro en validacion."
+    },
+    {
+      "id": "fold_1",
+      "rol": "validacion",
+      "inicio_utc": "2019-10-29T00:00:00Z",
+      "fin_utc_exclusivo": "2020-01-01T00:00:00Z",
+      "nota": "Pliegue 1 validacion; preserva E06 completo (2019-10-30..2019-11-06) y E07."
+    },
+    {
+      "id": "fold_2",
+      "rol": "entrenamiento",
+      "inicio_utc": "2019-04-01T00:00:00Z",
+      "fin_utc_exclusivo": "2020-01-01T00:00:00Z",
+      "nota": "Pliegue 2 ajuste expansivo (todo 2019; Estacion1 ausente en ajuste)."
+    },
+    {
+      "id": "fold_2",
+      "rol": "validacion",
+      "inicio_utc": "2020-01-01T00:00:00Z",
+      "fin_utc_exclusivo": "2020-03-01T00:00:00Z",
+      "nota": "Pliegue 2 validacion (verano 2020; E09; Estacion1 solo evaluable en modelos globales/transferencia)."
+    },
+    {
+      "id": "fold_3",
+      "rol": "entrenamiento",
+      "inicio_utc": "2019-04-01T00:00:00Z",
+      "fin_utc_exclusivo": "2020-03-01T00:00:00Z",
+      "nota": "Pliegue 3 ajuste expansivo (incluye ene-feb 2020 de Estacion1)."
+    },
+    {
+      "id": "fold_3",
+      "rol": "validacion",
+      "inicio_utc": "2020-03-01T00:00:00Z",
+      "fin_utc_exclusivo": "2020-05-01T00:00:00Z",
+      "nota": "Pliegue 3 validacion (otono 2020; E10 de 17 dias; las 11 estaciones tienen entrenamiento previo)."
+    },
+    {
+      "id": "desarrollo_completo",
+      "rol": "reajuste_final",
+      "inicio_utc": "2019-04-01T00:00:00Z",
+      "fin_utc_exclusivo": "2020-05-01T00:00:00Z",
+      "nota": "Reajuste final con hiperparametros congelados tras los 3 pliegues (Estacion1: 4 meses completos)."
+    },
+    {
+      "id": "prueba_principal",
+      "rol": "prueba_final",
+      "inicio_utc": "2020-05-01T00:00:00Z",
+      "fin_utc_exclusivo": "2021-01-01T00:00:00Z",
+      "nota": "Prueba principal sellada (may-dic 2020; temporada completa de incendios 2020 E11-E15; alineada con reserva de ausencias)."
+    },
+    {
+      "id": "reserva_complementaria_2021",
+      "rol": "reserva_complementaria",
+      "inicio_utc": "2021-01-01T00:00:00Z",
+      "fin_utc_exclusivo": "2022-01-01T00:00:00Z",
+      "nota": "Reserva opcional fuera del periodo principal para experimentos complementarios de estabilidad y generalizacion (sin compromiso de uso)."
+    }
+  ],
+  "estaciones": {
+    "Estacion1": {
+      "primera_hora_c6_inicio_utc": "2020-01-01T03:00:00Z",
+      "primer_origen_tn_c6_utc": "2020-01-01T04:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_I_estable_sin_2019"
+    },
+    "Estacion2": {
+      "primera_hora_c6_inicio_utc": "2019-04-17T13:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-17T14:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_III_deterioro_2021_compresion_2020"
+    },
+    "Estacion3": {
+      "primera_hora_c6_inicio_utc": "2019-04-07T12:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-07T13:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_III_escalon_2021_09"
+    },
+    "Estacion4": {
+      "primera_hora_c6_inicio_utc": "2019-04-01T04:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-01T05:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_II_compresion_D10_2020_04"
+    },
+    "Estacion5": {
+      "primera_hora_c6_inicio_utc": "2019-04-07T13:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-07T14:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_I_estable"
+    },
+    "Estacion6": {
+      "primera_hora_c6_inicio_utc": "2019-04-07T14:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-07T15:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_III_escalon_2021_03"
+    },
+    "Estacion7": {
+      "primera_hora_c6_inicio_utc": "2019-04-07T15:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-07T16:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_I_estable_huecos_2020Q4"
+    },
+    "Estacion8": {
+      "primera_hora_c6_inicio_utc": "2019-04-07T15:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-07T16:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_I_estable"
+    },
+    "Estacion9": {
+      "primera_hora_c6_inicio_utc": "2019-04-01T04:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-01T05:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_I_estable_fondo_urbano"
+    },
+    "Estacion10": {
+      "primera_hora_c6_inicio_utc": "2019-04-01T04:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-01T05:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_I_estable_huecos_2020Q4"
+    },
+    "Estacion11": {
+      "primera_hora_c6_inicio_utc": "2019-04-13T16:00:00Z",
+      "primer_origen_tn_c6_utc": "2019-04-13T17:00:00Z",
+      "ultima_hora_c6_fin_utc": "2022-01-01T03:00:00Z",
+      "grupo_2021": "Grupo_III_deterioro_2021_sin_met_nativa"
+    }
+  },
+  "entorno": {
+    "python": "3.11.15",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4",
+    "pyarrow": "23.0.1"
+  },
+  "sha256_insumos": {
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion1.parquet": "99e2a62f163d3b362fe61c33733afe54cee4c64453f83e32eed8e235abce6c07",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion2.parquet": "c0158131bb2885cb99d961a0b6d05b0609b1996d158ca0b2c84c31f5fd5cf5a4",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion3.parquet": "2de59ec2213c632a1ce8c56c69804f5eeaad9824ee9b9b4218daf3bd0d19a5e8",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion4.parquet": "8f71d10d9b143686a17cd925390eaaa8104e2e61162e636ea69edb55aa9060d5",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion5.parquet": "9f17a7b546606cd6a6f403c5773af18f32e344b4e6fe35f3528f11e8ee139a29",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion6.parquet": "e26fe6e4c5118959e3c236bf373b546336deb1e5c35ffe38207c55420f3f8dcd",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion7.parquet": "f7cced5a79908702826d25fe643f2cf4dafa737fd6db3879ca743053559eb868",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion8.parquet": "4f8d3397ad53f8316483222c4423273e2ce2eaf4a80132239fb488ac9f5ac523",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion9.parquet": "64402e492db8d0dfa8a266653c5e441db5d47c43400ace8db07aaf5502a7880c",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion10.parquet": "b48fdfdd8e62056342a5e783b29ade07275c4c52ec3e7003dd0bc504b0d2f85b",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion11.parquet": "435b586dacb63d2c1c7d3ead8ff8f78d810d3ac01ea9d91249b75c9158212cb8",
+    "/tmp/tesis_fiuna_final_main/METODOLOGIA/RESPALDO_WRF_CHIMERE/HISTORICO/01_episodios_2019_2020.csv": "f2d2a70a5e52fa337a77ad71cbd080ec44aefdd462cec7f39f54e85f1b271571"
+  }
+}

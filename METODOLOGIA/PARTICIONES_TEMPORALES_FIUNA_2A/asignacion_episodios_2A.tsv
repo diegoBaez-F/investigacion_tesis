@@ -1,0 +1,16 @@
+episode_id	start_utc	end_utc_exclusive	duration_hours	gfas_fire_level	bloques_2A	fragmentado_en_frontera_principal	fragmentado_en_pliegues
+E01	2019-07-19T00:00:00Z	2019-07-26T00:00:00Z	168	Baja (<30 Gg CO/dia)	fold_1_entrenamiento(168h)	False	False
+E02	2019-08-19T00:00:00Z	2019-08-29T00:00:00Z	240	Moderada (30-100 Gg CO/dia)	fold_1_entrenamiento(240h)	False	False
+E03	2019-09-06T00:00:00Z	2019-09-12T00:00:00Z	144	Alta (>=100 Gg CO/dia)	fold_1_entrenamiento(144h)	False	False
+E04	2019-09-12T00:00:00Z	2019-09-20T00:00:00Z	192	Alta (>=100 Gg CO/dia)	fold_1_entrenamiento(192h)	False	False
+E05	2019-09-27T00:00:00Z	2019-10-04T00:00:00Z	168	Alta (>=100 Gg CO/dia)	fold_1_entrenamiento(168h)	False	False
+E06	2019-10-30T00:00:00Z	2019-11-06T00:00:00Z	168	Alta (>=100 Gg CO/dia)	fold_1_validacion(168h)	False	False
+E07	2019-12-17T00:00:00Z	2019-12-24T00:00:00Z	168	Baja (<30 Gg CO/dia)	fold_1_validacion(168h)	False	False
+E08	2019-12-28T00:00:00Z	2020-01-04T00:00:00Z	168	Baja (<30 Gg CO/dia)	fold_1_validacion(96h) + fold_2_validacion(72h)	False	True
+E09	2020-02-05T00:00:00Z	2020-02-12T00:00:00Z	168	Baja (<30 Gg CO/dia)	fold_2_validacion(168h)	False	False
+E10	2020-03-02T00:00:00Z	2020-03-19T00:00:00Z	408	Moderada (30-100 Gg CO/dia)	fold_3_validacion(408h)	False	False
+E11	2020-07-27T00:00:00Z	2020-08-03T00:00:00Z	168	Moderada (30-100 Gg CO/dia)	prueba_principal(168h)	False	False
+E12	2020-08-24T00:00:00Z	2020-08-31T00:00:00Z	168	Alta (>=100 Gg CO/dia)	prueba_principal(168h)	False	False
+E13	2020-09-02T00:00:00Z	2020-10-05T00:00:00Z	792	Alta (>=100 Gg CO/dia)	prueba_principal(792h)	False	False
+E14	2020-10-11T00:00:00Z	2020-10-18T00:00:00Z	168	Moderada (30-100 Gg CO/dia)	prueba_principal(168h)	False	False
+E15	2020-11-20T00:00:00Z	2020-11-27T00:00:00Z	168	Moderada (30-100 Gg CO/dia)	prueba_principal(168h)	False	False
