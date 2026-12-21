@@ -1,0 +1,56 @@
+{
+  "periodos_desarrollo": [
+    [
+      "desarrollo_2019",
+      "2019-01-01",
+      "2020-01-01"
+    ],
+    [
+      "desarrollo_2020",
+      "2020-01-16",
+      "2020-05-01"
+    ]
+  ],
+  "mascaras_2020": "solo metadatos de cobertura; JAS patrón principal, año completo sensibilidad",
+  "horas_completas": 90953,
+  "mascaras_periodicas": [
+    252,
+    504,
+    1008,
+    2017,
+    2174,
+    3135,
+    3615,
+    3855,
+    3975,
+    4035
+  ],
+  "python": "3.11.15",
+  "pandas": "2.3.3",
+  "numpy": "2.4.3",
+  "pyarrow": "24.0.0",
+  "sha256_insumos": {
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion1.parquet": "99e2a62f163d3b362fe61c33733afe54cee4c64453f83e32eed8e235abce6c07",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion1.parquet": "2475c3abd09a55ebfc3de881b0113ae9264b55a4e051b2adcfd373aecd87282e",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion2.parquet": "c0158131bb2885cb99d961a0b6d05b0609b1996d158ca0b2c84c31f5fd5cf5a4",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion2.parquet": "f957738dc24ceecd7be16e99029943fbe8e4c667df8be962829cc0a11bfda41a",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion3.parquet": "2de59ec2213c632a1ce8c56c69804f5eeaad9824ee9b9b4218daf3bd0d19a5e8",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion3.parquet": "2343cc1271cdab209dde43e569802aaa84c88914df666443cd5b0980fe21d11b",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion4.parquet": "8f71d10d9b143686a17cd925390eaaa8104e2e61162e636ea69edb55aa9060d5",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion4.parquet": "37c38303bebae544684e025115fa37d73d83c711975bfc30961dfe19f7750cbf",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion5.parquet": "9f17a7b546606cd6a6f403c5773af18f32e344b4e6fe35f3528f11e8ee139a29",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion5.parquet": "2db242f369cb41f820cf47770f4a856cd032e34bf9285ef9796b72103ea85fe7",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion6.parquet": "e26fe6e4c5118959e3c236bf373b546336deb1e5c35ffe38207c55420f3f8dcd",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion6.parquet": "53c21f884140fdde42d547a8d97d27b9ab5d43424d1108834ab62ebb0f70c63d",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion7.parquet": "f7cced5a79908702826d25fe643f2cf4dafa737fd6db3879ca743053559eb868",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion7.parquet": "ea8040df23978fa863319ba8190f630fb05e1438e834bd7e2d23703176bfcfcf",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion8.parquet": "4f8d3397ad53f8316483222c4423273e2ce2eaf4a80132239fb488ac9f5ac523",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion8.parquet": "64af4d1f9b2432c80ab70465f84234a896a6cecc9775a5f611ae5dcae8a48f6a",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion9.parquet": "64402e492db8d0dfa8a266653c5e441db5d47c43400ace8db07aaf5502a7880c",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion9.parquet": "2f0a891a840557fbe9acd245de7167d1fd82f9bfa351e0a81a9dd5f0530690ee",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion10.parquet": "b48fdfdd8e62056342a5e783b29ade07275c4c52ec3e7003dd0bc504b0d2f85b",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion10.parquet": "fcf31db2ae5a3850ebd2806ca46e6812cd5eece47a8320943eac5c7e2cfe9e6f",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion11.parquet": "435b586dacb63d2c1c7d3ead8ff8f78d810d3ac01ea9d91249b75c9158212cb8",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion11.parquet": "6d48925c3e64d732c62657dec8029247a289d2343dd03d6c95d3436877ae5549"
+  }
+}

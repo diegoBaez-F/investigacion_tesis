@@ -1,0 +1,152 @@
+{
+  "origen": "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1",
+  "python": "3.11.15",
+  "pandas": "2.3.3",
+  "numpy": "2.4.3",
+  "pyarrow": "24.0.0",
+  "periodo_utc": [
+    "2019-01-01",
+    "2022-01-01"
+  ],
+  "cola_hasta_exclusiva": "2022-01-01 03:00:00+00:00",
+  "estaciones": 11,
+  "filas": 289377,
+  "criterios": [
+    6,
+    9,
+    12
+  ],
+  "agregacion": "media aritmetica de valores finitos originales asignados",
+  "insumos": {
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/concentraciones_mensuales.tsv": "0ac6f685d28fd48c3d78d94cd8b0dbc2e6767eb01fbc3ff39a16fd5b405199f9",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/estratos_hr.tsv": "ec61765a680ffd8c8eda8de3897656d0e552022465720f689758ba66928234a0",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/TRANSICIONES_GRANULOMETRICAS_RAW/tablas/diario.tsv": "ceb29b295685e3945973d577e2ee5908e004ae37e49a272838990b8dddca966c",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/README.md": "f7d31a9e845c698d8405b68726c7f113a6d35a962bf2cb77fff1c6973ec36ae5",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/TRANSICIONES_GRANULOMETRICAS_RAW/README.md": "455158b6fd2e4834a7ee172ed46a0d4428d8966b01ad2b4c7ceac3c225be3b9e",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/COBERTURA_RAW/README.md": "f97fa45ce53b5ba20d6674e2be9b27797473224b4ad429137cba9d0fe5a9f7a4",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/MANIFIESTO_PRODUCTO.json": "7e060641bd44cafdd9a6666e2f16ccb4cf01e36cd3835b3d9861a28987756654",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion1.parquet": "2475c3abd09a55ebfc3de881b0113ae9264b55a4e051b2adcfd373aecd87282e",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion10.parquet": "fcf31db2ae5a3850ebd2806ca46e6812cd5eece47a8320943eac5c7e2cfe9e6f",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion11.parquet": "6d48925c3e64d732c62657dec8029247a289d2343dd03d6c95d3436877ae5549",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion2.parquet": "f957738dc24ceecd7be16e99029943fbe8e4c667df8be962829cc0a11bfda41a",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion3.parquet": "2343cc1271cdab209dde43e569802aaa84c88914df666443cd5b0980fe21d11b",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion4.parquet": "37c38303bebae544684e025115fa37d73d83c711975bfc30961dfe19f7750cbf",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion5.parquet": "2db242f369cb41f820cf47770f4a856cd032e34bf9285ef9796b72103ea85fe7",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion6.parquet": "53c21f884140fdde42d547a8d97d27b9ab5d43424d1108834ab62ebb0f70c63d",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion7.parquet": "ea8040df23978fa863319ba8190f630fb05e1438e834bd7e2d23703176bfcfcf",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion8.parquet": "64af4d1f9b2432c80ab70465f84234a896a6cecc9775a5f611ae5dcae8a48f6a",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion9.parquet": "2f0a891a840557fbe9acd245de7167d1fd82f9bfa351e0a81a9dd5f0530690ee",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion1.parquet": "f4daaee9e50ccfcb7b093ecf43e55b3d3575f5db77f0f918efaa173a2480747e",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion10.parquet": "a586839a0f9ce732ff878353df56c6653a924412ae124e46bbe4c55d27ea7508",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion11.parquet": "68ae9e568267485606ea867d607fc7f33694219687fd533c91a2854c964a743d",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion2.parquet": "e1f59e369959100312a1727fa10c6effba57a477d4419c91232f3f62b6b1b936",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion3.parquet": "3795e97e18d81fa8ef5e2c6ddd6b9c7030574035a7d8036975e26ba51110f4ec",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion4.parquet": "93c2e9fa5f3ef84cdf8e9d8b3f616bc23a5751f9aed9ad52f95fcd2a03d16f2d",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion5.parquet": "cea364bd6ce84c9136e45d66620d1e2867e6aea6a115c94773d2161dbade429b",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion6.parquet": "808aeb0903ea74b3534c409fa0cffdd988a2b5e68c6aa6262e825337e5caa0dd",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion7.parquet": "1bc80149ef6dc9cd4cc017d078fccd6016ee01e67d89f7aacb90574d486abbe6",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion8.parquet": "62f055cc7f5529e5f060d59da8c68aa532a47a5337f4e5ac67d1537d3b17ec2f",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/B/Estacion9.parquet": "34ada6bcb5caedddc948005de371ed2c77a71b02707ba522aad3f16c5b0fdfda",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_01.parquet": "e7028fb3d58683b819671a6872c51528691d2fba50983ce4aa9a902a3fa87ce5",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_02.parquet": "ab1ed013225cbcdacea1bb762b7f3c7d507638e0b435797b8c0e1f76912a52ca",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_03.parquet": "9459bf65880e44b3f609c644b678fa967e468b17bddf5d60fbc17c68a95ee0ec",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_04.parquet": "dc4bfa1d67ed76125669f571b40fcf9cf48a059fcd53ff52dd8471e10354b03d",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_05.parquet": "b8fbcd0f9a42f78acd1d11c0dbe6ba7f5b75d8c8443389cc8056639f180e7470",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_06.parquet": "74571822c6ae7166358be3d64291b2fd38d57dea0265220b114222d78ac675d8",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_07.parquet": "461960f352e21af0557fb0b470f31ce5ea0513f790a576c720d445db435a03b9",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_08.parquet": "f7fd79b1cf3a84b565ccb134eb74d2f95625e68c7530e9ddac75471bcabaea68",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_09.parquet": "cbabd61064fcedab3063a00be7288d9c05def32e2850ea603964e9ec6a302f07",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_10.parquet": "4fec6c5d6146dab0b64afe5cedbfd8a237c2b8e1d961d556d7843e144b82c666",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_11.parquet": "153d31161a0482054a80306d470b2c809029cbe297d8d571e227663886533980",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_12.parquet": "70c485bdeea943bbf36553463fad373d14db4272f509b549b85fe3caede94165",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_13.parquet": "fd764438296a7f8401b15db8577c3b54fe33339dbe92e824cd8a45fd843c3e39",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_14.parquet": "9ba429cbb0fefcd9e06239236a6b21a250ab1e144d6a9dc4e1f0692ed06f6ef0",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_15.parquet": "f0d8bd8f95d5d9355dce8f193454aa0ec1f1777b8342b4a5723067850eaae3f8",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_16.parquet": "de48622c2ca246086545d9a9e5ff6ec35b6007d5a9d8b5b7d5af85cb1a4da143",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_17.parquet": "719b2b3b65960fbba58587beaf5b18578c72237dc41050396ca201cd18ed308a",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_18.parquet": "cbec0ec14c386b0a04c7f2352113ec84ec050c99acafec583976f6e76822f3b5",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_19.parquet": "51c64d1b027399a657a2a2b6d6f208950550d7167440b0541f3cd5e453768b96",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_20.parquet": "28022296e9eda46ba9c61c98edb52b299f52de853a7f6d5c85b10c62635bcb4c",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_21.parquet": "e4340cc8dca62bedf43aa05a577c0ffd334b1f7f2f7f20edfd2539f7af560849",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_22.parquet": "2946ce55da2ca752039719a9816356883f70b5831a4c00069f19d1f830cb46bd",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_23.parquet": "4c99c53ccc6d9c899ba869728c6ac28c01213ca1e59cf131aa300b691e06612d",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_24.parquet": "b36b411c4c696749b23b6dfadc002eefe30e9af773cd4d15790fb91498c1a528",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_25.parquet": "664caade67f42b54107a1dddbcfca869bead83f3222e743fb3e2bcdb9f4e8a87",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_26.parquet": "922fd92d21ac0c55cde8ab3ad02c871763ed9d6002722355e1e52038974dafd1",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_27.parquet": "af74ad233a4d53c165ae07c91b281c81bfe1509b49c9b097fcf59b7b7fef9a9a",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_28.parquet": "2fce360d451d26584440784a845f9544bd3eb3e30f10bf2d06d1960525a33810",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_29.parquet": "f7cd5422a4a3a593895c3e97bad20abf97ab30e2a9e5e6d55369cf4b4e400f96",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_30.parquet": "694c37ae69a22c175d2f8313471174699656bb6140d91ec7893947ced2707e28",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_31.parquet": "2872e621c860227bc2ec70594afbffa8499c39b53887589ad87baa4449260f97",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/filas_32.parquet": "3479a3b7555cc018d657f3327ab7e113b9cdc1310aefc713d1d2779fd77a226d",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/A/fuentes.parquet": "d2dc08f442db40f4e4545b14c0b894c2f528533a68e7e2caba829d7e8c8c7779",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/umbrales_extremos.tsv": "a39897a384c3dfae8f1ad3d795c34c64e4b686dfbd1c2b4a1ab69bbbcbd3cfda",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/cocientes_mensuales.tsv": "542fd50913710f6d688ad7a8047b2bcf4eca466f515ce299c103cf052b65cb9d",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/frecuencia_constancia.tsv": "cc634cc0fe7ca4ad7671fc4819d4bf4c82acbc3badb594e805dd35188869f680",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/corridas_constantes_12_o_mas.tsv": "d3b4f0383270b156354e91371d2599dd99aeeab357804c525e0028c3bbff04b5",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/comparaciones_mismo_mes.tsv": "6e36291dc7b1f25f9c3c9af4c269a493302879de616926bca25dd6d31343e384",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/cambios_meses_consecutivos.tsv": "c7d4531210e68339192fb14e49690c1e222232b2957e4689415358f86816b97f",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/extremos_por_estacion.tsv": "c71adc98bfa15161f84cc7b2a44fdd167921880dc548a0ec32affe0e073d6453",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/tablas/orden_mensual.tsv": "9c418dec1b715c0977baf2882ebfbfad23af5d25a8d02f7e83fa3ea0390b258d",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/ANTECEDENTES_INSTRUMENTALES.md": "8ce00b265ffbd7e71a6e359e67c1d90ed23495c07f26418f365f61f319699ea5",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/TRANSICIONES_GRANULOMETRICAS_RAW/tablas/rachas_diarias.tsv": "4270077407e15e61a8d2298a79668858514a0dff49412ee9bb9f5f3c2698fe1f",
+    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/COBERTURA_RAW/tablas/cobertura_mensual.tsv": "c1f1487a311e23f44a1a6cd976843d455b335fb8736e360cd50b1dfd46c32cc2"
+  },
+  "verificacion": [
+    {
+      "estacion": "Estacion1",
+      "horas": 26307,
+      "observaciones": 194782
+    },
+    {
+      "estacion": "Estacion2",
+      "horas": 26307,
+      "observaciones": 269839
+    },
+    {
+      "estacion": "Estacion3",
+      "horas": 26307,
+      "observaciones": 272710
+    },
+    {
+      "estacion": "Estacion4",
+      "horas": 26307,
+      "observaciones": 274498
+    },
+    {
+      "estacion": "Estacion5",
+      "horas": 26307,
+      "observaciones": 272703
+    },
+    {
+      "estacion": "Estacion6",
+      "horas": 26307,
+      "observaciones": 272742
+    },
+    {
+      "estacion": "Estacion7",
+      "horas": 26307,
+      "observaciones": 260908
+    },
+    {
+      "estacion": "Estacion8",
+      "horas": 26307,
+      "observaciones": 272564
+    },
+    {
+      "estacion": "Estacion9",
+      "horas": 26307,
+      "observaciones": 274177
+    },
+    {
+      "estacion": "Estacion10",
+      "horas": 26307,
+      "observaciones": 260870
+    },
+    {
+      "estacion": "Estacion11",
+      "horas": 26307,
+      "observaciones": 271271
+    }
+  ]
+}

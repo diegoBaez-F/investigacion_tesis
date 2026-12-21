@@ -1,0 +1,67 @@
+# Producto horario exploratorio FIUNA v1 (2019–2021)
+
+21 de diciembre de 2026. Producto construido y verificado en Debian, para discusión previa a la definición de §4.3.5. Las decisiones sobre admisibilidad física, período experimental y particiones quedan abiertas.
+
+## Construcción y trazabilidad
+
+Se utilizó el producto intermedio FIUNA v1 regenerado y validado, con sus 2.897.064 representantes temporalmente asignados. Por estación se construyó el calendario horario completo UTC desde 2019-01-01 00:00 hasta 2022-01-01 00:00 (extremo excluido). Las tres horas UTC adicionales del 1 de enero de 2022 conservan las 396 observaciones finales de los CSV de 2021 y se identifican con `cola_utc_2022`. Así se preservan todos los registros de v1. En las tablas mensuales y anuales se usa exclusivamente el calendario UTC 2019–2021. El producto suma 289.344 estaciones-hora calendario y 33 de cola (289.377 en total).
+
+La media aritmética de las lecturas disponibles de cada variable se calcula sobre [inicio UTC, fin UTC), con ambos límites explícitos y etiqueta de cierre compatible con §4.6.1. Se entiende por observación válida, para el recuento de cobertura, un valor numérico finito de v1. La calidad física queda como decisión posterior. Las tres variantes conservan la media si hay al menos 6, 9 o 12 lecturas, y nulo en caso contrario. También se conserva la media con cualquier soporte positivo. Cada variable tiene su propio denominador; los canales ausentes de Cerrito no invalidan PM. Se preservan la escala de cada variable, extremos, ceros y relaciones granulométricas. No se aplicaron correcciones físicas, interpolaciones, exclusiones ni particiones.
+
+## Esquema de los Parquet horarios
+
+Un archivo por estación en `horario/`. Clave (estacion, inicio_utc). `fin_utc` identifica la hora de cierre. `estado_intervalo` separa horas fuera del intervalo de v1, horas parciales de borde y horas interiores. `n_posiciones_intervalo_v1` cuenta posiciones de la retícula fuente, incluso vacías. Los recuentos de registro se distinguen de los de valor válido de cada variable.
+
+- `registro_*` y prefijos `pm1_`, `pm25_`, `pm10_`, `temp_`, `hum_`, `pres_`, `bat_`: `n`, `mascara_5min` (bit 0 = minuto 00, bit 11 = 55), `primer_min`, `ultimo_min`, `extension_min` entre extremos, `racha_valida_max` y `racha_ausente_max` como número de posiciones consecutivas dentro de la hora, `cubre_6/9/12`. Las ausencias incluyen posiciones fuera de intervalo; el estado y conteo de posiciones permiten distinguirlas. La concatenación de máscaras permite reconstruir continuidad entre horas.
+- Por variable: `media_observada`, `media_c6/c9/c12`, `min`, `max`, `ceros_n`, `negativos_n`. Los nulos se mantienen; los recuentos de indicadores requieren considerar el denominador. Las medias son float64, mientras los valores originales exactos permanecen en v1. La presión conserva la escala original (hPa, conforme a §4.2.1).
+- `uids_slots_5min`: lista en orden temporal de identificadores de las observaciones presentes; se une con los bits activos de `registro_mascara_5min` y con A/B de v1. Los UID identifican fuente y línea original. Las máscaras `compensacion_horaria`, `dos_anclas`, `pm10_normalizado` identifican posiciones con esas decisiones; sus conteos se refieren a representantes. Las 1.620 copias vinculadas se contabilizan sin duplicar su peso. De las 94 normalizaciones PM₁₀ hay 93 en representantes y una en una copia vinculada, conservada en A/E. Las 2.247 observaciones sin tiempo asignado se mantienen en C, sin imputar hora. Las marcas de recepción del servidor siguen indisponibles; esta base es retrospectiva.
+- Calidad contextual: denominadores de pares y tripletas; recuentos de inversiones, igualdades positivas finas y gruesas, ceros triples, pares PM₂,₅–HR y pares con HR >80 %. Estas columnas son descriptores, sin reglas de exclusión. Las tablas de calidad mensual derivadas del nuevo producto permiten localizar horas donde alguna lectura supera el P99,9 histórico del crudo; es un umbral descriptivo retrospectivo heredado y no se utiliza para pronosticar ni filtrar.
+
+## Sensibilidad de cobertura y continuidad
+
+| Año UTC | Horas calendario | Horas en intervalo v1 | ≥6 PM₂,₅ | ≥9 | ≥12 | ≥6 y extensión ≥30 min |
+|---|---:|---:|---:|---:|---:|---:|
+| 2019 | 96.360 | 64.501 | 64.498 | 64.332 | 63.391 | 64.482 |
+| 2020 | 96.624 | 96.621 | 94.485 | 62.682 | 56.834 | 85.406 |
+| 2021 | 96.360 | 96.360 | 96.360 | 96.308 | 96.001 | 96.355 |
+
+En 2019 la diferencia entre calendario e intervalo corresponde principalmente al comienzo escalonado y a la ausencia de Estacion1 durante ese año. En 2020 el criterio de seis lecturas conserva el 97,79 % de las horas del intervalo, frente al 64,87 % y 58,82 % con nueve y doce. El criterio adicional de extensión (distinto del mero número de muestras) reduce 94.485 a 85.406 horas. En julio–septiembre 2020 se conservan 24.280 de 24.288 horas con seis lecturas, únicamente dos con nueve y una con doce; seis más extensión de 30 minutos conserva 16.894. Es coherente con las discontinuidades periódicas ya documentadas en `COBERTURA_RAW`, pero la causa de su adquisición o exportación sigue abierta. La selección de umbral cambia el soporte estacional de forma sustancial, por lo que las medianas por criterio deben leerse con sus denominadores. En 2021 las tres variantes conservan prácticamente todas las horas. La cobertura por sí sola no permite resolver las alteraciones de respuesta o la representatividad de las concentraciones.
+
+## Continuidad con los estudios existentes
+
+Los paneles de cada estación conservan el deslinde entre los nuevos resúmenes horarios UTC y los diagnósticos previos de cinco minutos sobre marcas originales. Las curvas de los tres últimos paneles proceden de tablas archivadas; no se repitieron las investigaciones de caracterización. Las fechas de diagnóstico histórico se interpretan en la referencia original y no se convierten a UTC mediante un desplazamiento uniforme. La línea punteada en enero de 2021 marca un año calendario para lectura visual, no una fecha de corte. Las distribuciones horarias usan cuantiles interpolados de pandas, distintos de la inversa empírica histórica.
+
+| Expediente anterior | Evidencia reutilizada |
+|---|---|
+| [Cobertura](/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/COBERTURA_RAW/README.md) | `cobertura_mensual.tsv`, `huecos.tsv`, `intervalos_entre_saltos25.tsv`, cobertura periódica de 2020 y huecos localizados. |
+| [Estabilidad instrumental](/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/README.md) | `concentraciones_mensuales.tsv`, `comparaciones_mismo_mes.tsv`, `cambios_meses_consecutivos.tsv`, `extremos_por_estacion.tsv`, `umbrales_extremos.tsv`, `frecuencia_constancia.tsv`, `corridas_constantes_12_o_mas.tsv`, `estratos_hr.tsv`, `orden_mensual.tsv`, `cocientes_mensuales.tsv`. Resultados, denominadores y cinco figuras históricas se conservan en el expediente. |
+| [Transiciones granulométricas](/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/TRANSICIONES_GRANULOMETRICAS_RAW/README.md) | `diario.tsv`, `rachas_diarias.tsv`, ventanas y figuras originales. La figura longitudinal usa ≥30 pares positivos para la igualdad gruesa y ≥30 tripletas para representar ceros triples, sin alterar los datos horarios. |
+| [Antecedentes instrumentales](/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CODEX/ESTABILIDAD_INSTRUMENTAL_RAW/ANTECEDENTES_INSTRUMENTALES.md) | Calibración de fábrica, validación previa declarada y ausencia de bitácoras individualizadas o colocaciones longitudinales recuperadas. Antecedentes sobre humedad y AMARU, con sus límites de aplicación. |
+| [Consolidación §4.3.3](/home/dbaez/investigacion_tesis/METODOLOGIA/CONSOLIDACION_4_3_3.md) | Criterios aprobados de estabilidad, representatividad y reserva de decisiones de admisibilidad. |
+
+## Cambios longitudinales relevantes para discutir el período experimental
+
+En los nuevos resúmenes (≥6), las medianas anuales de PM₂,₅ de 2021 son inferiores a las de 2020 en las once estaciones, en concordancia con el diagnóstico crudo anterior. La comparación anual combina cambios de cobertura, estacionalidad y niveles; convendrá examinar períodos de calendario comunes y las estaciones individualmente. Entre octubre y diciembre de 2020 todas las estaciones muestran niveles mensuales decrecientes, con menor soporte de las estaciones 7 y 10 en parte del trimestre. La existencia del descenso común es compatible con variabilidad atmosférica, fuentes, composición, adquisición o respuesta, y no identifica por sí misma un mecanismo causal.
+
+| Estación | Evidencia histórica y lectura de la serie horaria |
+|---|---|
+| 1, 5, 7, 8, 9 y 10 | El expediente granulométrico indica tasas anuales de igualdad gruesa positiva 0,80–4,92 % en 2021; se observa descenso general de niveles sin las rachas prioritarias documentadas en otros nodos. Estacion7 y Estacion10 tienen pérdidas localizadas en el último trimestre de 2020. |
+| 2 | Compresión de D10 desde 25–26 de junio de 2020; mayoría de igualdades positivas sostenida desde 13 de marzo de 2021. Descenso horario progresivo en 2021, con mediana junio 0,474, octubre 0,091 y diciembre 0,699 µg/m³. |
+| 3 | Transición histórica del 13 de septiembre de 2021 y primer cero triple el 14. Mediana horaria agosto 4,592, septiembre 0,029, octubre 0,008 µg/m³. El estudio anterior documentó 73 marcas consecutivas en cero de las tres fracciones el 29 de noviembre mientras otros canales seguían variando. |
+| 4 | Compresión granulométrica desde 19–21 de abril de 2020, coexistente con episodios de nivel alto. Merece evaluación diferenciada aun antes de 2021; la mediana horaria 2021 es 3,133 µg/m³. |
+| 6 | Escalón histórico del 27 de marzo de 2021 seguido de ceros triples. Mediana horaria marzo 4,076 y abril 0,093 µg/m³. |
+| 11 (Cerrito) | Compresión episódica desde agosto y reducción del último trimestre de 2021. Mediana horaria octubre 0,188 y diciembre 0,100 µg/m³. No hay HR, temperatura ni presión crudas. |
+
+El expediente previo registró 34.609 ceros de PM₂,₅ en 2021 frente a 77 en 2020 y 3 en 2019; examinó corridas constantes, extremos y los denominadores de las igualdades. La HR concurrente tuvo una mediana superior de PM₂,₅ en el estrato >80 % en 228 de 320 pares estación–mes con ambos estratos. Los descensos abruptos se observan en ambos estratos de HR donde están disponibles. Estos resultados históricos siguen asociados a su población original, y los extremos y lecturas cero en v1 se conservan. Las rachas, reducciones y respuestas deben interpretarse considerando composición, fuentes, humedad, meteorología, representatividad y cadena de medición; la documentación no permite atribuirlos automáticamente a deriva instrumental.
+
+La delimitación experimental deberá discutirse a partir de la evidencia por estación, la comparabilidad entre condiciones atmosféricas, el impacto de los requisitos de cobertura y el papel de 2021 en un eventual análisis de generalización. No se propone una fecha universal de corte. También queda abierta la política de admisibilidad de ceros persistentes, igualdades, extremos y segmentos de adquisición discontinua, así como la disponibilidad temporal al emitir.
+
+## Archivos y comprobaciones
+
+- `horario/`: 11 Parquet completos (289.377 estaciones-hora, incluidas las 33 de cola).
+- `tablas/`: cobertura y niveles por mes/año, tablas mensuales individuales para cada estación, resumen red anual, balance de estaciones, calidad mensual por variable y calidad/procedencia mensual por estación. Los porcentajes de calendario y de intervalo permiten distinguir denominadores. Para meses sin soporte los porcentajes respecto del intervalo son nulos; los máximos y cuantiles son nulos sin observaciones admisibles. `horas_con_max_mayor_p999_raw` cuenta horas, no lecturas extremas; el umbral previo queda explícito.
+- `figuras/`: 11 figuras longitudinales y visión conjunta de cobertura de la red. Los paneles originales se conservan en los expedientes enlazados. Escala vertical simétrica logarítmica en concentraciones para mostrar ceros, concentraciones muy bajas y extremos. Los paneles de cobertura usan porcentaje de todas las horas del mes, incluido el tramo previo a la primera observación. La visión de red representa los meses totalmente fuera del intervalo en gris.
+- `MANIFIESTO.json`: huellas de fuentes y resultados del verificador. Se comprobó independientemente con agrupación temporal de D que los 11 calendarios, recuentos, listas de UID, medias y máscaras de los tres criterios coinciden. Balance 2.897.064 observaciones y 3.090.138 posiciones dentro de v1. También se preservan 33 asignaciones por dos anclas y las 1.620 copias vinculadas.
+- `construir_fiuna_horario.py`, `finalizar_fiuna_horario.py`, `documentar_fiuna_horario.py`: generadores y verificación reproducibles. Configuración Python 3.11.15, pandas 2.3.3, NumPy 2.4.3, PyArrow 24.0.0 y Matplotlib 3.10.9. El constructor usa rutas de entrada y una salida nueva; los otros dos programas apuntan al directorio exploratorio generado en Debian. La primera ejecución completó todos los Parquet y tablas y se interrumpió al graficar por una errata de nombre de columna (`p05`/`p5`); se corrigió el generador y se completaron las figuras y verificaciones a partir del producto ya generado.
+
+No se inició entrenamiento, partición, selección definitiva ni modificación del manuscrito.
