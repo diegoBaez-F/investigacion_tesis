@@ -1,0 +1,371 @@
+{
+  "expediente": "CARACTERIZACION_HORARIA_DESARROLLO_2A",
+  "seccion_metodologia": "4.3.6",
+  "fecha_ejecucion": "2026-12-21",
+  "poblacion_evaluada": {
+    "particion": "desarrollo_completo (Alternativa 2A)",
+    "inicio_utc": "2019-04-01T00:00:00Z",
+    "fin_utc_exclusivo": "2020-05-01T00:00:00Z",
+    "horas_pm25_cubre_6_total": 96423,
+    "origenes_comun_5h_total": 96080,
+    "garantia_reserva": "Filtro PyArrow aplicado en lectura; 0 lecturas cargadas de prueba_principal (>=2020-05-01) ni de 2021."
+  },
+  "varianza_explicada_por_fase": {
+    "Estacion1": {
+      "r2_hora_utc_pct": 18.189,
+      "r2_hora_x_semestre_pct": 20.558,
+      "amplitud_media_horaria_bruta": 26.2392,
+      "amplitud_media_horaria_equipeso_mensual": 26.1267
+    },
+    "Estacion2": {
+      "r2_hora_utc_pct": 8.486,
+      "r2_hora_x_semestre_pct": 13.67,
+      "amplitud_media_horaria_bruta": 9.1566,
+      "amplitud_media_horaria_equipeso_mensual": 9.0786
+    },
+    "Estacion3": {
+      "r2_hora_utc_pct": 10.365,
+      "r2_hora_x_semestre_pct": 19.184,
+      "amplitud_media_horaria_bruta": 15.9459,
+      "amplitud_media_horaria_equipeso_mensual": 15.4772
+    },
+    "Estacion4": {
+      "r2_hora_utc_pct": 4.977,
+      "r2_hora_x_semestre_pct": 8.167,
+      "amplitud_media_horaria_bruta": 8.0902,
+      "amplitud_media_horaria_equipeso_mensual": 7.9915
+    },
+    "Estacion5": {
+      "r2_hora_utc_pct": 9.945,
+      "r2_hora_x_semestre_pct": 15.143,
+      "amplitud_media_horaria_bruta": 10.2339,
+      "amplitud_media_horaria_equipeso_mensual": 10.1423
+    },
+    "Estacion6": {
+      "r2_hora_utc_pct": 13.652,
+      "r2_hora_x_semestre_pct": 16.818,
+      "amplitud_media_horaria_bruta": 16.6429,
+      "amplitud_media_horaria_equipeso_mensual": 16.3015
+    },
+    "Estacion7": {
+      "r2_hora_utc_pct": 3.78,
+      "r2_hora_x_semestre_pct": 6.776,
+      "amplitud_media_horaria_bruta": 4.9517,
+      "amplitud_media_horaria_equipeso_mensual": 4.8615
+    },
+    "Estacion8": {
+      "r2_hora_utc_pct": 4.511,
+      "r2_hora_x_semestre_pct": 7.016,
+      "amplitud_media_horaria_bruta": 6.5652,
+      "amplitud_media_horaria_equipeso_mensual": 6.5069
+    },
+    "Estacion9": {
+      "r2_hora_utc_pct": 5.136,
+      "r2_hora_x_semestre_pct": 9.721,
+      "amplitud_media_horaria_bruta": 11.1361,
+      "amplitud_media_horaria_equipeso_mensual": 10.865
+    },
+    "Estacion10": {
+      "r2_hora_utc_pct": 6.469,
+      "r2_hora_x_semestre_pct": 12.231,
+      "amplitud_media_horaria_bruta": 9.7401,
+      "amplitud_media_horaria_equipeso_mensual": 9.3915
+    },
+    "Estacion11": {
+      "r2_hora_utc_pct": 6.141,
+      "r2_hora_x_semestre_pct": 9.083,
+      "amplitud_media_horaria_bruta": 15.7393,
+      "amplitud_media_horaria_equipeso_mensual": 15.4352
+    }
+  },
+  "estabilidad_umbrales_por_pliegue": {
+    "Estacion1": {
+      "fold_1_train_p90": null,
+      "fold_1_train_p95": null,
+      "fold_2_train_p90": null,
+      "fold_2_train_p95": null,
+      "fold_3_train_p90": 24.3151,
+      "fold_3_train_p95": 42.7593,
+      "desarrollo_completo_p90": 33.7882,
+      "desarrollo_completo_p95": 52.8525,
+      "comun_ene_abr_2020_p90": 33.7882,
+      "comun_ene_abr_2020_p95": 52.8525
+    },
+    "Estacion2": {
+      "fold_1_train_p90": 20.051,
+      "fold_1_train_p95": 26.3516,
+      "fold_2_train_p90": 19.1292,
+      "fold_2_train_p95": 25.7726,
+      "fold_3_train_p90": 17.6033,
+      "fold_3_train_p95": 24.0692,
+      "desarrollo_completo_p90": 16.7335,
+      "desarrollo_completo_p95": 23.1001,
+      "comun_ene_abr_2020_p90": 10.9027,
+      "comun_ene_abr_2020_p95": 14.7828
+    },
+    "Estacion3": {
+      "fold_1_train_p90": 35.6518,
+      "fold_1_train_p95": 49.3057,
+      "fold_2_train_p90": 31.9046,
+      "fold_2_train_p95": 44.6528,
+      "fold_3_train_p90": 28.9942,
+      "fold_3_train_p95": 41.4375,
+      "desarrollo_completo_p90": 27.5718,
+      "desarrollo_completo_p95": 39.7132,
+      "comun_ene_abr_2020_p90": 18.034,
+      "comun_ene_abr_2020_p95": 24.4417
+    },
+    "Estacion4": {
+      "fold_1_train_p90": 21.1309,
+      "fold_1_train_p95": 30.9243,
+      "fold_2_train_p90": 18.6268,
+      "fold_2_train_p95": 28.1667,
+      "fold_3_train_p90": 17.3327,
+      "fold_3_train_p95": 26.1125,
+      "desarrollo_completo_p90": 17.2168,
+      "desarrollo_completo_p95": 25.8699,
+      "comun_ene_abr_2020_p90": 13.8528,
+      "comun_ene_abr_2020_p95": 20.3042
+    },
+    "Estacion5": {
+      "fold_1_train_p90": 21.3437,
+      "fold_1_train_p95": 29.7067,
+      "fold_2_train_p90": 19.4051,
+      "fold_2_train_p95": 27.2717,
+      "fold_3_train_p90": 18.1001,
+      "fold_3_train_p95": 25.2826,
+      "desarrollo_completo_p90": 17.5108,
+      "desarrollo_completo_p95": 24.4826,
+      "comun_ene_abr_2020_p90": 12.6117,
+      "comun_ene_abr_2020_p95": 18.0392
+    },
+    "Estacion6": {
+      "fold_1_train_p90": 26.7708,
+      "fold_1_train_p95": 36.8727,
+      "fold_2_train_p90": 24.6092,
+      "fold_2_train_p95": 34.7168,
+      "fold_3_train_p90": 23.3676,
+      "fold_3_train_p95": 32.7376,
+      "desarrollo_completo_p90": 23.7143,
+      "desarrollo_completo_p95": 33.7995,
+      "comun_ene_abr_2020_p90": 21.1019,
+      "comun_ene_abr_2020_p95": 30.2724
+    },
+    "Estacion7": {
+      "fold_1_train_p90": 14.6008,
+      "fold_1_train_p95": 19.6174,
+      "fold_2_train_p90": 13.1683,
+      "fold_2_train_p95": 18.4117,
+      "fold_3_train_p90": 12.4051,
+      "fold_3_train_p95": 17.7793,
+      "desarrollo_completo_p90": 12.1925,
+      "desarrollo_completo_p95": 17.5252,
+      "comun_ene_abr_2020_p90": 10.1418,
+      "comun_ene_abr_2020_p95": 14.6868
+    },
+    "Estacion8": {
+      "fold_1_train_p90": 18.8492,
+      "fold_1_train_p95": 25.2704,
+      "fold_2_train_p90": 17.7243,
+      "fold_2_train_p95": 23.5459,
+      "fold_3_train_p90": 17.1276,
+      "fold_3_train_p95": 23.0825,
+      "desarrollo_completo_p90": 17.2693,
+      "desarrollo_completo_p95": 23.6208,
+      "comun_ene_abr_2020_p90": 15.5241,
+      "comun_ene_abr_2020_p95": 24.0718
+    },
+    "Estacion9": {
+      "fold_1_train_p90": 25.8742,
+      "fold_1_train_p95": 44.3051,
+      "fold_2_train_p90": 22.2768,
+      "fold_2_train_p95": 38.8459,
+      "fold_3_train_p90": 19.7248,
+      "fold_3_train_p95": 33.6517,
+      "desarrollo_completo_p90": 17.6124,
+      "desarrollo_completo_p95": 30.2685,
+      "comun_ene_abr_2020_p90": 8.1718,
+      "comun_ene_abr_2020_p95": 12.181
+    },
+    "Estacion10": {
+      "fold_1_train_p90": 23.3483,
+      "fold_1_train_p95": 33.7092,
+      "fold_2_train_p90": 20.5268,
+      "fold_2_train_p95": 31.1442,
+      "fold_3_train_p90": 18.7768,
+      "fold_3_train_p95": 28.9043,
+      "desarrollo_completo_p90": 18.0817,
+      "desarrollo_completo_p95": 27.6158,
+      "comun_ene_abr_2020_p90": 12.8925,
+      "comun_ene_abr_2020_p95": 18.3651
+    },
+    "Estacion11": {
+      "fold_1_train_p90": 31.0227,
+      "fold_1_train_p95": 52.0408,
+      "fold_2_train_p90": 27.7782,
+      "fold_2_train_p95": 46.5377,
+      "fold_3_train_p90": 25.3001,
+      "fold_3_train_p95": 40.2051,
+      "desarrollo_completo_p90": 25.3001,
+      "desarrollo_completo_p95": 39.2782,
+      "comun_ene_abr_2020_p90": 20.151,
+      "comun_ene_abr_2020_p95": 28.2467
+    }
+  },
+  "procedencia_y_soporte_por_estacion": {
+    "Estacion1": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 2901,
+      "horas_pm25_cubre_6": 2900,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 34242,
+      "horas_c6_parciales_6_a_11": 370,
+      "horas_c6_completas_12": 2530,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 5
+    },
+    "Estacion2": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9107,
+      "horas_pm25_cubre_6": 9106,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 108981,
+      "horas_c6_parciales_6_a_11": 122,
+      "horas_c6_completas_12": 8984,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 91
+    },
+    "Estacion3": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9349,
+      "horas_pm25_cubre_6": 9347,
+      "horas_hueco_en_intervalo": 2,
+      "observaciones_5min_pm25_en_c6": 111917,
+      "horas_c6_parciales_6_a_11": 104,
+      "horas_c6_completas_12": 9243,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 65
+    },
+    "Estacion4": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9500,
+      "horas_pm25_cubre_6": 9499,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 113657,
+      "horas_c6_parciales_6_a_11": 139,
+      "horas_c6_completas_12": 9360,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 114
+    },
+    "Estacion5": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9347,
+      "horas_pm25_cubre_6": 9346,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 111888,
+      "horas_c6_parciales_6_a_11": 105,
+      "horas_c6_completas_12": 9241,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 85
+    },
+    "Estacion6": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9346,
+      "horas_pm25_cubre_6": 9345,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 111901,
+      "horas_c6_parciales_6_a_11": 98,
+      "horas_c6_completas_12": 9247,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 72
+    },
+    "Estacion7": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9346,
+      "horas_pm25_cubre_6": 9344,
+      "horas_hueco_en_intervalo": 2,
+      "observaciones_5min_pm25_en_c6": 111823,
+      "horas_c6_parciales_6_a_11": 121,
+      "horas_c6_completas_12": 9223,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 121
+    },
+    "Estacion8": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9345,
+      "horas_pm25_cubre_6": 9344,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 111848,
+      "horas_c6_parciales_6_a_11": 116,
+      "horas_c6_completas_12": 9228,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 100
+    },
+    "Estacion9": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9500,
+      "horas_pm25_cubre_6": 9499,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 113609,
+      "horas_c6_parciales_6_a_11": 164,
+      "horas_c6_completas_12": 9335,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 153
+    },
+    "Estacion10": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9500,
+      "horas_pm25_cubre_6": 9499,
+      "horas_hueco_en_intervalo": 1,
+      "observaciones_5min_pm25_en_c6": 113633,
+      "horas_c6_parciales_6_a_11": 167,
+      "horas_c6_completas_12": 9332,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 24,
+      "copias_vinculadas_n_en_c6": 147
+    },
+    "Estacion11": {
+      "horas_calendario_desarrollo": 9504,
+      "horas_en_intervalo_v1": 9201,
+      "horas_pm25_cubre_6": 9194,
+      "horas_hueco_en_intervalo": 7,
+      "observaciones_5min_pm25_en_c6": 110089,
+      "horas_c6_parciales_6_a_11": 119,
+      "horas_c6_completas_12": 9075,
+      "dos_anclas_n_en_c6": 0,
+      "compensacion_horaria_n_en_c6": 30,
+      "copias_vinculadas_n_en_c6": 89
+    }
+  },
+  "entorno": {
+    "python": "3.11.15",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4",
+    "pyarrow": "23.0.1",
+    "matplotlib": "3.10.8"
+  },
+  "sha256_insumos": {
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion1.parquet": "99e2a62f163d3b362fe61c33733afe54cee4c64453f83e32eed8e235abce6c07",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion2.parquet": "c0158131bb2885cb99d961a0b6d05b0609b1996d158ca0b2c84c31f5fd5cf5a4",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion3.parquet": "2de59ec2213c632a1ce8c56c69804f5eeaad9824ee9b9b4218daf3bd0d19a5e8",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion4.parquet": "8f71d10d9b143686a17cd925390eaaa8104e2e61162e636ea69edb55aa9060d5",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion5.parquet": "9f17a7b546606cd6a6f403c5773af18f32e344b4e6fe35f3528f11e8ee139a29",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion6.parquet": "e26fe6e4c5118959e3c236bf373b546336deb1e5c35ffe38207c55420f3f8dcd",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion7.parquet": "f7cced5a79908702826d25fe643f2cf4dafa737fd6db3879ca743053559eb868",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion8.parquet": "4f8d3397ad53f8316483222c4423273e2ce2eaf4a80132239fb488ac9f5ac523",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion9.parquet": "64402e492db8d0dfa8a266653c5e441db5d47c43400ace8db07aaf5502a7880c",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion10.parquet": "b48fdfdd8e62056342a5e783b29ade07275c4c52ec3e7003dd0bc504b0d2f85b",
+    "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_horario_exploratorio_v1/horario/Estacion11.parquet": "435b586dacb63d2c1c7d3ead8ff8f78d810d3ac01ea9d91249b75c9158212cb8",
+    "/tmp/tesis_fiuna_final_main/METODOLOGIA/FIUNA_4_2_1/estaciones_fiuna.tsv": "ce5f19acde08325ebf598a8e8a324f5adf123af181240dce1643bc0795cb9ff6",
+    "/tmp/tesis_fiuna_final_main/METODOLOGIA/PARTICIONES_TEMPORALES_FIUNA_2A/MANIFIESTO_PARTICIONES_2A.json": "6b4247c585a8ab8eb1ca6bda51031e6c6840c49e0647490c4d7b64a040f68033"
+  }
+}

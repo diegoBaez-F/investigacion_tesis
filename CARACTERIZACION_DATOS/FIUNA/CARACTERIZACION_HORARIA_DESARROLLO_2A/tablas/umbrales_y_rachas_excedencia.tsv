@@ -1,0 +1,111 @@
+estacion	tipo_umbral	nombre_umbral	valor_umbral_ug_m3	tau_sep_horas	horas_c6_evaluadas	horas_excedencia	tasa_marginal_pct	rachas_verificadas_n	rachas_censuradas_n	dur_verificada_media_h	dur_verificada_p50_h	dur_verificada_p75_h	dur_verificada_p90_h	dur_verificada_max_h	dur_censurada_max_h
+Estacion1	relativo_primario	P90_estacion	33.788249999999998	0	2900	290	10	72	1	4.0138888888888893	3	5	9	19	1
+Estacion1	relativo_primario	P90_estacion	33.788249999999998	6	2900	290	10	66	1	4.5909090909090908	3	7	11	19	1
+Estacion1	relativo_primario	P95_estacion	52.852499999999999	0	2900	145	5	47	0	3.0851063829787235	2	4	7	12	
+Estacion1	relativo_primario	P95_estacion	52.852499999999999	6	2900	145	5	39	0	4.1282051282051286	2	5	11	17	
+Estacion1	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	2900	814	28.068965517241381	158	2	5.1202531645569618	3	7	12	21	3
+Estacion1	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	2900	814	28.068965517241381	104	2	9.2019230769230766	8	13	15	42	3
+Estacion1	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	2900	454	15.655172413793103	113	1	4	3	5	8	20	2
+Estacion1	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	2900	454	15.655172413793103	93	1	5.365591397849462	4	7	13	20	2
+Estacion1	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	2900	283	9.7586206896551726	74	1	3.810810810810811	2	5	9	19	1
+Estacion1	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	2900	283	9.7586206896551726	66	1	4.5303030303030303	3	6	11	19	1
+Estacion2	relativo_primario	P90_estacion	16.733499999999999	0	9106	910	9.9934109378431799	291	1	3.1168384879725086	2	4	6	23	3
+Estacion2	relativo_primario	P90_estacion	16.733499999999999	6	9106	910	9.9934109378431799	213	1	5.032863849765258	3	6	12	28	3
+Estacion2	relativo_primario	P95_estacion	23.100083333333334	0	9106	455	4.99670546892159	176	0	2.5852272727272729	2	3	6	17	
+Estacion2	relativo_primario	P95_estacion	23.100083333333334	6	9106	455	4.99670546892159	137	0	3.8832116788321169	2	5	10	25	
+Estacion2	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9106	1093	12.003074895673182	340	1	3.2058823529411766	2	4	7	23	3
+Estacion2	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9106	1093	12.003074895673182	241	1	5.3568464730290453	3	7	13	30	3
+Estacion2	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9106	377	4.1401273885350323	160	0	2.3562500000000002	2	3	5	17	
+Estacion2	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9106	377	4.1401273885350323	125	0	3.5680000000000001	2	4	7	23	
+Estacion2	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9106	163	1.7900285526026796	79	0	2.0632911392405062	1	2	4	9	
+Estacion2	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9106	163	1.7900285526026796	64	0	3.140625	2	4	7	17	
+Estacion3	relativo_primario	P90_estacion	27.571833333333334	0	9347	934	9.9925109660853746	323	2	2.8792569659442724	2	4	6	27	2
+Estacion3	relativo_primario	P90_estacion	27.571833333333334	6	9347	934	9.9925109660853746	222	2	5.1621621621621623	3	6	14	30	2
+Estacion3	relativo_primario	P95_estacion	39.713249999999995	0	9347	467	4.9962554830426873	205	2	2.2682926829268291	2	3	4	15	1
+Estacion3	relativo_primario	P95_estacion	39.713249999999995	6	9347	467	4.9962554830426873	151	2	3.8874172185430464	2	5	9	25	1
+Estacion3	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9347	2368	25.334331871188617	547	2	4.3162705667276056	2	6	9	36	4
+Estacion3	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9347	2368	25.334331871188617	337	2	8.3442136498516319	5	9	18	82	37
+Estacion3	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9347	1091	11.672194286936985	358	2	3.0363128491620111	2	4	6	29	2
+Estacion3	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9347	1091	11.672194286936985	245	2	5.4408163265306122	3	6	15	31	2
+Estacion3	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9347	604	6.4619664063335831	238	2	2.5294117647058822	2	3	5	16	1
+Estacion3	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9347	604	6.4619664063335831	170	2	4.4294117647058826	3	5	11	26	1
+Estacion4	relativo_primario	P90_estacion	17.216833333333337	0	9499	949	9.9905253184545746	290	2	3.2482758620689656	2	4	7	23	5
+Estacion4	relativo_primario	P90_estacion	17.216833333333337	6	9499	949	9.9905253184545746	216	2	5.083333333333333	3	7	12	33	12
+Estacion4	relativo_primario	P95_estacion	25.869916666666668	0	9499	474	4.9899989472576056	161	0	2.9440993788819876	2	4	6	15	
+Estacion4	relativo_primario	P95_estacion	25.869916666666668	6	9499	474	4.9899989472576056	124	0	4.411290322580645	3	6	11	24	
+Estacion4	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9499	1166	12.274976313296136	347	2	3.3400576368876083	2	4	7	25	5
+Estacion4	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9499	1166	12.274976313296136	248	2	5.564516129032258	3	7	13	33	12
+Estacion4	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9499	498	5.2426571218022948	169	1	2.940828402366864	2	4	7	15	1
+Estacion4	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9499	498	5.2426571218022948	129	1	4.4883720930232558	3	6	11	25	1
+Estacion4	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9499	262	2.758185072112854	99	0	2.6464646464646466	2	3	6	12	
+Estacion4	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9499	262	2.758185072112854	79	0	3.8101265822784809	2	5	10	22	
+Estacion5	relativo_primario	P90_estacion	17.510833333333334	0	9346	934	9.9935801412368921	307	2	3.0358306188925082	2	4	6	17	1
+Estacion5	relativo_primario	P90_estacion	17.510833333333334	6	9346	934	9.9935801412368921	227	2	4.8590308370044051	3	6	12	28	1
+Estacion5	relativo_primario	P95_estacion	24.482583333333334	0	9346	467	4.996790070618446	180	0	2.5944444444444446	2	3	5	11	
+Estacion5	relativo_primario	P95_estacion	24.482583333333334	6	9346	467	4.996790070618446	141	0	3.7588652482269502	3	5	8	19	
+Estacion5	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9346	1200	12.839717526214423	341	2	3.5102639296187683	3	5	7	21	2
+Estacion5	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9346	1200	12.839717526214423	253	2	5.4822134387351777	4	6	13	28	2
+Estacion5	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9346	446	4.772095013909694	174	0	2.5632183908045976	2	3	5	11	
+Estacion5	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9346	446	4.772095013909694	136	0	3.7352941176470589	3	4	8	19	
+Estacion5	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9346	203	2.1720522148512731	95	0	2.1368421052631579	2	3	4	9	
+Estacion5	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9346	203	2.1720522148512731	80	0	2.8875000000000002	2	4	5	17	
+Estacion6	relativo_primario	P90_estacion	23.714333333333332	0	9345	934	9.9946495452113435	289	1	3.2249134948096887	2	4	6	23	2
+Estacion6	relativo_primario	P90_estacion	23.714333333333332	6	9345	934	9.9946495452113435	232	1	4.4913793103448274	3	6	10	24	2
+Estacion6	relativo_primario	P95_estacion	33.799500000000002	0	9345	467	4.9973247726056718	175	1	2.657142857142857	2	3	5	22	2
+Estacion6	relativo_primario	P95_estacion	33.799500000000002	6	9345	467	4.9973247726056718	152	1	3.3421052631578947	2	4	6	22	2
+Estacion6	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9345	1895	20.278223649010165	434	1	4.3594470046082954	3	6	9	31	3
+Estacion6	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9345	1895	20.278223649010165	324	1	6.4783950617283947	4	8	14	59	51
+Estacion6	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9345	826	8.8389513108614235	269	1	3.0631970260223049	2	4	6	22	2
+Estacion6	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9345	826	8.8389513108614235	219	1	4.2420091324200913	3	5	9	24	2
+Estacion6	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9345	434	4.6441947565543069	160	1	2.7000000000000002	2	3	5	21	2
+Estacion6	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9345	434	4.6441947565543069	143	1	3.2587412587412588	2	4	6	21	2
+Estacion7	relativo_primario	P90_estacion	12.192500000000003	0	9344	934	9.9957191780821919	289	1	3.2249134948096887	2	4	7	30	2
+Estacion7	relativo_primario	P90_estacion	12.192500000000003	6	9344	934	9.9957191780821919	210	1	5.2714285714285714	3	6	13	50	2
+Estacion7	relativo_primario	P95_estacion	17.525166666666664	0	9344	467	4.997859589041096	169	1	2.7573964497041419	2	3	6	22	1
+Estacion7	relativo_primario	P95_estacion	17.525166666666664	6	9344	467	4.997859589041096	128	1	4.3828125	2	6	11	29	1
+Estacion7	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9344	638	6.8279109589041092	213	1	2.9906103286384975	2	3	7	24	1
+Estacion7	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9344	638	6.8279109589041092	166	1	4.4578313253012052	2	6	12	29	1
+Estacion7	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9344	196	2.0976027397260273	84	0	2.3333333333333335	2	3	5	12	
+Estacion7	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9344	196	2.0976027397260273	66	0	3.4696969696969697	2	5	8	17	
+Estacion7	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9344	80	0.85616438356164382	38	0	2.1052631578947367	1	2	4	9	
+Estacion7	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9344	80	0.85616438356164382	32	0	2.9375	2	3	7	17	
+Estacion8	relativo_primario	P90_estacion	17.269333333333336	0	9344	934	9.9957191780821919	303	1	3.0792079207920793	2	4	6	23	1
+Estacion8	relativo_primario	P90_estacion	17.269333333333336	6	9344	934	9.9957191780821919	215	1	5.2744186046511627	3	7	13	41	1
+Estacion8	relativo_primario	P95_estacion	23.620833333333334	0	9344	467	4.997859589041096	179	0	2.6089385474860336	2	3	5	23	
+Estacion8	relativo_primario	P95_estacion	23.620833333333334	6	9344	467	4.997859589041096	133	0	4.2631578947368425	2	6	10	35	
+Estacion8	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9344	1213	12.981592465753424	366	1	3.3087431693989071	2	4	7	24	2
+Estacion8	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9344	1213	12.981592465753424	251	1	5.8247011952191237	3	8	16	42	2
+Estacion8	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9344	416	4.4520547945205475	162	0	2.5679012345679011	2	3	5	22	
+Estacion8	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9344	416	4.4520547945205475	123	0	4.1056910569105689	2	5	10	35	
+Estacion8	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9344	193	2.0654965753424657	90	0	2.1444444444444444	1	2	4	15	
+Estacion8	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9344	193	2.0654965753424657	68	0	3.5735294117647061	2	4	8	20	
+Estacion9	relativo_primario	P90_estacion	17.612416666666665	0	9499	949	9.9905253184545746	217	1	4.3502304147465436	3	6	9	26	5
+Estacion9	relativo_primario	P90_estacion	17.612416666666665	6	9499	949	9.9905253184545746	176	1	5.8409090909090908	4	9	13	44	12
+Estacion9	relativo_primario	P95_estacion	30.268500000000003	0	9499	474	4.9899989472576056	126	1	3.753968253968254	2	6	8	21	1
+Estacion9	relativo_primario	P95_estacion	30.268500000000003	6	9499	474	4.9899989472576056	107	1	4.6915887850467293	3	7	11	21	11
+Estacion9	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9499	1143	12.03284556269081	255	2	4.4588235294117649	3	7	10	26	5
+Estacion9	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9499	1143	12.03284556269081	207	2	6.0338164251207731	4	9	14	44	14
+Estacion9	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9499	591	6.2217075481629642	148	1	3.9594594594594597	2	6	9	25	5
+Estacion9	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9499	591	6.2217075481629642	119	1	5.4537815126050422	4	8	12	25	12
+Estacion9	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9499	389	4.0951679124118332	103	1	3.766990291262136	2	5	8	21	1
+Estacion9	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9499	389	4.0951679124118332	91	1	4.5494505494505493	3	6	10	21	1
+Estacion10	relativo_primario	P90_estacion	18.08175	0	9499	949	9.9905253184545746	263	2	3.585551330798479	2	4	8	26	5
+Estacion10	relativo_primario	P90_estacion	18.08175	6	9499	949	9.9905253184545746	205	2	5.1463414634146343	3	7	12	27	14
+Estacion10	relativo_primario	P95_estacion	27.615833333333331	0	9499	474	4.9899989472576056	158	1	2.9936708860759493	2	4	7	13	1
+Estacion10	relativo_primario	P95_estacion	27.615833333333331	6	9499	474	4.9899989472576056	132	1	3.9696969696969697	2	5	9	25	12
+Estacion10	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9499	1291	13.590904305716391	335	2	3.8358208955223883	3	5	8	26	5
+Estacion10	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9499	1291	13.590904305716391	256	2	5.6328125	4	7	13	30	14
+Estacion10	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9499	573	6.032213917254448	180	1	3.1722222222222221	2	4	7	14	2
+Estacion10	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9499	573	6.032213917254448	146	1	4.3356164383561646	3	6	10	26	12
+Estacion10	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9499	300	3.1582271818086114	99	1	3.0202020202020203	2	5	6	12	1
+Estacion10	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9499	300	3.1582271818086114	90	1	3.5777777777777779	2	5	7	13	1
+Estacion11	relativo_primario	P90_estacion	25.300083333333333	0	9194	919	9.9956493365238206	290	1	3.1620689655172414	2	4	8	18	2
+Estacion11	relativo_primario	P90_estacion	25.300083333333333	6	9194	919	9.9956493365238206	217	1	5	2	7	12	28	2
+Estacion11	relativo_primario	P95_estacion	39.27825	0	9194	459	4.9923863389166847	156	0	2.9423076923076925	2	4	7	17	
+Estacion11	relativo_primario	P95_estacion	39.27825	6	9194	459	4.9923863389166847	128	0	4.21875	2	7	10	18	
+Estacion11	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	0	9194	1869	20.328475092451598	451	6	4.106430155210643	2	5	11	31	4
+Estacion11	numerico_secundario_sin_interpretacion_sanitaria	corte_15_sensor	15	6	9194	1869	20.328475092451598	305	6	7.1180327868852462	5	10	14	66	9
+Estacion11	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	0	9194	928	10.093539264737872	291	1	3.1821305841924397	2	4	8	18	2
+Estacion11	numerico_secundario_sin_interpretacion_sanitaria	corte_25_sensor	25	6	9194	928	10.093539264737872	216	1	5.0879629629629628	2	7	13	28	2
+Estacion11	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	0	9194	553	6.0147922558190121	187	0	2.9572192513368982	2	4	7	17	
+Estacion11	numerico_secundario_sin_interpretacion_sanitaria	corte_35_sensor	35	6	9194	553	6.0147922558190121	151	0	4.258278145695364	2	7	10	21	
