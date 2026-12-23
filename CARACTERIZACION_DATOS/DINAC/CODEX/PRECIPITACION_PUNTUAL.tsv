@@ -1,0 +1,14 @@
+producto	anio	filas	prcp_validos	prcp_ceros	prcp_positivos	prcp_negativos
+Point corto	2019	8760	2	0	2	0
+Point corto	2020	8784	0	0	0	0
+Point largo	2019	8760	2	0	2	0
+Point largo	2020	8784	0	0	0	0
+Point largo	2021	8760	0	0	0	0
+Point largo	2022	8760	5303	4846	457	0
+Point largo	2023	8760	8760	7674	1086	0
+Point largo	2024	8784	8525	7554	971	0
+Point largo	2025	8760	8467	7516	951	0
+86218	2019	8706	2	0	2	0
+86218	2020	8703	0	0	0	0
+Export diario	2019	365	142	60	82	0
+Export diario	2020	366	116	52	64	0

@@ -1,0 +1,69 @@
+shortName_gfas	nombre_gfas	especie_modelo	coeficiente	porcentaje	masa_molar_modelo	tasa_reaccion_modelo	nota
+tpmfire	TPM	PPM_coa	1	100	100	1	mapeo AGGREGATION_melchior
+tpmfire	TPM	TPPM_coa	1	100	100	1	mapeo AGGREGATION_melchior
+pm2p5fire	PM25	PPM_coa	-1	100	100	1	mapeo AGGREGATION_melchior
+pm2p5fire	PM25	PPM_fin	1	100	100	1	mapeo AGGREGATION_melchior
+pm2p5fire	PM25	TPPM_coa	-1	100	100	1	mapeo AGGREGATION_melchior
+pm2p5fire	PM25	TPPM_fin	1	100	100	1	mapeo AGGREGATION_melchior
+ocfire	OC	BBOCAR_fin	1.6	100	100	1	mapeo AGGREGATION_melchior
+ocfire	OC	OCAR_fin	1.6	100	100	1	mapeo AGGREGATION_melchior
+ocfire	OC	PPM_fin	-1.6	100	100	1	mapeo AGGREGATION_melchior
+bcfire	BC	BBBCAR_fin	1	100	100	1	mapeo AGGREGATION_melchior
+bcfire	BC	BCAR_fin	1	100	100	1	mapeo AGGREGATION_melchior
+bcfire	BC	PPM_fin	-1	100	100	1	mapeo AGGREGATION_melchior
+so2fire	SO2	SO2	1	100	64	1	mapeo AGGREGATION_melchior
+cofire	CO	CO	1	100	28	1	mapeo AGGREGATION_melchior
+ch4fire	CH4	CH4	1	100	16	0.001	mapeo AGGREGATION_melchior
+nh3fire	NH3	NH3	1	100	17	1	mapeo AGGREGATION_melchior
+noxfire	nox	NO	1	90	46	1	mapeo AGGREGATION_melchior
+noxfire	nox	NO2	1	10	46	1	mapeo AGGREGATION_melchior
+co2fire	CO2	CO2	1	100	44	1	mapeo AGGREGATION_melchior
+c2h4ofire	C2H4O	CH3CHO	1	100	44	2.364	mapeo AGGREGATION_melchior
+c3h6ofire	C3H6O	CH3COE	1	100	72	0.173	mapeo AGGREGATION_melchior
+c6h6fire	C6H6	TOL	0.5	100	106	2.055	mapeo AGGREGATION_melchior
+c6h6fire	C6H6	TMB	0.5	100	106	2.055	mapeo AGGREGATION_melchior
+c6h6fire	C6H6	OXYL	1	100	106	2.055	mapeo AGGREGATION_melchior
+c4h10fire	C4H10	NC4H10	1	100	58	0.366	mapeo AGGREGATION_melchior
+c4h8fire	C4H8	C3H6	1	100	42	3.976	mapeo AGGREGATION_melchior
+c4h8fire	C4H8	OLE1	1	100	72	9999	mapeo AGGREGATION_melchior
+c2h6sfire	C2H6S	DMS	1	100	62	1	mapeo AGGREGATION_melchior
+c2h6fire	C2H6	C2H6	1	100	30	0.038	mapeo AGGREGATION_melchior
+c2h5ohfire	C2H5OH	C2H5OH	1	100	46	0.491	mapeo AGGREGATION_melchior
+c2h4fire	C2H4	C2H4	1	100	28	1.264	mapeo AGGREGATION_melchior
+ch2ofire	CH2O	HCHO	1	100	30	1.405	mapeo AGGREGATION_melchior
+c7h16fire	C7H16	NC4H10	1	100	58	0.366	mapeo AGGREGATION_melchior
+c7h16fire	C7H16	ALK5	1	100	119	9999	mapeo AGGREGATION_melchior
+c6h14fire	C6H14	NC4H10	1	100	58	0.366	mapeo AGGREGATION_melchior
+c6h14fire	C6H14	ALK4	1	100	78	9999	mapeo AGGREGATION_melchior
+c6h12fire	C6H12	C3H6	1	100	42	3.976	mapeo AGGREGATION_melchior
+c6h12fire	C6H12	OLE1	1	100	72	9999	mapeo AGGREGATION_melchior
+c5h8fire	C5H8	TOL	0.5	100	106	2.055	mapeo AGGREGATION_melchior
+c5h8fire	C5H8	TMB	0.5	100	106	2.055	mapeo AGGREGATION_melchior
+c5h8fire	C5H8	C5H8	1	100	68	15.14	mapeo AGGREGATION_melchior
+ch3ohfire	CH3OH	CH3OH	1	100	32	0.142	mapeo AGGREGATION_melchior
+c8h16fire	C8H16	C3H6	1	100	42	3.976	mapeo AGGREGATION_melchior
+c8h16fire	C8H16	ALK5	1	100	119	9999	mapeo AGGREGATION_melchior
+c5h12fire	C5H12	NC4H10	1	100	58	0.366	mapeo AGGREGATION_melchior
+c5h12fire	C5H12	ALK4	1	100	78	9999	mapeo AGGREGATION_melchior
+c5h10fire	C5H10	C3H6	1	100	42	3.976	mapeo AGGREGATION_melchior
+c5h10fire	C5H10	OLE1	1	100	72	9999	mapeo AGGREGATION_melchior
+c3h8fire	C3H8	NC4H10	1	100	58	0.366	mapeo AGGREGATION_melchior
+c3h6fire	C3H6	C3H6	1	100	42	3.976	mapeo AGGREGATION_melchior
+c3h6fire	C3H6	OLE1	1	100	72	9999	mapeo AGGREGATION_melchior
+terpenesfire	terpen	APINEN	1	100	136	7.986	mapeo AGGREGATION_melchior
+c7h8fire	C7H8	TOL	1	100	106	2.055	mapeo AGGREGATION_melchior
+c7h8fire	C7H8	OXYL	1	100	106	2.055	mapeo AGGREGATION_melchior
+c7h8fire	C7H8	ARO1	1	100	95	9999	mapeo AGGREGATION_melchior
+c8h10fire	C8H10	TMB	1	100	106	2.055	mapeo AGGREGATION_melchior
+c8h10fire	C8H10	OXYL	1	100	106	2.055	mapeo AGGREGATION_melchior
+c8h10fire	C8H10	ARO2	1	100	119	9999	mapeo AGGREGATION_melchior
+cfire	cfire	passthrough	1				variable no reactiva, se escribe directa
+offire	offire	passthrough	1				variable no reactiva, se escribe directa
+frpfire	frpfire	passthrough	1				variable no reactiva, se escribe directa
+crfire	crfire	passthrough	1				variable no reactiva, se escribe directa
+apt	apt	passthrough	1				variable no reactiva, se escribe directa
+mami	mami	passthrough	1				variable no reactiva, se escribe directa
+tcfire	tcfire						EXCLUIDO: no incluido en CAMS_specieslist.txt
+nmhcfire	nmhcfire						EXCLUIDO: no incluido; se usan especies VOC explícitas
+injh	injh						EXCLUIDO: no incluido; se usa apt/mami
+apb	apb						EXCLUIDO: no incluido; solo se usa el tope apt

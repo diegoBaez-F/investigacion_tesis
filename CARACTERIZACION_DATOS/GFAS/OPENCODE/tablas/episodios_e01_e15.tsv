@@ -1,0 +1,16 @@
+episodio	inicio	fin_exclusivo	dias_nominales	dias_emisf	dias_fem	dias_out	emisf_gib	fem_gib_final	estado	notas
+E01	2019-07-19	2019-07-26	7	7	7	7	1.31	17.19	completo	
+E02	2019-08-19	2019-08-29	10	10	10	10	1.88	24.55	completo	
+E03	2019-09-06	2019-09-13	7	6	6	6	1.13	14.73	parcial nominal	6/7 días; 2019-09-12 compartido con E04
+E04	2019-09-12	2019-09-20	8	8	8	8	1.5	19.64	completo	
+E05	2019-09-27	2019-10-04	7	7	7	7	1.31	17.19	completo	
+E06	2019-10-30	2019-11-06	7	7	7	7	1.31	17.19	completo	
+E07	2019-12-17	2019-12-24	7	7	7	7	1.31	17.19	completo	
+E08	2019-12-28	2020-01-04	7	7	7	7	1.31	17.19	completo	
+E09	2020-02-05	2020-02-12	7	7	7	7	1.31	17.19	completo	
+E10	2020-03-02	2020-03-19	17	17	17	17	3.19	41.74	completo	
+E11	2020-07-27	2020-08-03	7	7	7	7	1.31	17.19	completo	
+E12	2020-08-24	2020-08-31	7	7	7	7	1.31	17.19	completo	
+E13	2020-09-02	2020-10-05	33	33	33	33	6.2	80.22	completo (CHIMERE)	snapshot de inventario: 25 días; UNIDAD_01 CHIMERE reporta 33
+E14	2020-10-11	2020-10-18	7	7	7	7	1.31	17.19	completo	
+E15	2020-11-20	2020-11-27	7	7	7	7	1.31	17.19	completo	7 días en el producto; el protocolo previo acepta 6

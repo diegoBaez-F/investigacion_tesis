@@ -1,0 +1,44 @@
+producto	shortName	name	units	paramId	typeOfLevel	stepType	stepRange	min	max	mean	pos	usado_emifires	rol	nombre_emifires
+additional	c2h4fire	Wildfire Flux of Ethene (C2H4)	kg m**-2 s**-1	210106	surface	avg	0-24	0.0	2.3053177422571736e-10	8.429627819807231e-14	116	si	especie_reactiva	C2H4
+additional	c2h4ofire	Wildfire Flux of Acetaldehyde (C2H4O)	kg m**-2 s**-1	210114	surface	avg	0-24	0.0	3.5298225800617367e-10	9.780351762625532e-14	116	si	especie_reactiva	C2H4O
+additional	c2h5ohfire	Wildfire Flux of Ethanol (C2H5OH)	kg m**-2 s**-1	210104	surface	avg	0-24	0.0	3.955606675543066e-12	1.2950791109769268e-15	116	si	especie_reactiva	C2H5OH
+additional	c2h6fire	Wildfire Flux of Ethane (C2H6)	kg m**-2 s**-1	210118	surface	avg	0-24	0.0	1.750698301605791e-10	5.200372823665824e-14	116	si	especie_reactiva	C2H6
+additional	c2h6sfire	Wildfire Flux of Dimethyl Sulfide (DMS) (C2H6S)	kg m**-2 s**-1	210117	surface	avg	0-24	0.0	2.5161699980513763e-11	5.659955118643589e-15	116	si	especie_reactiva	C2H6S
+additional	c3h6fire	Wildfire Flux of Propene (C3H6)	kg m**-2 s**-1	210107	surface	avg	0-24	0.0	1.7836537108406603e-10	5.256431733631374e-14	116	si	especie_reactiva	C3H6
+additional	c3h6ofire	Wildfire Flux of Acetone (C3H6O)	kg m**-2 s**-1	210115	surface	avg	0-24	0.0	1.0853195772653201e-10	4.133249349056683e-14	116	si	especie_reactiva	C3H6O
+additional	c3h8fire	Wildfire Flux of Propane (C3H8)	kg m**-2 s**-1	210105	surface	avg	0-24	0.0	1.6269983190569937e-10	3.87670682099918e-14	116	si	especie_reactiva	C3H8
+additional	c4h10fire	Wildfire Flux of Butanes (C4H10)	kg m**-2 s**-1	210238	surface	avg	0-24	0.0	8.668369624528771e-12	3.2174293344701592e-15	116	si	especie_reactiva	C4H10
+additional	c4h8fire	Wildfire Flux of Butenes (C4H8)	kg m**-2 s**-1	210234	surface	avg	0-24	0.0	3.8359488328809643e-11	1.5069549941525065e-14	116	si	especie_reactiva	C4H8
+additional	c5h10fire	Wildfire Flux of Pentenes (C5H10)	kg m**-2 s**-1	210235	surface	avg	0-24	0.0	2.088218053336588e-11	7.0227625893027204e-15	116	si	especie_reactiva	C5H10
+additional	c5h12fire	Wildfire Flux of Pentanes (C5H12)	kg m**-2 s**-1	210239	surface	avg	0-24	0.0	4.723223439966062e-12	1.5491977354196653e-15	116	si	especie_reactiva	C5H12
+additional	c5h8fire	Wildfire Flux of Isoprene (C5H8)	kg m**-2 s**-1	210108	surface	avg	0-24	0.0	3.403311269953302e-11	8.704605258467247e-15	116	si	especie_reactiva	C5H8
+additional	c6h12fire	Wildfire Flux of Hexene (C6H12)	kg m**-2 s**-1	210236	surface	avg	0-24	0.0	2.0137633748029682e-11	7.402226898570737e-15	116	si	especie_reactiva	C6H12
+additional	c6h14fire	Wildfire Flux of Hexanes (C6H14)	kg m**-2 s**-1	210240	surface	avg	0-24	0.0	1.6271927381905638e-11	4.982516304719777e-15	116	si	especie_reactiva	C6H14
+additional	c6h6fire	Wildfire Flux of Benzene (C6H6)	kg m**-2 s**-1	210232	surface	avg	0-24	0.0	6.23457552945128e-11	2.4386761123367953e-14	116	si	especie_reactiva	C6H6
+additional	c7h16fire	Wildfire Flux of Heptane (C7H16)	kg m**-2 s**-1	210241	surface	avg	0-24	0.0	4.3826323863419e-12	1.7037617898175946e-15	116	si	especie_reactiva	C7H16
+additional	c7h8fire	Wildfire Flux of Toluene (C7H8)	kg m**-2 s**-1	210231	surface	avg	0-24	0.0	3.9758341584261725e-11	1.5886166467227526e-14	116	si	especie_reactiva	C7H8
+additional	c8h10fire	Wildfire Flux of Xylene (C8H10)	kg m**-2 s**-1	210233	surface	avg	0-24	0.0	6.684796813316574e-12	2.159716947731255e-15	116	si	especie_reactiva	C8H10
+additional	c8h16fire	Wildfire Flux of Octene (C8H16)	kg m**-2 s**-1	210237	surface	avg	0-24	0.0	1.936716818818837e-12	6.399479698970446e-16	116	si	especie_reactiva	C8H16
+additional	cfire	Wildfire overall flux of burnt Carbon	kg m**-2 s**-1	210092	surface	avg	0-24	0.0	1.0799746519296605e-07	3.587398033194961e-11	116	si	diagnostico	cfire
+additional	ch2ofire	Wildfire Flux of Formaldehyde (CH2O)	kg m**-2 s**-1	210113	surface	avg	0-24	0.0	3.4595385237090603e-10	1.0748506327731618e-13	116	si	especie_reactiva	CH2O
+additional	ch3ohfire	Wildfire Flux of Methanol (CH3OH)	kg m**-2 s**-1	210103	surface	avg	0-24	0.0	4.607511802645625e-10	1.5977537190769734e-13	116	si	especie_reactiva	CH3OH
+additional	terpenesfire	Wildfire Flux of Terpenes (C5H8)n	kg m**-2 s**-1	210109	surface	avg	0-24	0.0	1.8508140549669538e-11	5.185006294692768e-15	116	si	especie_reactiva	terpen
+original	apb	Plume bottom height above surface	m	210242	surface	avg	0-24	0.0	1500.0	0.08244342390676859	9	no	excluido	
+original	apt	Plume top height above surface	m	210120	surface	avg	0-24	0.0	2400.0	0.15791512199675825	9	si	diagnostico	apt
+original	bcfire	Wildfire flux of Black Carbon	kg m**-2 s**-1	210091	surface	avg	0-24	0.0	1.0392457380770104e-10	3.774317763210356e-14	116	si	especie_reactiva	BC
+original	ch4fire	Wildfire flux of Methane	kg m**-2 s**-1	210082	surface	avg	0-24	0.0	1.0311923814843027e-09	3.210318190021458e-13	116	si	especie_reactiva	CH4
+original	co2fire	Wildfire flux of Carbon Dioxide	kg m**-2 s**-1	210080	surface	avg	0-24	0.0	3.69862149796063e-07	1.200350529624442e-10	116	si	especie_reactiva	CO2
+original	cofire	Wildfire flux of Carbon Monoxide	kg m**-2 s**-1	210081	surface	avg	0-24	0.0	1.5751958404308652e-08	5.98909707112332e-12	116	si	especie_reactiva	CO
+original	crfire	Wildfire combustion rate	kg m**-2 s**-1	210100	surface	avg	0-24	0.0	2.247503800845152e-07	7.35840403717301e-11	116	si	diagnostico	crfire
+original	frpfire	Wildfire radiative power	W m**-2	210099	surface	avg	0-24	0.0	0.28814151138067245	8.976603336110756e-05	116	si	diagnostico	frpfire
+original	injh	Injection height (from IS4FIRES)	m	210060	surface	avg	0-24	0.0	1826.0	0.1253525286423166	9	no	excluido	
+original	mami	Mean height of maximum injection	m	210119	surface	avg	0-24	0.0	1800.0	0.10932613567832905	9	si	diagnostico	mami
+original	nh3fire	Wildfire Flux of Ammonia (NH3)	kg m**-2 s**-1	210116	surface	avg	0-24	0.0	1.6543875297481136e-10	6.407708356611262e-14	116	si	especie_reactiva	NH3
+original	nmhcfire	Wildfire flux of Non-Methane Hydro-Carbons	kg m**-2 s**-1	210083	surface	avg	0-24	0.0	1.0934328442679941e-09	3.8067038329273464e-13	116	no	excluido	
+original	noxfire	Wildfire flux of Nitrogen Oxides NOx	kg m**-2 s**-1	210085	surface	avg	0-24	0.0	4.773697964699508e-10	1.6485141394925265e-13	116	si	especie_reactiva	nox
+original	ocfire	Wildfire flux of Organic Carbon	kg m**-2 s**-1	210090	surface	avg	0-24	0.0	7.219881081876878e-10	2.918745802295682e-13	116	si	especie_reactiva	OC
+original	offire	Wildfire fraction of area observed	dimensionless	210097	surface	avg	0-24	0.0	3.691361427307129	1.2895451635278294	65922	si	diagnostico	offire
+original	pm2p5fire	Wildfire flux of Particulate Matter PM2.5	kg m**-2 s**-1	210087	surface	avg	0-24	0.0	1.4141781357057681e-09	5.270846648842e-13	116	si	especie_reactiva	PM25
+original	so2fire	Wildfire flux of Sulfur Dioxide	kg m**-2 s**-1	210102	surface	avg	0-24	0.0	1.110488437316981e-10	4.0505268777106785e-14	116	si	especie_reactiva	SO2
+original	tcfire	Wildfire flux of Total Carbon in Aerosols	kg m**-2 s**-1	210089	surface	avg	0-24	0.0	9.377301712909514e-10	3.6385557007337876e-13	116	no	excluido	
+original	tpmfire	Wildfire flux of Total Particulate Matter	kg m**-2 s**-1	210088	surface	avg	0-24	0.0	1.9119065219896925e-09	7.678357273729645e-13	116	si	especie_reactiva	TPM

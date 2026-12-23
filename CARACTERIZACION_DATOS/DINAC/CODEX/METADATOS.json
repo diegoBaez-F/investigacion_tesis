@@ -1,0 +1,91 @@
+{
+  "meteostat": "1.6.8",
+  "pandas": "2.3.3",
+  "wrf": {
+    "shape": [
+      199,
+      219
+    ],
+    "vertices": 832,
+    "bbox": [
+      -68.79595947265625,
+      -31.54584503173828,
+      -48.20404052734375,
+      -15.164230346679688
+    ],
+    "DX": "9000.0",
+    "DY": "9000.0",
+    "MAP_PROJ": "1",
+    "CEN_LAT": "-23.500015",
+    "CEN_LON": "-58.5",
+    "START_DATE": "2019-12-28_00:00:00",
+    "todas_dentro": 224,
+    "con_datos_dentro": 220,
+    "distancia_asuncion_km": 11.881632194681048
+  },
+  "point_solicitado": [
+    -57.5191,
+    -25.2399
+  ],
+  "point_curado": [
+    {
+      "network": "DINAC",
+      "station_id": "DINAC_ASU",
+      "station_name": "Silvio Pettirossi / Asuncion",
+      "source": "Meteostat",
+      "latitude": -25.2399,
+      "longitude": -57.5191,
+      "elevation_m": 101
+    }
+  ],
+  "sqlite_86218": [
+    {
+      "id": "86218",
+      "country": "PY",
+      "region": "PH",
+      "latitude": -25.2667,
+      "longitude": -57.6333,
+      "elevation": 101,
+      "timezone": "America/Asuncion"
+    }
+  ],
+  "sqlite_identificadores": [
+    {
+      "station": "86218",
+      "key": "ghcn",
+      "value": "PAM00086218"
+    },
+    {
+      "station": "86218",
+      "key": "iata",
+      "value": "ASU"
+    },
+    {
+      "station": "86218",
+      "key": "icao",
+      "value": "SGAS"
+    },
+    {
+      "station": "86218",
+      "key": "mosmix",
+      "value": "86218"
+    },
+    {
+      "station": "86218",
+      "key": "usaf",
+      "value": "862180"
+    },
+    {
+      "station": "86218",
+      "key": "wmo",
+      "value": "86218"
+    }
+  ],
+  "xlsx_hojas": [
+    "Export"
+  ],
+  "xlsx_propiedades": {
+    "docProps/core.xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/package/2006/metadata/core-properties\" xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:dcterms=\"http://purl.org/dc/terms/\" xmlns:dcmitype=\"http://purl.org/dc/dcmitype/\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"/>",
+    "docProps/app.xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\r\n<Properties xmlns=\"http://schemas.openxmlformats.org/officeDocument/2006/extended-properties\" xmlns:vt=\"http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes\"><Application>SheetJS</Application><HeadingPairs><vt:vector size=\"2\" baseType=\"variant\"><vt:variant><vt:lpstr>Worksheets</vt:lpstr></vt:variant><vt:variant><vt:i4>1</vt:i4></vt:variant></vt:vector></HeadingPairs><TitlesOfParts><vt:vector size=\"1\" baseType=\"lpstr\"><vt:lpstr>Export</vt:lpstr></vt:vector></TitlesOfParts></Properties>"
+  }
+}

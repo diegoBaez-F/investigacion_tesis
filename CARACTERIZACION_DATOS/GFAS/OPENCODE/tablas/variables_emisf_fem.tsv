@@ -1,0 +1,50 @@
+variable	tipo	masa_molar	tasa_reaccion	unidad_emisf	unidad_fem	en_fem	descripcion
+BBBCAR_fin	especie	100	1	molecule/cm2/s	g/m2/s	si	BBBCAR_fin_fire_emission_flux
+BBOCAR_fin	especie	100	1	molecule/cm2/s	g/m2/s	si	BBOCAR_fin_fire_emission_flux
+BCAR_fin	especie	100	1	molecule/cm2/s	molecules/cm2/s	si	BCAR_fin_fire_emission_flux
+OCAR_fin	especie	100	1	molecule/cm2/s	molecules/cm2/s	si	OCAR_fin_fire_emission_flux
+BaP_fin	especie	252	1	molecule/cm2/s	molecules/cm2/s	si	BaP_fin_fire_emission_flux
+BbF_fin	especie	252	1	molecule/cm2/s	molecules/cm2/s	si	BbF_fin_fire_emission_flux
+BkF_fin	especie	252	1	molecule/cm2/s	molecules/cm2/s	si	BkF_fin_fire_emission_flux
+PPM_big	especie	100	1	molecule/cm2/s	molecules/cm2/s	si	PPM_big_fire_emission_flux
+PPM_coa	especie	100	1	molecule/cm2/s	molecules/cm2/s	si	PPM_coa_fire_emission_flux
+PPM_fin	especie	100	1	molecule/cm2/s	molecules/cm2/s	si	PPM_fin_fire_emission_flux
+NO	especie	46	1	molecule/cm2/s	molecules/cm2/s	si	NO_fire_emission_flux
+NO2	especie	46	1	molecule/cm2/s	molecules/cm2/s	si	NO2_fire_emission_flux
+HONO	especie	46	1	molecule/cm2/s	molecules/cm2/s	si	HONO_fire_emission_flux
+CO	especie	28	1	molecule/cm2/s	molecules/cm2/s	si	CO_fire_emission_flux
+SO2	especie	64	1	molecule/cm2/s	molecules/cm2/s	si	SO2_fire_emission_flux
+H2SO4_fin	especie	96	1	molecule/cm2/s	molecules/cm2/s	si	H2SO4_fin_fire_emission_flux
+NH3	especie	17	1	molecule/cm2/s	molecules/cm2/s	si	NH3_fire_emission_flux
+CH4	especie	16	0.001	molecule/cm2/s	molecules/cm2/s	si	CH4_fire_emission_flux
+TOL	especie	106	2.055	molecule/cm2/s	molecules/cm2/s	si	TOL_fire_emission_flux
+TMB	especie	106	2.055	molecule/cm2/s	molecules/cm2/s	si	TMB_fire_emission_flux
+C2H6	especie	30	0.038	molecule/cm2/s	molecules/cm2/s	si	C2H6_fire_emission_flux
+NC4H10	especie	58	0.366	molecule/cm2/s	molecules/cm2/s	si	NC4H10_fire_emission_flux
+C2H4	especie	28	1.264	molecule/cm2/s	molecules/cm2/s	si	C2H4_fire_emission_flux
+C3H6	especie	42	3.976	molecule/cm2/s	molecules/cm2/s	si	C3H6_fire_emission_flux
+APINEN	especie	136	7.986	molecule/cm2/s	molecules/cm2/s	si	APINEN_fire_emission_flux
+C5H8	especie	68	15.14	molecule/cm2/s	molecules/cm2/s	si	C5H8_fire_emission_flux
+OXYL	especie	106	2.055	molecule/cm2/s	molecules/cm2/s	si	OXYL_fire_emission_flux
+HCHO	especie	30	1.405	molecule/cm2/s	molecules/cm2/s	si	HCHO_fire_emission_flux
+CH3CHO	especie	44	2.364	molecule/cm2/s	molecules/cm2/s	si	CH3CHO_fire_emission_flux
+CH3COE	especie	72	0.173	molecule/cm2/s	molecules/cm2/s	si	CH3COE_fire_emission_flux
+CH3OH	especie	32	0.142	molecule/cm2/s	molecules/cm2/s	si	CH3OH_fire_emission_flux
+C2H5OH	especie	46	0.491	molecule/cm2/s	molecules/cm2/s	si	C2H5OH_fire_emission_flux
+CO2	especie	44	1	molecule/cm2/s	molecules/cm2/s	si	CO2_fire_emission_flux
+DMS	especie	62	1	molecule/cm2/s	molecules/cm2/s	si	DMS_fire_emission_flux
+TPPM_coa	especie	100	1	molecule/cm2/s	molecules/cm2/s	si	TPPM_coa_fire_emission_flux
+TPPM_fin	especie	100	1	molecule/cm2/s	molecules/cm2/s	si	TPPM_fin_fire_emission_flux
+ALK4	especie	78	9999	molecule/cm2/s	molecules/cm2/s	si	ALK4_fire_emission_flux
+ALK5	especie	119	9999	molecule/cm2/s	molecules/cm2/s	si	ALK5_fire_emission_flux
+ARO1	especie	95	9999	molecule/cm2/s	molecules/cm2/s	si	ARO1_fire_emission_flux
+ARO2	especie	119	9999	molecule/cm2/s	molecules/cm2/s	si	ARO2_fire_emission_flux
+OLE1	especie	72	9999	molecule/cm2/s	molecules/cm2/s	si	OLE1_fire_emission_flux
+OLE2	especie	76	9999	molecule/cm2/s	molecules/cm2/s	si	OLE2_fire_emission_flux
+cumburntarea	diagnostico			[0:1]		no	Time-cumulated fires/burnt surface fraction
+mami	diagnostico			m		no	Mean altitude of maximum injection
+offire	diagnostico			percent		no	Wildfire fraction of area
+frpfire	diagnostico			W.m^-2		no	Wildfire radiative power
+apt	diagnostico			m		no	Altitude of plume top
+cfire	diagnostico			kg m-2 s-1		no	Wildfire overall flux of burnt Carbon
+crfire	diagnostico			kg m-2 s-1		no	Wildfire combustion rate

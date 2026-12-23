@@ -1,0 +1,11 @@
+id	situacion	evidencia	consecuencia
+L01	Discrepancia de coordenadas Point y 86218	Scripts de adquisición; catálogo regional; stations.db; Parquet curado	Se documentan ambos puntos y su distancia. No se ha verificado la localización física histórica del sensor.
+L02	Procedencia de los agregados diarios exportados	Libro export.xlsx; hoja Export; metadatos internos	Falta identificador verificable, huso del día de agregación y política de relleno. Se mantiene como fuente diaria aparte.
+L03	Banderas escasas después de 2020	CACHE_COBERTURA_ARCHIVOS.tsv y CACHE_COTEJO_BANDERAS.tsv	Los años sin mapa local no permiten cuantificar la fracción observacional de Point.
+L04	Política model=False frente a archivos preexistentes	download_meteostat_dominio.py; CRUCE_CON_COBERTURA_HISTORICA.tsv; cotejo de la caché	Si una descarga reutilizara un archivo existente, el programa no comprobaría su procedencia. La verificación de banderas solo alcanza coincidencias con la caché local.
+L05	Presión de tipos potencialmente distintos	REFERENCIA_TEMPORAL/tablas/meteostat_estructura_horaria.tsv	Se conoce la estructura horaria local observada. La atribución física QFF/QNH sigue siendo una interpretación de banderas y cuantización.
+L06	Precipitación escasa o ausente	DISPONIBILIDAD_VARIABLES.tsv	Una celda ausente no demuestra tiempo seco. El inventario no evalúa la calidad de los acumulados.
+L07	Coordenadas y cercanía respecto de FIUNA	VECINDAD_FIUNA.tsv; stations_master.csv	Son relaciones geométricas de metadatos. No establecen representatividad meteorológica, resolución instrumental ni elegibilidad como referencia.
+L08	Convenciones temporales y publicación	Marcas UTC de CSV y código de Meteostat; fechas del Excel	Se verifican marcas de observación. No constan tiempos históricos de publicación o recepción.
+L09	Rótulos de país del catálogo	ESTACIONES_REGIONALES.tsv; Natural Earth 1:50 m	Se conservan los rótulos y se registra el contraste espacial. La comparación cartográfica no corrige el catálogo.
+L10	Dominio cartográfico de adquisición	download_meteostat_dominio.py; XLAT y XLONG de WRF d01 E08	La pertenencia se refiere al perímetro de centros de celdas de ese archivo concreto.
