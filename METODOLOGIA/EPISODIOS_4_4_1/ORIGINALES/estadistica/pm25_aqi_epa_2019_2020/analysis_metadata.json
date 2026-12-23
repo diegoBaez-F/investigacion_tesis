@@ -1,0 +1,137 @@
+{
+  "source": "04_features/experiments/exp01_pm25_only/data/matrix_fiuna_pm25_only_2019_2020_relaxed.parquet",
+  "source_sha256": "2e69af3f779a66e324937c918693c12bb868c620dc4e6aee2d8a88a672a4a380",
+  "variable": "pm25_regional_median",
+  "timezone": "UTC",
+  "period": [
+    "2019-01-01T00:00:00Z",
+    "2020-12-31T23:00:00Z"
+  ],
+  "valid_hour_count": 15377,
+  "nan_hour_count": 2167,
+  "rolling_window": "trailing 24 hourly observations, exactly 24/24 valid",
+  "not_official_aqi": "EPA-scale PM2.5 AQI equivalent on regional median; not an official station AQI and not NowCast.",
+  "breakpoints": [
+    {
+      "c_low": 0.0,
+      "c_high": 9.0,
+      "i_low": 0,
+      "i_high": 50,
+      "category": "Good"
+    },
+    {
+      "c_low": 9.1,
+      "c_high": 35.4,
+      "i_low": 51,
+      "i_high": 100,
+      "category": "Moderate"
+    },
+    {
+      "c_low": 35.5,
+      "c_high": 55.4,
+      "i_low": 101,
+      "i_high": 150,
+      "category": "Unhealthy for Sensitive Groups"
+    },
+    {
+      "c_low": 55.5,
+      "c_high": 125.4,
+      "i_low": 151,
+      "i_high": 200,
+      "category": "Unhealthy"
+    },
+    {
+      "c_low": 125.5,
+      "c_high": 225.4,
+      "i_low": 201,
+      "i_high": 300,
+      "category": "Very Unhealthy"
+    },
+    {
+      "c_low": 225.5,
+      "c_high": 325.4,
+      "i_low": 301,
+      "i_high": 500,
+      "category": "Hazardous"
+    }
+  ],
+  "concentration_handling": "truncate PM2.5 24-hour mean to 0.1 ug/m3 before interpolation",
+  "index_handling": "linear interpolation then round AQI to nearest integer",
+  "above_325p4": "EPA TAD hazardous-category instruction: continue Equation 1 using 325.4 ug/m3 as the AQI-500 concentration.",
+  "breakpoint_validation": [
+    {
+      "pm25_24h_input": 9.0,
+      "pm25_truncated": 9.0,
+      "aqi_expected": 50,
+      "aqi_calculated": 50,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 9.1,
+      "pm25_truncated": 9.1,
+      "aqi_expected": 51,
+      "aqi_calculated": 51,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 35.4,
+      "pm25_truncated": 35.4,
+      "aqi_expected": 100,
+      "aqi_calculated": 100,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 35.5,
+      "pm25_truncated": 35.5,
+      "aqi_expected": 101,
+      "aqi_calculated": 101,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 55.4,
+      "pm25_truncated": 55.4,
+      "aqi_expected": 150,
+      "aqi_calculated": 150,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 55.5,
+      "pm25_truncated": 55.5,
+      "aqi_expected": 151,
+      "aqi_calculated": 151,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 125.4,
+      "pm25_truncated": 125.4,
+      "aqi_expected": 200,
+      "aqi_calculated": 200,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 125.5,
+      "pm25_truncated": 125.5,
+      "aqi_expected": 201,
+      "aqi_calculated": 201,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 225.4,
+      "pm25_truncated": 225.4,
+      "aqi_expected": 300,
+      "aqi_calculated": 300,
+      "pass": true
+    },
+    {
+      "pm25_24h_input": 225.5,
+      "pm25_truncated": 225.5,
+      "aqi_expected": 301,
+      "aqi_calculated": 301,
+      "pass": true
+    }
+  ],
+  "event_catalog": "04_features/experiments/pm25_sustained_episodes_2019_2020/pm25_sustained_episode_catalog.csv",
+  "event_count_all": 224,
+  "event_count_duration_ge_24h": 17,
+  "top10_count": 10
+}

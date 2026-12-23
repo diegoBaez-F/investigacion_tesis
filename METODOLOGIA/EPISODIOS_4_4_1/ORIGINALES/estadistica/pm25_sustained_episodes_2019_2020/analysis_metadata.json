@@ -1,0 +1,265 @@
+{
+  "source": "04_features/experiments/exp01_pm25_only/data/matrix_fiuna_pm25_only_2019_2020_relaxed.parquet",
+  "source_sha256": "2e69af3f779a66e324937c918693c12bb868c620dc4e6aee2d8a88a672a4a380",
+  "variable": "pm25_regional_median",
+  "timezone": "UTC",
+  "requested_period": [
+    "2019-01-01T00:00:00Z",
+    "2020-12-31T23:00:00Z"
+  ],
+  "source_observed_start": "2019-04-01T04:00:00Z",
+  "source_observed_end": "2020-12-31T23:00:00Z",
+  "expected_hour_count": 17544,
+  "valid_hour_count": 15377,
+  "nan_hour_count": 2167,
+  "coverage_fraction": 0.8764819881440948,
+  "percentile_thresholds": {
+    "P75": 8.3765,
+    "P80": 9.7492,
+    "P85": 11.889,
+    "P90": 15.304749999999997
+  },
+  "rolling_windows": {
+    "hours": [
+      6,
+      12,
+      24
+    ],
+    "direction": "retrospective",
+    "min_periods": "full window"
+  },
+  "detection": {
+    "primary_gap_hours": 0,
+    "sensitivity_gap_hours": 1,
+    "threshold_rule": "hourly pm25_regional_median > empirical percentile threshold",
+    "minimum_above_threshold_hours": [
+      6,
+      12,
+      24
+    ],
+    "gap_1_rule": "bridge exactly one finite below-threshold hour bounded by above-threshold hours; bridged hour does not count toward minimum"
+  },
+  "consolidation": "connected components of temporally overlapping gap=0 detections across all percentile-duration definitions; event bounds are component min(start), max(end)",
+  "robustness_count": "number of unique percentile x minimum-duration definitions in each gap=0 component; maximum 12",
+  "raw_detection_counts": [
+    {
+      "gap_hours": 0,
+      "percentile": 75,
+      "threshold_pm25": 8.3765,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 224,
+      "detected_span_hours_total": 2822,
+      "above_threshold_hours_total": 2822
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 75,
+      "threshold_pm25": 8.3765,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 94,
+      "detected_span_hours_total": 1822,
+      "above_threshold_hours_total": 1822
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 75,
+      "threshold_pm25": 8.3765,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 17,
+      "detected_span_hours_total": 606,
+      "above_threshold_hours_total": 606
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 80,
+      "threshold_pm25": 9.7492,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 178,
+      "detected_span_hours_total": 2157,
+      "above_threshold_hours_total": 2157
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 80,
+      "threshold_pm25": 9.7492,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 71,
+      "detected_span_hours_total": 1328,
+      "above_threshold_hours_total": 1328
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 80,
+      "threshold_pm25": 9.7492,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 11,
+      "detected_span_hours_total": 412,
+      "above_threshold_hours_total": 412
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 85,
+      "threshold_pm25": 11.889,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 127,
+      "detected_span_hours_total": 1469,
+      "above_threshold_hours_total": 1469
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 85,
+      "threshold_pm25": 11.889,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 46,
+      "detected_span_hours_total": 840,
+      "above_threshold_hours_total": 840
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 85,
+      "threshold_pm25": 11.889,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 6,
+      "detected_span_hours_total": 221,
+      "above_threshold_hours_total": 221
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 90,
+      "threshold_pm25": 15.304749999999997,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 86,
+      "detected_span_hours_total": 935,
+      "above_threshold_hours_total": 935
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 90,
+      "threshold_pm25": 15.304749999999997,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 32,
+      "detected_span_hours_total": 537,
+      "above_threshold_hours_total": 537
+    },
+    {
+      "gap_hours": 0,
+      "percentile": 90,
+      "threshold_pm25": 15.304749999999997,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 2,
+      "detected_span_hours_total": 70,
+      "above_threshold_hours_total": 70
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 75,
+      "threshold_pm25": 8.3765,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 229,
+      "detected_span_hours_total": 2987,
+      "above_threshold_hours_total": 2943
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 75,
+      "threshold_pm25": 8.3765,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 99,
+      "detected_span_hours_total": 1986,
+      "above_threshold_hours_total": 1958
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 75,
+      "threshold_pm25": 8.3765,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 19,
+      "detected_span_hours_total": 701,
+      "above_threshold_hours_total": 689
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 80,
+      "threshold_pm25": 9.7492,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 185,
+      "detected_span_hours_total": 2342,
+      "above_threshold_hours_total": 2301
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 80,
+      "threshold_pm25": 9.7492,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 78,
+      "detected_span_hours_total": 1500,
+      "above_threshold_hours_total": 1479
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 80,
+      "threshold_pm25": 9.7492,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 12,
+      "detected_span_hours_total": 458,
+      "above_threshold_hours_total": 453
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 85,
+      "threshold_pm25": 11.889,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 129,
+      "detected_span_hours_total": 1575,
+      "above_threshold_hours_total": 1546
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 85,
+      "threshold_pm25": 11.889,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 48,
+      "detected_span_hours_total": 929,
+      "above_threshold_hours_total": 913
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 85,
+      "threshold_pm25": 11.889,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 8,
+      "detected_span_hours_total": 306,
+      "above_threshold_hours_total": 298
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 90,
+      "threshold_pm25": 15.304749999999997,
+      "minimum_persistence_hours": 6,
+      "raw_detection_count": 91,
+      "detected_span_hours_total": 1000,
+      "above_threshold_hours_total": 986
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 90,
+      "threshold_pm25": 15.304749999999997,
+      "minimum_persistence_hours": 12,
+      "raw_detection_count": 32,
+      "detected_span_hours_total": 558,
+      "above_threshold_hours_total": 554
+    },
+    {
+      "gap_hours": 1,
+      "percentile": 90,
+      "threshold_pm25": 15.304749999999997,
+      "minimum_persistence_hours": 24,
+      "raw_detection_count": 3,
+      "detected_span_hours_total": 116,
+      "above_threshold_hours_total": 114
+    }
+  ],
+  "consolidated_event_count": 224,
+  "events_containing_top10": 10,
+  "events_without_top10": 214
+}

@@ -1,0 +1,16 @@
+episode,node,start,end,status
+E01,compute-0-0,2019-07-19,2019-07-26,complete
+E02,cluster,2019-08-19,2019-08-29,complete
+E03,compute-0-0,2019-09-06,2019-09-12,complete_accepted
+E04,compute-0-0,2019-09-12,2019-09-20,complete
+E05,compute-0-0,2019-09-27,2019-10-04,complete
+E14,compute-0-0,2020-10-11,2020-10-18,complete
+E15,compute-0-0,2020-11-20,2020-11-27,complete_accepted
+E06,compute-0-0,2019-10-30,2019-11-06,complete
+E07,compute-0-0,2019-12-17,2019-12-24,complete
+E08,cluster,2019-12-28,2020-01-04,complete
+E09,compute-0-0,2020-02-05,2020-02-12,complete
+E10,cluster,2020-03-02,2020-03-19,complete
+E11,compute-0-0,2020-07-27,2020-08-03,complete
+E12,cluster,2020-08-24,2020-08-31,complete
+E13,compute-0-0,2020-09-02,2020-10-05,complete_accepted

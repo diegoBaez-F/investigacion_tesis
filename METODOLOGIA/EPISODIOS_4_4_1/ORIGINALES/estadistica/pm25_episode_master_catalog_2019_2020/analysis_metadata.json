@@ -1,0 +1,31 @@
+{
+  "sources": {
+    "04_features/experiments/pm25_sustained_episodes_2019_2020/pm25_sustained_episode_catalog.csv": "907506cd05a17ae1791ab3cc6b2bc5992cbd5cd542a087eaf628c53cdd4e546a",
+    "04_features/experiments/pm25_aqi_epa_2019_2020/sustained_events_aqi_summary.csv": "bee9f007e9f345223577c6644693fe07e85ace55981f69b8d12635b4c6fab642",
+    "04_features/experiments/pm25_aqi_epa_2019_2020/top10_aqi_summary.csv": "6844d7c739c7a0aaa328115cd717f0c1a6338c250e2e494b66a1fdf752022db9",
+    "04_features/experiments/pm25_aqi_epa_2019_2020/pm25_aqi_epa_hourly.csv": "549b3268c65da80c008562ed4176aebe26a2b117bee531078071ab648848b157",
+    "04_features/experiments/pm25_strong_episodes_2019_2020/top10_strong_pm25_episodes_2019_2020.csv": "a46f6e06f3bcbf774e7098c3176594606b59f58538da40d28aaf8d072d7b3d9c",
+    "04_features/experiments/pm25_strong_episodes_2019_2020/pm25_top10_peak_timing.csv": "94fe87b2046a177b80a3b2917f0581450e5add9a96dbc7fb0480c84550dd4ee9"
+  },
+  "universe": "existing 224 consolidated sustained episodes plus any fixed top-10 t0 not contained in that catalog",
+  "master_rows": 224,
+  "sustained_rows": 224,
+  "top10_rows": 10,
+  "uncontained_top10_added": 0,
+  "events_duration_ge_24h": 17,
+  "events_aqi_usg_or_higher": 5,
+  "aqi_note": "EPA-scale PM2.5 AQI on trailing complete 24-hour pm25_regional_median; not official AQI and not NowCast.",
+  "reserved_columns": [
+    "visual_gfas_hysplit_interest",
+    "visual_notes",
+    "hysplit_backward_available",
+    "hysplit_forward_available",
+    "chimere_available",
+    "fire_transport_notes"
+  ],
+  "qc": {
+    "discrepancies": [],
+    "top10_duplicates": false,
+    "original_values_recomputed": false
+  }
+}

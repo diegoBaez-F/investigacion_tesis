@@ -1,0 +1,9 @@
+Consulta inicial realizada el 23/12/2026 mediante el archivo IEM ASOS/METAR.
+Estación SGAS, día 22/07/2019 UTC, respuesta HTTP 200, 1871 bytes.
+URL: https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SGAS&data=metar&year1=2019&month1=7&day1=22&year2=2019&month2=7&day2=23&tz=Etc%2FUTC&format=onlycomma&latlon=no&elev=no&missing=M&trace=T&direct=no&report_type=3&report_type=4
+
+Extracto literal de las dos filas FU mostradas por la consulta inicial:
+SGAS,2019-07-22 21:00,SGAS 222100Z 00000KT 5000 FU BKN030 BKN080 24/18 Q1009
+SGAS,2019-07-22 21:20,SGAS 222120Z 00000KT 5000 1500N FU BKN030 BKN080 24/19 Q1009
+
+El cuerpo completo de la respuesta inicial no fue guardado. La segunda consulta de esa fecha recibió HTTP 429 y se documenta en CONSULTAS.tsv. Este archivo preserva el extracto observado, no sustituye el CSV original íntegro.

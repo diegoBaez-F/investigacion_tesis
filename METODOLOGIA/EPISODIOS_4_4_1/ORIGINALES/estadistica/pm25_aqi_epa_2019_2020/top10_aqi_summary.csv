@@ -1,0 +1,11 @@
+rank,t0_selection,t_peak_hourly,aqi_24h_at_t0_selection,aqi_category_at_t0_selection,aqi_24h_at_t_peak_hourly,aqi_category_at_t_peak_hourly,aqi_24h_max_pm72h,aqi_24h_max_time_pm72h,aqi_24h_max_category_pm72h
+1,2019-11-08T10:00:00Z,2019-11-08T09:00:00Z,152.000000,Unhealthy,143.000000,Unhealthy for Sensitive Groups,153,2019-11-08T12:00:00Z,Unhealthy
+2,2020-09-18T11:00:00Z,2020-09-18T09:00:00Z,130.000000,Unhealthy for Sensitive Groups,113.000000,Unhealthy for Sensitive Groups,130,2020-09-18T11:00:00Z,Unhealthy for Sensitive Groups
+3,2020-08-14T11:00:00Z,2020-08-14T08:00:00Z,97.000000,Moderate,83.000000,Moderate,104,2020-08-14T22:00:00Z,Unhealthy for Sensitive Groups
+4,2019-04-02T19:00:00Z,2019-04-02T17:00:00Z,79.000000,Moderate,69.000000,Moderate,129,2019-04-03T13:00:00Z,Unhealthy for Sensitive Groups
+5,2020-04-30T11:00:00Z,2020-04-30T09:00:00Z,95.000000,Moderate,88.000000,Moderate,99,2020-04-30T14:00:00Z,Moderate
+6,2020-11-11T10:00:00Z,2020-11-11T09:00:00Z,91.000000,Moderate,90.000000,Moderate,91,2020-11-11T10:00:00Z,Moderate
+7,2020-07-07T10:00:00Z,2020-07-07T08:00:00Z,90.000000,Moderate,79.000000,Moderate,90,2020-07-07T10:00:00Z,Moderate
+8,2020-05-22T07:00:00Z,2020-05-22T04:00:00Z,74.000000,Moderate,60.000000,Moderate,77,2020-05-22T09:00:00Z,Moderate
+9,2019-06-18T11:00:00Z,2019-06-18T10:00:00Z,84.000000,Moderate,83.000000,Moderate,99,2019-06-18T22:00:00Z,Moderate
+10,2019-08-26T17:00:00Z,2019-08-26T15:00:00Z,72.000000,Moderate,66.000000,Moderate,95,2019-08-27T10:00:00Z,Moderate
