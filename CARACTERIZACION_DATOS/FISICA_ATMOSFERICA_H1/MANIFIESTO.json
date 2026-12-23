@@ -1,0 +1,46 @@
+{
+  "nombre": "FISICA_ATMOSFERICA_H1",
+  "fecha_generacion_utc": "2026-12-23T16:19:18Z",
+  "host": "cluster",
+  "python": "3.11.14",
+  "sello_prueba_2A": {
+    "desarrollo_completo_inicio_utc": "2019-04-01T00:00:00Z",
+    "desarrollo_completo_fin_exclusivo_utc": "2020-05-01T00:00:00Z",
+    "asercion_verificada": "max(inicio_utc) < 2020-05-01T00:00:00Z y max(fin_utc) <= 2020-05-01T00:00:00Z; total cubre_6 = 96423 (nucleo_10 = 93523, Estacion1 = 2900)",
+    "episodios_incluidos": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10"
+    ],
+    "episodios_excluidos_prueba_principal": [
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15"
+    ]
+  },
+  "restricciones_cumplidas": {
+    "pyrotrack_usado": false,
+    "modelos_ml_usados": false,
+    "prueba_principal_o_2021_leidos": false,
+    "omp_num_threads": "8"
+  },
+  "insumos": {
+    "firms": "/home/dbaez/pm25_ml_experiment/03_data_curated/firms_viirs_snpp_curated.parquet",
+    "gfas_dir": "/home/dbaez/pm25_ml_experiment/01_data_raw/fire_external/gfas/{2019,2020}/",
+    "hysplit": "/home/dbaez/pm25_ml_experiment/03_data_curated/hysplit_asu_48h.parquet",
+    "era5_blh": "/home/dbaez/pm25_ml_experiment/03_data_curated/era5_blh_asu_hourly.parquet",
+    "era5_surface_dir": "/home/dbaez/tesis/data/era5/raw/surface/",
+    "dinac_meteostat": "/home/dbaez/pm25_ml_experiment/03_data_curated/dinac_meteostat_asu_hourly.parquet",
+    "fiuna_intermedio_D": "/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/",
+    "episodios_tsv": "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/GFAS/OPENCODE/tablas/episodios_e01_e15.tsv"
+  }
+}

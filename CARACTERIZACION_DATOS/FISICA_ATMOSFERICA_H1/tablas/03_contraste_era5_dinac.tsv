@@ -1,0 +1,9 @@
+periodo	variable	n_horas_calendario	n_pares_comunes	pct_faltante_dinac	bias_era5_menos_dinac	mae_era5_vs_dinac	pearson_r	spearman_rho
+2019_2020	temperatura_C	17544	17544	0.0	-0.37	1.13	0.975	0.9702
+2019_2020	viento_ms	17544	17544	0.0	0.21	1.207	0.7101	0.7137
+2019_2020	presion_hPa	17544	17544	0.0	-8.748	8.748	0.9885	0.9853
+2019_2020	precipitacion_dinac_1h_mm (tp ausente en ERA5 local)	17544	2	99.99				
+desarrollo_completo	temperatura_C	9504	9504	0.0	-0.389	1.09	0.976	0.9729
+desarrollo_completo	viento_ms	9504	9504	0.0	0.19	1.206	0.6965	0.6896
+desarrollo_completo	presion_hPa	9504	9504	0.0	-8.702	8.702	0.9901	0.987
+desarrollo_completo	precipitacion_dinac_1h_mm (tp ausente en ERA5 local)	9504	1	99.99				

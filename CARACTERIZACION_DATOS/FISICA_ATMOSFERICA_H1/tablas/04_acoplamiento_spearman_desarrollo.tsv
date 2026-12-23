@@ -1,0 +1,172 @@
+grupo_pm25	familia	variable	n_horas	spearman_horario	spearman_anomalia	n_dias	spearman_diario
+nucleo_urbano_9	FIRMS_radial	firms_frp24h_r0_100	9346	0.1254	0.1737	390	0.1451
+nucleo_urbano_9	FIRMS_radial	firms_frp24h_r100_250	9346	0.1709	0.2269	390	0.2101
+nucleo_urbano_9	FIRMS_radial	firms_frp24h_r250_500	9346	0.2115	0.2596	390	0.2478
+nucleo_urbano_9	FIRMS_radial	firms_frp24h_r500_1000	9346	0.2212	0.2411	390	0.2731
+nucleo_urbano_9	FIRMS_radial	firms_frp24h_r0_1000	9346	0.2235	0.2563	390	0.2695
+nucleo_urbano_9	ERA5	era5_blh_m	9346	-0.5069	-0.2725	390	-0.4182
+nucleo_urbano_9	ERA5	era5_wspd_ms	9346	-0.2197	-0.2426	390	-0.1833
+nucleo_urbano_9	ERA5	era5_temp_c	9346	-0.2434	0.0179	390	-0.2315
+nucleo_urbano_9	ERA5	era5_sp_hpa	9346	0.1166	-0.031	390	0.2241
+nucleo_urbano_9	FIUNA_met	hum_urbano9	9346	0.0744	-0.0875	390	-0.1259
+nucleo_urbano_9	DINAC	dinac_wspd_ms	9346	-0.3367	-0.262	390	-0.2833
+nucleo_urbano_9	DINAC	temperature_c	9346	-0.2611	-0.0019	390	-0.2357
+nucleo_urbano_9	DINAC	dinac_prcp_1h_mm	1			0	
+nucleo_urbano_9	DINAC	dinac_prcp_6h_mm	9346	-0.0202	0.0014	0	
+nucleo_urbano_9	DINAC	dinac_prcp_24h_mm	9346	-0.0215	-0.0052	390	-0.08
+nucleo_urbano_9	HYSPLIT_100m	h100_c24_frp_r50	9346	0.2451	0.2813	390	0.3035
+nucleo_urbano_9	HYSPLIT_100m	h100_c24_frp_r100	9346	0.2397	0.2868	390	0.2939
+nucleo_urbano_9	HYSPLIT_100m	h100_c24_wfrp_r100	9346	0.2291	0.2741	390	0.2731
+nucleo_urbano_9	HYSPLIT_100m	h100_pm12_frp_r50	9346	0.2313	0.2629	0	
+nucleo_urbano_9	HYSPLIT_100m	h100_pm12_frp_r100	9346	0.2255	0.2721	390	0.2871
+nucleo_urbano_9	HYSPLIT_100m	h100_pm12_wfrp_r100	9346	0.2089	0.2557	0	
+nucleo_urbano_9	HYSPLIT_100m	h100_c24_frp_r100_0_12h	9346	0.1956	0.2346	0	
+nucleo_urbano_9	HYSPLIT_100m	h100_c24_frp_r100_12_24h	9346	0.2555	0.2893	0	
+nucleo_urbano_9	HYSPLIT_100m	h100_c24_frp_r100_24_48h	9346	0.2173	0.2441	0	
+nucleo_urbano_9	HYSPLIT_100m	h100_path_len_48h_km	9346	-0.0151	-0.0546	0	
+nucleo_urbano_9	HYSPLIT_100m	h100_z_48h_m	9346	0.0745	0.078	0	
+nucleo_urbano_9	HYSPLIT_100m	h100_dz_48h_m	9346	0.0745	0.078	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_c24_frp_r50	9346	0.2701	0.3	390	0.3471
+nucleo_urbano_9	HYSPLIT_500m	h500_c24_frp_r100	9346	0.2739	0.3144	390	0.342
+nucleo_urbano_9	HYSPLIT_500m	h500_c24_wfrp_r100	9346	0.2599	0.2995	390	0.3118
+nucleo_urbano_9	HYSPLIT_500m	h500_pm12_frp_r50	9346	0.2585	0.2892	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_pm12_frp_r100	9346	0.2585	0.3037	390	0.3299
+nucleo_urbano_9	HYSPLIT_500m	h500_pm12_wfrp_r100	9346	0.2392	0.2833	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_c24_frp_r100_0_12h	9346	0.2206	0.2566	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_c24_frp_r100_12_24h	9346	0.2982	0.3263	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_c24_frp_r100_24_48h	9346	0.2522	0.2781	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_path_len_48h_km	9346	-0.0512	-0.1179	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_z_48h_m	9346	0.0473	0.0395	0	
+nucleo_urbano_9	HYSPLIT_500m	h500_dz_48h_m	9346	0.0473	0.0395	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_c24_frp_r50	9346	0.2615	0.2866	390	0.3389
+nucleo_urbano_9	HYSPLIT_1000m	h1000_c24_frp_r100	9346	0.2664	0.2992	390	0.331
+nucleo_urbano_9	HYSPLIT_1000m	h1000_c24_wfrp_r100	9346	0.2548	0.2896	390	0.3067
+nucleo_urbano_9	HYSPLIT_1000m	h1000_pm12_frp_r50	9346	0.2605	0.2847	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_pm12_frp_r100	9346	0.2621	0.2966	390	0.3277
+nucleo_urbano_9	HYSPLIT_1000m	h1000_pm12_wfrp_r100	9346	0.244	0.2817	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_c24_frp_r100_0_12h	9346	0.2126	0.2491	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_c24_frp_r100_12_24h	9346	0.2753	0.29	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_c24_frp_r100_24_48h	9346	0.2503	0.2734	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_path_len_48h_km	9346	-0.0239	-0.0877	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_z_48h_m	9346	-0.0123	-0.0131	0	
+nucleo_urbano_9	HYSPLIT_1000m	h1000_dz_48h_m	9346	-0.0123	-0.0131	0	
+nucleo_urbano_9	GFAS_diario	gfas_pm2p5fire_tday_r0_100	0			390	0.1071
+nucleo_urbano_9	GFAS_diario	gfas_pm2p5fire_tday_r100_250	0			390	0.19
+nucleo_urbano_9	GFAS_diario	gfas_pm2p5fire_tday_r250_500	0			390	0.17
+nucleo_urbano_9	GFAS_diario	gfas_pm2p5fire_tday_r500_1000	0			390	0.21
+nucleo_urbano_9	GFAS_diario	gfas_pm2p5fire_tday_r0_1000	0			390	0.209
+nucleo_urbano_9	GFAS_diario	gfas_frp_mw_r0_1000	0			390	0.208
+urbano_10	FIRMS_radial	firms_frp24h_r0_100	9346	0.1339	0.1834	390	0.1598
+urbano_10	FIRMS_radial	firms_frp24h_r100_250	9346	0.1778	0.2349	390	0.2228
+urbano_10	FIRMS_radial	firms_frp24h_r250_500	9346	0.2141	0.2628	390	0.2549
+urbano_10	FIRMS_radial	firms_frp24h_r500_1000	9346	0.2182	0.2383	390	0.2709
+urbano_10	FIRMS_radial	firms_frp24h_r0_1000	9346	0.2243	0.2577	390	0.2732
+urbano_10	ERA5	era5_blh_m	9346	-0.515	-0.2765	390	-0.4178
+urbano_10	ERA5	era5_wspd_ms	9346	-0.2266	-0.2495	390	-0.1943
+urbano_10	ERA5	era5_temp_c	9346	-0.2392	0.0228	390	-0.2206
+urbano_10	ERA5	era5_sp_hpa	9346	0.1114	-0.033	390	0.2213
+urbano_10	FIUNA_met	hum_urbano9	9346	0.0761	-0.0894	390	-0.1323
+urbano_10	DINAC	dinac_wspd_ms	9346	-0.3439	-0.2682	390	-0.2939
+urbano_10	DINAC	temperature_c	9346	-0.257	0.003	390	-0.2248
+urbano_10	DINAC	dinac_prcp_1h_mm	1			0	
+urbano_10	DINAC	dinac_prcp_6h_mm	9346	-0.0208	0.0008	0	
+urbano_10	DINAC	dinac_prcp_24h_mm	9346	-0.0228	-0.0069	390	-0.0829
+urbano_10	HYSPLIT_100m	h100_c24_frp_r50	9346	0.2521	0.289	390	0.3165
+urbano_10	HYSPLIT_100m	h100_c24_frp_r100	9346	0.2478	0.2956	390	0.3084
+urbano_10	HYSPLIT_100m	h100_c24_wfrp_r100	9346	0.2369	0.2827	390	0.2873
+urbano_10	HYSPLIT_100m	h100_pm12_frp_r50	9346	0.2375	0.2701	0	
+urbano_10	HYSPLIT_100m	h100_pm12_frp_r100	9346	0.2327	0.2803	390	0.3005
+urbano_10	HYSPLIT_100m	h100_pm12_wfrp_r100	9346	0.2157	0.2637	0	
+urbano_10	HYSPLIT_100m	h100_c24_frp_r100_0_12h	9346	0.2033	0.2432	0	
+urbano_10	HYSPLIT_100m	h100_c24_frp_r100_12_24h	9346	0.2631	0.2978	0	
+urbano_10	HYSPLIT_100m	h100_c24_frp_r100_24_48h	9346	0.2235	0.2501	0	
+urbano_10	HYSPLIT_100m	h100_path_len_48h_km	9346	-0.0204	-0.0599	0	
+urbano_10	HYSPLIT_100m	h100_z_48h_m	9346	0.0749	0.0776	0	
+urbano_10	HYSPLIT_100m	h100_dz_48h_m	9346	0.0749	0.0776	0	
+urbano_10	HYSPLIT_500m	h500_c24_frp_r50	9346	0.275	0.3055	390	0.3569
+urbano_10	HYSPLIT_500m	h500_c24_frp_r100	9346	0.2797	0.3208	390	0.3534
+urbano_10	HYSPLIT_500m	h500_c24_wfrp_r100	9346	0.2662	0.3066	390	0.3239
+urbano_10	HYSPLIT_500m	h500_pm12_frp_r50	9346	0.2631	0.2946	0	
+urbano_10	HYSPLIT_500m	h500_pm12_frp_r100	9346	0.2638	0.3099	390	0.3405
+urbano_10	HYSPLIT_500m	h500_pm12_wfrp_r100	9346	0.2447	0.2899	0	
+urbano_10	HYSPLIT_500m	h500_c24_frp_r100_0_12h	9346	0.2278	0.2648	0	
+urbano_10	HYSPLIT_500m	h500_c24_frp_r100_12_24h	9346	0.304	0.3324	0	
+urbano_10	HYSPLIT_500m	h500_c24_frp_r100_24_48h	9346	0.2543	0.2801	0	
+urbano_10	HYSPLIT_500m	h500_path_len_48h_km	9346	-0.0559	-0.1224	0	
+urbano_10	HYSPLIT_500m	h500_z_48h_m	9346	0.0451	0.0382	0	
+urbano_10	HYSPLIT_500m	h500_dz_48h_m	9346	0.0451	0.0382	0	
+urbano_10	HYSPLIT_1000m	h1000_c24_frp_r50	9346	0.2654	0.2916	390	0.3475
+urbano_10	HYSPLIT_1000m	h1000_c24_frp_r100	9346	0.271	0.3048	390	0.3409
+urbano_10	HYSPLIT_1000m	h1000_c24_wfrp_r100	9346	0.2602	0.296	390	0.3177
+urbano_10	HYSPLIT_1000m	h1000_pm12_frp_r50	9346	0.264	0.2896	0	
+urbano_10	HYSPLIT_1000m	h1000_pm12_frp_r100	9346	0.2661	0.3019	390	0.3366
+urbano_10	HYSPLIT_1000m	h1000_pm12_wfrp_r100	9346	0.2485	0.2876	0	
+urbano_10	HYSPLIT_1000m	h1000_c24_frp_r100_0_12h	9346	0.2196	0.257	0	
+urbano_10	HYSPLIT_1000m	h1000_c24_frp_r100_12_24h	9346	0.2799	0.2952	0	
+urbano_10	HYSPLIT_1000m	h1000_c24_frp_r100_24_48h	9346	0.2507	0.2741	0	
+urbano_10	HYSPLIT_1000m	h1000_path_len_48h_km	9346	-0.0288	-0.0931	0	
+urbano_10	HYSPLIT_1000m	h1000_z_48h_m	9346	-0.0148	-0.0151	0	
+urbano_10	HYSPLIT_1000m	h1000_dz_48h_m	9346	-0.0148	-0.0151	0	
+urbano_10	GFAS_diario	gfas_pm2p5fire_tday_r0_100	0			390	0.1209
+urbano_10	GFAS_diario	gfas_pm2p5fire_tday_r100_250	0			390	0.2009
+urbano_10	GFAS_diario	gfas_pm2p5fire_tday_r250_500	0			390	0.1739
+urbano_10	GFAS_diario	gfas_pm2p5fire_tday_r500_1000	0			390	0.2065
+urbano_10	GFAS_diario	gfas_pm2p5fire_tday_r0_1000	0			390	0.2105
+urbano_10	GFAS_diario	gfas_frp_mw_r0_1000	0			390	0.2097
+Cerrito	FIRMS_radial	firms_frp24h_r0_100	9194	0.133	0.1492	384	0.1332
+Cerrito	FIRMS_radial	firms_frp24h_r100_250	9194	0.1915	0.2081	384	0.1885
+Cerrito	FIRMS_radial	firms_frp24h_r250_500	9194	0.2359	0.2442	384	0.2269
+Cerrito	FIRMS_radial	firms_frp24h_r500_1000	9194	0.2382	0.2212	384	0.2449
+Cerrito	FIRMS_radial	firms_frp24h_r0_1000	9194	0.249	0.2454	384	0.2513
+Cerrito	ERA5	era5_blh_m	9194	-0.51	-0.1262	384	-0.3246
+Cerrito	ERA5	era5_wspd_ms	9194	-0.1303	-0.1205	384	-0.1755
+Cerrito	ERA5	era5_temp_c	9194	-0.3148	0.013	384	-0.226
+Cerrito	ERA5	era5_sp_hpa	9194	0.0933	0.0036	384	0.2182
+Cerrito	FIUNA_met	hum_urbano9	9194	0.177	-0.0546	384	-0.0563
+Cerrito	DINAC	dinac_wspd_ms	9194	-0.2623	-0.094	384	-0.2251
+Cerrito	DINAC	temperature_c	9194	-0.323	0.0042	384	-0.224
+Cerrito	DINAC	dinac_prcp_1h_mm	1			0	
+Cerrito	DINAC	dinac_prcp_6h_mm	9194	-0.0205	0.0055	0	
+Cerrito	DINAC	dinac_prcp_24h_mm	9194	-0.0169	-0.0042	384	-0.0783
+Cerrito	HYSPLIT_100m	h100_c24_frp_r50	9194	0.2732	0.2771	384	0.3067
+Cerrito	HYSPLIT_100m	h100_c24_frp_r100	9194	0.2685	0.279	384	0.2987
+Cerrito	HYSPLIT_100m	h100_c24_wfrp_r100	9194	0.2573	0.2662	384	0.2777
+Cerrito	HYSPLIT_100m	h100_pm12_frp_r50	9194	0.2517	0.2532	0	
+Cerrito	HYSPLIT_100m	h100_pm12_frp_r100	9194	0.2465	0.2587	384	0.2831
+Cerrito	HYSPLIT_100m	h100_pm12_wfrp_r100	9194	0.2314	0.244	0	
+Cerrito	HYSPLIT_100m	h100_c24_frp_r100_0_12h	9194	0.2088	0.2099	0	
+Cerrito	HYSPLIT_100m	h100_c24_frp_r100_12_24h	9194	0.2856	0.2812	0	
+Cerrito	HYSPLIT_100m	h100_c24_frp_r100_24_48h	9194	0.2271	0.2264	0	
+Cerrito	HYSPLIT_100m	h100_path_len_48h_km	9194	0.0287	-0.016	0	
+Cerrito	HYSPLIT_100m	h100_z_48h_m	9194	0.0704	0.0678	0	
+Cerrito	HYSPLIT_100m	h100_dz_48h_m	9194	0.0704	0.0678	0	
+Cerrito	HYSPLIT_500m	h500_c24_frp_r50	9194	0.287	0.285	384	0.342
+Cerrito	HYSPLIT_500m	h500_c24_frp_r100	9194	0.2878	0.2964	384	0.3391
+Cerrito	HYSPLIT_500m	h500_c24_wfrp_r100	9194	0.2769	0.2839	384	0.3101
+Cerrito	HYSPLIT_500m	h500_pm12_frp_r50	9194	0.2727	0.2747	0	
+Cerrito	HYSPLIT_500m	h500_pm12_frp_r100	9194	0.2679	0.2836	384	0.3148
+Cerrito	HYSPLIT_500m	h500_pm12_wfrp_r100	9194	0.2535	0.2657	0	
+Cerrito	HYSPLIT_500m	h500_c24_frp_r100_0_12h	9194	0.2301	0.2341	0	
+Cerrito	HYSPLIT_500m	h500_c24_frp_r100_12_24h	9194	0.295	0.2897	0	
+Cerrito	HYSPLIT_500m	h500_c24_frp_r100_24_48h	9194	0.2554	0.2504	0	
+Cerrito	HYSPLIT_500m	h500_path_len_48h_km	9194	-0.0075	-0.0685	0	
+Cerrito	HYSPLIT_500m	h500_z_48h_m	9194	0.0444	0.0422	0	
+Cerrito	HYSPLIT_500m	h500_dz_48h_m	9194	0.0444	0.0422	0	
+Cerrito	HYSPLIT_1000m	h1000_c24_frp_r50	9194	0.2922	0.2859	384	0.3324
+Cerrito	HYSPLIT_1000m	h1000_c24_frp_r100	9194	0.2928	0.2947	384	0.3305
+Cerrito	HYSPLIT_1000m	h1000_c24_wfrp_r100	9194	0.2819	0.2842	384	0.3013
+Cerrito	HYSPLIT_1000m	h1000_pm12_frp_r50	9194	0.2818	0.2781	0	
+Cerrito	HYSPLIT_1000m	h1000_pm12_frp_r100	9194	0.2789	0.2853	384	0.3109
+Cerrito	HYSPLIT_1000m	h1000_pm12_wfrp_r100	9194	0.2643	0.2712	0	
+Cerrito	HYSPLIT_1000m	h1000_c24_frp_r100_0_12h	9194	0.2262	0.2281	0	
+Cerrito	HYSPLIT_1000m	h1000_c24_frp_r100_12_24h	9194	0.286	0.2681	0	
+Cerrito	HYSPLIT_1000m	h1000_c24_frp_r100_24_48h	9194	0.2623	0.2538	0	
+Cerrito	HYSPLIT_1000m	h1000_path_len_48h_km	9194	0.0197	-0.0337	0	
+Cerrito	HYSPLIT_1000m	h1000_z_48h_m	9194	0.0011	-0.0094	0	
+Cerrito	HYSPLIT_1000m	h1000_dz_48h_m	9194	0.0011	-0.0094	0	
+Cerrito	GFAS_diario	gfas_pm2p5fire_tday_r0_100	0			384	0.1415
+Cerrito	GFAS_diario	gfas_pm2p5fire_tday_r100_250	0			384	0.189
+Cerrito	GFAS_diario	gfas_pm2p5fire_tday_r250_500	0			384	0.1779
+Cerrito	GFAS_diario	gfas_pm2p5fire_tday_r500_1000	0			384	0.2135
+Cerrito	GFAS_diario	gfas_pm2p5fire_tday_r0_1000	0			384	0.2253
+Cerrito	GFAS_diario	gfas_frp_mw_r0_1000	0			384	0.2253

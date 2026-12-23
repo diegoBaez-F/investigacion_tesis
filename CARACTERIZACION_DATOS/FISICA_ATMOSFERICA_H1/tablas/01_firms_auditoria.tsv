@@ -1,0 +1,17 @@
+metric	value
+n_rows_raw	9428253
+n_exact_duplicates_removed	0
+n_rows_after_dedup	9428253
+n_rows_type0_vegetation	9288186
+pct_type0_vegetation	98.514
+type_counts_raw	"{""0"": 9288186, ""2"": 115385, ""3"": 21157, ""1"": 3525}"
+confidence_counts_raw	"{""n"": 7977069, ""l"": 769159, ""h"": 682025}"
+dt_min_utc	2019-01-01 03:28:00+00:00
+dt_max_utc	2025-12-31 19:01:00+00:00
+lat_min	-36.55
+lat_max	-10.16
+lon_min	-73.8
+lon_max	-43.2
+calendar_days_2019_2025	2557
+days_with_zero_detections_type0	36
+n_within_1000km_type0	4137892
