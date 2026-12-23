@@ -1,0 +1,852 @@
+[
+  {
+    "tag": "Bertrand_Petetin_CAMS_MOS",
+    "year": 2022,
+    "authors": "João Gregório, Carla Gouveia‐Caridade, P. J. S. B. Caridade",
+    "title": "Modeling PM2.5 and PM10 Using a Robust Simplified Linear Regression Machine Learning Algorithm",
+    "source": "Atmosphere",
+    "doi": "https://doi.org/10.3390/atmos13081334",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2073-4433/13/8/1334/pdf?version=1661163631"
+  },
+  {
+    "tag": "Bertrand_Petetin_CAMS_MOS",
+    "year": 2019,
+    "authors": "Massimo Stafoggia, Tom Bellander, Simone Bucci, Marina Davoli",
+    "title": "Estimation of daily PM10 and PM2.5 concentrations in Italy, 2013–2015, using a spatiotemporal land-use random-forest model",
+    "source": "Environment International",
+    "doi": "https://doi.org/10.1016/j.envint.2019.01.016",
+    "is_oa": true,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0160412018327685/pdf"
+  },
+  {
+    "tag": "Bertrand_Petetin_CAMS_MOS",
+    "year": 2020,
+    "authors": "Rochelle Schneider, Ana M. Vicedo‐Cabrera, Francesco Sera, Pierre Masselot",
+    "title": "A Satellite-Based Spatio-Temporal Machine Learning Model to Reconstruct Daily PM2.5 Concentrations across Great Britain",
+    "source": "Remote Sensing",
+    "doi": "https://doi.org/10.3390/rs12223803",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2072-4292/12/22/3803/pdf"
+  },
+  {
+    "tag": "Bertrand_Petetin_CAMS_MOS",
+    "year": 2020,
+    "authors": "Amitesh Gupta, Md. Moniruzzaman, Avinash Hande, Imán Rousta",
+    "title": "Estimation of particulate matter (PM2.5, PM10) concentration and its variation over urban sites in Bangladesh",
+    "source": "SN Applied Sciences",
+    "doi": "https://doi.org/10.1007/s42452-020-03829-1",
+    "is_oa": true,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s42452-020-03829-1.pdf"
+  },
+  {
+    "tag": "Bertrand_Petetin_CAMS_MOS",
+    "year": 2024,
+    "authors": "Giovanni Gualtieri, Lorenzo Brilli, Federico Carotenuto, Alice Cavaliere",
+    "title": "Performance Assessment of Two Low-Cost PM2.5 and PM10 Monitoring Networks in the Padana Plain (Italy)",
+    "source": "Sensors",
+    "doi": "https://doi.org/10.3390/s24123946",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.3390/s24123946"
+  },
+  {
+    "tag": "Keller_GEOS_CF_ML",
+    "year": 2021,
+    "authors": "Christoph A. Keller, Katherine Emma Knowland, B. N. Duncan, Junhua Liu",
+    "title": "Description of the NASA GEOS Composition Forecast Modeling System GEOS‐CF v1.0",
+    "source": "Journal of Advances in Modeling Earth Systems",
+    "doi": "https://doi.org/10.1029/2020ms002413",
+    "is_oa": true,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2020MS002413"
+  },
+  {
+    "tag": "Keller_GEOS_CF_ML",
+    "year": 2024,
+    "authors": "Yujin J. Oak, Daniel J. Jacob, Nicholas Balasus, Laura Hyesung Yang",
+    "title": "A bias-corrected GEMS geostationary satellite product for nitrogen dioxide using machine learning to enforce consistency with the TROPOMI satellite instrument",
+    "source": "Atmospheric measurement techniques",
+    "doi": "https://doi.org/10.5194/amt-17-5147-2024",
+    "is_oa": true,
+    "pdf_url": "https://amt.copernicus.org/articles/17/5147/2024/amt-17-5147-2024.pdf"
+  },
+  {
+    "tag": "Keller_GEOS_CF_ML",
+    "year": 2021,
+    "authors": "Md. Mokhlesur Rahman, Kamal Chandra Paul, Md. Amjad Hossain, G. G. Md. Nawaz Ali",
+    "title": "Machine Learning on the COVID-19 Pandemic, Human Mobility and Air Quality: A Review",
+    "source": "IEEE Access",
+    "doi": "https://doi.org/10.1109/access.2021.3079121",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.1109/access.2021.3079121"
+  },
+  {
+    "tag": "Keller_GEOS_CF_ML",
+    "year": 2023,
+    "authors": "Li Fang, Jianbing Jin, Arjo J. Segers, Hong Liao",
+    "title": "A gridded air quality forecast through fusing site-available machine learning predictions from RFSML v1.0 and chemical transport model results from GEOS-Chem v13.1.0 using the ensemble Kalman filter",
+    "source": "Geoscientific model development",
+    "doi": "https://doi.org/10.5194/gmd-16-4867-2023",
+    "is_oa": true,
+    "pdf_url": "https://gmd.copernicus.org/articles/16/4867/2023/gmd-16-4867-2023.pdf"
+  },
+  {
+    "tag": "Keller_GEOS_CF_ML",
+    "year": 2026,
+    "authors": "Paa Sey, Paulina Jaramillo, Albert A. Presto",
+    "title": "A Regression Framework for Spatial Downscaling of NASA GEOS-CF PM2.5 Predictions Using Satellite Observations, Spatial covariates, and Ground-Based Measurements",
+    "source": "ESS Open Archive",
+    "doi": "https://doi.org/10.22541/essoar.177039521.15492997/v1",
+    "is_oa": true,
+    "pdf_url": "https://essopenarchive.org/doi/pdf/10.22541/essoar.177039521.15492997"
+  },
+  {
+    "tag": "Ivatt_Evans_bias_ACP",
+    "year": 2021,
+    "authors": "Christoph A. Keller, Katherine Emma Knowland, B. N. Duncan, Junhua Liu",
+    "title": "Description of the NASA GEOS Composition Forecast Modeling System GEOS‐CF v1.0",
+    "source": "Journal of Advances in Modeling Earth Systems",
+    "doi": "https://doi.org/10.1029/2020ms002413",
+    "is_oa": true,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2020MS002413"
+  },
+  {
+    "tag": "Ivatt_Evans_bias_ACP",
+    "year": 2019,
+    "authors": "",
+    "title": "Comments on the manuscript",
+    "source": "Atmospheric chemistry and physics",
+    "doi": "https://doi.org/10.5194/acp-2019-753-sc1",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/acp-2019-753-sc1"
+  },
+  {
+    "tag": "Ivatt_Evans_bias_ACP",
+    "year": 2025,
+    "authors": "Kazuyuki Miyazaki, Yuliya Marchetti, James F. Montgomery, Steven Lu",
+    "title": "Identifying drivers of surface ozone bias in global chemical reanalysis with explainable machine learning",
+    "source": "Atmospheric chemistry and physics",
+    "doi": "https://doi.org/10.5194/acp-25-8507-2025",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/acp-25-8507-2025"
+  },
+  {
+    "tag": "Ivatt_Evans_bias_ACP",
+    "year": 2022,
+    "authors": "Daniel C. Anderson, Melanie B. Follette‐Cook, Sarah A. Strode, Julie M. Nicely",
+    "title": "A machine learning methodology for the generation of a parameterization of the hydroxyl radical",
+    "source": "Geoscientific model development",
+    "doi": "https://doi.org/10.5194/gmd-15-6341-2022",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/gmd-15-6341-2022"
+  },
+  {
+    "tag": "Ivatt_Evans_bias_ACP",
+    "year": 2021,
+    "authors": "Sam J. Silva, Po‐Lun Ma, Joseph Clinton Hardin, Daniel Rothenberg",
+    "title": "Physically regularized machine learning emulators of aerosol activation",
+    "source": "Geoscientific model development",
+    "doi": "https://doi.org/10.5194/gmd-14-3067-2021",
+    "is_oa": true,
+    "pdf_url": "https://gmd.copernicus.org/articles/14/3067/2021/gmd-14-3067-2021.pdf"
+  },
+  {
+    "tag": "Qiu_Kelp_Smoke_CTM_ML",
+    "year": 2024,
+    "authors": "Minghao Qiu, Makoto Kelp, Sam Heft‐Neal, Xiaomeng Jin",
+    "title": "Evaluating Chemical Transport and Machine Learning Models for Wildfire Smoke PM 2.5: Implications for Assessment of Health Impacts",
+    "source": "Environmental Science & Technology",
+    "doi": "https://doi.org/10.1021/acs.est.4c05922",
+    "is_oa": true,
+    "pdf_url": "https://eartharxiv.org/repository/object/7250/download/13860/"
+  },
+  {
+    "tag": "Qiu_Kelp_Smoke_CTM_ML",
+    "year": 2019,
+    "authors": "Jennifer Stowell, Guannan Geng, Eri Saikawa, Howard H. Chang",
+    "title": "Associations of wildfire smoke PM2.5 exposure with cardiorespiratory events in Colorado 2011–2014",
+    "source": "Environment International",
+    "doi": "https://doi.org/10.1016/j.envint.2019.105151",
+    "is_oa": true,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0160412019317404/pdf"
+  },
+  {
+    "tag": "Qiu_Kelp_Smoke_CTM_ML",
+    "year": 2023,
+    "authors": "Ellen M. Considine, Jiayuan Hao, Priyanka Nadia deSouza, Danielle Braun",
+    "title": "Evaluation of Model-Based PM2.5 Estimates for Exposure Assessment during Wildfire Smoke Episodes in the Western U.S.",
+    "source": "Environmental Science & Technology",
+    "doi": "https://doi.org/10.1021/acs.est.2c06288",
+    "is_oa": true,
+    "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10288567/pdf/nihms-1906603.pdf"
+  },
+  {
+    "tag": "Qiu_Kelp_Smoke_CTM_ML",
+    "year": 2020,
+    "authors": "Lianfa Li, Mariam Samir Girguis, Frederick Lurmann, Nathan Pavlovic",
+    "title": "Ensemble-based deep learning for estimating PM2.5 over California with multisource big data including wildfire smoke",
+    "source": "Environment International",
+    "doi": "https://doi.org/10.1016/j.envint.2020.106143",
+    "is_oa": true,
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0160412020320985/pdf"
+  },
+  {
+    "tag": "Qiu_Kelp_Smoke_CTM_ML",
+    "year": 2013,
+    "authors": "Colleen E. Reid, Michael Jerrett, Ira Bruce Tager, Maya L Petersen",
+    "title": "Spatiotemporal modeling of wildfire smoke exposure in Northern California using satellite data and chemical transport models",
+    "source": "ISEE Conference Abstracts",
+    "doi": "https://doi.org/10.1289/isee.2013.p-3-04-19",
+    "is_oa": false,
+    "pdf_url": ""
+  },
+  {
+    "tag": "Saide_Santiago_WRF_Chem",
+    "year": 2018,
+    "authors": "Patricio Pérez, Camilo Menares",
+    "title": "Forecasting of Hourly PM2.5 in South-West Zone in Santiago de Chile",
+    "source": "Aerosol and Air Quality Research",
+    "doi": "https://doi.org/10.4209/aaqr.2018.01.0029",
+    "is_oa": true,
+    "pdf_url": "https://aaqr.org/articles/aaqr-18-01-oa-0029.pdf"
+  },
+  {
+    "tag": "Saide_Santiago_WRF_Chem",
+    "year": 2021,
+    "authors": "Rodrigo Puentes, Carolina Marchant, Víctor Leiva, Jorge Figueroa-Zúñiga",
+    "title": "Predicting PM2.5 and PM10 Levels during Critical Episodes Management in Santiago, Chile, with a Bivariate Birnbaum-Saunders Log-Linear Model",
+    "source": "Mathematics",
+    "doi": "https://doi.org/10.3390/math9060645",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2227-7390/9/6/645/pdf?version=1616041022"
+  },
+  {
+    "tag": "Saide_Santiago_WRF_Chem",
+    "year": 2018,
+    "authors": "Odón R. Sánchez-Ccoyllo, Carol Ordóñez-Aquino, Ángel G. Muñoz, Alan Llacza",
+    "title": "Modeling Study of the Particulate Matter in Lima with the WRF-Chem Model: Case Study of April 2016",
+    "source": "International Journal of Applied Engineering Research",
+    "doi": "https://doi.org/10.37622/ijaer/13.11.2018.10129-10141",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.37622/ijaer/13.11.2018.10129-10141"
+  },
+  {
+    "tag": "Saide_Santiago_WRF_Chem",
+    "year": 2017,
+    "authors": "Stella Moisan, Rodrigo Herrera, Adam E. Clements",
+    "title": "A Dynamic Multiple Equation Approach for Forecasting PM2.5 Pollution in Santiago, Chile",
+    "source": "RePEc: Research Papers in Economics",
+    "doi": "",
+    "is_oa": true,
+    "pdf_url": "http://www.ncer.edu.au/papers/documents/WP117.pdf"
+  },
+  {
+    "tag": "Saide_Santiago_WRF_Chem",
+    "year": 2018,
+    "authors": "Gonzalo Yáñez‐Morroni, Jorge Gironás, Marta Caneo, Rodrigo Delgado",
+    "title": "Using the Weather Research and Forecasting (WRF) Model for Precipitation Forecasting in an Andean Region with Complex Topography",
+    "source": "Atmosphere",
+    "doi": "https://doi.org/10.3390/atmos9080304",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2073-4433/9/8/304/pdf?version=1533203349"
+  },
+  {
+    "tag": "Saide_Santiago_DA_2016",
+    "year": 2018,
+    "authors": "Odón R. Sánchez-Ccoyllo, Carol Ordóñez-Aquino, Ángel G. Muñoz, Alan Llacza",
+    "title": "Modeling Study of the Particulate Matter in Lima with the WRF-Chem Model: Case Study of April 2016",
+    "source": "International Journal of Applied Engineering Research",
+    "doi": "https://doi.org/10.37622/ijaer/13.11.2018.10129-10141",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.37622/ijaer/13.11.2018.10129-10141"
+  },
+  {
+    "tag": "Saide_Santiago_DA_2016",
+    "year": 2020,
+    "authors": "Xiang Yan, Lihui Lv, Wenxuan Chai, Tianshu Zhang",
+    "title": "Using Lidar technology to assess regional air pollution and improve estimates of PM2.5 transport in the North China Plain",
+    "source": "Environmental Research Letters",
+    "doi": "https://doi.org/10.1088/1748-9326/ab9cfd",
+    "is_oa": true,
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1748-9326/ab9cfd/pdf"
+  },
+  {
+    "tag": "Saide_Santiago_DA_2016",
+    "year": 2018,
+    "authors": "Gonzalo Yáñez‐Morroni, Jorge Gironás, Marta Caneo, Rodrigo Delgado",
+    "title": "Using the Weather Research and Forecasting (WRF) Model for Precipitation Forecasting in an Andean Region with Complex Topography",
+    "source": "Atmosphere",
+    "doi": "https://doi.org/10.3390/atmos9080304",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2073-4433/9/8/304/pdf?version=1533203349"
+  },
+  {
+    "tag": "Saide_Santiago_DA_2016",
+    "year": 2023,
+    "authors": "Jintao Gong, Lei Ding, Yingyu Lu, Qiong Zhang",
+    "title": "Scientometric and multidimensional contents analysis of PM2.5 concentration prediction",
+    "source": "Heliyon",
+    "doi": "https://doi.org/10.1016/j.heliyon.2023.e14526",
+    "is_oa": true,
+    "pdf_url": "https://www.cell.com/article/S2405844023017334/pdf"
+  },
+  {
+    "tag": "Saide_Santiago_DA_2016",
+    "year": 2013,
+    "authors": "Pablo Saide Peralta",
+    "title": "Aerosol predictions and their links to weather forecasts through online interactive atmospheric modeling and data assimilation",
+    "source": "",
+    "doi": "https://doi.org/10.17077/etd.b2y7d1bt",
+    "is_oa": true,
+    "pdf_url": "https://iro.uiowa.edu/view/delivery/01IOWA_INST/12730651440002771/13730831470002771"
+  },
+  {
+    "tag": "Lopez_Restrepo_Aburra",
+    "year": 2023,
+    "authors": "Jhon Edinson Hinestroza-Ramirez, Santiago López-Restrepo, Andrés Yarce Botero, Arjo J. Segers",
+    "title": "Improving Air Pollution Modelling in Complex Terrain with a Coupled WRF–LOTOS–EUROS Approach: A Case Study in Aburrá Valley, Colombia",
+    "source": "Atmosphere",
+    "doi": "https://doi.org/10.3390/atmos14040738",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2073-4433/14/4/738/pdf?version=1681953771"
+  },
+  {
+    "tag": "Lopez_Restrepo_Aburra",
+    "year": 2020,
+    "authors": "Santiago López-Restrepo, Andrés Yarce Botero, Nicolás Pinel, Olga Lucía Quintero Montoya",
+    "title": "Forecasting PM10 and PM2.5 in the Aburrá Valley (Medellín, Colombia) via EnKF based data assimilation",
+    "source": "Atmospheric Environment",
+    "doi": "https://doi.org/10.1016/j.atmosenv.2020.117507",
+    "is_oa": true,
+    "pdf_url": "https://repository.eafit.edu.co/bitstreams/7e3605f9-3153-4845-b744-62e6da4409ae/download"
+  },
+  {
+    "tag": "Lopez_Restrepo_Aburra",
+    "year": 2021,
+    "authors": "Santiago López-Restrepo, Andrés Yarce Botero, Nicolás Pinel, Olga Lucía Quintero Montoya",
+    "title": "Urban Air Quality Modeling Using Low-Cost Sensor Network and Data Assimilation in the Aburrá Valley, Colombia",
+    "source": "Atmosphere",
+    "doi": "https://doi.org/10.3390/atmos12010091",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2073-4433/12/1/91/pdf?version=1610608303"
+  },
+  {
+    "tag": "Lopez_Restrepo_Aburra",
+    "year": 2020,
+    "authors": "Santiago López-Restrepo, Andrés Yarce Botero, Nicolás Pinel, Olga Lucía Quintero Montoya",
+    "title": "Urban Air Quality Modeling Using Low-Cost Sensor Network and Data Assimilation in the Aburra Valley, Colombia",
+    "source": "EarthArXiv (California Digital Library)",
+    "doi": "https://doi.org/10.31223/x53884",
+    "is_oa": true,
+    "pdf_url": "https://eartharxiv.org/repository/object/1774/download/3767/"
+  },
+  {
+    "tag": "Lopez_Restrepo_Aburra",
+    "year": 2023,
+    "authors": "Andrés Yarce Botero, Santiago López-Restrepo, Juan Sebastián Rodríguez, Diego Valle",
+    "title": "Design and Implementation of a Low-Cost Air Quality Network for the Aburra Valley Surrounding Mountains",
+    "source": "Pollutants",
+    "doi": "https://doi.org/10.3390/pollutants3010012",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2673-4672/3/1/12/pdf?version=1677729476"
+  },
+  {
+    "tag": "Diaz_Robles_Santiago_2026",
+    "year": 2026,
+    "authors": "Luis A. Díaz‐Robles, Marcelo Oyaneder, Julio López, Ariel Meza",
+    "title": "Evaluating and Optimizing Air Quality Forecasting for Critical Particulate Matter Episodes in the Santiago Metropolitan Region, Chile",
+    "source": "Sustainability",
+    "doi": "https://doi.org/10.3390/su18083652",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2071-1050/18/8/3652/pdf?version=1775635908"
+  },
+  {
+    "tag": "Diaz_Robles_Santiago_2026",
+    "year": 2021,
+    "authors": "Chardin Hoyos Cordova, Manuel Niño Lopez Portocarrero, Rodrigo Salas, Romina Torres",
+    "title": "Air quality assessment and pollution forecasting using artificial neural networks in Metropolitan Lima-Peru",
+    "source": "Scientific Reports",
+    "doi": "https://doi.org/10.1038/s41598-021-03650-9",
+    "is_oa": true,
+    "pdf_url": "https://www.nature.com/articles/s41598-021-03650-9.pdf"
+  },
+  {
+    "tag": "Diaz_Robles_Santiago_2026",
+    "year": 2025,
+    "authors": "Andrés M. Vélez-Pereira, Nicole Núñez-Magaña, Danay Barreau, Karim Bremer",
+    "title": "Simplifying Air Quality Forecasting: Logistic Regression for Predicting Particulate Matter in Chile",
+    "source": "Atmosphere",
+    "doi": "https://doi.org/10.3390/atmos16121377",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2073-4433/16/12/1377/pdf?version=1764939810"
+  },
+  {
+    "tag": "Diaz_Robles_Santiago_2026",
+    "year": 2008,
+    "authors": "Patricio Pérez",
+    "title": "Air quality forecasting in a large city",
+    "source": "WIT transactions on ecology and the environment",
+    "doi": "https://doi.org/10.2495/air080031",
+    "is_oa": true,
+    "pdf_url": "https://www.witpress.com/Secure/elibrary/papers/AIR08/AIR08003FU1.pdf"
+  },
+  {
+    "tag": "Diaz_Robles_Santiago_2026",
+    "year": 2021,
+    "authors": "Rodrigo Puentes, Carolina Marchant, Víctor Leiva, Jorge Figueroa-Zúñiga",
+    "title": "Predicting PM2.5 and PM10 Levels during Critical Episodes Management in Santiago, Chile, with a Bivariate Birnbaum-Saunders Log-Linear Model",
+    "source": "Mathematics",
+    "doi": "https://doi.org/10.3390/math9060645",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2227-7390/9/6/645/pdf?version=1616041022"
+  },
+  {
+    "tag": "Bocquet_2015_DA_ACP",
+    "year": 2015,
+    "authors": "Marc Bocquet, Hendrik Elbern, Henk J. Eskes, Marcus Hirtl",
+    "title": "Data assimilation in atmospheric chemistry models: current status and future prospects for coupled chemistry meteorology models",
+    "source": "Atmospheric chemistry and physics",
+    "doi": "https://doi.org/10.5194/acp-15-5325-2015",
+    "is_oa": true,
+    "pdf_url": "https://acp.copernicus.org/articles/15/5325/2015/acp-15-5325-2015.pdf"
+  },
+  {
+    "tag": "Bocquet_2015_DA_ACP",
+    "year": 2016,
+    "authors": "Alexey V. Penenko, Pavel N. Antokhin",
+    "title": "Numerical study of variational data assimilation algorithms based on decomposition methods in atmospheric chemistry models",
+    "source": "IOP Conference Series Earth and Environmental Science",
+    "doi": "https://doi.org/10.1088/1755-1315/48/1/012021",
+    "is_oa": true,
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1755-1315/48/1/012021/pdf"
+  },
+  {
+    "tag": "Bocquet_2015_DA_ACP",
+    "year": 2014,
+    "authors": "Alexander A. Baklanov, K. Heinke Schlünzen, P. Suppan, Jose Maria Baldasano",
+    "title": "Online coupled regional meteorology chemistry models in Europe: current status and prospects",
+    "source": "Atmospheric chemistry and physics",
+    "doi": "https://doi.org/10.5194/acp-14-317-2014",
+    "is_oa": true,
+    "pdf_url": "https://acp.copernicus.org/articles/14/317/2014/acp-14-317-2014.pdf"
+  },
+  {
+    "tag": "Bocquet_2015_DA_ACP",
+    "year": 2019,
+    "authors": "Mikhail A. Sofiev",
+    "title": "On possibilities of assimilation of near-real-time pollen data by atmospheric composition models",
+    "source": "Aerobiologia",
+    "doi": "https://doi.org/10.1007/s10453-019-09583-1",
+    "is_oa": true,
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10453-019-09583-1.pdf"
+  },
+  {
+    "tag": "Bocquet_2015_DA_ACP",
+    "year": 2022,
+    "authors": "Seyyedsina Voshtani",
+    "title": "Atmospheric Methane Data Assimilation in the CMAQ Air Quality Model",
+    "source": "Carleton University's Institutional Repository (MacOdrum Library, Carleton University)",
+    "doi": "https://doi.org/10.22215/etd/2022-15313",
+    "is_oa": true,
+    "pdf_url": "https://repository.library.carleton.ca/downloads/v979v4181"
+  },
+  {
+    "tag": "Inness_2019_CAMS_ACP",
+    "year": 2019,
+    "authors": "Antje Inness, Melanie Ades, Anna Agustí‐Panareda, Jérôme Barré",
+    "title": "The CAMS reanalysis of atmospheric composition",
+    "source": "Atmospheric chemistry and physics",
+    "doi": "https://doi.org/10.5194/acp-19-3515-2019",
+    "is_oa": true,
+    "pdf_url": "https://acp.copernicus.org/articles/19/3515/2019/acp-19-3515-2019.pdf"
+  },
+  {
+    "tag": "Inness_2019_CAMS_ACP",
+    "year": 2019,
+    "authors": "",
+    "title": "Review of “The CAMS reanalysis of atmospheric composition”",
+    "source": "Atmospheric chemistry and physics",
+    "doi": "https://doi.org/10.5194/acp-2018-1078-rc2",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/acp-2018-1078-rc2"
+  },
+  {
+    "tag": "Inness_2019_CAMS_ACP",
+    "year": 2025,
+    "authors": "Johannes Flemming, Antje Inness, Melanie Ades, Enza Di Tomaso",
+    "title": "Towards the next CAMS reanalysis of atmospheric composition",
+    "source": "EGU General Assembly Conference Abstracts",
+    "doi": "https://doi.org/10.5194/egusphere-egu25-12348",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/egusphere-egu25-12348"
+  },
+  {
+    "tag": "Inness_2019_CAMS_ACP",
+    "year": 2018,
+    "authors": "Antje Inness, Melanie Ades, Anna Agustí‐Panareda, Jérôme Barré",
+    "title": "Supplementary material to \"The CAMS reanalysis of atmospheric composition\"",
+    "source": "",
+    "doi": "https://doi.org/10.5194/acp-2018-1078-supplement",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/acp-2018-1078-supplement"
+  },
+  {
+    "tag": "Inness_2019_CAMS_ACP",
+    "year": 2018,
+    "authors": "",
+    "title": "Anonymous review of \"CAMS reanalysis of Atmospheric Composition\" by Inness et al.",
+    "source": "Atmospheric chemistry and physics",
+    "doi": "https://doi.org/10.5194/acp-2018-1078-rc1",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/acp-2018-1078-rc1"
+  },
+  {
+    "tag": "FastCTM_Lyu_2025",
+    "year": 2025,
+    "authors": "Baolei Lyu, Ran Huang, Xinlu Wang, Weiguo Wang",
+    "title": "FastCTM (v1.0): Atmospheric chemical transport modelling with a principle-informed neural network for air quality simulations",
+    "source": "Geoscientific model development",
+    "doi": "https://doi.org/10.5194/gmd-18-6295-2025",
+    "is_oa": true,
+    "pdf_url": "https://gmd.copernicus.org/articles/18/6295/2025/gmd-18-6295-2025.pdf"
+  },
+  {
+    "tag": "FastCTM_Lyu_2025",
+    "year": 2024,
+    "authors": "Baolei Lyu, Ran Huang, Xinlu Wang, Weiguo Wang",
+    "title": "Supplementary material to \"FastCTM (v1.0): Atmospheric chemical transport modelling with a principle-informed neural network for air quality simulations\"",
+    "source": "",
+    "doi": "https://doi.org/10.5194/gmd-2024-198-supplement",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/gmd-2024-198-supplement"
+  },
+  {
+    "tag": "FastCTM_Lyu_2025",
+    "year": 2025,
+    "authors": "",
+    "title": "Comment on gmd-2024-198",
+    "source": "Geoscientific model development",
+    "doi": "https://doi.org/10.5194/gmd-2024-198-rc2",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/gmd-2024-198-rc2"
+  },
+  {
+    "tag": "FastCTM_Lyu_2025",
+    "year": 2026,
+    "authors": "Jens E. d’Hondt, Hervé Petetin, Carlos Pérez García‐Pando, Oriol Jorba",
+    "title": "Neural downscaling of air-quality simulations requires structural correction before spatial refinement",
+    "source": "Research Square",
+    "doi": "https://doi.org/10.21203/rs.3.rs-10627504/v1",
+    "is_oa": true,
+    "pdf_url": "https://www.researchsquare.com/article/rs-10627504/latest.pdf"
+  },
+  {
+    "tag": "FastCTM_Lyu_2025",
+    "year": 2026,
+    "authors": "Yuqing Dai, Juncheng Qian, Jian Zhong, Xiaoming Cai",
+    "title": "Recent progress, bottlenecks, and outlook of multiscale air quality modelling: a review",
+    "source": "Atmospheric Environment X",
+    "doi": "https://doi.org/10.1016/j.aeaoa.2026.100435",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.1016/j.aeaoa.2026.100435"
+  },
+  {
+    "tag": "Sturm_Wexler_conserving",
+    "year": 2020,
+    "authors": "Patrick Obin Sturm, Anthony S. Wexler",
+    "title": "A mass- and energy-conserving framework for using machine learning to speed computations: a photochemistry example",
+    "source": "Geoscientific model development",
+    "doi": "https://doi.org/10.5194/gmd-13-4435-2020",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/gmd-13-4435-2020"
+  },
+  {
+    "tag": "Sturm_Wexler_conserving",
+    "year": 2025,
+    "authors": "Sebastian H. M. Hickman, Makoto Kelp, Paul Thomas Griffiths, Kelsey Doerksen",
+    "title": "Applications of Machine Learning and Artificial Intelligence in Tropospheric Ozone Research",
+    "source": "Geoscientific model development",
+    "doi": "https://doi.org/10.5194/gmd-18-8777-2025",
+    "is_oa": true,
+    "pdf_url": "https://gmd.copernicus.org/articles/18/8777/2025/gmd-18-8777-2025.pdf"
+  },
+  {
+    "tag": "Sturm_Wexler_conserving",
+    "year": 2025,
+    "authors": "Tim Kircher, Martin Votsmeier",
+    "title": "Machine Learning Surrogate Models for Mechanistic Kinetics: Embedding Atom Balance and Positivity",
+    "source": "The Journal of Physical Chemistry Letters",
+    "doi": "https://doi.org/10.1021/acs.jpclett.5c00602",
+    "is_oa": true,
+    "pdf_url": "https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/67bf7d1f6dde43c9089df29c/original/machine-learning-surrogate-models-for-mechanistic-kinetics-embedding-atom-balance-and-positivity.pdf"
+  },
+  {
+    "tag": "Sturm_Wexler_conserving",
+    "year": 2023,
+    "authors": "Patrick Obin Sturm, Astrid Manders, Ruud H. H. Janssen, Arjo J. Segers",
+    "title": "Advecting Superspecies: Efficiently Modeling Transport of Organic Aerosol With a Mass‐Conserving Dimensionality Reduction Method",
+    "source": "Journal of Advances in Modeling Earth Systems",
+    "doi": "https://doi.org/10.1029/2022ms003235",
+    "is_oa": true,
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2022MS003235"
+  },
+  {
+    "tag": "Sturm_Wexler_conserving",
+    "year": 2026,
+    "authors": "Egberto Selerio",
+    "title": "Physically Constrained Machine Learning Surrogates of Activated Sludge Systems for Process Optimization Dissertation",
+    "source": "SSRN Electronic Journal",
+    "doi": "https://doi.org/10.2139/ssrn.7583218",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.2139/ssrn.7583218"
+  },
+  {
+    "tag": "Kelp_neural_chemistry",
+    "year": 2026,
+    "authors": "Zhi-Song Liu, Wenqing Peng, Ammar Kheder, Risto Makkonen",
+    "title": "An actively trained neural operator for near-explicit atmospheric chemistry",
+    "source": "arXiv",
+    "doi": "https://doi.org/10.48550/arxiv.2610.33771",
+    "is_oa": true,
+    "pdf_url": "https://arxiv.org/pdf/2610.33771"
+  },
+  {
+    "tag": "Kelp_neural_chemistry",
+    "year": 2026,
+    "authors": "Jason Y. Hu, Iván Gonzalo Higuera-Mendieta, Patrick Obin Sturm, Makoto Kelp",
+    "title": "Toward Mechanistic Interpretability of an AI Foundation Model Fine-Tuned for Atmospheric Chemistry",
+    "source": "arXiv",
+    "doi": "https://doi.org/10.48550/arxiv.2607.20778",
+    "is_oa": true,
+    "pdf_url": "https://arxiv.org/pdf/2607.20778"
+  },
+  {
+    "tag": "Kelp_neural_chemistry",
+    "year": 2026,
+    "authors": "James Weber, Makoto Kelp",
+    "title": "Atmospheric Chemistry-Climate Modeling with an AI Foundation Model",
+    "source": "arXiv",
+    "doi": "https://doi.org/10.48550/arxiv.2610.22555",
+    "is_oa": true,
+    "pdf_url": "https://arxiv.org/pdf/2610.22555"
+  },
+  {
+    "tag": "Kelp_neural_chemistry",
+    "year": 2026,
+    "authors": "Eliot J. Kim, Eric John Mei, Peter D. Ivatt, Lee T. Murray",
+    "title": "Enabling joint chemical and meteorological data assimilation with an atmospheric foundation model",
+    "source": "arXiv",
+    "doi": "https://doi.org/10.48550/arxiv.2611.24020",
+    "is_oa": true,
+    "pdf_url": "https://arxiv.org/pdf/2611.24020"
+  },
+  {
+    "tag": "Kelp_neural_chemistry",
+    "year": 2026,
+    "authors": "Pranay M. Mahendrakar",
+    "title": "A Right Response Is Not a Learned Law: What Perturbation, Constraint and Interpretability Tests Show About Whether Data-Driven Atmospheric Models Learn Chemistry and Dynamics, Why a Constraint Must Be Expressible Before It Can Be Missed, and the Evidence a Composition Forecast Owes",
+    "source": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi": "https://doi.org/10.5281/zenodo.24036458",
+    "is_oa": true,
+    "pdf_url": "https://zenodo.org/records/24036459/files/a-right-response-is-not-a-learned-law.pdf"
+  },
+  {
+    "tag": "Aurora_Bodnar",
+    "year": 2025,
+    "authors": "Cristian Bodnar, Wessel P. Bruinsma, Ana Lučić, Megan J. Stanley",
+    "title": "A foundation model for the Earth system",
+    "source": "Nature",
+    "doi": "https://doi.org/10.1038/s41586-025-09005-y",
+    "is_oa": true,
+    "pdf_url": "https://www.nature.com/articles/s41586-025-09005-y.pdf"
+  },
+  {
+    "tag": "Aurora_Bodnar",
+    "year": 2026,
+    "authors": "Delin Li, Zhiqiang Chen, Gang Huang, Jianjun Xu",
+    "title": "Global and regional performance of the aurora foundation model for surface PM 2.5 prediction",
+    "source": "Environmental Research Letters",
+    "doi": "https://doi.org/10.1088/1748-9326/ae90c2",
+    "is_oa": true,
+    "pdf_url": "https://iopscience.iop.org/article/10.1088/1748-9326/ae90c2/pdf"
+  },
+  {
+    "tag": "Aurora_Bodnar",
+    "year": 2024,
+    "authors": "Fanny Lehmann, Simon Adamov, Torsten Hoefler, Siddhartha Mishra",
+    "title": "Frugal extension of Aurora foundation model for land-surface hydrology",
+    "source": "ESS Open Archive",
+    "doi": "https://doi.org/10.22541/essoar.173482116.69681294/v2",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.22541/essoar.173482116.69681294/v2"
+  },
+  {
+    "tag": "Aurora_Bodnar",
+    "year": 2026,
+    "authors": "Xiao Xiang Zhu, Zhitong Xiong, Yi Tong Wang, Adam J. Stewart",
+    "title": "On the foundations of Earth foundation models",
+    "source": "Communications Earth & Environment",
+    "doi": "https://doi.org/10.1038/s43247-025-03127-x",
+    "is_oa": true,
+    "pdf_url": "https://www.nature.com/articles/s43247-025-03127-x_reference.pdf"
+  },
+  {
+    "tag": "Aurora_Bodnar",
+    "year": 2024,
+    "authors": "Johannes Schmude, Sujit Roy, Will Trojak, Johannes Jakubik",
+    "title": "Prithvi WxC: Foundation Model for Weather and Climate",
+    "source": "arXiv",
+    "doi": "https://doi.org/10.48550/arxiv.2409.13598",
+    "is_oa": true,
+    "pdf_url": "https://arxiv.org/pdf/2409.13598"
+  },
+  {
+    "tag": "Trajectory_ML_PM25_OA",
+    "year": 2025,
+    "authors": "Qiang Zhang, Yuexuanzi Wang, Qingyang Xiao, Guannan Geng",
+    "title": "Long-range PM2.5 pollution and health impacts from the 2023 Canadian wildfires",
+    "source": "Nature",
+    "doi": "https://doi.org/10.1038/s41586-025-09482-1",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.1038/s41586-025-09482-1"
+  },
+  {
+    "tag": "Trajectory_ML_PM25_OA",
+    "year": 2025,
+    "authors": "Marissa L. Childs, Mariana Martins, Andrew J. Wilson, Minghao Qiu",
+    "title": "Growing wildfire-derived PM2.5 across the contiguous U.S. and implications for air quality regulation",
+    "source": "EarthArXiv (California Digital Library)",
+    "doi": "https://doi.org/10.31223/x57h95",
+    "is_oa": true,
+    "pdf_url": "https://eartharxiv.org/repository/object/8187/download/15380/"
+  },
+  {
+    "tag": "Trajectory_ML_PM25_OA",
+    "year": 2021,
+    "authors": "Daniel L. Donaldson, David Piper, Dilan Jayaweera",
+    "title": "Temporal Solar Photovoltaic Generation Capacity Reduction From Wildfire Smoke",
+    "source": "IEEE Access",
+    "doi": "https://doi.org/10.1109/access.2021.3084528",
+    "is_oa": true,
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09442713.pdf"
+  },
+  {
+    "tag": "Trajectory_ML_PM25_OA",
+    "year": 2026,
+    "authors": "Hendro Pratama Saragih, Imas Sukaesih Sitanggang, Hendra Rahmawan",
+    "title": "Analysis of PM2.5 pollutant sources in Jakarta using deep learning models and back trajectory approach",
+    "source": "Indonesian Journal of Electrical Engineering and Computer Science",
+    "doi": "https://doi.org/10.11591/ijeecs.v43.i1.pp325-334",
+    "is_oa": true,
+    "pdf_url": "https://ijeecs.iaescore.com/index.php/IJEECS/article/download/45701/20113"
+  },
+  {
+    "tag": "Trajectory_ML_PM25_OA",
+    "year": 2021,
+    "authors": "Wei‐Ting Hung",
+    "title": "The impacts of transported wildfire smoke aerosol on surface air quality in New York State",
+    "source": "Scholars Archive - University at Albany (University at Albany, State University of New York)",
+    "doi": "https://doi.org/10.54014/19y8-683n",
+    "is_oa": true,
+    "pdf_url": "https://scholarsarchive.library.albany.edu/cgi/viewcontent.cgi?article=3710&context=legacy-etd"
+  },
+  {
+    "tag": "SouthAmerica_CTM_ML_PM25",
+    "year": 2022,
+    "authors": "Paula Soledad Castesana, Melisa Díaz Resquin, Nicolás Huneeus, Salvador Enrique Puliafito",
+    "title": "PAPILA dataset: a regional emission inventory of reactive gases for South America based on the combination of local and global information",
+    "source": "Earth system science data",
+    "doi": "https://doi.org/10.5194/essd-14-271-2022",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.5194/essd-14-271-2022"
+  },
+  {
+    "tag": "SouthAmerica_CTM_ML_PM25",
+    "year": 2012,
+    "authors": "Alberto F. Cavallo",
+    "title": "Online and official price indexes: Measuring Argentina's inflation",
+    "source": "Journal of Monetary Economics",
+    "doi": "https://doi.org/10.1016/j.jmoneco.2012.10.002",
+    "is_oa": true,
+    "pdf_url": "https://doi.org/10.2139/ssrn.1906704"
+  },
+  {
+    "tag": "SouthAmerica_CTM_ML_PM25",
+    "year": 2015,
+    "authors": "Hernán L. Cofré, Corina González-Weil, Claudia Vergara, David Santibáñez",
+    "title": "Science Teacher Education in South America: The Case of Argentina, Colombia and Chile",
+    "source": "Journal of Science Teacher Education",
+    "doi": "https://doi.org/10.1007/s10972-015-9420-9",
+    "is_oa": true,
+    "pdf_url": "http://hdl.handle.net/11336/51276"
+  },
+  {
+    "tag": "SouthAmerica_CTM_ML_PM25",
+    "year": 1992,
+    "authors": "Abraham F. Lowenthal, Ruth Berins Collier, David Collier",
+    "title": "Shaping the Political Arena: Critical Junctures, the Labor Movement and Regime Dynamics in Latin America",
+    "source": "Foreign Affairs",
+    "doi": "https://doi.org/10.2307/20045174",
+    "is_oa": true,
+    "pdf_url": "https://escholarship.org/content/qt8qr1z7gc/qt8qr1z7gc.pdf?t=ok8l28"
+  },
+  {
+    "tag": "SouthAmerica_CTM_ML_PM25",
+    "year": 2007,
+    "authors": "Darío Milesi, Virginia Moori Koenig, Verónica Robert, Gabriel Yoguel",
+    "title": "Desarrollo de ventajas competitivas: Pymes exportadoras exitosas en Argentina, Chile y Colombia",
+    "source": "Revista de la CEPAL",
+    "doi": "https://doi.org/10.18356/3caffc4c-es",
+    "is_oa": true,
+    "pdf_url": "https://repositorio.cepal.org/bitstreams/e2b74cc5-7868-46fa-ac7a-a9d62b1918c2/download"
+  },
+  {
+    "tag": "PINN_air_pollution_dispersion",
+    "year": 2021,
+    "authors": "Camille Viatte, Jean‐Eudes Petit, Shoma Yamanouchi, Martin Van Damme",
+    "title": "Ammonia and PM2.5 Air Pollution in Paris during the 2020 COVID Lockdown",
+    "source": "Atmosphere",
+    "doi": "https://doi.org/10.3390/atmos12020160",
+    "is_oa": true,
+    "pdf_url": "https://www.mdpi.com/2073-4433/12/2/160/pdf?version=1611735228"
+  },
+  {
+    "tag": "PINN_air_pollution_dispersion",
+    "year": 2024,
+    "authors": "Vidyut Singhai",
+    "title": "Deep Neural Networks for Air Pollution Forecasting",
+    "source": "International Journal of Intelligent Systems and Applications in Engineering",
+    "doi": "",
+    "is_oa": true,
+    "pdf_url": "https://ijisae.org/index.php/IJISAE/article/download/7255/6223"
+  },
+  {
+    "tag": "PINN_air_pollution_dispersion",
+    "year": 2024,
+    "authors": "Kethmi Hirushini Hettige, Jiahao Ji, Shili Xiang, Cheng Long",
+    "title": "AirPhyNet: Harnessing Physics-Guided Neural Networks for Air Quality Prediction",
+    "source": "International Conference on Learning Representations",
+    "doi": "https://doi.org/10.48550/arxiv.2402.03784",
+    "is_oa": true,
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/c52cfe4455c441c691663a2ff5b0b2b1-Paper-Conference.pdf"
+  },
+  {
+    "tag": "PINN_air_pollution_dispersion",
+    "year": 2026,
+    "authors": "Rijul Dimri, Yunsoo Choi, Deveshwar Singh, Jincheol Park",
+    "title": "TransNet: a transport-informed graph neural network for forecasting PM2.5 concentrations across South Korea",
+    "source": "npj Clean Air",
+    "doi": "https://doi.org/10.1038/s44407-026-00052-x",
+    "is_oa": true,
+    "pdf_url": "https://www.nature.com/articles/s44407-026-00052-x.pdf"
+  },
+  {
+    "tag": "PINN_air_pollution_dispersion",
+    "year": 2017,
+    "authors": "Christopher W. Tessum, Jason Hill, Julian  D. Marshall",
+    "title": "InMAP: A model for air pollution interventions",
+    "source": "PLoS ONE",
+    "doi": "https://doi.org/10.1371/journal.pone.0176131",
+    "is_oa": true,
+    "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0176131&type=printable"
+  }
+]

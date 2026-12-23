@@ -1,0 +1,30 @@
+[
+  [
+    "Petetin_MOS_ACP",
+    "10.5194/acp-22-11603-2022",
+    2022,
+    "Model output statistics (MOS) applied  to Copernicus Atmospheric Monitoring Service  (CAMS) O\n                    <sub>3</sub>\n                    forecasts: trade-offs between  continuous and categorical skill scores",
+    "https://acp.copernicus.org/articles/22/11603/2022/acp-22-11603-2022.pdf"
+  ],
+  [
+    "Saide_Santiago_ACP",
+    "10.5194/acp-18-16863-2018",
+    2018,
+    "Impacts of physical parameterization on prediction of ethane concentrations for oil and gas emissions in WRF-Chem",
+    "https://acp.copernicus.org/articles/18/16863/2018/acp-18-16863-2018.pdf"
+  ],
+  [
+    "Saide_Santiago_ACP",
+    "10.5194/acp-18-15125-2018",
+    2018,
+    "Diurnal variation of aerosol optical depth and PM\n                    <sub>2.5</sub>\n                    in South Korea: a synthesis from AERONET, satellite (GOCI), KORUS-AQ observation, and the WRF-Chem model",
+    "https://acp.copernicus.org/articles/18/15125/2018/acp-18-15125-2018.pdf"
+  ],
+  [
+    "Kelp_Chem_Solver",
+    "10.5194/acp-24-8607-2024",
+    2024,
+    "Intercomparison of GEOS-Chem and CAM-chem tropospheric oxidant chemistry within the Community Earth System Model version 2 (CESM2)",
+    "https://acp.copernicus.org/articles/24/8607/2024/acp-24-8607-2024.pdf"
+  ]
+]

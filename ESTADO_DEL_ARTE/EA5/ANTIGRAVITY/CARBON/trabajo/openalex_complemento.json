@@ -1,0 +1,217 @@
+[
+  {
+    "label": "Bertrand_Petetin_PM_ACP",
+    "year": 2023,
+    "doi": "https://doi.org/10.5194/acp-23-5317-2023",
+    "title": "Technical note: Improving the European air quality forecast of the Copernicus Atmosphere Monitoring Service using machine learning techniques",
+    "oa": "https://acp.copernicus.org/articles/23/5317/2023/acp-23-5317-2023.pdf",
+    "locs": [
+      "https://acp.copernicus.org/articles/23/5317/2023/acp-23-5317-2023.pdf",
+      "https://ineris.hal.science/ineris-04161233v1/file/2023-068.pdf"
+    ]
+  },
+  {
+    "label": "Bertrand_Petetin_PM_ACP",
+    "year": 2021,
+    "doi": "https://doi.org/10.1109/access.2021.3079121",
+    "title": "Machine Learning on the COVID-19 Pandemic, Human Mobility and Air Quality: A Review",
+    "oa": "https://doi.org/10.1109/access.2021.3079121",
+    "locs": [
+      "https://arxiv.org/pdf/2104.04059"
+    ]
+  },
+  {
+    "label": "Bertrand_Petetin_PM_ACP",
+    "year": 2025,
+    "doi": "https://doi.org/10.2478/oszn-2025-0018",
+    "title": "Improving Deterministic Air Quality Forecasts Using Supervised Machine Learning: A Feasibility Study",
+    "oa": "https://reference-global.com/download/article/10.2478/oszn-2025-0018.pdf",
+    "locs": [
+      "https://reference-global.com/download/article/10.2478/oszn-2025-0018.pdf"
+    ]
+  },
+  {
+    "label": "Bertrand_Petetin_PM_ACP",
+    "year": 2025,
+    "doi": "https://doi.org/10.3390/atmos16101154",
+    "title": "Explainable Artificial Intelligence and Machine Learning for Air Pollution Risk Assessment and Respiratory Health Outcomes: A Systematic Review",
+    "oa": "https://www.mdpi.com/2073-4433/16/10/1154/pdf?version=1759314116",
+    "locs": [
+      "https://www.mdpi.com/2073-4433/16/10/1154/pdf?version=1759314116"
+    ]
+  },
+  {
+    "label": "Bertrand_Petetin_PM_ACP",
+    "year": 2026,
+    "doi": "https://doi.org/10.1021/acs.est.5c15772",
+    "title": "Quantifying Multi-pollutant Co-exposure via Deep Learning-Based Simultaneous Prediction Using Geostationary Satellite Data",
+    "oa": "https://pubs.acs.org/doi/pdf/10.1021/acs.est.5c15772?ref=article_openPDF",
+    "locs": [
+      "https://pubs.acs.org/doi/pdf/10.1021/acs.est.5c15772?ref=article_openPDF"
+    ]
+  },
+  {
+    "label": "Kelp_2022_JAMES",
+    "year": 2022,
+    "doi": "https://doi.org/10.1029/2021ms002926",
+    "title": "An Online‐Learned Neural Network Chemical Solver for Stable Long‐Term Global Simulations of Atmospheric Chemistry",
+    "oa": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2021MS002926",
+    "locs": [
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2021MS002926",
+      "https://eartharxiv.org/repository/object/2886/download/6798/",
+      "https://eartharxiv.org/repository/object/2886/download/6798/"
+    ]
+  },
+  {
+    "label": "Keller_2021_GEOSCF",
+    "year": 2021,
+    "doi": "https://doi.org/10.1029/2020ms002413",
+    "title": "Description of the NASA GEOS Composition Forecast Modeling System GEOS‐CF v1.0",
+    "oa": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2020MS002413",
+    "locs": [
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2020MS002413"
+    ]
+  },
+  {
+    "label": "Casallas_Bogota_ML_WRF",
+    "year": 2026,
+    "doi": "https://doi.org/10.1007/s41748-026-01052-3",
+    "title": "Ozone Trends and Mortality Risk: The Growing Need for Machine Learning Predictions in Bogotá, Colombia",
+    "oa": "https://link.springer.com/content/pdf/10.1007/s41748-026-01052-3.pdf",
+    "locs": [
+      "https://link.springer.com/content/pdf/10.1007/s41748-026-01052-3.pdf"
+    ]
+  },
+  {
+    "label": "Casallas_Bogota_ML_WRF",
+    "year": 2023,
+    "doi": "https://doi.org/10.4209/aaqr.220444",
+    "title": "Assessment of Malaysia-wide PM2.5 Forecasts from a Global Model",
+    "oa": "https://aaqr.org/articles/aaqr-22-12-oa-0444.pdf",
+    "locs": [
+      "https://aaqr.org/articles/aaqr-22-12-oa-0444.pdf"
+    ]
+  },
+  {
+    "label": "Casallas_Bogota_ML_WRF",
+    "year": 2021,
+    "doi": "https://doi.org/10.4209/aaqr.200471",
+    "title": "Hourly Ozone and PM2.5 Prediction Using Meteorological Data – Alternatives for Cities with Limited Pollutant Information",
+    "oa": "https://aaqr.org/articles/aaqr-20-07-oa-0471.pdf",
+    "locs": [
+      "https://aaqr.org/articles/aaqr-20-07-oa-0471.pdf"
+    ]
+  },
+  {
+    "label": "Casallas_Bogota_ML_WRF",
+    "year": 2026,
+    "doi": "https://doi.org/10.82992/intellectum/handle.10818.4051",
+    "title": "Análisis de variables que influencian la calidad del aire en Bogotá: intervención y medio ambiente",
+    "oa": "https://intellectum.unisabana.edu.co/bitstreams/aabde0da-8448-4040-ad31-03069d526796/download",
+    "locs": [
+      "https://intellectum.unisabana.edu.co/bitstreams/aabde0da-8448-4040-ad31-03069d526796/download"
+    ]
+  },
+  {
+    "label": "Casallas_Bogota_ML_WRF",
+    "year": 2023,
+    "doi": "https://doi.org/10.1007/s11869-023-01303-6",
+    "title": "Surface, satellite ozone variations in Northern South America during low anthropogenic emission conditions: a machine learning approach",
+    "oa": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9839215/pdf/",
+    "locs": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9839215/pdf/"
+    ]
+  },
+  {
+    "label": "SouthAmerica_Smoke_CTM",
+    "year": 2011,
+    "doi": "https://doi.org/10.5094/apr.2011.031",
+    "title": "Monitoring the transport of biomass burning emission in South America",
+    "oa": "https://www.sciencedirect.com/science/article/pii/S1309104215304815/pdf",
+    "locs": [
+      "https://www.sciencedirect.com/science/article/pii/S1309104215304815/pdf",
+      "http://urlib.net/J8LNKAN8RW/3AFL3DQ"
+    ]
+  },
+  {
+    "label": "SouthAmerica_Smoke_CTM",
+    "year": 2011,
+    "doi": "https://doi.org/10.5194/acp-11-5289-2011",
+    "title": "Inclusion of biomass burning in WRF-Chem: impact of wildfires on weather forecasts",
+    "oa": "https://acp.copernicus.org/articles/11/5289/2011/acp-11-5289-2011.pdf",
+    "locs": [
+      "https://acp.copernicus.org/articles/11/5289/2011/acp-11-5289-2011.pdf"
+    ]
+  },
+  {
+    "label": "SouthAmerica_Smoke_CTM",
+    "year": 2017,
+    "doi": "https://doi.org/10.1016/j.atmosenv.2017.01.020",
+    "title": "Numerical air quality forecasting over eastern China: An operational application of WRF-Chem",
+    "oa": "",
+    "locs": []
+  },
+  {
+    "label": "SouthAmerica_Smoke_CTM",
+    "year": 2023,
+    "doi": "https://doi.org/10.1016/j.atmosenv.2023.120301",
+    "title": "Air quality modeling in the metropolitan area of São Paulo, Brazil: A review",
+    "oa": "https://pure.au.dk/portal/en/publications/79466aa2-35cc-4132-a9df-f78aa81890ef",
+    "locs": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616053/pdf/EMS196104.pdf"
+    ]
+  },
+  {
+    "label": "SouthAmerica_Smoke_CTM",
+    "year": 2012,
+    "doi": "https://doi.org/10.1029/2011jd016302",
+    "title": "Modeling of gas and aerosol with WRF/Chem over Europe: Evaluation and sensitivity study",
+    "oa": "https://ineris.hal.science/ineris-00963360/document",
+    "locs": [
+      "https://ineris.hal.science/ineris-00963360/document"
+    ]
+  },
+  {
+    "label": "SouthAmerica_Smoke_CTM",
+    "year": 2019,
+    "doi": "https://doi.org/10.5194/gmd-12-131-2019",
+    "title": "The AFWA dust emission scheme for the GOCART aerosol model in WRF-Chem v3.8.1",
+    "oa": "https://gmd.copernicus.org/articles/12/131/2019/gmd-12-131-2019.pdf",
+    "locs": [
+      "https://gmd.copernicus.org/articles/12/131/2019/gmd-12-131-2019.pdf"
+    ]
+  },
+  {
+    "label": "Ivatt_Evans_2020_ACP",
+    "year": 2020,
+    "doi": "https://doi.org/10.5194/acp-20-8063-2020",
+    "title": "Improving the prediction of an atmospheric chemistry transport model using gradient-boosted regression trees",
+    "oa": "https://acp.copernicus.org/articles/20/8063/2020/acp-20-8063-2020.pdf",
+    "locs": [
+      "https://acp.copernicus.org/articles/20/8063/2020/acp-20-8063-2020.pdf",
+      "https://eprints.whiterose.ac.uk/151716/8/acp_20_8063_2020.pdf"
+    ]
+  },
+  {
+    "label": "Ivatt_Evans_2020_ACP",
+    "year": 2021,
+    "doi": "https://doi.org/10.1029/2020sw002673",
+    "title": "Using Gradient Boosting Regression to Improve Ambient Solar Wind Model Predictions",
+    "oa": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2020SW002673",
+    "locs": [
+      "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2020SW002673",
+      "https://arxiv.org/pdf/2006.12835",
+      "https://centaur.reading.ac.uk/97693/8/2020SW002673.pdf"
+    ]
+  },
+  {
+    "label": "Ivatt_Evans_2020_ACP",
+    "year": 2016,
+    "doi": "https://doi.org/10.1007/s10666-016-9507-5",
+    "title": "Hybrid Neural Networks and Boosted Regression Tree Models for Predicting Roadside Particulate Matter",
+    "oa": "https://link.springer.com/content/pdf/10.1007/s10666-016-9507-5.pdf",
+    "locs": [
+      "https://link.springer.com/content/pdf/10.1007/s10666-016-9507-5.pdf"
+    ]
+  }
+]
