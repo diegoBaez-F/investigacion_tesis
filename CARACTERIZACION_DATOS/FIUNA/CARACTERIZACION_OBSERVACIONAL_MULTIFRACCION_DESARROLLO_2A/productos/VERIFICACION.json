@@ -1,0 +1,12 @@
+{
+  "cotejo_rachas_pm25_previas": 44,
+  "filas_horarias": 104544,
+  "intervalos_verificados_por_fraccion_en_ventanas_crudas": 2376,
+  "conteos_cubre6": {
+    "pm1": 96423,
+    "pm25": 96423,
+    "pm10": 96423
+  },
+  "comprobaciones": "sello temporal, cobertura, retícula, muestreo independiente de agregación, extremos cuantílicos, balance de rachas y episodios, cotas de correlaciones",
+  "estado": "satisfactorio; verificación computacional por el mismo agente, validación científica independiente pendiente"
+}

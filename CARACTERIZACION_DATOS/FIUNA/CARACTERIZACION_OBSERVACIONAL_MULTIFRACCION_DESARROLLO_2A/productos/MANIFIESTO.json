@@ -1,0 +1,110 @@
+{
+  "inicio_inclusivo": "2019-04-01 00:00:00+00:00",
+  "fin_exclusivo": "2020-05-01 00:00:00+00:00",
+  "lectura": "Arrow: utc >= inicio y utc < fin, aplicada a D antes de materializar; reticula horaria UTC; sin lectura analitica de reserva",
+  "fracciones": [
+    "pm1",
+    "pm25",
+    "pm10"
+  ],
+  "horas_calendario_por_estacion": 9504,
+  "conteos_cubre6": {
+    "pm1": 96423,
+    "pm25": 96423,
+    "pm10": 96423
+  },
+  "insumos_filtrados": [
+    {
+      "estacion": 1,
+      "filas_filtradas": 34812,
+      "primera_utc": "2020-01-01 03:00:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "e2ebca310214955687e700bce34a558760a3ba5a43c03d8d63bcf2adeba52a34"
+    },
+    {
+      "estacion": 2,
+      "filas_filtradas": 109281,
+      "primera_utc": "2019-04-17 13:15:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "1085e0e26527b13159dad48d8619ed5762d345d585fa0cdca823f08fdf60340c"
+    },
+    {
+      "estacion": 3,
+      "filas_filtradas": 112178,
+      "primera_utc": "2019-04-07 11:50:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "6c9ce1dae5f1877ac681a424671571db34e1c5bf46fe5426c719574d29698697"
+    },
+    {
+      "estacion": 4,
+      "filas_filtradas": 114000,
+      "primera_utc": "2019-04-01 04:00:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "9d30d1142e93c53268634f1bf9d864e4622459b172814db6e3cf14de72c2ea39"
+    },
+    {
+      "estacion": 5,
+      "filas_filtradas": 112160,
+      "primera_utc": "2019-04-07 13:20:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "b3d24964572117fd8a2b0915b069e87c3152645d05c4d6beedb5e86704c9b9ad"
+    },
+    {
+      "estacion": 6,
+      "filas_filtradas": 112150,
+      "primera_utc": "2019-04-07 14:10:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "d4eefe0978df67a3e552887b2ca7438263c29a01a671ae3f418741338337a514"
+    },
+    {
+      "estacion": 7,
+      "filas_filtradas": 112142,
+      "primera_utc": "2019-04-07 14:50:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "1c6d55a6d27bc6e086615c6c08d609c64146ba59d9aa2e50e7c79fbb61329157"
+    },
+    {
+      "estacion": 8,
+      "filas_filtradas": 112134,
+      "primera_utc": "2019-04-07 15:30:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "6956a9611db2903575309c42b6e20883b37110370d31a19d8820af6b55aa1e61"
+    },
+    {
+      "estacion": 9,
+      "filas_filtradas": 114000,
+      "primera_utc": "2019-04-01 04:00:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "a4fefb27b12ea6406f4cb21becadab834486b2fd4e5b62ecabec11aeddf624be"
+    },
+    {
+      "estacion": 10,
+      "filas_filtradas": 114000,
+      "primera_utc": "2019-04-01 04:00:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "f057fac6d5386f248d076a61d5df3e1342bfe660120de229e2ba1538cce5eb6c"
+    },
+    {
+      "estacion": 11,
+      "filas_filtradas": 110405,
+      "primera_utc": "2019-04-13 15:35:00+00:00",
+      "ultima_utc": "2020-04-30 23:55:00+00:00",
+      "huella_filas_filtradas": "b3a49adc02318902200243248c1ec502dba5241aa8022248ec135867f2eb6f74"
+    }
+  ],
+  "metadata_sha256": "ce5f19acde08325ebf598a8e8a324f5adf123af181240dce1643bc0795cb9ff6",
+  "manifiesto_previo_sha256": "8b615700bb30916e6e119050b16b7ffeed9184562fbf5132b3b5d751bbf10686",
+  "cotejo_pm25": {
+    "n_acf": 1848,
+    "error_max_abs_acf": 9.992007221626409e-16,
+    "umbrales_coincidentes": 22
+  },
+  "versiones": {
+    "python": "3.11.14",
+    "numpy": "2.4.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8"
+  },
+  "definicion_episodio": "dos o mas estaciones con c>percentil local de desarrollo; horas contiguas; estado incierto si faltantes pueden cambiar condición; censura en bordes o vecindad incierta; núcleo 2–11 y red 1–11 desde 2020-01-01 03 UTC; sensibilidad P95",
+  "nota_huella": "huella de filas filtradas basada en hash_pandas_object de la version registrada, no hash de Parquet completo"
+}

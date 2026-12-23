@@ -1,0 +1,2506 @@
+fraccion	estacion_a	estacion_b	clases	lag_horas	n_pares	pearson_anomalia
+pm1	1	2	Tráfico / Tráfico	-6	2893	0.188377657762
+pm1	1	2	Tráfico / Tráfico	-5	2894	0.242927174989
+pm1	1	2	Tráfico / Tráfico	-4	2895	0.32426706305
+pm1	1	2	Tráfico / Tráfico	-3	2896	0.417686513865
+pm1	1	2	Tráfico / Tráfico	-2	2897	0.534743278539
+pm1	1	2	Tráfico / Tráfico	-1	2899	0.668783625574
+pm1	1	2	Tráfico / Tráfico	0	2899	0.769395769488
+pm1	1	2	Tráfico / Tráfico	1	2899	0.707924131261
+pm1	1	2	Tráfico / Tráfico	2	2899	0.583285194423
+pm1	1	2	Tráfico / Tráfico	3	2899	0.479385209398
+pm1	1	2	Tráfico / Tráfico	4	2899	0.390475301088
+pm1	1	2	Tráfico / Tráfico	5	2899	0.317895571823
+pm1	1	2	Tráfico / Tráfico	6	2899	0.259100769352
+pm1	1	3	Tráfico / Tráfico	-6	2893	0.149413195332
+pm1	1	3	Tráfico / Tráfico	-5	2894	0.188430849691
+pm1	1	3	Tráfico / Tráfico	-4	2895	0.246058335826
+pm1	1	3	Tráfico / Tráfico	-3	2896	0.315103224166
+pm1	1	3	Tráfico / Tráfico	-2	2897	0.40419111177
+pm1	1	3	Tráfico / Tráfico	-1	2899	0.511199463856
+pm1	1	3	Tráfico / Tráfico	0	2899	0.588555566918
+pm1	1	3	Tráfico / Tráfico	1	2899	0.57198746605
+pm1	1	3	Tráfico / Tráfico	2	2899	0.489586428147
+pm1	1	3	Tráfico / Tráfico	3	2899	0.4076792287
+pm1	1	3	Tráfico / Tráfico	4	2899	0.339692829798
+pm1	1	3	Tráfico / Tráfico	5	2899	0.282728205757
+pm1	1	3	Tráfico / Tráfico	6	2899	0.231700780877
+pm1	1	4	Tráfico / Tráfico	-6	2893	0.189802240704
+pm1	1	4	Tráfico / Tráfico	-5	2894	0.234004232221
+pm1	1	4	Tráfico / Tráfico	-4	2895	0.290707175143
+pm1	1	4	Tráfico / Tráfico	-3	2896	0.354273727623
+pm1	1	4	Tráfico / Tráfico	-2	2897	0.431571446144
+pm1	1	4	Tráfico / Tráfico	-1	2899	0.514121171019
+pm1	1	4	Tráfico / Tráfico	0	2899	0.548238514381
+pm1	1	4	Tráfico / Tráfico	1	2899	0.52628547519
+pm1	1	4	Tráfico / Tráfico	2	2899	0.454010625318
+pm1	1	4	Tráfico / Tráfico	3	2899	0.377884121583
+pm1	1	4	Tráfico / Tráfico	4	2899	0.317460147179
+pm1	1	4	Tráfico / Tráfico	5	2899	0.268295531995
+pm1	1	4	Tráfico / Tráfico	6	2899	0.217369054731
+pm1	1	5	Tráfico / Tráfico	-6	2893	0.186205107113
+pm1	1	5	Tráfico / Tráfico	-5	2894	0.235198564927
+pm1	1	5	Tráfico / Tráfico	-4	2895	0.311246053716
+pm1	1	5	Tráfico / Tráfico	-3	2896	0.408394446064
+pm1	1	5	Tráfico / Tráfico	-2	2897	0.513618983003
+pm1	1	5	Tráfico / Tráfico	-1	2899	0.646966965392
+pm1	1	5	Tráfico / Tráfico	0	2899	0.739147010426
+pm1	1	5	Tráfico / Tráfico	1	2899	0.678905150532
+pm1	1	5	Tráfico / Tráfico	2	2899	0.560263001613
+pm1	1	5	Tráfico / Tráfico	3	2899	0.442607277115
+pm1	1	5	Tráfico / Tráfico	4	2899	0.347558163749
+pm1	1	5	Tráfico / Tráfico	5	2899	0.278174093149
+pm1	1	5	Tráfico / Tráfico	6	2899	0.224384418994
+pm1	1	6	Tráfico / Tráfico	-6	2893	0.211108596707
+pm1	1	6	Tráfico / Tráfico	-5	2894	0.273036600324
+pm1	1	6	Tráfico / Tráfico	-4	2895	0.354540725158
+pm1	1	6	Tráfico / Tráfico	-3	2896	0.438976243885
+pm1	1	6	Tráfico / Tráfico	-2	2897	0.531054629678
+pm1	1	6	Tráfico / Tráfico	-1	2899	0.641445997352
+pm1	1	6	Tráfico / Tráfico	0	2899	0.684791077106
+pm1	1	6	Tráfico / Tráfico	1	2899	0.617183660916
+pm1	1	6	Tráfico / Tráfico	2	2899	0.516684637383
+pm1	1	6	Tráfico / Tráfico	3	2899	0.418893830193
+pm1	1	6	Tráfico / Tráfico	4	2899	0.334861101439
+pm1	1	6	Tráfico / Tráfico	5	2899	0.270108678514
+pm1	1	6	Tráfico / Tráfico	6	2899	0.222258717498
+pm1	1	7	Tráfico / Tráfico	-6	2893	0.224728318659
+pm1	1	7	Tráfico / Tráfico	-5	2894	0.281895016735
+pm1	1	7	Tráfico / Tráfico	-4	2895	0.354287705728
+pm1	1	7	Tráfico / Tráfico	-3	2896	0.43224114492
+pm1	1	7	Tráfico / Tráfico	-2	2897	0.518379404449
+pm1	1	7	Tráfico / Tráfico	-1	2899	0.603339670891
+pm1	1	7	Tráfico / Tráfico	0	2899	0.621863438206
+pm1	1	7	Tráfico / Tráfico	1	2899	0.562824499442
+pm1	1	7	Tráfico / Tráfico	2	2899	0.483810793466
+pm1	1	7	Tráfico / Tráfico	3	2899	0.39847774218
+pm1	1	7	Tráfico / Tráfico	4	2899	0.320866307196
+pm1	1	7	Tráfico / Tráfico	5	2899	0.264145920457
+pm1	1	7	Tráfico / Tráfico	6	2899	0.218124259212
+pm1	1	8	Tráfico / Tráfico	-6	2893	0.235371228602
+pm1	1	8	Tráfico / Tráfico	-5	2894	0.297820385981
+pm1	1	8	Tráfico / Tráfico	-4	2895	0.373903889043
+pm1	1	8	Tráfico / Tráfico	-3	2896	0.44802403646
+pm1	1	8	Tráfico / Tráfico	-2	2897	0.520245381812
+pm1	1	8	Tráfico / Tráfico	-1	2899	0.581799991302
+pm1	1	8	Tráfico / Tráfico	0	2899	0.591302966166
+pm1	1	8	Tráfico / Tráfico	1	2899	0.550020621289
+pm1	1	8	Tráfico / Tráfico	2	2899	0.483837562542
+pm1	1	8	Tráfico / Tráfico	3	2899	0.408017185878
+pm1	1	8	Tráfico / Tráfico	4	2899	0.33076155049
+pm1	1	8	Tráfico / Tráfico	5	2899	0.269813035038
+pm1	1	8	Tráfico / Tráfico	6	2899	0.20853246879
+pm1	1	9	Fondo urbano / Tráfico	-6	2893	0.197817207384
+pm1	1	9	Fondo urbano / Tráfico	-5	2894	0.261993599939
+pm1	1	9	Fondo urbano / Tráfico	-4	2895	0.334303383545
+pm1	1	9	Fondo urbano / Tráfico	-3	2896	0.423251425477
+pm1	1	9	Fondo urbano / Tráfico	-2	2897	0.506701790085
+pm1	1	9	Fondo urbano / Tráfico	-1	2899	0.620550815654
+pm1	1	9	Fondo urbano / Tráfico	0	2899	0.679532857865
+pm1	1	9	Fondo urbano / Tráfico	1	2899	0.608431667315
+pm1	1	9	Fondo urbano / Tráfico	2	2899	0.494548473118
+pm1	1	9	Fondo urbano / Tráfico	3	2899	0.383522267215
+pm1	1	9	Fondo urbano / Tráfico	4	2899	0.297748289892
+pm1	1	9	Fondo urbano / Tráfico	5	2899	0.223364250614
+pm1	1	9	Fondo urbano / Tráfico	6	2899	0.16234215877
+pm1	1	10	Tráfico / Tráfico	-6	2893	0.210119012504
+pm1	1	10	Tráfico / Tráfico	-5	2894	0.275624315319
+pm1	1	10	Tráfico / Tráfico	-4	2895	0.356289579421
+pm1	1	10	Tráfico / Tráfico	-3	2896	0.452066029108
+pm1	1	10	Tráfico / Tráfico	-2	2898	0.571176985177
+pm1	1	10	Tráfico / Tráfico	-1	2898	0.705548485858
+pm1	1	10	Tráfico / Tráfico	0	2899	0.759741336422
+pm1	1	10	Tráfico / Tráfico	1	2899	0.699667339949
+pm1	1	10	Tráfico / Tráfico	2	2899	0.590834871564
+pm1	1	10	Tráfico / Tráfico	3	2899	0.484984893544
+pm1	1	10	Tráfico / Tráfico	4	2899	0.393245781816
+pm1	1	10	Tráfico / Tráfico	5	2899	0.305033894853
+pm1	1	10	Tráfico / Tráfico	6	2899	0.231271485829
+pm1	1	11	Fondo rural / Tráfico	-12	2882	0.118157125052
+pm1	1	11	Fondo rural / Tráfico	-11	2883	0.11134152469
+pm1	1	11	Fondo rural / Tráfico	-10	2884	0.100320849984
+pm1	1	11	Fondo rural / Tráfico	-9	2885	0.100238963663
+pm1	1	11	Fondo rural / Tráfico	-8	2886	0.108198709661
+pm1	1	11	Fondo rural / Tráfico	-7	2887	0.10957450167
+pm1	1	11	Fondo rural / Tráfico	-6	2888	0.135678786937
+pm1	1	11	Fondo rural / Tráfico	-5	2889	0.18018514183
+pm1	1	11	Fondo rural / Tráfico	-4	2890	0.229793871617
+pm1	1	11	Fondo rural / Tráfico	-3	2891	0.290524895443
+pm1	1	11	Fondo rural / Tráfico	-2	2892	0.353607735572
+pm1	1	11	Fondo rural / Tráfico	-1	2894	0.388848676443
+pm1	1	11	Fondo rural / Tráfico	0	2894	0.389020647216
+pm1	1	11	Fondo rural / Tráfico	1	2894	0.377167262911
+pm1	1	11	Fondo rural / Tráfico	2	2894	0.33756949453
+pm1	1	11	Fondo rural / Tráfico	3	2894	0.286087409605
+pm1	1	11	Fondo rural / Tráfico	4	2894	0.235113990065
+pm1	1	11	Fondo rural / Tráfico	5	2894	0.185294430864
+pm1	1	11	Fondo rural / Tráfico	6	2894	0.150890725283
+pm1	1	11	Fondo rural / Tráfico	7	2894	0.12829996896
+pm1	1	11	Fondo rural / Tráfico	8	2894	0.0986160852721
+pm1	1	11	Fondo rural / Tráfico	9	2894	0.0806841426999
+pm1	1	11	Fondo rural / Tráfico	10	2894	0.0778298706332
+pm1	1	11	Fondo rural / Tráfico	11	2894	0.0581835490539
+pm1	1	11	Fondo rural / Tráfico	12	2894	0.0431831194313
+pm1	2	3	Tráfico / Tráfico	-6	9099	0.245580077208
+pm1	2	3	Tráfico / Tráfico	-5	9100	0.293962093987
+pm1	2	3	Tráfico / Tráfico	-4	9101	0.362689209105
+pm1	2	3	Tráfico / Tráfico	-3	9102	0.444649409524
+pm1	2	3	Tráfico / Tráfico	-2	9103	0.556993909892
+pm1	2	3	Tráfico / Tráfico	-1	9104	0.689923597751
+pm1	2	3	Tráfico / Tráfico	0	9106	0.785175770037
+pm1	2	3	Tráfico / Tráfico	1	9105	0.726358259039
+pm1	2	3	Tráfico / Tráfico	2	9105	0.613744836927
+pm1	2	3	Tráfico / Tráfico	3	9105	0.501098530083
+pm1	2	3	Tráfico / Tráfico	4	9105	0.404125127012
+pm1	2	3	Tráfico / Tráfico	5	9105	0.324860822359
+pm1	2	3	Tráfico / Tráfico	6	9105	0.26547412955
+pm1	2	4	Tráfico / Tráfico	-6	9099	0.263868202813
+pm1	2	4	Tráfico / Tráfico	-5	9100	0.31885543076
+pm1	2	4	Tráfico / Tráfico	-4	9101	0.397933596001
+pm1	2	4	Tráfico / Tráfico	-3	9102	0.488022683684
+pm1	2	4	Tráfico / Tráfico	-2	9103	0.591472455845
+pm1	2	4	Tráfico / Tráfico	-1	9104	0.691576540812
+pm1	2	4	Tráfico / Tráfico	0	9106	0.734591288035
+pm1	2	4	Tráfico / Tráfico	1	9105	0.683214718334
+pm1	2	4	Tráfico / Tráfico	2	9105	0.58279727086
+pm1	2	4	Tráfico / Tráfico	3	9105	0.482555294211
+pm1	2	4	Tráfico / Tráfico	4	9105	0.397960530409
+pm1	2	4	Tráfico / Tráfico	5	9105	0.326475180539
+pm1	2	4	Tráfico / Tráfico	6	9105	0.263853479774
+pm1	2	5	Tráfico / Tráfico	-6	9099	0.234863666664
+pm1	2	5	Tráfico / Tráfico	-5	9100	0.28420418378
+pm1	2	5	Tráfico / Tráfico	-4	9101	0.362400930421
+pm1	2	5	Tráfico / Tráfico	-3	9102	0.460163676065
+pm1	2	5	Tráfico / Tráfico	-2	9103	0.577892059959
+pm1	2	5	Tráfico / Tráfico	-1	9104	0.720793101654
+pm1	2	5	Tráfico / Tráfico	0	9106	0.812319638475
+pm1	2	5	Tráfico / Tráfico	1	9105	0.721333713712
+pm1	2	5	Tráfico / Tráfico	2	9105	0.588853334867
+pm1	2	5	Tráfico / Tráfico	3	9105	0.469082361737
+pm1	2	5	Tráfico / Tráfico	4	9105	0.367852998389
+pm1	2	5	Tráfico / Tráfico	5	9105	0.27633547311
+pm1	2	5	Tráfico / Tráfico	6	9105	0.211659154188
+pm1	2	6	Tráfico / Tráfico	-6	9099	0.234311006328
+pm1	2	6	Tráfico / Tráfico	-5	9100	0.295923131369
+pm1	2	6	Tráfico / Tráfico	-4	9101	0.374123747925
+pm1	2	6	Tráfico / Tráfico	-3	9102	0.468671984935
+pm1	2	6	Tráfico / Tráfico	-2	9103	0.58278632473
+pm1	2	6	Tráfico / Tráfico	-1	9104	0.705548650707
+pm1	2	6	Tráfico / Tráfico	0	9106	0.753587022009
+pm1	2	6	Tráfico / Tráfico	1	9105	0.660059335112
+pm1	2	6	Tráfico / Tráfico	2	9105	0.536371474862
+pm1	2	6	Tráfico / Tráfico	3	9105	0.435497095725
+pm1	2	6	Tráfico / Tráfico	4	9105	0.350009079979
+pm1	2	6	Tráfico / Tráfico	5	9105	0.286937867523
+pm1	2	6	Tráfico / Tráfico	6	9105	0.237516312221
+pm1	2	7	Tráfico / Tráfico	-6	9099	0.269457137003
+pm1	2	7	Tráfico / Tráfico	-5	9100	0.322967126235
+pm1	2	7	Tráfico / Tráfico	-4	9101	0.405107611462
+pm1	2	7	Tráfico / Tráfico	-3	9102	0.488420997642
+pm1	2	7	Tráfico / Tráfico	-2	9103	0.58564262434
+pm1	2	7	Tráfico / Tráfico	-1	9104	0.692017398463
+pm1	2	7	Tráfico / Tráfico	0	9106	0.73757857167
+pm1	2	7	Tráfico / Tráfico	1	9105	0.663916417682
+pm1	2	7	Tráfico / Tráfico	2	9105	0.556447155956
+pm1	2	7	Tráfico / Tráfico	3	9105	0.46666178607
+pm1	2	7	Tráfico / Tráfico	4	9105	0.39405616316
+pm1	2	7	Tráfico / Tráfico	5	9105	0.327019000012
+pm1	2	7	Tráfico / Tráfico	6	9105	0.276073062409
+pm1	2	8	Tráfico / Tráfico	-6	9099	0.255530954543
+pm1	2	8	Tráfico / Tráfico	-5	9100	0.317865359776
+pm1	2	8	Tráfico / Tráfico	-4	9101	0.400754638099
+pm1	2	8	Tráfico / Tráfico	-3	9102	0.489127077233
+pm1	2	8	Tráfico / Tráfico	-2	9103	0.580677898103
+pm1	2	8	Tráfico / Tráfico	-1	9104	0.661622665518
+pm1	2	8	Tráfico / Tráfico	0	9106	0.683522038195
+pm1	2	8	Tráfico / Tráfico	1	9105	0.624852225718
+pm1	2	8	Tráfico / Tráfico	2	9105	0.533041292089
+pm1	2	8	Tráfico / Tráfico	3	9105	0.435921873664
+pm1	2	8	Tráfico / Tráfico	4	9105	0.354341177948
+pm1	2	8	Tráfico / Tráfico	5	9105	0.294195325667
+pm1	2	8	Tráfico / Tráfico	6	9105	0.243344555814
+pm1	2	9	Fondo urbano / Tráfico	-6	9099	0.216172537317
+pm1	2	9	Fondo urbano / Tráfico	-5	9100	0.273492417189
+pm1	2	9	Fondo urbano / Tráfico	-4	9101	0.354882448953
+pm1	2	9	Fondo urbano / Tráfico	-3	9102	0.445122362863
+pm1	2	9	Fondo urbano / Tráfico	-2	9103	0.546501457073
+pm1	2	9	Fondo urbano / Tráfico	-1	9104	0.651250595604
+pm1	2	9	Fondo urbano / Tráfico	0	9106	0.682626251911
+pm1	2	9	Fondo urbano / Tráfico	1	9105	0.608984890887
+pm1	2	9	Fondo urbano / Tráfico	2	9105	0.508652021801
+pm1	2	9	Fondo urbano / Tráfico	3	9105	0.426850070354
+pm1	2	9	Fondo urbano / Tráfico	4	9105	0.352455690911
+pm1	2	9	Fondo urbano / Tráfico	5	9105	0.29276461608
+pm1	2	9	Fondo urbano / Tráfico	6	9105	0.245955873763
+pm1	2	10	Tráfico / Tráfico	-6	9099	0.234170575491
+pm1	2	10	Tráfico / Tráfico	-5	9100	0.29441980636
+pm1	2	10	Tráfico / Tráfico	-4	9101	0.381917386215
+pm1	2	10	Tráfico / Tráfico	-3	9102	0.484641419336
+pm1	2	10	Tráfico / Tráfico	-2	9103	0.609100954572
+pm1	2	10	Tráfico / Tráfico	-1	9105	0.73295827493
+pm1	2	10	Tráfico / Tráfico	0	9105	0.766429411785
+pm1	2	10	Tráfico / Tráfico	1	9105	0.680263751374
+pm1	2	10	Tráfico / Tráfico	2	9105	0.572393811214
+pm1	2	10	Tráfico / Tráfico	3	9105	0.476131668765
+pm1	2	10	Tráfico / Tráfico	4	9105	0.381269239525
+pm1	2	10	Tráfico / Tráfico	5	9105	0.300671026516
+pm1	2	10	Tráfico / Tráfico	6	9105	0.240215569055
+pm1	2	11	Fondo rural / Tráfico	-12	9088	0.102604993888
+pm1	2	11	Fondo rural / Tráfico	-11	9089	0.107394812046
+pm1	2	11	Fondo rural / Tráfico	-10	9090	0.118344714871
+pm1	2	11	Fondo rural / Tráfico	-9	9091	0.12631440612
+pm1	2	11	Fondo rural / Tráfico	-8	9092	0.142002695791
+pm1	2	11	Fondo rural / Tráfico	-7	9093	0.161354795894
+pm1	2	11	Fondo rural / Tráfico	-6	9094	0.197270146694
+pm1	2	11	Fondo rural / Tráfico	-5	9095	0.258436927005
+pm1	2	11	Fondo rural / Tráfico	-4	9096	0.328479574162
+pm1	2	11	Fondo rural / Tráfico	-3	9097	0.393639315647
+pm1	2	11	Fondo rural / Tráfico	-2	9098	0.446006416517
+pm1	2	11	Fondo rural / Tráfico	-1	9099	0.471752432248
+pm1	2	11	Fondo rural / Tráfico	0	9101	0.449378181563
+pm1	2	11	Fondo rural / Tráfico	1	9100	0.39194874456
+pm1	2	11	Fondo rural / Tráfico	2	9100	0.325499440239
+pm1	2	11	Fondo rural / Tráfico	3	9100	0.272428933316
+pm1	2	11	Fondo rural / Tráfico	4	9100	0.230397755343
+pm1	2	11	Fondo rural / Tráfico	5	9100	0.193092605517
+pm1	2	11	Fondo rural / Tráfico	6	9100	0.164961581042
+pm1	2	11	Fondo rural / Tráfico	7	9100	0.137887861247
+pm1	2	11	Fondo rural / Tráfico	8	9100	0.112827223156
+pm1	2	11	Fondo rural / Tráfico	9	9100	0.0991759499244
+pm1	2	11	Fondo rural / Tráfico	10	9100	0.0913461011822
+pm1	2	11	Fondo rural / Tráfico	11	9100	0.0864057262082
+pm1	2	11	Fondo rural / Tráfico	12	9100	0.0885990707568
+pm1	3	4	Tráfico / Tráfico	-6	9340	0.27718541759
+pm1	3	4	Tráfico / Tráfico	-5	9341	0.330011607353
+pm1	3	4	Tráfico / Tráfico	-4	9342	0.405942017612
+pm1	3	4	Tráfico / Tráfico	-3	9343	0.490302258154
+pm1	3	4	Tráfico / Tráfico	-2	9344	0.584852209405
+pm1	3	4	Tráfico / Tráfico	-1	9345	0.678198324184
+pm1	3	4	Tráfico / Tráfico	0	9347	0.720252299465
+pm1	3	4	Tráfico / Tráfico	1	9346	0.656455435658
+pm1	3	4	Tráfico / Tráfico	2	9346	0.552412966321
+pm1	3	4	Tráfico / Tráfico	3	9346	0.450172895049
+pm1	3	4	Tráfico / Tráfico	4	9346	0.366007663769
+pm1	3	4	Tráfico / Tráfico	5	9346	0.29722230106
+pm1	3	4	Tráfico / Tráfico	6	9346	0.240223150818
+pm1	3	5	Tráfico / Tráfico	-6	9340	0.232414566372
+pm1	3	5	Tráfico / Tráfico	-5	9341	0.292768597664
+pm1	3	5	Tráfico / Tráfico	-4	9342	0.3561440723
+pm1	3	5	Tráfico / Tráfico	-3	9343	0.43940571952
+pm1	3	5	Tráfico / Tráfico	-2	9344	0.539100414552
+pm1	3	5	Tráfico / Tráfico	-1	9345	0.644581619065
+pm1	3	5	Tráfico / Tráfico	0	9346	0.698745235447
+pm1	3	5	Tráfico / Tráfico	1	9344	0.60724434629
+pm1	3	5	Tráfico / Tráfico	2	9343	0.485697666025
+pm1	3	5	Tráfico / Tráfico	3	9342	0.393381669825
+pm1	3	5	Tráfico / Tráfico	4	9341	0.316681836665
+pm1	3	5	Tráfico / Tráfico	5	9340	0.247531962481
+pm1	3	5	Tráfico / Tráfico	6	9339	0.195487583231
+pm1	3	6	Tráfico / Tráfico	-6	9340	0.249691202048
+pm1	3	6	Tráfico / Tráfico	-5	9341	0.315335154456
+pm1	3	6	Tráfico / Tráfico	-4	9342	0.395769810405
+pm1	3	6	Tráfico / Tráfico	-3	9343	0.491578597868
+pm1	3	6	Tráfico / Tráfico	-2	9344	0.591782705903
+pm1	3	6	Tráfico / Tráfico	-1	9344	0.684797675336
+pm1	3	6	Tráfico / Tráfico	0	9345	0.712454558824
+pm1	3	6	Tráfico / Tráfico	1	9343	0.614164322045
+pm1	3	6	Tráfico / Tráfico	2	9342	0.491629564231
+pm1	3	6	Tráfico / Tráfico	3	9341	0.400454698535
+pm1	3	6	Tráfico / Tráfico	4	9340	0.324115786175
+pm1	3	6	Tráfico / Tráfico	5	9339	0.273863145642
+pm1	3	6	Tráfico / Tráfico	6	9338	0.230801507589
+pm1	3	7	Tráfico / Tráfico	-6	9340	0.268945557794
+pm1	3	7	Tráfico / Tráfico	-5	9341	0.322056022589
+pm1	3	7	Tráfico / Tráfico	-4	9342	0.400208684379
+pm1	3	7	Tráfico / Tráfico	-3	9343	0.484957588838
+pm1	3	7	Tráfico / Tráfico	-2	9343	0.583099861282
+pm1	3	7	Tráfico / Tráfico	-1	9343	0.682778220626
+pm1	3	7	Tráfico / Tráfico	0	9344	0.715609865687
+pm1	3	7	Tráfico / Tráfico	1	9342	0.633712976884
+pm1	3	7	Tráfico / Tráfico	2	9341	0.520652061347
+pm1	3	7	Tráfico / Tráfico	3	9340	0.43375921588
+pm1	3	7	Tráfico / Tráfico	4	9339	0.37077634312
+pm1	3	7	Tráfico / Tráfico	5	9338	0.314685871213
+pm1	3	7	Tráfico / Tráfico	6	9337	0.277854729875
+pm1	3	8	Tráfico / Tráfico	-6	9340	0.268402889426
+pm1	3	8	Tráfico / Tráfico	-5	9341	0.329708476585
+pm1	3	8	Tráfico / Tráfico	-4	9342	0.405727251176
+pm1	3	8	Tráfico / Tráfico	-3	9343	0.489317024443
+pm1	3	8	Tráfico / Tráfico	-2	9343	0.581316264834
+pm1	3	8	Tráfico / Tráfico	-1	9343	0.660898116328
+pm1	3	8	Tráfico / Tráfico	0	9344	0.68563506694
+pm1	3	8	Tráfico / Tráfico	1	9342	0.614593667473
+pm1	3	8	Tráfico / Tráfico	2	9341	0.520567691981
+pm1	3	8	Tráfico / Tráfico	3	9340	0.429241246458
+pm1	3	8	Tráfico / Tráfico	4	9339	0.349985748671
+pm1	3	8	Tráfico / Tráfico	5	9338	0.294492903534
+pm1	3	8	Tráfico / Tráfico	6	9337	0.24761680566
+pm1	3	9	Fondo urbano / Tráfico	-6	9340	0.204459600201
+pm1	3	9	Fondo urbano / Tráfico	-5	9341	0.256306624043
+pm1	3	9	Fondo urbano / Tráfico	-4	9342	0.321106552798
+pm1	3	9	Fondo urbano / Tráfico	-3	9343	0.388397372999
+pm1	3	9	Fondo urbano / Tráfico	-2	9344	0.45436775188
+pm1	3	9	Fondo urbano / Tráfico	-1	9345	0.512575189487
+pm1	3	9	Fondo urbano / Tráfico	0	9347	0.525460111469
+pm1	3	9	Fondo urbano / Tráfico	1	9346	0.4706565922
+pm1	3	9	Fondo urbano / Tráfico	2	9346	0.392127183674
+pm1	3	9	Fondo urbano / Tráfico	3	9346	0.332786839827
+pm1	3	9	Fondo urbano / Tráfico	4	9346	0.281119631361
+pm1	3	9	Fondo urbano / Tráfico	5	9346	0.235718190697
+pm1	3	9	Fondo urbano / Tráfico	6	9346	0.199313468677
+pm1	3	10	Tráfico / Tráfico	-6	9340	0.229534498158
+pm1	3	10	Tráfico / Tráfico	-5	9341	0.2897254922
+pm1	3	10	Tráfico / Tráfico	-4	9342	0.37045326838
+pm1	3	10	Tráfico / Tráfico	-3	9343	0.452744852396
+pm1	3	10	Tráfico / Tráfico	-2	9344	0.53639602803
+pm1	3	10	Tráfico / Tráfico	-1	9346	0.611936198402
+pm1	3	10	Tráfico / Tráfico	0	9346	0.617542015503
+pm1	3	10	Tráfico / Tráfico	1	9346	0.538465954411
+pm1	3	10	Tráfico / Tráfico	2	9346	0.449871320703
+pm1	3	10	Tráfico / Tráfico	3	9346	0.37853523262
+pm1	3	10	Tráfico / Tráfico	4	9346	0.308287273899
+pm1	3	10	Tráfico / Tráfico	5	9346	0.249131994877
+pm1	3	10	Tráfico / Tráfico	6	9346	0.203744909025
+pm1	3	11	Fondo rural / Tráfico	-12	9193	0.125427613024
+pm1	3	11	Fondo rural / Tráfico	-11	9193	0.122640611385
+pm1	3	11	Fondo rural / Tráfico	-10	9193	0.136862154709
+pm1	3	11	Fondo rural / Tráfico	-9	9193	0.159236604724
+pm1	3	11	Fondo rural / Tráfico	-8	9193	0.187873898562
+pm1	3	11	Fondo rural / Tráfico	-7	9193	0.206626750585
+pm1	3	11	Fondo rural / Tráfico	-6	9193	0.241985261005
+pm1	3	11	Fondo rural / Tráfico	-5	9193	0.301328312645
+pm1	3	11	Fondo rural / Tráfico	-4	9193	0.372259823552
+pm1	3	11	Fondo rural / Tráfico	-3	9193	0.429177213216
+pm1	3	11	Fondo rural / Tráfico	-2	9193	0.470648172293
+pm1	3	11	Fondo rural / Tráfico	-1	9193	0.489880900186
+pm1	3	11	Fondo rural / Tráfico	0	9194	0.457360497336
+pm1	3	11	Fondo rural / Tráfico	1	9192	0.397913377378
+pm1	3	11	Fondo rural / Tráfico	2	9191	0.337887194624
+pm1	3	11	Fondo rural / Tráfico	3	9190	0.280274558188
+pm1	3	11	Fondo rural / Tráfico	4	9189	0.232149291081
+pm1	3	11	Fondo rural / Tráfico	5	9188	0.193515190194
+pm1	3	11	Fondo rural / Tráfico	6	9187	0.161490204641
+pm1	3	11	Fondo rural / Tráfico	7	9186	0.133875594051
+pm1	3	11	Fondo rural / Tráfico	8	9185	0.117161354126
+pm1	3	11	Fondo rural / Tráfico	9	9184	0.114958839211
+pm1	3	11	Fondo rural / Tráfico	10	9183	0.122173858856
+pm1	3	11	Fondo rural / Tráfico	11	9182	0.12437586776
+pm1	3	11	Fondo rural / Tráfico	12	9181	0.123844474865
+pm1	4	5	Tráfico / Tráfico	-6	9345	0.241693891616
+pm1	4	5	Tráfico / Tráfico	-5	9345	0.303371745302
+pm1	4	5	Tráfico / Tráfico	-4	9345	0.377588722777
+pm1	4	5	Tráfico / Tráfico	-3	9345	0.471516370944
+pm1	4	5	Tráfico / Tráfico	-2	9345	0.572623548895
+pm1	4	5	Tráfico / Tráfico	-1	9345	0.668175816342
+pm1	4	5	Tráfico / Tráfico	0	9346	0.718390997669
+pm1	4	5	Tráfico / Tráfico	1	9344	0.66358509529
+pm1	4	5	Tráfico / Tráfico	2	9343	0.5522090604
+pm1	4	5	Tráfico / Tráfico	3	9342	0.447525646554
+pm1	4	5	Tráfico / Tráfico	4	9341	0.361039286777
+pm1	4	5	Tráfico / Tráfico	5	9340	0.27775655991
+pm1	4	5	Tráfico / Tráfico	6	9339	0.20876787234
+pm1	4	6	Tráfico / Tráfico	-6	9344	0.248623703913
+pm1	4	6	Tráfico / Tráfico	-5	9344	0.312211769111
+pm1	4	6	Tráfico / Tráfico	-4	9344	0.393329375901
+pm1	4	6	Tráfico / Tráfico	-3	9344	0.495414509268
+pm1	4	6	Tráfico / Tráfico	-2	9344	0.605920640253
+pm1	4	6	Tráfico / Tráfico	-1	9344	0.716355401657
+pm1	4	6	Tráfico / Tráfico	0	9345	0.782671219165
+pm1	4	6	Tráfico / Tráfico	1	9343	0.709798613014
+pm1	4	6	Tráfico / Tráfico	2	9342	0.593066934363
+pm1	4	6	Tráfico / Tráfico	3	9341	0.485164677874
+pm1	4	6	Tráfico / Tráfico	4	9340	0.398715704725
+pm1	4	6	Tráfico / Tráfico	5	9339	0.327587248053
+pm1	4	6	Tráfico / Tráfico	6	9338	0.271653299522
+pm1	4	7	Tráfico / Tráfico	-6	9343	0.265004011002
+pm1	4	7	Tráfico / Tráfico	-5	9343	0.333345505641
+pm1	4	7	Tráfico / Tráfico	-4	9343	0.417494668096
+pm1	4	7	Tráfico / Tráfico	-3	9343	0.509583346518
+pm1	4	7	Tráfico / Tráfico	-2	9343	0.610583430188
+pm1	4	7	Tráfico / Tráfico	-1	9343	0.728397559589
+pm1	4	7	Tráfico / Tráfico	0	9344	0.798735730137
+pm1	4	7	Tráfico / Tráfico	1	9342	0.703490915447
+pm1	4	7	Tráfico / Tráfico	2	9341	0.578460381097
+pm1	4	7	Tráfico / Tráfico	3	9340	0.477566291536
+pm1	4	7	Tráfico / Tráfico	4	9339	0.401386188056
+pm1	4	7	Tráfico / Tráfico	5	9338	0.339159644539
+pm1	4	7	Tráfico / Tráfico	6	9337	0.288105259558
+pm1	4	8	Tráfico / Tráfico	-6	9343	0.284221076691
+pm1	4	8	Tráfico / Tráfico	-5	9343	0.356261057297
+pm1	4	8	Tráfico / Tráfico	-4	9343	0.438249833228
+pm1	4	8	Tráfico / Tráfico	-3	9343	0.534735395556
+pm1	4	8	Tráfico / Tráfico	-2	9343	0.637886087937
+pm1	4	8	Tráfico / Tráfico	-1	9343	0.749211878042
+pm1	4	8	Tráfico / Tráfico	0	9344	0.812982136572
+pm1	4	8	Tráfico / Tráfico	1	9342	0.731358589099
+pm1	4	8	Tráfico / Tráfico	2	9341	0.614248688624
+pm1	4	8	Tráfico / Tráfico	3	9340	0.504834587207
+pm1	4	8	Tráfico / Tráfico	4	9339	0.406827298925
+pm1	4	8	Tráfico / Tráfico	5	9338	0.332330043108
+pm1	4	8	Tráfico / Tráfico	6	9337	0.271412870478
+pm1	4	9	Fondo urbano / Tráfico	-6	9492	0.197075992008
+pm1	4	9	Fondo urbano / Tráfico	-5	9493	0.265092810901
+pm1	4	9	Fondo urbano / Tráfico	-4	9494	0.348592601625
+pm1	4	9	Fondo urbano / Tráfico	-3	9495	0.429938006169
+pm1	4	9	Fondo urbano / Tráfico	-2	9496	0.512676027312
+pm1	4	9	Fondo urbano / Tráfico	-1	9497	0.591658989211
+pm1	4	9	Fondo urbano / Tráfico	0	9499	0.628748437346
+pm1	4	9	Fondo urbano / Tráfico	1	9497	0.590114347662
+pm1	4	9	Fondo urbano / Tráfico	2	9496	0.513272239645
+pm1	4	9	Fondo urbano / Tráfico	3	9495	0.436307334516
+pm1	4	9	Fondo urbano / Tráfico	4	9494	0.369464995965
+pm1	4	9	Fondo urbano / Tráfico	5	9493	0.305986544018
+pm1	4	9	Fondo urbano / Tráfico	6	9492	0.249453868265
+pm1	4	10	Tráfico / Tráfico	-6	9492	0.223150976819
+pm1	4	10	Tráfico / Tráfico	-5	9493	0.295087655258
+pm1	4	10	Tráfico / Tráfico	-4	9494	0.383367638201
+pm1	4	10	Tráfico / Tráfico	-3	9495	0.476728089193
+pm1	4	10	Tráfico / Tráfico	-2	9496	0.57710397722
+pm1	4	10	Tráfico / Tráfico	-1	9498	0.674426172094
+pm1	4	10	Tráfico / Tráfico	0	9498	0.712586724802
+pm1	4	10	Tráfico / Tráfico	1	9497	0.659057284205
+pm1	4	10	Tráfico / Tráfico	2	9496	0.568867600974
+pm1	4	10	Tráfico / Tráfico	3	9495	0.48511789023
+pm1	4	10	Tráfico / Tráfico	4	9494	0.394946493511
+pm1	4	10	Tráfico / Tráfico	5	9493	0.317394082461
+pm1	4	10	Tráfico / Tráfico	6	9492	0.252745372908
+pm1	4	11	Fondo rural / Tráfico	-12	9193	0.0886333495864
+pm1	4	11	Fondo rural / Tráfico	-11	9193	0.092192645384
+pm1	4	11	Fondo rural / Tráfico	-10	9193	0.100609984903
+pm1	4	11	Fondo rural / Tráfico	-9	9193	0.110983851486
+pm1	4	11	Fondo rural / Tráfico	-8	9193	0.132379934699
+pm1	4	11	Fondo rural / Tráfico	-7	9193	0.166727001289
+pm1	4	11	Fondo rural / Tráfico	-6	9193	0.212855600363
+pm1	4	11	Fondo rural / Tráfico	-5	9193	0.275104470694
+pm1	4	11	Fondo rural / Tráfico	-4	9193	0.347272237451
+pm1	4	11	Fondo rural / Tráfico	-3	9193	0.411206609376
+pm1	4	11	Fondo rural / Tráfico	-2	9193	0.466298100054
+pm1	4	11	Fondo rural / Tráfico	-1	9193	0.500068424163
+pm1	4	11	Fondo rural / Tráfico	0	9194	0.494143919941
+pm1	4	11	Fondo rural / Tráfico	1	9192	0.446246998982
+pm1	4	11	Fondo rural / Tráfico	2	9191	0.387571444068
+pm1	4	11	Fondo rural / Tráfico	3	9190	0.325476440111
+pm1	4	11	Fondo rural / Tráfico	4	9189	0.269752506745
+pm1	4	11	Fondo rural / Tráfico	5	9188	0.223770963295
+pm1	4	11	Fondo rural / Tráfico	6	9187	0.185852382474
+pm1	4	11	Fondo rural / Tráfico	7	9186	0.152221755049
+pm1	4	11	Fondo rural / Tráfico	8	9185	0.129151787759
+pm1	4	11	Fondo rural / Tráfico	9	9184	0.116657935761
+pm1	4	11	Fondo rural / Tráfico	10	9183	0.10945232721
+pm1	4	11	Fondo rural / Tráfico	11	9182	0.105403663947
+pm1	4	11	Fondo rural / Tráfico	12	9181	0.0994997858945
+pm1	5	6	Tráfico / Tráfico	-6	9339	0.203439169093
+pm1	5	6	Tráfico / Tráfico	-5	9340	0.268332659521
+pm1	5	6	Tráfico / Tráfico	-4	9341	0.352464705203
+pm1	5	6	Tráfico / Tráfico	-3	9342	0.446316659926
+pm1	5	6	Tráfico / Tráfico	-2	9343	0.555755091385
+pm1	5	6	Tráfico / Tráfico	-1	9344	0.693284498457
+pm1	5	6	Tráfico / Tráfico	0	9345	0.775807683179
+pm1	5	6	Tráfico / Tráfico	1	9343	0.680857994247
+pm1	5	6	Tráfico / Tráfico	2	9342	0.552332593059
+pm1	5	6	Tráfico / Tráfico	3	9341	0.435186097046
+pm1	5	6	Tráfico / Tráfico	4	9340	0.342551844901
+pm1	5	6	Tráfico / Tráfico	5	9339	0.283637075095
+pm1	5	6	Tráfico / Tráfico	6	9338	0.228895686872
+pm1	5	7	Tráfico / Tráfico	-6	9339	0.2305358082
+pm1	5	7	Tráfico / Tráfico	-5	9340	0.300871614535
+pm1	5	7	Tráfico / Tráfico	-4	9341	0.388120403525
+pm1	5	7	Tráfico / Tráfico	-3	9342	0.473935287817
+pm1	5	7	Tráfico / Tráfico	-2	9343	0.567537696518
+pm1	5	7	Tráfico / Tráfico	-1	9343	0.686279054847
+pm1	5	7	Tráfico / Tráfico	0	9344	0.744528454321
+pm1	5	7	Tráfico / Tráfico	1	9342	0.668201116555
+pm1	5	7	Tráfico / Tráfico	2	9341	0.562862382848
+pm1	5	7	Tráfico / Tráfico	3	9340	0.462469350811
+pm1	5	7	Tráfico / Tráfico	4	9339	0.374107521476
+pm1	5	7	Tráfico / Tráfico	5	9338	0.313179981774
+pm1	5	7	Tráfico / Tráfico	6	9337	0.270943960354
+pm1	5	8	Tráfico / Tráfico	-6	9339	0.227713783573
+pm1	5	8	Tráfico / Tráfico	-5	9340	0.300923897776
+pm1	5	8	Tráfico / Tráfico	-4	9341	0.386998043505
+pm1	5	8	Tráfico / Tráfico	-3	9342	0.471222375631
+pm1	5	8	Tráfico / Tráfico	-2	9343	0.559091715062
+pm1	5	8	Tráfico / Tráfico	-1	9343	0.647285135953
+pm1	5	8	Tráfico / Tráfico	0	9344	0.672200145773
+pm1	5	8	Tráfico / Tráfico	1	9342	0.614027257148
+pm1	5	8	Tráfico / Tráfico	2	9341	0.52455124473
+pm1	5	8	Tráfico / Tráfico	3	9340	0.430859716812
+pm1	5	8	Tráfico / Tráfico	4	9339	0.345219247943
+pm1	5	8	Tráfico / Tráfico	5	9338	0.287006705954
+pm1	5	8	Tráfico / Tráfico	6	9337	0.235493785105
+pm1	5	9	Fondo urbano / Tráfico	-6	9339	0.15588959116
+pm1	5	9	Fondo urbano / Tráfico	-5	9340	0.22218506708
+pm1	5	9	Fondo urbano / Tráfico	-4	9341	0.304725796164
+pm1	5	9	Fondo urbano / Tráfico	-3	9342	0.39416487154
+pm1	5	9	Fondo urbano / Tráfico	-2	9343	0.500478480282
+pm1	5	9	Fondo urbano / Tráfico	-1	9344	0.606823538104
+pm1	5	9	Fondo urbano / Tráfico	0	9346	0.664414438633
+pm1	5	9	Fondo urbano / Tráfico	1	9345	0.600260812597
+pm1	5	9	Fondo urbano / Tráfico	2	9345	0.491457791158
+pm1	5	9	Fondo urbano / Tráfico	3	9345	0.392221947687
+pm1	5	9	Fondo urbano / Tráfico	4	9345	0.319249108163
+pm1	5	9	Fondo urbano / Tráfico	5	9345	0.258872816206
+pm1	5	9	Fondo urbano / Tráfico	6	9345	0.208367195943
+pm1	5	10	Tráfico / Tráfico	-6	9339	0.178573270404
+pm1	5	10	Tráfico / Tráfico	-5	9340	0.247969645291
+pm1	5	10	Tráfico / Tráfico	-4	9341	0.334230732248
+pm1	5	10	Tráfico / Tráfico	-3	9342	0.437370193931
+pm1	5	10	Tráfico / Tráfico	-2	9343	0.568314649634
+pm1	5	10	Tráfico / Tráfico	-1	9345	0.697237000322
+pm1	5	10	Tráfico / Tráfico	0	9345	0.74663967158
+pm1	5	10	Tráfico / Tráfico	1	9345	0.677555973305
+pm1	5	10	Tráfico / Tráfico	2	9345	0.577182457094
+pm1	5	10	Tráfico / Tráfico	3	9345	0.47398480818
+pm1	5	10	Tráfico / Tráfico	4	9345	0.369673479321
+pm1	5	10	Tráfico / Tráfico	5	9345	0.289518191193
+pm1	5	10	Tráfico / Tráfico	6	9345	0.231347000656
+pm1	5	11	Fondo rural / Tráfico	-12	9193	0.0775678601724
+pm1	5	11	Fondo rural / Tráfico	-11	9193	0.0746868876733
+pm1	5	11	Fondo rural / Tráfico	-10	9193	0.0756817085234
+pm1	5	11	Fondo rural / Tráfico	-9	9193	0.0800764723658
+pm1	5	11	Fondo rural / Tráfico	-8	9193	0.0953499226572
+pm1	5	11	Fondo rural / Tráfico	-7	9193	0.120635878384
+pm1	5	11	Fondo rural / Tráfico	-6	9193	0.163086444619
+pm1	5	11	Fondo rural / Tráfico	-5	9193	0.224858988544
+pm1	5	11	Fondo rural / Tráfico	-4	9193	0.296236049145
+pm1	5	11	Fondo rural / Tráfico	-3	9193	0.361898744589
+pm1	5	11	Fondo rural / Tráfico	-2	9193	0.418877231759
+pm1	5	11	Fondo rural / Tráfico	-1	9193	0.443682398654
+pm1	5	11	Fondo rural / Tráfico	0	9194	0.42652201716
+pm1	5	11	Fondo rural / Tráfico	1	9192	0.380435594911
+pm1	5	11	Fondo rural / Tráfico	2	9191	0.329996319161
+pm1	5	11	Fondo rural / Tráfico	3	9190	0.28195834064
+pm1	5	11	Fondo rural / Tráfico	4	9189	0.23457565503
+pm1	5	11	Fondo rural / Tráfico	5	9188	0.199520884107
+pm1	5	11	Fondo rural / Tráfico	6	9187	0.174011820189
+pm1	5	11	Fondo rural / Tráfico	7	9186	0.148917388857
+pm1	5	11	Fondo rural / Tráfico	8	9185	0.12021713441
+pm1	5	11	Fondo rural / Tráfico	9	9184	0.0996617061164
+pm1	5	11	Fondo rural / Tráfico	10	9183	0.0899119855658
+pm1	5	11	Fondo rural / Tráfico	11	9182	0.083929629987
+pm1	5	11	Fondo rural / Tráfico	12	9181	0.0846445514659
+pm1	6	7	Tráfico / Tráfico	-6	9338	0.280035120173
+pm1	6	7	Tráfico / Tráfico	-5	9339	0.342103416337
+pm1	6	7	Tráfico / Tráfico	-4	9340	0.403828952286
+pm1	6	7	Tráfico / Tráfico	-3	9341	0.480847918839
+pm1	6	7	Tráfico / Tráfico	-2	9342	0.585901851354
+pm1	6	7	Tráfico / Tráfico	-1	9343	0.728635999786
+pm1	6	7	Tráfico / Tráfico	0	9344	0.828424133808
+pm1	6	7	Tráfico / Tráfico	1	9342	0.743456477034
+pm1	6	7	Tráfico / Tráfico	2	9341	0.581788587826
+pm1	6	7	Tráfico / Tráfico	3	9340	0.466232961673
+pm1	6	7	Tráfico / Tráfico	4	9339	0.388286820852
+pm1	6	7	Tráfico / Tráfico	5	9338	0.336182158416
+pm1	6	7	Tráfico / Tráfico	6	9337	0.292993124914
+pm1	6	8	Tráfico / Tráfico	-6	9338	0.29375504485
+pm1	6	8	Tráfico / Tráfico	-5	9339	0.35684948834
+pm1	6	8	Tráfico / Tráfico	-4	9340	0.429348439689
+pm1	6	8	Tráfico / Tráfico	-3	9341	0.505762606418
+pm1	6	8	Tráfico / Tráfico	-2	9342	0.600819504073
+pm1	6	8	Tráfico / Tráfico	-1	9343	0.712529915923
+pm1	6	8	Tráfico / Tráfico	0	9344	0.770083561834
+pm1	6	8	Tráfico / Tráfico	1	9342	0.696224921148
+pm1	6	8	Tráfico / Tráfico	2	9341	0.583681360734
+pm1	6	8	Tráfico / Tráfico	3	9340	0.484439979608
+pm1	6	8	Tráfico / Tráfico	4	9339	0.392671192947
+pm1	6	8	Tráfico / Tráfico	5	9338	0.329789834793
+pm1	6	8	Tráfico / Tráfico	6	9337	0.274172305634
+pm1	6	9	Fondo urbano / Tráfico	-6	9338	0.171316200252
+pm1	6	9	Fondo urbano / Tráfico	-5	9339	0.216739892419
+pm1	6	9	Fondo urbano / Tráfico	-4	9340	0.280560837393
+pm1	6	9	Fondo urbano / Tráfico	-3	9341	0.35858856092
+pm1	6	9	Fondo urbano / Tráfico	-2	9342	0.451587829601
+pm1	6	9	Fondo urbano / Tráfico	-1	9343	0.547491658351
+pm1	6	9	Fondo urbano / Tráfico	0	9345	0.573340327254
+pm1	6	9	Fondo urbano / Tráfico	1	9344	0.519095290765
+pm1	6	9	Fondo urbano / Tráfico	2	9344	0.430828339497
+pm1	6	9	Fondo urbano / Tráfico	3	9344	0.353342422495
+pm1	6	9	Fondo urbano / Tráfico	4	9344	0.287088045437
+pm1	6	9	Fondo urbano / Tráfico	5	9344	0.232474684562
+pm1	6	9	Fondo urbano / Tráfico	6	9344	0.186861876956
+pm1	6	10	Tráfico / Tráfico	-6	9338	0.205190236892
+pm1	6	10	Tráfico / Tráfico	-5	9339	0.253590711917
+pm1	6	10	Tráfico / Tráfico	-4	9340	0.333266671194
+pm1	6	10	Tráfico / Tráfico	-3	9341	0.434431527201
+pm1	6	10	Tráfico / Tráfico	-2	9342	0.55322365473
+pm1	6	10	Tráfico / Tráfico	-1	9344	0.667589342042
+pm1	6	10	Tráfico / Tráfico	0	9344	0.697263748301
+pm1	6	10	Tráfico / Tráfico	1	9344	0.625592127115
+pm1	6	10	Tráfico / Tráfico	2	9344	0.526722099461
+pm1	6	10	Tráfico / Tráfico	3	9344	0.43859056839
+pm1	6	10	Tráfico / Tráfico	4	9344	0.345204635165
+pm1	6	10	Tráfico / Tráfico	5	9344	0.26652242232
+pm1	6	10	Tráfico / Tráfico	6	9344	0.209568758412
+pm1	6	11	Fondo rural / Tráfico	-12	9193	0.0925413189065
+pm1	6	11	Fondo rural / Tráfico	-11	9193	0.0955103048498
+pm1	6	11	Fondo rural / Tráfico	-10	9193	0.102917635306
+pm1	6	11	Fondo rural / Tráfico	-9	9193	0.114514753365
+pm1	6	11	Fondo rural / Tráfico	-8	9193	0.142671723198
+pm1	6	11	Fondo rural / Tráfico	-7	9193	0.176989692357
+pm1	6	11	Fondo rural / Tráfico	-6	9193	0.206873205565
+pm1	6	11	Fondo rural / Tráfico	-5	9193	0.255057469685
+pm1	6	11	Fondo rural / Tráfico	-4	9193	0.325425378704
+pm1	6	11	Fondo rural / Tráfico	-3	9193	0.393636623918
+pm1	6	11	Fondo rural / Tráfico	-2	9193	0.445561436024
+pm1	6	11	Fondo rural / Tráfico	-1	9193	0.478388753795
+pm1	6	11	Fondo rural / Tráfico	0	9194	0.459119395196
+pm1	6	11	Fondo rural / Tráfico	1	9192	0.414034878992
+pm1	6	11	Fondo rural / Tráfico	2	9191	0.361846729131
+pm1	6	11	Fondo rural / Tráfico	3	9190	0.304124776387
+pm1	6	11	Fondo rural / Tráfico	4	9189	0.25402868779
+pm1	6	11	Fondo rural / Tráfico	5	9188	0.213431795127
+pm1	6	11	Fondo rural / Tráfico	6	9187	0.182549505922
+pm1	6	11	Fondo rural / Tráfico	7	9186	0.15416416322
+pm1	6	11	Fondo rural / Tráfico	8	9185	0.130684518787
+pm1	6	11	Fondo rural / Tráfico	9	9184	0.113302291596
+pm1	6	11	Fondo rural / Tráfico	10	9183	0.103046739556
+pm1	6	11	Fondo rural / Tráfico	11	9182	0.0972380503719
+pm1	6	11	Fondo rural / Tráfico	12	9181	0.0973085511175
+pm1	7	8	Tráfico / Tráfico	-6	9337	0.325451179725
+pm1	7	8	Tráfico / Tráfico	-5	9338	0.384996849572
+pm1	7	8	Tráfico / Tráfico	-4	9339	0.447078643206
+pm1	7	8	Tráfico / Tráfico	-3	9340	0.525055364823
+pm1	7	8	Tráfico / Tráfico	-2	9341	0.629219011482
+pm1	7	8	Tráfico / Tráfico	-1	9342	0.763134861355
+pm1	7	8	Tráfico / Tráfico	0	9344	0.852065357173
+pm1	7	8	Tráfico / Tráfico	1	9342	0.75945948565
+pm1	7	8	Tráfico / Tráfico	2	9341	0.629545825539
+pm1	7	8	Tráfico / Tráfico	3	9340	0.519810087259
+pm1	7	8	Tráfico / Tráfico	4	9339	0.427514552378
+pm1	7	8	Tráfico / Tráfico	5	9338	0.361977786721
+pm1	7	8	Tráfico / Tráfico	6	9337	0.303784846716
+pm1	7	9	Fondo urbano / Tráfico	-6	9337	0.163520095358
+pm1	7	9	Fondo urbano / Tráfico	-5	9338	0.203980558428
+pm1	7	9	Fondo urbano / Tráfico	-4	9339	0.259688152282
+pm1	7	9	Fondo urbano / Tráfico	-3	9340	0.326722001002
+pm1	7	9	Fondo urbano / Tráfico	-2	9341	0.406085013414
+pm1	7	9	Fondo urbano / Tráfico	-1	9342	0.482684642587
+pm1	7	9	Fondo urbano / Tráfico	0	9344	0.517779471168
+pm1	7	9	Fondo urbano / Tráfico	1	9343	0.487221915759
+pm1	7	9	Fondo urbano / Tráfico	2	9343	0.426667056481
+pm1	7	9	Fondo urbano / Tráfico	3	9343	0.363655463585
+pm1	7	9	Fondo urbano / Tráfico	4	9343	0.309152160933
+pm1	7	9	Fondo urbano / Tráfico	5	9343	0.255955440186
+pm1	7	9	Fondo urbano / Tráfico	6	9343	0.21615918033
+pm1	7	10	Tráfico / Tráfico	-6	9337	0.201124139221
+pm1	7	10	Tráfico / Tráfico	-5	9338	0.252324578101
+pm1	7	10	Tráfico / Tráfico	-4	9339	0.325991665885
+pm1	7	10	Tráfico / Tráfico	-3	9340	0.408932059072
+pm1	7	10	Tráfico / Tráfico	-2	9341	0.506960308258
+pm1	7	10	Tráfico / Tráfico	-1	9343	0.59150678279
+pm1	7	10	Tráfico / Tráfico	0	9343	0.624613023691
+pm1	7	10	Tráfico / Tráfico	1	9343	0.580159494454
+pm1	7	10	Tráfico / Tráfico	2	9343	0.507544149056
+pm1	7	10	Tráfico / Tráfico	3	9343	0.438785388087
+pm1	7	10	Tráfico / Tráfico	4	9343	0.361448965158
+pm1	7	10	Tráfico / Tráfico	5	9343	0.290861917262
+pm1	7	10	Tráfico / Tráfico	6	9343	0.233452219859
+pm1	7	11	Fondo rural / Tráfico	-12	9193	0.108649250987
+pm1	7	11	Fondo rural / Tráfico	-11	9193	0.113178596076
+pm1	7	11	Fondo rural / Tráfico	-10	9193	0.121394418799
+pm1	7	11	Fondo rural / Tráfico	-9	9193	0.142391180218
+pm1	7	11	Fondo rural / Tráfico	-8	9193	0.171856234032
+pm1	7	11	Fondo rural / Tráfico	-7	9193	0.192055696817
+pm1	7	11	Fondo rural / Tráfico	-6	9193	0.22086295219
+pm1	7	11	Fondo rural / Tráfico	-5	9193	0.274499676318
+pm1	7	11	Fondo rural / Tráfico	-4	9193	0.34511424507
+pm1	7	11	Fondo rural / Tráfico	-3	9193	0.407886879865
+pm1	7	11	Fondo rural / Tráfico	-2	9193	0.46042451617
+pm1	7	11	Fondo rural / Tráfico	-1	9193	0.495697402643
+pm1	7	11	Fondo rural / Tráfico	0	9194	0.483514525594
+pm1	7	11	Fondo rural / Tráfico	1	9192	0.440257868155
+pm1	7	11	Fondo rural / Tráfico	2	9191	0.388351705524
+pm1	7	11	Fondo rural / Tráfico	3	9190	0.329145406958
+pm1	7	11	Fondo rural / Tráfico	4	9189	0.274362837099
+pm1	7	11	Fondo rural / Tráfico	5	9188	0.236252255119
+pm1	7	11	Fondo rural / Tráfico	6	9187	0.202491426393
+pm1	7	11	Fondo rural / Tráfico	7	9186	0.171900521116
+pm1	7	11	Fondo rural / Tráfico	8	9185	0.146883671184
+pm1	7	11	Fondo rural / Tráfico	9	9184	0.12860636466
+pm1	7	11	Fondo rural / Tráfico	10	9183	0.119855248854
+pm1	7	11	Fondo rural / Tráfico	11	9182	0.117608069109
+pm1	7	11	Fondo rural / Tráfico	12	9181	0.109109843493
+pm1	8	9	Fondo urbano / Tráfico	-6	9337	0.133546525793
+pm1	8	9	Fondo urbano / Tráfico	-5	9338	0.174367286117
+pm1	8	9	Fondo urbano / Tráfico	-4	9339	0.233793300376
+pm1	8	9	Fondo urbano / Tráfico	-3	9340	0.303597062417
+pm1	8	9	Fondo urbano / Tráfico	-2	9341	0.380587022942
+pm1	8	9	Fondo urbano / Tráfico	-1	9342	0.455118661163
+pm1	8	9	Fondo urbano / Tráfico	0	9344	0.495504489525
+pm1	8	9	Fondo urbano / Tráfico	1	9343	0.479518765635
+pm1	8	9	Fondo urbano / Tráfico	2	9343	0.427943297347
+pm1	8	9	Fondo urbano / Tráfico	3	9343	0.373336434943
+pm1	8	9	Fondo urbano / Tráfico	4	9343	0.317534784593
+pm1	8	9	Fondo urbano / Tráfico	5	9343	0.266808578787
+pm1	8	9	Fondo urbano / Tráfico	6	9343	0.217615796224
+pm1	8	10	Tráfico / Tráfico	-6	9337	0.179602079022
+pm1	8	10	Tráfico / Tráfico	-5	9338	0.225572329573
+pm1	8	10	Tráfico / Tráfico	-4	9339	0.297338426506
+pm1	8	10	Tráfico / Tráfico	-3	9340	0.380061781432
+pm1	8	10	Tráfico / Tráfico	-2	9341	0.471293030004
+pm1	8	10	Tráfico / Tráfico	-1	9343	0.558075116193
+pm1	8	10	Tráfico / Tráfico	0	9343	0.606876179832
+pm1	8	10	Tráfico / Tráfico	1	9343	0.58405069703
+pm1	8	10	Tráfico / Tráfico	2	9343	0.519978629937
+pm1	8	10	Tráfico / Tráfico	3	9343	0.452720956891
+pm1	8	10	Tráfico / Tráfico	4	9343	0.378957891789
+pm1	8	10	Tráfico / Tráfico	5	9343	0.309934464842
+pm1	8	10	Tráfico / Tráfico	6	9343	0.245888555807
+pm1	8	11	Fondo rural / Tráfico	-12	9193	0.118503829075
+pm1	8	11	Fondo rural / Tráfico	-11	9193	0.121201256575
+pm1	8	11	Fondo rural / Tráfico	-10	9193	0.130283698927
+pm1	8	11	Fondo rural / Tráfico	-9	9193	0.142751434016
+pm1	8	11	Fondo rural / Tráfico	-8	9193	0.166665188211
+pm1	8	11	Fondo rural / Tráfico	-7	9193	0.19048387944
+pm1	8	11	Fondo rural / Tráfico	-6	9193	0.221591074013
+pm1	8	11	Fondo rural / Tráfico	-5	9193	0.266696615978
+pm1	8	11	Fondo rural / Tráfico	-4	9193	0.337751870069
+pm1	8	11	Fondo rural / Tráfico	-3	9193	0.417885672031
+pm1	8	11	Fondo rural / Tráfico	-2	9193	0.484391596394
+pm1	8	11	Fondo rural / Tráfico	-1	9193	0.523337743048
+pm1	8	11	Fondo rural / Tráfico	0	9194	0.52000558712
+pm1	8	11	Fondo rural / Tráfico	1	9192	0.479005883703
+pm1	8	11	Fondo rural / Tráfico	2	9191	0.415492288696
+pm1	8	11	Fondo rural / Tráfico	3	9190	0.355456575618
+pm1	8	11	Fondo rural / Tráfico	4	9189	0.301200639637
+pm1	8	11	Fondo rural / Tráfico	5	9188	0.258009953441
+pm1	8	11	Fondo rural / Tráfico	6	9187	0.219281107137
+pm1	8	11	Fondo rural / Tráfico	7	9186	0.182174831024
+pm1	8	11	Fondo rural / Tráfico	8	9185	0.155514335714
+pm1	8	11	Fondo rural / Tráfico	9	9184	0.137232253898
+pm1	8	11	Fondo rural / Tráfico	10	9183	0.125396657544
+pm1	8	11	Fondo rural / Tráfico	11	9182	0.114275149373
+pm1	8	11	Fondo rural / Tráfico	12	9181	0.102123898176
+pm1	9	10	Fondo urbano / Tráfico	-6	9492	0.214307154548
+pm1	9	10	Fondo urbano / Tráfico	-5	9493	0.282699765433
+pm1	9	10	Fondo urbano / Tráfico	-4	9494	0.366780382959
+pm1	9	10	Fondo urbano / Tráfico	-3	9495	0.466257858234
+pm1	9	10	Fondo urbano / Tráfico	-2	9496	0.583464306022
+pm1	9	10	Fondo urbano / Tráfico	-1	9498	0.720170995808
+pm1	9	10	Fondo urbano / Tráfico	0	9498	0.811018165345
+pm1	9	10	Fondo urbano / Tráfico	1	9497	0.747000911566
+pm1	9	10	Fondo urbano / Tráfico	2	9496	0.640606812859
+pm1	9	10	Fondo urbano / Tráfico	3	9495	0.535115871943
+pm1	9	10	Fondo urbano / Tráfico	4	9494	0.425029957093
+pm1	9	10	Fondo urbano / Tráfico	5	9493	0.324614749613
+pm1	9	10	Fondo urbano / Tráfico	6	9492	0.239599825282
+pm1	9	11	Fondo rural / Fondo urbano	-12	9193	0.0546011747916
+pm1	9	11	Fondo rural / Fondo urbano	-11	9193	0.06104103707
+pm1	9	11	Fondo rural / Fondo urbano	-10	9193	0.071561880628
+pm1	9	11	Fondo rural / Fondo urbano	-9	9193	0.0868207044624
+pm1	9	11	Fondo rural / Fondo urbano	-8	9193	0.106578815292
+pm1	9	11	Fondo rural / Fondo urbano	-7	9193	0.134715738921
+pm1	9	11	Fondo rural / Fondo urbano	-6	9193	0.171730982589
+pm1	9	11	Fondo rural / Fondo urbano	-5	9193	0.221040428683
+pm1	9	11	Fondo rural / Fondo urbano	-4	9193	0.281318553948
+pm1	9	11	Fondo rural / Fondo urbano	-3	9193	0.341232874965
+pm1	9	11	Fondo rural / Fondo urbano	-2	9193	0.3989624882
+pm1	9	11	Fondo rural / Fondo urbano	-1	9193	0.439949084445
+pm1	9	11	Fondo rural / Fondo urbano	0	9194	0.449848274309
+pm1	9	11	Fondo rural / Fondo urbano	1	9192	0.404618314747
+pm1	9	11	Fondo rural / Fondo urbano	2	9191	0.337758381981
+pm1	9	11	Fondo rural / Fondo urbano	3	9190	0.277161878553
+pm1	9	11	Fondo rural / Fondo urbano	4	9189	0.220923366043
+pm1	9	11	Fondo rural / Fondo urbano	5	9188	0.172228767438
+pm1	9	11	Fondo rural / Fondo urbano	6	9187	0.132699982742
+pm1	9	11	Fondo rural / Fondo urbano	7	9186	0.103780451855
+pm1	9	11	Fondo rural / Fondo urbano	8	9185	0.0836549064115
+pm1	9	11	Fondo rural / Fondo urbano	9	9184	0.0723638725966
+pm1	9	11	Fondo rural / Fondo urbano	10	9183	0.0656390780655
+pm1	9	11	Fondo rural / Fondo urbano	11	9182	0.0611685383032
+pm1	9	11	Fondo rural / Fondo urbano	12	9181	0.0579904436159
+pm1	10	11	Fondo rural / Tráfico	-12	9193	0.0586019251436
+pm1	10	11	Fondo rural / Tráfico	-11	9193	0.06080849595
+pm1	10	11	Fondo rural / Tráfico	-10	9193	0.0704134184885
+pm1	10	11	Fondo rural / Tráfico	-9	9193	0.0801463380483
+pm1	10	11	Fondo rural / Tráfico	-8	9193	0.0975394827938
+pm1	10	11	Fondo rural / Tráfico	-7	9193	0.129753147472
+pm1	10	11	Fondo rural / Tráfico	-6	9193	0.173921898205
+pm1	10	11	Fondo rural / Tráfico	-5	9193	0.231238464227
+pm1	10	11	Fondo rural / Tráfico	-4	9193	0.30350852363
+pm1	10	11	Fondo rural / Tráfico	-3	9193	0.367329921812
+pm1	10	11	Fondo rural / Tráfico	-2	9193	0.431126930739
+pm1	10	11	Fondo rural / Tráfico	-1	9193	0.478406358172
+pm1	10	11	Fondo rural / Tráfico	0	9193	0.485002028019
+pm1	10	11	Fondo rural / Tráfico	1	9193	0.436425336246
+pm1	10	11	Fondo rural / Tráfico	2	9191	0.361177120529
+pm1	10	11	Fondo rural / Tráfico	3	9190	0.293103004748
+pm1	10	11	Fondo rural / Tráfico	4	9189	0.233970589838
+pm1	10	11	Fondo rural / Tráfico	5	9188	0.183902525977
+pm1	10	11	Fondo rural / Tráfico	6	9187	0.147536116909
+pm1	10	11	Fondo rural / Tráfico	7	9186	0.118278538684
+pm1	10	11	Fondo rural / Tráfico	8	9185	0.0937612826099
+pm1	10	11	Fondo rural / Tráfico	9	9184	0.0762181006859
+pm1	10	11	Fondo rural / Tráfico	10	9183	0.0651842980142
+pm1	10	11	Fondo rural / Tráfico	11	9182	0.0598091275171
+pm1	10	11	Fondo rural / Tráfico	12	9181	0.0615209627317
+pm25	1	2	Tráfico / Tráfico	-6	2893	0.191222216354
+pm25	1	2	Tráfico / Tráfico	-5	2894	0.244655857676
+pm25	1	2	Tráfico / Tráfico	-4	2895	0.325490765019
+pm25	1	2	Tráfico / Tráfico	-3	2896	0.417570584683
+pm25	1	2	Tráfico / Tráfico	-2	2897	0.533730266872
+pm25	1	2	Tráfico / Tráfico	-1	2899	0.663580008128
+pm25	1	2	Tráfico / Tráfico	0	2899	0.759897203575
+pm25	1	2	Tráfico / Tráfico	1	2899	0.701843855434
+pm25	1	2	Tráfico / Tráfico	2	2899	0.580463535484
+pm25	1	2	Tráfico / Tráfico	3	2899	0.478705676872
+pm25	1	2	Tráfico / Tráfico	4	2899	0.392227012956
+pm25	1	2	Tráfico / Tráfico	5	2899	0.320307064004
+pm25	1	2	Tráfico / Tráfico	6	2899	0.262009239366
+pm25	1	3	Tráfico / Tráfico	-6	2893	0.14451255135
+pm25	1	3	Tráfico / Tráfico	-5	2894	0.183284297153
+pm25	1	3	Tráfico / Tráfico	-4	2895	0.240425026987
+pm25	1	3	Tráfico / Tráfico	-3	2896	0.307878327187
+pm25	1	3	Tráfico / Tráfico	-2	2897	0.395227384298
+pm25	1	3	Tráfico / Tráfico	-1	2899	0.498938148496
+pm25	1	3	Tráfico / Tráfico	0	2899	0.574617884558
+pm25	1	3	Tráfico / Tráfico	1	2899	0.560002419298
+pm25	1	3	Tráfico / Tráfico	2	2899	0.479935654238
+pm25	1	3	Tráfico / Tráfico	3	2899	0.399912016859
+pm25	1	3	Tráfico / Tráfico	4	2899	0.332764882827
+pm25	1	3	Tráfico / Tráfico	5	2899	0.275631548949
+pm25	1	3	Tráfico / Tráfico	6	2899	0.224871442745
+pm25	1	4	Tráfico / Tráfico	-6	2893	0.183516541333
+pm25	1	4	Tráfico / Tráfico	-5	2894	0.226833909009
+pm25	1	4	Tráfico / Tráfico	-4	2895	0.282716682995
+pm25	1	4	Tráfico / Tráfico	-3	2896	0.345735890511
+pm25	1	4	Tráfico / Tráfico	-2	2897	0.422125915719
+pm25	1	4	Tráfico / Tráfico	-1	2899	0.504169451412
+pm25	1	4	Tráfico / Tráfico	0	2899	0.538530521184
+pm25	1	4	Tráfico / Tráfico	1	2899	0.51905964739
+pm25	1	4	Tráfico / Tráfico	2	2899	0.448844849289
+pm25	1	4	Tráfico / Tráfico	3	2899	0.373576163439
+pm25	1	4	Tráfico / Tráfico	4	2899	0.313400187587
+pm25	1	4	Tráfico / Tráfico	5	2899	0.264692209265
+pm25	1	4	Tráfico / Tráfico	6	2899	0.213999278296
+pm25	1	5	Tráfico / Tráfico	-6	2893	0.18736174116
+pm25	1	5	Tráfico / Tráfico	-5	2894	0.235954648278
+pm25	1	5	Tráfico / Tráfico	-4	2895	0.311820091425
+pm25	1	5	Tráfico / Tráfico	-3	2896	0.409857597193
+pm25	1	5	Tráfico / Tráfico	-2	2897	0.514988587681
+pm25	1	5	Tráfico / Tráfico	-1	2899	0.645623379892
+pm25	1	5	Tráfico / Tráfico	0	2899	0.736024101558
+pm25	1	5	Tráfico / Tráfico	1	2899	0.677276508959
+pm25	1	5	Tráfico / Tráfico	2	2899	0.559359250877
+pm25	1	5	Tráfico / Tráfico	3	2899	0.441095432275
+pm25	1	5	Tráfico / Tráfico	4	2899	0.346398745872
+pm25	1	5	Tráfico / Tráfico	5	2899	0.277095938107
+pm25	1	5	Tráfico / Tráfico	6	2899	0.224249754077
+pm25	1	6	Tráfico / Tráfico	-6	2893	0.209050254652
+pm25	1	6	Tráfico / Tráfico	-5	2894	0.271161877666
+pm25	1	6	Tráfico / Tráfico	-4	2895	0.352780027075
+pm25	1	6	Tráfico / Tráfico	-3	2896	0.437175151833
+pm25	1	6	Tráfico / Tráfico	-2	2897	0.528422730378
+pm25	1	6	Tráfico / Tráfico	-1	2899	0.636538880516
+pm25	1	6	Tráfico / Tráfico	0	2899	0.679630243651
+pm25	1	6	Tráfico / Tráfico	1	2899	0.614214995348
+pm25	1	6	Tráfico / Tráfico	2	2899	0.514259500672
+pm25	1	6	Tráfico / Tráfico	3	2899	0.416820441607
+pm25	1	6	Tráfico / Tráfico	4	2899	0.332541571516
+pm25	1	6	Tráfico / Tráfico	5	2899	0.268029186363
+pm25	1	6	Tráfico / Tráfico	6	2899	0.221281998666
+pm25	1	7	Tráfico / Tráfico	-6	2893	0.22409311097
+pm25	1	7	Tráfico / Tráfico	-5	2894	0.280373986343
+pm25	1	7	Tráfico / Tráfico	-4	2895	0.349573717864
+pm25	1	7	Tráfico / Tráfico	-3	2896	0.426192184473
+pm25	1	7	Tráfico / Tráfico	-2	2897	0.51281526888
+pm25	1	7	Tráfico / Tráfico	-1	2899	0.591146220752
+pm25	1	7	Tráfico / Tráfico	0	2899	0.602304671806
+pm25	1	7	Tráfico / Tráfico	1	2899	0.544799570404
+pm25	1	7	Tráfico / Tráfico	2	2899	0.469908766161
+pm25	1	7	Tráfico / Tráfico	3	2899	0.387983333403
+pm25	1	7	Tráfico / Tráfico	4	2899	0.31308802385
+pm25	1	7	Tráfico / Tráfico	5	2899	0.258314252087
+pm25	1	7	Tráfico / Tráfico	6	2899	0.21331969059
+pm25	1	8	Tráfico / Tráfico	-6	2893	0.230841718481
+pm25	1	8	Tráfico / Tráfico	-5	2894	0.293625873071
+pm25	1	8	Tráfico / Tráfico	-4	2895	0.370352459487
+pm25	1	8	Tráfico / Tráfico	-3	2896	0.444490515983
+pm25	1	8	Tráfico / Tráfico	-2	2897	0.515554947762
+pm25	1	8	Tráfico / Tráfico	-1	2899	0.575202430803
+pm25	1	8	Tráfico / Tráfico	0	2899	0.585084247233
+pm25	1	8	Tráfico / Tráfico	1	2899	0.544919658097
+pm25	1	8	Tráfico / Tráfico	2	2899	0.478025440297
+pm25	1	8	Tráfico / Tráfico	3	2899	0.401842544798
+pm25	1	8	Tráfico / Tráfico	4	2899	0.324706433982
+pm25	1	8	Tráfico / Tráfico	5	2899	0.263522571559
+pm25	1	8	Tráfico / Tráfico	6	2899	0.202585802834
+pm25	1	9	Fondo urbano / Tráfico	-6	2893	0.195213533706
+pm25	1	9	Fondo urbano / Tráfico	-5	2894	0.25662699924
+pm25	1	9	Fondo urbano / Tráfico	-4	2895	0.326931828905
+pm25	1	9	Fondo urbano / Tráfico	-3	2896	0.414231648898
+pm25	1	9	Fondo urbano / Tráfico	-2	2897	0.496438424014
+pm25	1	9	Fondo urbano / Tráfico	-1	2899	0.607073981796
+pm25	1	9	Fondo urbano / Tráfico	0	2899	0.665333948802
+pm25	1	9	Fondo urbano / Tráfico	1	2899	0.598010890786
+pm25	1	9	Fondo urbano / Tráfico	2	2899	0.488007038279
+pm25	1	9	Fondo urbano / Tráfico	3	2899	0.379355579765
+pm25	1	9	Fondo urbano / Tráfico	4	2899	0.294864939408
+pm25	1	9	Fondo urbano / Tráfico	5	2899	0.2216849555
+pm25	1	9	Fondo urbano / Tráfico	6	2899	0.160618431043
+pm25	1	10	Tráfico / Tráfico	-6	2893	0.209896977172
+pm25	1	10	Tráfico / Tráfico	-5	2894	0.274273504149
+pm25	1	10	Tráfico / Tráfico	-4	2895	0.354023247117
+pm25	1	10	Tráfico / Tráfico	-3	2896	0.449186062537
+pm25	1	10	Tráfico / Tráfico	-2	2898	0.567403853517
+pm25	1	10	Tráfico / Tráfico	-1	2898	0.699243869911
+pm25	1	10	Tráfico / Tráfico	0	2899	0.754298527636
+pm25	1	10	Tráfico / Tráfico	1	2899	0.698276742227
+pm25	1	10	Tráfico / Tráfico	2	2899	0.591846527773
+pm25	1	10	Tráfico / Tráfico	3	2899	0.487094939605
+pm25	1	10	Tráfico / Tráfico	4	2899	0.396137702946
+pm25	1	10	Tráfico / Tráfico	5	2899	0.307157908591
+pm25	1	10	Tráfico / Tráfico	6	2899	0.232970089524
+pm25	1	11	Fondo rural / Tráfico	-12	2882	0.113951814931
+pm25	1	11	Fondo rural / Tráfico	-11	2883	0.106156613709
+pm25	1	11	Fondo rural / Tráfico	-10	2884	0.0945720654562
+pm25	1	11	Fondo rural / Tráfico	-9	2885	0.0943592671641
+pm25	1	11	Fondo rural / Tráfico	-8	2886	0.103665140779
+pm25	1	11	Fondo rural / Tráfico	-7	2887	0.102393790102
+pm25	1	11	Fondo rural / Tráfico	-6	2888	0.127860824864
+pm25	1	11	Fondo rural / Tráfico	-5	2889	0.171990762356
+pm25	1	11	Fondo rural / Tráfico	-4	2890	0.221433582196
+pm25	1	11	Fondo rural / Tráfico	-3	2891	0.28123681097
+pm25	1	11	Fondo rural / Tráfico	-2	2892	0.343466905549
+pm25	1	11	Fondo rural / Tráfico	-1	2894	0.380272225229
+pm25	1	11	Fondo rural / Tráfico	0	2894	0.384065957943
+pm25	1	11	Fondo rural / Tráfico	1	2894	0.372973722878
+pm25	1	11	Fondo rural / Tráfico	2	2894	0.332470947918
+pm25	1	11	Fondo rural / Tráfico	3	2894	0.280657576722
+pm25	1	11	Fondo rural / Tráfico	4	2894	0.228425029184
+pm25	1	11	Fondo rural / Tráfico	5	2894	0.179097764153
+pm25	1	11	Fondo rural / Tráfico	6	2894	0.1446255927
+pm25	1	11	Fondo rural / Tráfico	7	2894	0.121615980999
+pm25	1	11	Fondo rural / Tráfico	8	2894	0.0937926750026
+pm25	1	11	Fondo rural / Tráfico	9	2894	0.0777817244404
+pm25	1	11	Fondo rural / Tráfico	10	2894	0.0762416562005
+pm25	1	11	Fondo rural / Tráfico	11	2894	0.0561563453949
+pm25	1	11	Fondo rural / Tráfico	12	2894	0.0408440369989
+pm25	2	3	Tráfico / Tráfico	-6	9099	0.225308736854
+pm25	2	3	Tráfico / Tráfico	-5	9100	0.27396405008
+pm25	2	3	Tráfico / Tráfico	-4	9101	0.34192908948
+pm25	2	3	Tráfico / Tráfico	-3	9102	0.421605196723
+pm25	2	3	Tráfico / Tráfico	-2	9103	0.531379668981
+pm25	2	3	Tráfico / Tráfico	-1	9104	0.657845405902
+pm25	2	3	Tráfico / Tráfico	0	9106	0.749848795521
+pm25	2	3	Tráfico / Tráfico	1	9105	0.694363840588
+pm25	2	3	Tráfico / Tráfico	2	9105	0.58599951666
+pm25	2	3	Tráfico / Tráfico	3	9105	0.475590398078
+pm25	2	3	Tráfico / Tráfico	4	9105	0.380807040478
+pm25	2	3	Tráfico / Tráfico	5	9105	0.303640463609
+pm25	2	3	Tráfico / Tráfico	6	9105	0.247075782365
+pm25	2	4	Tráfico / Tráfico	-6	9099	0.235096321523
+pm25	2	4	Tráfico / Tráfico	-5	9100	0.287577544303
+pm25	2	4	Tráfico / Tráfico	-4	9101	0.365043384724
+pm25	2	4	Tráfico / Tráfico	-3	9102	0.454963448254
+pm25	2	4	Tráfico / Tráfico	-2	9103	0.55776556452
+pm25	2	4	Tráfico / Tráfico	-1	9104	0.656569410393
+pm25	2	4	Tráfico / Tráfico	0	9106	0.699473604669
+pm25	2	4	Tráfico / Tráfico	1	9105	0.65456511238
+pm25	2	4	Tráfico / Tráfico	2	9105	0.558395548193
+pm25	2	4	Tráfico / Tráfico	3	9105	0.458040919799
+pm25	2	4	Tráfico / Tráfico	4	9105	0.371604540088
+pm25	2	4	Tráfico / Tráfico	5	9105	0.301678751819
+pm25	2	4	Tráfico / Tráfico	6	9105	0.243906357709
+pm25	2	5	Tráfico / Tráfico	-6	9099	0.224424111129
+pm25	2	5	Tráfico / Tráfico	-5	9100	0.27269199228
+pm25	2	5	Tráfico / Tráfico	-4	9101	0.351734164142
+pm25	2	5	Tráfico / Tráfico	-3	9102	0.446649909676
+pm25	2	5	Tráfico / Tráfico	-2	9103	0.560660392053
+pm25	2	5	Tráfico / Tráfico	-1	9104	0.699503294272
+pm25	2	5	Tráfico / Tráfico	0	9106	0.786645873647
+pm25	2	5	Tráfico / Tráfico	1	9105	0.698586190502
+pm25	2	5	Tráfico / Tráfico	2	9105	0.571312747028
+pm25	2	5	Tráfico / Tráfico	3	9105	0.455347249363
+pm25	2	5	Tráfico / Tráfico	4	9105	0.357235836543
+pm25	2	5	Tráfico / Tráfico	5	9105	0.267508912457
+pm25	2	5	Tráfico / Tráfico	6	9105	0.203591480275
+pm25	2	6	Tráfico / Tráfico	-6	9099	0.209966886558
+pm25	2	6	Tráfico / Tráfico	-5	9100	0.269192723835
+pm25	2	6	Tráfico / Tráfico	-4	9101	0.346702602073
+pm25	2	6	Tráfico / Tráfico	-3	9102	0.440417933402
+pm25	2	6	Tráfico / Tráfico	-2	9103	0.552097246712
+pm25	2	6	Tráfico / Tráfico	-1	9104	0.668282362475
+pm25	2	6	Tráfico / Tráfico	0	9106	0.713231183366
+pm25	2	6	Tráfico / Tráfico	1	9105	0.625698985774
+pm25	2	6	Tráfico / Tráfico	2	9105	0.505555747273
+pm25	2	6	Tráfico / Tráfico	3	9105	0.406608215128
+pm25	2	6	Tráfico / Tráfico	4	9105	0.325781193736
+pm25	2	6	Tráfico / Tráfico	5	9105	0.266855578986
+pm25	2	6	Tráfico / Tráfico	6	9105	0.218686248041
+pm25	2	7	Tráfico / Tráfico	-6	9099	0.247080928814
+pm25	2	7	Tráfico / Tráfico	-5	9100	0.297135494391
+pm25	2	7	Tráfico / Tráfico	-4	9101	0.375918496436
+pm25	2	7	Tráfico / Tráfico	-3	9102	0.458504023812
+pm25	2	7	Tráfico / Tráfico	-2	9103	0.554589042716
+pm25	2	7	Tráfico / Tráfico	-1	9104	0.65383726864
+pm25	2	7	Tráfico / Tráfico	0	9106	0.695515079062
+pm25	2	7	Tráfico / Tráfico	1	9105	0.626197503201
+pm25	2	7	Tráfico / Tráfico	2	9105	0.523375229273
+pm25	2	7	Tráfico / Tráfico	3	9105	0.435938293439
+pm25	2	7	Tráfico / Tráfico	4	9105	0.367704808925
+pm25	2	7	Tráfico / Tráfico	5	9105	0.305160592309
+pm25	2	7	Tráfico / Tráfico	6	9105	0.256978134793
+pm25	2	8	Tráfico / Tráfico	-6	9099	0.232147455813
+pm25	2	8	Tráfico / Tráfico	-5	9100	0.29109545047
+pm25	2	8	Tráfico / Tráfico	-4	9101	0.37283943231
+pm25	2	8	Tráfico / Tráfico	-3	9102	0.46273024276
+pm25	2	8	Tráfico / Tráfico	-2	9103	0.551505397069
+pm25	2	8	Tráfico / Tráfico	-1	9104	0.627952907373
+pm25	2	8	Tráfico / Tráfico	0	9106	0.649164280894
+pm25	2	8	Tráfico / Tráfico	1	9105	0.594719651412
+pm25	2	8	Tráfico / Tráfico	2	9105	0.503862106675
+pm25	2	8	Tráfico / Tráfico	3	9105	0.406760217229
+pm25	2	8	Tráfico / Tráfico	4	9105	0.327317314092
+pm25	2	8	Tráfico / Tráfico	5	9105	0.271714480502
+pm25	2	8	Tráfico / Tráfico	6	9105	0.224697495856
+pm25	2	9	Fondo urbano / Tráfico	-6	9099	0.204085333774
+pm25	2	9	Fondo urbano / Tráfico	-5	9100	0.260633586313
+pm25	2	9	Fondo urbano / Tráfico	-4	9101	0.340100077774
+pm25	2	9	Fondo urbano / Tráfico	-3	9102	0.430205279043
+pm25	2	9	Fondo urbano / Tráfico	-2	9103	0.527627576884
+pm25	2	9	Fondo urbano / Tráfico	-1	9104	0.630342940465
+pm25	2	9	Fondo urbano / Tráfico	0	9106	0.660124501529
+pm25	2	9	Fondo urbano / Tráfico	1	9105	0.590237689471
+pm25	2	9	Fondo urbano / Tráfico	2	9105	0.492204370695
+pm25	2	9	Fondo urbano / Tráfico	3	9105	0.413066981843
+pm25	2	9	Fondo urbano / Tráfico	4	9105	0.339061895552
+pm25	2	9	Fondo urbano / Tráfico	5	9105	0.277635641219
+pm25	2	9	Fondo urbano / Tráfico	6	9105	0.230387670948
+pm25	2	10	Tráfico / Tráfico	-6	9099	0.218573780329
+pm25	2	10	Tráfico / Tráfico	-5	9100	0.27598143064
+pm25	2	10	Tráfico / Tráfico	-4	9101	0.360878709254
+pm25	2	10	Tráfico / Tráfico	-3	9102	0.460188156111
+pm25	2	10	Tráfico / Tráfico	-2	9103	0.580333535502
+pm25	2	10	Tráfico / Tráfico	-1	9105	0.701748093799
+pm25	2	10	Tráfico / Tráfico	0	9105	0.733821390879
+pm25	2	10	Tráfico / Tráfico	1	9105	0.651517607242
+pm25	2	10	Tráfico / Tráfico	2	9105	0.549105860917
+pm25	2	10	Tráfico / Tráfico	3	9105	0.457673106559
+pm25	2	10	Tráfico / Tráfico	4	9105	0.365181953276
+pm25	2	10	Tráfico / Tráfico	5	9105	0.28500601242
+pm25	2	10	Tráfico / Tráfico	6	9105	0.225689739623
+pm25	2	11	Fondo rural / Tráfico	-12	9088	0.0922432910286
+pm25	2	11	Fondo rural / Tráfico	-11	9089	0.093880928264
+pm25	2	11	Fondo rural / Tráfico	-10	9090	0.103147980446
+pm25	2	11	Fondo rural / Tráfico	-9	9091	0.109196047438
+pm25	2	11	Fondo rural / Tráfico	-8	9092	0.124113255186
+pm25	2	11	Fondo rural / Tráfico	-7	9093	0.143133247714
+pm25	2	11	Fondo rural / Tráfico	-6	9094	0.177730760624
+pm25	2	11	Fondo rural / Tráfico	-5	9095	0.23964170021
+pm25	2	11	Fondo rural / Tráfico	-4	9096	0.307946055974
+pm25	2	11	Fondo rural / Tráfico	-3	9097	0.372598142971
+pm25	2	11	Fondo rural / Tráfico	-2	9098	0.424471370902
+pm25	2	11	Fondo rural / Tráfico	-1	9099	0.454051165209
+pm25	2	11	Fondo rural / Tráfico	0	9101	0.435757675455
+pm25	2	11	Fondo rural / Tráfico	1	9100	0.378246697691
+pm25	2	11	Fondo rural / Tráfico	2	9100	0.309883359284
+pm25	2	11	Fondo rural / Tráfico	3	9100	0.255138196698
+pm25	2	11	Fondo rural / Tráfico	4	9100	0.211942740236
+pm25	2	11	Fondo rural / Tráfico	5	9100	0.175761846584
+pm25	2	11	Fondo rural / Tráfico	6	9100	0.151189684129
+pm25	2	11	Fondo rural / Tráfico	7	9100	0.124083498634
+pm25	2	11	Fondo rural / Tráfico	8	9100	0.0974920989208
+pm25	2	11	Fondo rural / Tráfico	9	9100	0.0850481869905
+pm25	2	11	Fondo rural / Tráfico	10	9100	0.0779136635006
+pm25	2	11	Fondo rural / Tráfico	11	9100	0.0728348734286
+pm25	2	11	Fondo rural / Tráfico	12	9100	0.0791903192334
+pm25	3	4	Tráfico / Tráfico	-6	9340	0.257956804835
+pm25	3	4	Tráfico / Tráfico	-5	9341	0.308539877538
+pm25	3	4	Tráfico / Tráfico	-4	9342	0.38516397079
+pm25	3	4	Tráfico / Tráfico	-3	9343	0.472760018972
+pm25	3	4	Tráfico / Tráfico	-2	9344	0.570668867011
+pm25	3	4	Tráfico / Tráfico	-1	9345	0.669982038999
+pm25	3	4	Tráfico / Tráfico	0	9347	0.716267974715
+pm25	3	4	Tráfico / Tráfico	1	9346	0.657047196175
+pm25	3	4	Tráfico / Tráfico	2	9346	0.556290656372
+pm25	3	4	Tráfico / Tráfico	3	9346	0.447576854172
+pm25	3	4	Tráfico / Tráfico	4	9346	0.355142173682
+pm25	3	4	Tráfico / Tráfico	5	9346	0.284370064512
+pm25	3	4	Tráfico / Tráfico	6	9346	0.227450070008
+pm25	3	5	Tráfico / Tráfico	-6	9340	0.225812167254
+pm25	3	5	Tráfico / Tráfico	-5	9341	0.285376750966
+pm25	3	5	Tráfico / Tráfico	-4	9342	0.349993262874
+pm25	3	5	Tráfico / Tráfico	-3	9343	0.436286591623
+pm25	3	5	Tráfico / Tráfico	-2	9344	0.538256233041
+pm25	3	5	Tráfico / Tráfico	-1	9345	0.64506215802
+pm25	3	5	Tráfico / Tráfico	0	9346	0.701256517797
+pm25	3	5	Tráfico / Tráfico	1	9344	0.607120592147
+pm25	3	5	Tráfico / Tráfico	2	9343	0.485324656562
+pm25	3	5	Tráfico / Tráfico	3	9342	0.393583860018
+pm25	3	5	Tráfico / Tráfico	4	9341	0.315984413195
+pm25	3	5	Tráfico / Tráfico	5	9340	0.244451728196
+pm25	3	5	Tráfico / Tráfico	6	9339	0.190955635981
+pm25	3	6	Tráfico / Tráfico	-6	9340	0.234397028402
+pm25	3	6	Tráfico / Tráfico	-5	9341	0.299806269083
+pm25	3	6	Tráfico / Tráfico	-4	9342	0.381064957689
+pm25	3	6	Tráfico / Tráfico	-3	9343	0.480176893247
+pm25	3	6	Tráfico / Tráfico	-2	9344	0.583607358514
+pm25	3	6	Tráfico / Tráfico	-1	9344	0.675432917863
+pm25	3	6	Tráfico / Tráfico	0	9345	0.703820294787
+pm25	3	6	Tráfico / Tráfico	1	9343	0.605628025133
+pm25	3	6	Tráfico / Tráfico	2	9342	0.48096178138
+pm25	3	6	Tráfico / Tráfico	3	9341	0.388742882834
+pm25	3	6	Tráfico / Tráfico	4	9340	0.312832392028
+pm25	3	6	Tráfico / Tráfico	5	9339	0.264744486003
+pm25	3	6	Tráfico / Tráfico	6	9338	0.220855310396
+pm25	3	7	Tráfico / Tráfico	-6	9340	0.254102915199
+pm25	3	7	Tráfico / Tráfico	-5	9341	0.307060458726
+pm25	3	7	Tráfico / Tráfico	-4	9342	0.385202628808
+pm25	3	7	Tráfico / Tráfico	-3	9343	0.472873729017
+pm25	3	7	Tráfico / Tráfico	-2	9343	0.571792693722
+pm25	3	7	Tráfico / Tráfico	-1	9343	0.671689259463
+pm25	3	7	Tráfico / Tráfico	0	9344	0.704805376352
+pm25	3	7	Tráfico / Tráfico	1	9342	0.623128275616
+pm25	3	7	Tráfico / Tráfico	2	9341	0.510338521136
+pm25	3	7	Tráfico / Tráfico	3	9340	0.421964954036
+pm25	3	7	Tráfico / Tráfico	4	9339	0.360272053879
+pm25	3	7	Tráfico / Tráfico	5	9338	0.304421255814
+pm25	3	7	Tráfico / Tráfico	6	9337	0.270097153038
+pm25	3	8	Tráfico / Tráfico	-6	9340	0.25274134117
+pm25	3	8	Tráfico / Tráfico	-5	9341	0.313002091545
+pm25	3	8	Tráfico / Tráfico	-4	9342	0.390468822932
+pm25	3	8	Tráfico / Tráfico	-3	9343	0.479624037218
+pm25	3	8	Tráfico / Tráfico	-2	9343	0.574745181755
+pm25	3	8	Tráfico / Tráfico	-1	9343	0.654984562776
+pm25	3	8	Tráfico / Tráfico	0	9344	0.680281871375
+pm25	3	8	Tráfico / Tráfico	1	9342	0.61055617344
+pm25	3	8	Tráfico / Tráfico	2	9341	0.513550266213
+pm25	3	8	Tráfico / Tráfico	3	9340	0.418389647685
+pm25	3	8	Tráfico / Tráfico	4	9339	0.337417210789
+pm25	3	8	Tráfico / Tráfico	5	9338	0.28271276859
+pm25	3	8	Tráfico / Tráfico	6	9337	0.2366757543
+pm25	3	9	Fondo urbano / Tráfico	-6	9340	0.196751361207
+pm25	3	9	Fondo urbano / Tráfico	-5	9341	0.249086966312
+pm25	3	9	Fondo urbano / Tráfico	-4	9342	0.31656360076
+pm25	3	9	Fondo urbano / Tráfico	-3	9343	0.389434201036
+pm25	3	9	Fondo urbano / Tráfico	-2	9344	0.45833683884
+pm25	3	9	Fondo urbano / Tráfico	-1	9345	0.518952781067
+pm25	3	9	Fondo urbano / Tráfico	0	9347	0.531853597845
+pm25	3	9	Fondo urbano / Tráfico	1	9346	0.47814920813
+pm25	3	9	Fondo urbano / Tráfico	2	9346	0.397927026865
+pm25	3	9	Fondo urbano / Tráfico	3	9346	0.337043053489
+pm25	3	9	Fondo urbano / Tráfico	4	9346	0.283985739056
+pm25	3	9	Fondo urbano / Tráfico	5	9346	0.235566562806
+pm25	3	9	Fondo urbano / Tráfico	6	9346	0.196758772396
+pm25	3	10	Tráfico / Tráfico	-6	9340	0.218448607631
+pm25	3	10	Tráfico / Tráfico	-5	9341	0.277283856815
+pm25	3	10	Tráfico / Tráfico	-4	9342	0.358698168328
+pm25	3	10	Tráfico / Tráfico	-3	9343	0.44241479258
+pm25	3	10	Tráfico / Tráfico	-2	9344	0.527454097057
+pm25	3	10	Tráfico / Tráfico	-1	9346	0.605107854457
+pm25	3	10	Tráfico / Tráfico	0	9346	0.609516992924
+pm25	3	10	Tráfico / Tráfico	1	9346	0.533475900466
+pm25	3	10	Tráfico / Tráfico	2	9346	0.449119170809
+pm25	3	10	Tráfico / Tráfico	3	9346	0.377242957943
+pm25	3	10	Tráfico / Tráfico	4	9346	0.304898223493
+pm25	3	10	Tráfico / Tráfico	5	9346	0.242978478202
+pm25	3	10	Tráfico / Tráfico	6	9346	0.196890131375
+pm25	3	11	Fondo rural / Tráfico	-12	9193	0.120894606561
+pm25	3	11	Fondo rural / Tráfico	-11	9193	0.116294211353
+pm25	3	11	Fondo rural / Tráfico	-10	9193	0.126541605684
+pm25	3	11	Fondo rural / Tráfico	-9	9193	0.146927564302
+pm25	3	11	Fondo rural / Tráfico	-8	9193	0.174530925207
+pm25	3	11	Fondo rural / Tráfico	-7	9193	0.192151506087
+pm25	3	11	Fondo rural / Tráfico	-6	9193	0.228456317323
+pm25	3	11	Fondo rural / Tráfico	-5	9193	0.291516796372
+pm25	3	11	Fondo rural / Tráfico	-4	9193	0.365915879146
+pm25	3	11	Fondo rural / Tráfico	-3	9193	0.424069350553
+pm25	3	11	Fondo rural / Tráfico	-2	9193	0.465265018956
+pm25	3	11	Fondo rural / Tráfico	-1	9193	0.486413420885
+pm25	3	11	Fondo rural / Tráfico	0	9194	0.455427024609
+pm25	3	11	Fondo rural / Tráfico	1	9192	0.393511305039
+pm25	3	11	Fondo rural / Tráfico	2	9191	0.330485344718
+pm25	3	11	Fondo rural / Tráfico	3	9190	0.269941740424
+pm25	3	11	Fondo rural / Tráfico	4	9189	0.219213305506
+pm25	3	11	Fondo rural / Tráfico	5	9188	0.181299642858
+pm25	3	11	Fondo rural / Tráfico	6	9187	0.149740962515
+pm25	3	11	Fondo rural / Tráfico	7	9186	0.122040687969
+pm25	3	11	Fondo rural / Tráfico	8	9185	0.105712493423
+pm25	3	11	Fondo rural / Tráfico	9	9184	0.10480792642
+pm25	3	11	Fondo rural / Tráfico	10	9183	0.118716421247
+pm25	3	11	Fondo rural / Tráfico	11	9182	0.1268044577
+pm25	3	11	Fondo rural / Tráfico	12	9181	0.129864705615
+pm25	4	5	Tráfico / Tráfico	-6	9345	0.231503448019
+pm25	4	5	Tráfico / Tráfico	-5	9345	0.291355607245
+pm25	4	5	Tráfico / Tráfico	-4	9345	0.367346445822
+pm25	4	5	Tráfico / Tráfico	-3	9345	0.46708605627
+pm25	4	5	Tráfico / Tráfico	-2	9345	0.574331926655
+pm25	4	5	Tráfico / Tráfico	-1	9345	0.664696685613
+pm25	4	5	Tráfico / Tráfico	0	9346	0.709721127021
+pm25	4	5	Tráfico / Tráfico	1	9344	0.657975958726
+pm25	4	5	Tráfico / Tráfico	2	9343	0.547475680275
+pm25	4	5	Tráfico / Tráfico	3	9342	0.438970451316
+pm25	4	5	Tráfico / Tráfico	4	9341	0.347602418057
+pm25	4	5	Tráfico / Tráfico	5	9340	0.261987455813
+pm25	4	5	Tráfico / Tráfico	6	9339	0.192958363585
+pm25	4	6	Tráfico / Tráfico	-6	9344	0.226563942962
+pm25	4	6	Tráfico / Tráfico	-5	9344	0.289209305112
+pm25	4	6	Tráfico / Tráfico	-4	9344	0.373243103708
+pm25	4	6	Tráfico / Tráfico	-3	9344	0.484512530062
+pm25	4	6	Tráfico / Tráfico	-2	9344	0.60437709767
+pm25	4	6	Tráfico / Tráfico	-1	9344	0.711568339259
+pm25	4	6	Tráfico / Tráfico	0	9345	0.768093934221
+pm25	4	6	Tráfico / Tráfico	1	9343	0.689024109774
+pm25	4	6	Tráfico / Tráfico	2	9342	0.569522199851
+pm25	4	6	Tráfico / Tráfico	3	9341	0.466589028649
+pm25	4	6	Tráfico / Tráfico	4	9340	0.379547168545
+pm25	4	6	Tráfico / Tráfico	5	9339	0.306732534268
+pm25	4	6	Tráfico / Tráfico	6	9338	0.24992001621
+pm25	4	7	Tráfico / Tráfico	-6	9343	0.246213928908
+pm25	4	7	Tráfico / Tráfico	-5	9343	0.313170359855
+pm25	4	7	Tráfico / Tráfico	-4	9343	0.397257748089
+pm25	4	7	Tráfico / Tráfico	-3	9343	0.499380794857
+pm25	4	7	Tráfico / Tráfico	-2	9343	0.610186839505
+pm25	4	7	Tráfico / Tráfico	-1	9343	0.727524563233
+pm25	4	7	Tráfico / Tráfico	0	9344	0.790916108992
+pm25	4	7	Tráfico / Tráfico	1	9342	0.683217891784
+pm25	4	7	Tráfico / Tráfico	2	9341	0.554183156179
+pm25	4	7	Tráfico / Tráfico	3	9340	0.454599319307
+pm25	4	7	Tráfico / Tráfico	4	9339	0.388134575338
+pm25	4	7	Tráfico / Tráfico	5	9338	0.325627770096
+pm25	4	7	Tráfico / Tráfico	6	9337	0.271567890266
+pm25	4	8	Tráfico / Tráfico	-6	9343	0.260646221383
+pm25	4	8	Tráfico / Tráfico	-5	9343	0.331126971555
+pm25	4	8	Tráfico / Tráfico	-4	9343	0.415438776172
+pm25	4	8	Tráfico / Tráfico	-3	9343	0.522969746763
+pm25	4	8	Tráfico / Tráfico	-2	9343	0.636153234651
+pm25	4	8	Tráfico / Tráfico	-1	9343	0.748834781862
+pm25	4	8	Tráfico / Tráfico	0	9344	0.809102937189
+pm25	4	8	Tráfico / Tráfico	1	9342	0.720503976871
+pm25	4	8	Tráfico / Tráfico	2	9341	0.595507058219
+pm25	4	8	Tráfico / Tráfico	3	9340	0.481958727843
+pm25	4	8	Tráfico / Tráfico	4	9339	0.382312339425
+pm25	4	8	Tráfico / Tráfico	5	9338	0.308716898067
+pm25	4	8	Tráfico / Tráfico	6	9337	0.250637766906
+pm25	4	9	Fondo urbano / Tráfico	-6	9492	0.185880891715
+pm25	4	9	Fondo urbano / Tráfico	-5	9493	0.253456308861
+pm25	4	9	Fondo urbano / Tráfico	-4	9494	0.34154165966
+pm25	4	9	Fondo urbano / Tráfico	-3	9495	0.43159286412
+pm25	4	9	Fondo urbano / Tráfico	-2	9496	0.5176592838
+pm25	4	9	Fondo urbano / Tráfico	-1	9497	0.596856260531
+pm25	4	9	Fondo urbano / Tráfico	0	9499	0.631843852501
+pm25	4	9	Fondo urbano / Tráfico	1	9497	0.593832593142
+pm25	4	9	Fondo urbano / Tráfico	2	9496	0.517588474326
+pm25	4	9	Fondo urbano / Tráfico	3	9495	0.438467943608
+pm25	4	9	Fondo urbano / Tráfico	4	9494	0.368949772235
+pm25	4	9	Fondo urbano / Tráfico	5	9493	0.302751541096
+pm25	4	9	Fondo urbano / Tráfico	6	9492	0.244387543812
+pm25	4	10	Tráfico / Tráfico	-6	9492	0.206562160788
+pm25	4	10	Tráfico / Tráfico	-5	9493	0.276716389813
+pm25	4	10	Tráfico / Tráfico	-4	9494	0.368119087754
+pm25	4	10	Tráfico / Tráfico	-3	9495	0.466562593276
+pm25	4	10	Tráfico / Tráfico	-2	9496	0.56600458945
+pm25	4	10	Tráfico / Tráfico	-1	9498	0.663732219252
+pm25	4	10	Tráfico / Tráfico	0	9498	0.699936331253
+pm25	4	10	Tráfico / Tráfico	1	9497	0.646444127408
+pm25	4	10	Tráfico / Tráfico	2	9496	0.560594376143
+pm25	4	10	Tráfico / Tráfico	3	9495	0.475133574291
+pm25	4	10	Tráfico / Tráfico	4	9494	0.379372109124
+pm25	4	10	Tráfico / Tráfico	5	9493	0.299328629966
+pm25	4	10	Tráfico / Tráfico	6	9492	0.235305473789
+pm25	4	11	Fondo rural / Tráfico	-12	9193	0.0763895763285
+pm25	4	11	Fondo rural / Tráfico	-11	9193	0.0791429982392
+pm25	4	11	Fondo rural / Tráfico	-10	9193	0.0855322062986
+pm25	4	11	Fondo rural / Tráfico	-9	9193	0.0933156876106
+pm25	4	11	Fondo rural / Tráfico	-8	9193	0.112710067673
+pm25	4	11	Fondo rural / Tráfico	-7	9193	0.145302466332
+pm25	4	11	Fondo rural / Tráfico	-6	9193	0.190695867636
+pm25	4	11	Fondo rural / Tráfico	-5	9193	0.255922403379
+pm25	4	11	Fondo rural / Tráfico	-4	9193	0.335293022871
+pm25	4	11	Fondo rural / Tráfico	-3	9193	0.398288585734
+pm25	4	11	Fondo rural / Tráfico	-2	9193	0.450607238072
+pm25	4	11	Fondo rural / Tráfico	-1	9193	0.485335625417
+pm25	4	11	Fondo rural / Tráfico	0	9194	0.481650729152
+pm25	4	11	Fondo rural / Tráfico	1	9192	0.431932711064
+pm25	4	11	Fondo rural / Tráfico	2	9191	0.364264197812
+pm25	4	11	Fondo rural / Tráfico	3	9190	0.298259910103
+pm25	4	11	Fondo rural / Tráfico	4	9189	0.240660937365
+pm25	4	11	Fondo rural / Tráfico	5	9188	0.196065757198
+pm25	4	11	Fondo rural / Tráfico	6	9187	0.159486601411
+pm25	4	11	Fondo rural / Tráfico	7	9186	0.128000241894
+pm25	4	11	Fondo rural / Tráfico	8	9185	0.107664376196
+pm25	4	11	Fondo rural / Tráfico	9	9184	0.0968244577015
+pm25	4	11	Fondo rural / Tráfico	10	9183	0.0910272692385
+pm25	4	11	Fondo rural / Tráfico	11	9182	0.0893448935124
+pm25	4	11	Fondo rural / Tráfico	12	9181	0.0863176155789
+pm25	5	6	Tráfico / Tráfico	-6	9339	0.192233518198
+pm25	5	6	Tráfico / Tráfico	-5	9340	0.257626504119
+pm25	5	6	Tráfico / Tráfico	-4	9341	0.344116652997
+pm25	5	6	Tráfico / Tráfico	-3	9342	0.440603518202
+pm25	5	6	Tráfico / Tráfico	-2	9343	0.548468081851
+pm25	5	6	Tráfico / Tráfico	-1	9344	0.682906998378
+pm25	5	6	Tráfico / Tráfico	0	9345	0.767583365352
+pm25	5	6	Tráfico / Tráfico	1	9343	0.675172207692
+pm25	5	6	Tráfico / Tráfico	2	9342	0.545981004509
+pm25	5	6	Tráfico / Tráfico	3	9341	0.426752911481
+pm25	5	6	Tráfico / Tráfico	4	9340	0.334021596779
+pm25	5	6	Tráfico / Tráfico	5	9339	0.277132434535
+pm25	5	6	Tráfico / Tráfico	6	9338	0.221474346483
+pm25	5	7	Tráfico / Tráfico	-6	9339	0.222304283747
+pm25	5	7	Tráfico / Tráfico	-5	9340	0.292200766447
+pm25	5	7	Tráfico / Tráfico	-4	9341	0.380073683482
+pm25	5	7	Tráfico / Tráfico	-3	9342	0.467156268144
+pm25	5	7	Tráfico / Tráfico	-2	9343	0.559755992486
+pm25	5	7	Tráfico / Tráfico	-1	9343	0.676915527274
+pm25	5	7	Tráfico / Tráfico	0	9344	0.733882275069
+pm25	5	7	Tráfico / Tráfico	1	9342	0.659329792179
+pm25	5	7	Tráfico / Tráfico	2	9341	0.554557541148
+pm25	5	7	Tráfico / Tráfico	3	9340	0.454219557881
+pm25	5	7	Tráfico / Tráfico	4	9339	0.365645609813
+pm25	5	7	Tráfico / Tráfico	5	9338	0.305928120986
+pm25	5	7	Tráfico / Tráfico	6	9337	0.266430339985
+pm25	5	8	Tráfico / Tráfico	-6	9339	0.216220961792
+pm25	5	8	Tráfico / Tráfico	-5	9340	0.290043465076
+pm25	5	8	Tráfico / Tráfico	-4	9341	0.377890737159
+pm25	5	8	Tráfico / Tráfico	-3	9342	0.465584279731
+pm25	5	8	Tráfico / Tráfico	-2	9343	0.552700989576
+pm25	5	8	Tráfico / Tráfico	-1	9343	0.638529263555
+pm25	5	8	Tráfico / Tráfico	0	9344	0.664911496929
+pm25	5	8	Tráfico / Tráfico	1	9342	0.609494421815
+pm25	5	8	Tráfico / Tráfico	2	9341	0.517909821257
+pm25	5	8	Tráfico / Tráfico	3	9340	0.420727427491
+pm25	5	8	Tráfico / Tráfico	4	9339	0.334226587446
+pm25	5	8	Tráfico / Tráfico	5	9338	0.277745715086
+pm25	5	8	Tráfico / Tráfico	6	9337	0.227677209315
+pm25	5	9	Fondo urbano / Tráfico	-6	9339	0.153772738857
+pm25	5	9	Fondo urbano / Tráfico	-5	9340	0.223032739545
+pm25	5	9	Fondo urbano / Tráfico	-4	9341	0.309112192529
+pm25	5	9	Fondo urbano / Tráfico	-3	9342	0.399615645433
+pm25	5	9	Fondo urbano / Tráfico	-2	9343	0.504978051482
+pm25	5	9	Fondo urbano / Tráfico	-1	9344	0.612711612495
+pm25	5	9	Fondo urbano / Tráfico	0	9346	0.668718515211
+pm25	5	9	Fondo urbano / Tráfico	1	9345	0.605692008644
+pm25	5	9	Fondo urbano / Tráfico	2	9345	0.495935492627
+pm25	5	9	Fondo urbano / Tráfico	3	9345	0.396573213083
+pm25	5	9	Fondo urbano / Tráfico	4	9345	0.322103346005
+pm25	5	9	Fondo urbano / Tráfico	5	9345	0.258419890461
+pm25	5	9	Fondo urbano / Tráfico	6	9345	0.205475276584
+pm25	5	10	Tráfico / Tráfico	-6	9339	0.175103824281
+pm25	5	10	Tráfico / Tráfico	-5	9340	0.244799875822
+pm25	5	10	Tráfico / Tráfico	-4	9341	0.331201244435
+pm25	5	10	Tráfico / Tráfico	-3	9342	0.433925440884
+pm25	5	10	Tráfico / Tráfico	-2	9343	0.564439996448
+pm25	5	10	Tráfico / Tráfico	-1	9345	0.691955722951
+pm25	5	10	Tráfico / Tráfico	0	9345	0.739604865987
+pm25	5	10	Tráfico / Tráfico	1	9345	0.676076514702
+pm25	5	10	Tráfico / Tráfico	2	9345	0.580349118631
+pm25	5	10	Tráfico / Tráfico	3	9345	0.476491996622
+pm25	5	10	Tráfico / Tráfico	4	9345	0.366828126987
+pm25	5	10	Tráfico / Tráfico	5	9345	0.284105407268
+pm25	5	10	Tráfico / Tráfico	6	9345	0.225942299193
+pm25	5	11	Fondo rural / Tráfico	-12	9193	0.0717199719144
+pm25	5	11	Fondo rural / Tráfico	-11	9193	0.0682141680132
+pm25	5	11	Fondo rural / Tráfico	-10	9193	0.0674626783848
+pm25	5	11	Fondo rural / Tráfico	-9	9193	0.0692005830357
+pm25	5	11	Fondo rural / Tráfico	-8	9193	0.0836629331023
+pm25	5	11	Fondo rural / Tráfico	-7	9193	0.110626891089
+pm25	5	11	Fondo rural / Tráfico	-6	9193	0.153951034759
+pm25	5	11	Fondo rural / Tráfico	-5	9193	0.217844845247
+pm25	5	11	Fondo rural / Tráfico	-4	9193	0.289469973007
+pm25	5	11	Fondo rural / Tráfico	-3	9193	0.356774718837
+pm25	5	11	Fondo rural / Tráfico	-2	9193	0.417025925964
+pm25	5	11	Fondo rural / Tráfico	-1	9193	0.444633766306
+pm25	5	11	Fondo rural / Tráfico	0	9194	0.428284129252
+pm25	5	11	Fondo rural / Tráfico	1	9192	0.380011288544
+pm25	5	11	Fondo rural / Tráfico	2	9191	0.325838730328
+pm25	5	11	Fondo rural / Tráfico	3	9190	0.273381648367
+pm25	5	11	Fondo rural / Tráfico	4	9189	0.222512594443
+pm25	5	11	Fondo rural / Tráfico	5	9188	0.187080058089
+pm25	5	11	Fondo rural / Tráfico	6	9187	0.163335429148
+pm25	5	11	Fondo rural / Tráfico	7	9186	0.138751354255
+pm25	5	11	Fondo rural / Tráfico	8	9185	0.110365451052
+pm25	5	11	Fondo rural / Tráfico	9	9184	0.0905539358588
+pm25	5	11	Fondo rural / Tráfico	10	9183	0.0824069679308
+pm25	5	11	Fondo rural / Tráfico	11	9182	0.0762290035796
+pm25	5	11	Fondo rural / Tráfico	12	9181	0.0783820413064
+pm25	6	7	Tráfico / Tráfico	-6	9338	0.267275993536
+pm25	6	7	Tráfico / Tráfico	-5	9339	0.329860526534
+pm25	6	7	Tráfico / Tráfico	-4	9340	0.389100784026
+pm25	6	7	Tráfico / Tráfico	-3	9341	0.463117809356
+pm25	6	7	Tráfico / Tráfico	-2	9342	0.5696674768
+pm25	6	7	Tráfico / Tráfico	-1	9343	0.716166594465
+pm25	6	7	Tráfico / Tráfico	0	9344	0.814476151284
+pm25	6	7	Tráfico / Tráfico	1	9342	0.729011852764
+pm25	6	7	Tráfico / Tráfico	2	9341	0.565580979026
+pm25	6	7	Tráfico / Tráfico	3	9340	0.447881806843
+pm25	6	7	Tráfico / Tráfico	4	9339	0.3695117044
+pm25	6	7	Tráfico / Tráfico	5	9338	0.321590063854
+pm25	6	7	Tráfico / Tráfico	6	9337	0.282625106276
+pm25	6	8	Tráfico / Tráfico	-6	9338	0.277003649026
+pm25	6	8	Tráfico / Tráfico	-5	9339	0.341173264068
+pm25	6	8	Tráfico / Tráfico	-4	9340	0.413430988444
+pm25	6	8	Tráfico / Tráfico	-3	9341	0.486895018264
+pm25	6	8	Tráfico / Tráfico	-2	9342	0.583535875
+pm25	6	8	Tráfico / Tráfico	-1	9343	0.698573923472
+pm25	6	8	Tráfico / Tráfico	0	9344	0.759156049125
+pm25	6	8	Tráfico / Tráfico	1	9342	0.688262486585
+pm25	6	8	Tráfico / Tráfico	2	9341	0.571423969328
+pm25	6	8	Tráfico / Tráfico	3	9340	0.467105727572
+pm25	6	8	Tráfico / Tráfico	4	9339	0.373360657577
+pm25	6	8	Tráfico / Tráfico	5	9338	0.311468119894
+pm25	6	8	Tráfico / Tráfico	6	9337	0.2567646026
+pm25	6	9	Fondo urbano / Tráfico	-6	9338	0.172329476549
+pm25	6	9	Fondo urbano / Tráfico	-5	9339	0.214019486273
+pm25	6	9	Fondo urbano / Tráfico	-4	9340	0.276504194574
+pm25	6	9	Fondo urbano / Tráfico	-3	9341	0.356232471148
+pm25	6	9	Fondo urbano / Tráfico	-2	9342	0.453771190623
+pm25	6	9	Fondo urbano / Tráfico	-1	9343	0.553539255346
+pm25	6	9	Fondo urbano / Tráfico	0	9345	0.574779615765
+pm25	6	9	Fondo urbano / Tráfico	1	9344	0.520812782995
+pm25	6	9	Fondo urbano / Tráfico	2	9344	0.433301804689
+pm25	6	9	Fondo urbano / Tráfico	3	9344	0.356335919328
+pm25	6	9	Fondo urbano / Tráfico	4	9344	0.287978584737
+pm25	6	9	Fondo urbano / Tráfico	5	9344	0.230288654222
+pm25	6	9	Fondo urbano / Tráfico	6	9344	0.182326993353
+pm25	6	10	Tráfico / Tráfico	-6	9338	0.197152630534
+pm25	6	10	Tráfico / Tráfico	-5	9339	0.242008279529
+pm25	6	10	Tráfico / Tráfico	-4	9340	0.321434212077
+pm25	6	10	Tráfico / Tráfico	-3	9341	0.422491189341
+pm25	6	10	Tráfico / Tráfico	-2	9342	0.541571741207
+pm25	6	10	Tráfico / Tráfico	-1	9344	0.654355468992
+pm25	6	10	Tráfico / Tráfico	0	9344	0.678440637616
+pm25	6	10	Tráfico / Tráfico	1	9344	0.612413151019
+pm25	6	10	Tráfico / Tráfico	2	9344	0.519536913791
+pm25	6	10	Tráfico / Tráfico	3	9344	0.43128076151
+pm25	6	10	Tráfico / Tráfico	4	9344	0.334132261606
+pm25	6	10	Tráfico / Tráfico	5	9344	0.252758012537
+pm25	6	10	Tráfico / Tráfico	6	9344	0.195441942753
+pm25	6	11	Fondo rural / Tráfico	-12	9193	0.0791947778659
+pm25	6	11	Fondo rural / Tráfico	-11	9193	0.080498416212
+pm25	6	11	Fondo rural / Tráfico	-10	9193	0.0844891220313
+pm25	6	11	Fondo rural / Tráfico	-9	9193	0.093143021822
+pm25	6	11	Fondo rural / Tráfico	-8	9193	0.120559287848
+pm25	6	11	Fondo rural / Tráfico	-7	9193	0.157018088855
+pm25	6	11	Fondo rural / Tráfico	-6	9193	0.18628474419
+pm25	6	11	Fondo rural / Tráfico	-5	9193	0.233175797611
+pm25	6	11	Fondo rural / Tráfico	-4	9193	0.304188004443
+pm25	6	11	Fondo rural / Tráfico	-3	9193	0.373405177197
+pm25	6	11	Fondo rural / Tráfico	-2	9193	0.426372782192
+pm25	6	11	Fondo rural / Tráfico	-1	9193	0.461270828431
+pm25	6	11	Fondo rural / Tráfico	0	9194	0.445880519323
+pm25	6	11	Fondo rural / Tráfico	1	9192	0.401495581442
+pm25	6	11	Fondo rural / Tráfico	2	9191	0.345896008818
+pm25	6	11	Fondo rural / Tráfico	3	9190	0.284044741573
+pm25	6	11	Fondo rural / Tráfico	4	9189	0.231577316818
+pm25	6	11	Fondo rural / Tráfico	5	9188	0.191652836249
+pm25	6	11	Fondo rural / Tráfico	6	9187	0.16257717081
+pm25	6	11	Fondo rural / Tráfico	7	9186	0.134990660863
+pm25	6	11	Fondo rural / Tráfico	8	9185	0.113048766474
+pm25	6	11	Fondo rural / Tráfico	9	9184	0.0964772480452
+pm25	6	11	Fondo rural / Tráfico	10	9183	0.0864047859276
+pm25	6	11	Fondo rural / Tráfico	11	9182	0.0802749599274
+pm25	6	11	Fondo rural / Tráfico	12	9181	0.0822503719223
+pm25	7	8	Tráfico / Tráfico	-6	9337	0.314503634496
+pm25	7	8	Tráfico / Tráfico	-5	9338	0.37381068708
+pm25	7	8	Tráfico / Tráfico	-4	9339	0.430359511088
+pm25	7	8	Tráfico / Tráfico	-3	9340	0.507514447232
+pm25	7	8	Tráfico / Tráfico	-2	9341	0.615123259623
+pm25	7	8	Tráfico / Tráfico	-1	9342	0.750755723385
+pm25	7	8	Tráfico / Tráfico	0	9344	0.844820366142
+pm25	7	8	Tráfico / Tráfico	1	9342	0.755034932944
+pm25	7	8	Tráfico / Tráfico	2	9341	0.619670720645
+pm25	7	8	Tráfico / Tráfico	3	9340	0.50434993584
+pm25	7	8	Tráfico / Tráfico	4	9339	0.41136707678
+pm25	7	8	Tráfico / Tráfico	5	9338	0.347588409496
+pm25	7	8	Tráfico / Tráfico	6	9337	0.290424495934
+pm25	7	9	Fondo urbano / Tráfico	-6	9337	0.161447601577
+pm25	7	9	Fondo urbano / Tráfico	-5	9338	0.19966186955
+pm25	7	9	Fondo urbano / Tráfico	-4	9339	0.255394597882
+pm25	7	9	Fondo urbano / Tráfico	-3	9340	0.32530810314
+pm25	7	9	Fondo urbano / Tráfico	-2	9341	0.408513256175
+pm25	7	9	Fondo urbano / Tráfico	-1	9342	0.486807651524
+pm25	7	9	Fondo urbano / Tráfico	0	9344	0.51914615913
+pm25	7	9	Fondo urbano / Tráfico	1	9343	0.486573460655
+pm25	7	9	Fondo urbano / Tráfico	2	9343	0.426652247065
+pm25	7	9	Fondo urbano / Tráfico	3	9343	0.363700327668
+pm25	7	9	Fondo urbano / Tráfico	4	9343	0.307465582343
+pm25	7	9	Fondo urbano / Tráfico	5	9343	0.251668757071
+pm25	7	9	Fondo urbano / Tráfico	6	9343	0.209799951702
+pm25	7	10	Tráfico / Tráfico	-6	9337	0.192519442501
+pm25	7	10	Tráfico / Tráfico	-5	9338	0.243158886484
+pm25	7	10	Tráfico / Tráfico	-4	9339	0.316361516178
+pm25	7	10	Tráfico / Tráfico	-3	9340	0.398204130469
+pm25	7	10	Tráfico / Tráfico	-2	9341	0.494914186614
+pm25	7	10	Tráfico / Tráfico	-1	9343	0.577427499581
+pm25	7	10	Tráfico / Tráfico	0	9343	0.607060578368
+pm25	7	10	Tráfico / Tráfico	1	9343	0.568296576139
+pm25	7	10	Tráfico / Tráfico	2	9343	0.499341855613
+pm25	7	10	Tráfico / Tráfico	3	9343	0.431136847266
+pm25	7	10	Tráfico / Tráfico	4	9343	0.351817723028
+pm25	7	10	Tráfico / Tráfico	5	9343	0.279501760787
+pm25	7	10	Tráfico / Tráfico	6	9343	0.222187240931
+pm25	7	11	Fondo rural / Tráfico	-12	9193	0.0989829837038
+pm25	7	11	Fondo rural / Tráfico	-11	9193	0.103151684113
+pm25	7	11	Fondo rural / Tráfico	-10	9193	0.108856022425
+pm25	7	11	Fondo rural / Tráfico	-9	9193	0.12667827686
+pm25	7	11	Fondo rural / Tráfico	-8	9193	0.155134134133
+pm25	7	11	Fondo rural / Tráfico	-7	9193	0.174540797028
+pm25	7	11	Fondo rural / Tráfico	-6	9193	0.203757111834
+pm25	7	11	Fondo rural / Tráfico	-5	9193	0.256978406759
+pm25	7	11	Fondo rural / Tráfico	-4	9193	0.328554317901
+pm25	7	11	Fondo rural / Tráfico	-3	9193	0.391326194374
+pm25	7	11	Fondo rural / Tráfico	-2	9193	0.444476301796
+pm25	7	11	Fondo rural / Tráfico	-1	9193	0.482496828461
+pm25	7	11	Fondo rural / Tráfico	0	9194	0.472398345404
+pm25	7	11	Fondo rural / Tráfico	1	9192	0.429382816772
+pm25	7	11	Fondo rural / Tráfico	2	9191	0.373484188543
+pm25	7	11	Fondo rural / Tráfico	3	9190	0.309155900655
+pm25	7	11	Fondo rural / Tráfico	4	9189	0.251347544482
+pm25	7	11	Fondo rural / Tráfico	5	9188	0.214889593781
+pm25	7	11	Fondo rural / Tráfico	6	9187	0.183482849872
+pm25	7	11	Fondo rural / Tráfico	7	9186	0.155393421957
+pm25	7	11	Fondo rural / Tráfico	8	9185	0.133325792697
+pm25	7	11	Fondo rural / Tráfico	9	9184	0.116300466
+pm25	7	11	Fondo rural / Tráfico	10	9183	0.107291047298
+pm25	7	11	Fondo rural / Tráfico	11	9182	0.105725317409
+pm25	7	11	Fondo rural / Tráfico	12	9181	0.100571826946
+pm25	8	9	Fondo urbano / Tráfico	-6	9337	0.129336670674
+pm25	8	9	Fondo urbano / Tráfico	-5	9338	0.168946736538
+pm25	8	9	Fondo urbano / Tráfico	-4	9339	0.228845537747
+pm25	8	9	Fondo urbano / Tráfico	-3	9340	0.30292751844
+pm25	8	9	Fondo urbano / Tráfico	-2	9341	0.387043830675
+pm25	8	9	Fondo urbano / Tráfico	-1	9342	0.464256519455
+pm25	8	9	Fondo urbano / Tráfico	0	9344	0.502641600136
+pm25	8	9	Fondo urbano / Tráfico	1	9343	0.483879383848
+pm25	8	9	Fondo urbano / Tráfico	2	9343	0.432614404981
+pm25	8	9	Fondo urbano / Tráfico	3	9343	0.37842083734
+pm25	8	9	Fondo urbano / Tráfico	4	9343	0.318854968562
+pm25	8	9	Fondo urbano / Tráfico	5	9343	0.265335286858
+pm25	8	9	Fondo urbano / Tráfico	6	9343	0.214389788541
+pm25	8	10	Tráfico / Tráfico	-6	9337	0.168107387995
+pm25	8	10	Tráfico / Tráfico	-5	9338	0.212159539134
+pm25	8	10	Tráfico / Tráfico	-4	9339	0.283039819166
+pm25	8	10	Tráfico / Tráfico	-3	9340	0.366444982132
+pm25	8	10	Tráfico / Tráfico	-2	9341	0.459722839098
+pm25	8	10	Tráfico / Tráfico	-1	9343	0.54456018731
+pm25	8	10	Tráfico / Tráfico	0	9343	0.591107796785
+pm25	8	10	Tráfico / Tráfico	1	9343	0.570482170956
+pm25	8	10	Tráfico / Tráfico	2	9343	0.510960414316
+pm25	8	10	Tráfico / Tráfico	3	9343	0.444946134519
+pm25	8	10	Tráfico / Tráfico	4	9343	0.367585835198
+pm25	8	10	Tráfico / Tráfico	5	9343	0.296504086495
+pm25	8	10	Tráfico / Tráfico	6	9343	0.231801244981
+pm25	8	11	Fondo rural / Tráfico	-12	9193	0.103851473803
+pm25	8	11	Fondo rural / Tráfico	-11	9193	0.106279463195
+pm25	8	11	Fondo rural / Tráfico	-10	9193	0.113216896633
+pm25	8	11	Fondo rural / Tráfico	-9	9193	0.124324292732
+pm25	8	11	Fondo rural / Tráfico	-8	9193	0.144907733175
+pm25	8	11	Fondo rural / Tráfico	-7	9193	0.168898974659
+pm25	8	11	Fondo rural / Tráfico	-6	9193	0.198903146085
+pm25	8	11	Fondo rural / Tráfico	-5	9193	0.243130491214
+pm25	8	11	Fondo rural / Tráfico	-4	9193	0.315406880468
+pm25	8	11	Fondo rural / Tráfico	-3	9193	0.399652045664
+pm25	8	11	Fondo rural / Tráfico	-2	9193	0.471445781782
+pm25	8	11	Fondo rural / Tráfico	-1	9193	0.51282275676
+pm25	8	11	Fondo rural / Tráfico	0	9194	0.509692947812
+pm25	8	11	Fondo rural / Tráfico	1	9192	0.465129089154
+pm25	8	11	Fondo rural / Tráfico	2	9191	0.39797752699
+pm25	8	11	Fondo rural / Tráfico	3	9190	0.335071285955
+pm25	8	11	Fondo rural / Tráfico	4	9189	0.278179614895
+pm25	8	11	Fondo rural / Tráfico	5	9188	0.234352659063
+pm25	8	11	Fondo rural / Tráfico	6	9187	0.195366001954
+pm25	8	11	Fondo rural / Tráfico	7	9186	0.159663234884
+pm25	8	11	Fondo rural / Tráfico	8	9185	0.13525659313
+pm25	8	11	Fondo rural / Tráfico	9	9184	0.117861568142
+pm25	8	11	Fondo rural / Tráfico	10	9183	0.108339569073
+pm25	8	11	Fondo rural / Tráfico	11	9182	0.0994743375436
+pm25	8	11	Fondo rural / Tráfico	12	9181	0.0898781912491
+pm25	9	10	Fondo urbano / Tráfico	-6	9492	0.209707951503
+pm25	9	10	Fondo urbano / Tráfico	-5	9493	0.279822932521
+pm25	9	10	Fondo urbano / Tráfico	-4	9494	0.364596184902
+pm25	9	10	Fondo urbano / Tráfico	-3	9495	0.465176506635
+pm25	9	10	Fondo urbano / Tráfico	-2	9496	0.582375594148
+pm25	9	10	Fondo urbano / Tráfico	-1	9498	0.718284896147
+pm25	9	10	Fondo urbano / Tráfico	0	9498	0.810336668969
+pm25	9	10	Fondo urbano / Tráfico	1	9497	0.740647218284
+pm25	9	10	Fondo urbano / Tráfico	2	9496	0.634807311985
+pm25	9	10	Fondo urbano / Tráfico	3	9495	0.530931890177
+pm25	9	10	Fondo urbano / Tráfico	4	9494	0.418636138339
+pm25	9	10	Fondo urbano / Tráfico	5	9493	0.317946150163
+pm25	9	10	Fondo urbano / Tráfico	6	9492	0.231234146751
+pm25	9	11	Fondo rural / Fondo urbano	-12	9193	0.0486537581738
+pm25	9	11	Fondo rural / Fondo urbano	-11	9193	0.0544235949325
+pm25	9	11	Fondo rural / Fondo urbano	-10	9193	0.0628176238051
+pm25	9	11	Fondo rural / Fondo urbano	-9	9193	0.0764151904241
+pm25	9	11	Fondo rural / Fondo urbano	-8	9193	0.0963390539345
+pm25	9	11	Fondo rural / Fondo urbano	-7	9193	0.126310746088
+pm25	9	11	Fondo rural / Fondo urbano	-6	9193	0.165821592822
+pm25	9	11	Fondo rural / Fondo urbano	-5	9193	0.216463928693
+pm25	9	11	Fondo rural / Fondo urbano	-4	9193	0.278492031826
+pm25	9	11	Fondo rural / Fondo urbano	-3	9193	0.341045610159
+pm25	9	11	Fondo rural / Fondo urbano	-2	9193	0.403814015273
+pm25	9	11	Fondo rural / Fondo urbano	-1	9193	0.448258976863
+pm25	9	11	Fondo rural / Fondo urbano	0	9194	0.461208506198
+pm25	9	11	Fondo rural / Fondo urbano	1	9192	0.409941494756
+pm25	9	11	Fondo rural / Fondo urbano	2	9191	0.333600931191
+pm25	9	11	Fondo rural / Fondo urbano	3	9190	0.264514640736
+pm25	9	11	Fondo rural / Fondo urbano	4	9189	0.203167526651
+pm25	9	11	Fondo rural / Fondo urbano	5	9188	0.153626927963
+pm25	9	11	Fondo rural / Fondo urbano	6	9187	0.115327452103
+pm25	9	11	Fondo rural / Fondo urbano	7	9186	0.0879497160776
+pm25	9	11	Fondo rural / Fondo urbano	8	9185	0.0694049815938
+pm25	9	11	Fondo rural / Fondo urbano	9	9184	0.0593800203219
+pm25	9	11	Fondo rural / Fondo urbano	10	9183	0.0545658481049
+pm25	9	11	Fondo rural / Fondo urbano	11	9182	0.0515555753808
+pm25	9	11	Fondo rural / Fondo urbano	12	9181	0.0492589537848
+pm25	10	11	Fondo rural / Tráfico	-12	9193	0.054231511881
+pm25	10	11	Fondo rural / Tráfico	-11	9193	0.0552019462129
+pm25	10	11	Fondo rural / Tráfico	-10	9193	0.0635024128464
+pm25	10	11	Fondo rural / Tráfico	-9	9193	0.0708702701069
+pm25	10	11	Fondo rural / Tráfico	-8	9193	0.08616218727
+pm25	10	11	Fondo rural / Tráfico	-7	9193	0.118626416614
+pm25	10	11	Fondo rural / Tráfico	-6	9193	0.1653333982
+pm25	10	11	Fondo rural / Tráfico	-5	9193	0.225269643612
+pm25	10	11	Fondo rural / Tráfico	-4	9193	0.303233712296
+pm25	10	11	Fondo rural / Tráfico	-3	9193	0.37254608098
+pm25	10	11	Fondo rural / Tráfico	-2	9193	0.441233291406
+pm25	10	11	Fondo rural / Tráfico	-1	9193	0.490006575441
+pm25	10	11	Fondo rural / Tráfico	0	9193	0.498999978157
+pm25	10	11	Fondo rural / Tráfico	1	9193	0.441848473445
+pm25	10	11	Fondo rural / Tráfico	2	9191	0.356455470881
+pm25	10	11	Fondo rural / Tráfico	3	9190	0.283353121628
+pm25	10	11	Fondo rural / Tráfico	4	9189	0.219530998447
+pm25	10	11	Fondo rural / Tráfico	5	9188	0.16706404675
+pm25	10	11	Fondo rural / Tráfico	6	9187	0.13140059466
+pm25	10	11	Fondo rural / Tráfico	7	9186	0.104672293456
+pm25	10	11	Fondo rural / Tráfico	8	9185	0.0831047996565
+pm25	10	11	Fondo rural / Tráfico	9	9184	0.0671382823988
+pm25	10	11	Fondo rural / Tráfico	10	9183	0.0582721906435
+pm25	10	11	Fondo rural / Tráfico	11	9182	0.0553907074171
+pm25	10	11	Fondo rural / Tráfico	12	9181	0.0570206813025
+pm10	1	2	Tráfico / Tráfico	-6	2893	0.133872344129
+pm10	1	2	Tráfico / Tráfico	-5	2894	0.162292744655
+pm10	1	2	Tráfico / Tráfico	-4	2895	0.197651329154
+pm10	1	2	Tráfico / Tráfico	-3	2896	0.241941108155
+pm10	1	2	Tráfico / Tráfico	-2	2897	0.292111437495
+pm10	1	2	Tráfico / Tráfico	-1	2899	0.359527340874
+pm10	1	2	Tráfico / Tráfico	0	2899	0.428299321729
+pm10	1	2	Tráfico / Tráfico	1	2899	0.433617248931
+pm10	1	2	Tráfico / Tráfico	2	2899	0.344345499136
+pm10	1	2	Tráfico / Tráfico	3	2899	0.296483670667
+pm10	1	2	Tráfico / Tráfico	4	2899	0.235447931424
+pm10	1	2	Tráfico / Tráfico	5	2899	0.195088766145
+pm10	1	2	Tráfico / Tráfico	6	2899	0.165318530878
+pm10	1	3	Tráfico / Tráfico	-6	2893	0.126264518953
+pm10	1	3	Tráfico / Tráfico	-5	2894	0.159778530214
+pm10	1	3	Tráfico / Tráfico	-4	2895	0.207877378966
+pm10	1	3	Tráfico / Tráfico	-3	2896	0.261121403728
+pm10	1	3	Tráfico / Tráfico	-2	2897	0.333095966434
+pm10	1	3	Tráfico / Tráfico	-1	2899	0.421455666003
+pm10	1	3	Tráfico / Tráfico	0	2899	0.495578896051
+pm10	1	3	Tráfico / Tráfico	1	2899	0.476706698041
+pm10	1	3	Tráfico / Tráfico	2	2899	0.39417003535
+pm10	1	3	Tráfico / Tráfico	3	2899	0.330086940467
+pm10	1	3	Tráfico / Tráfico	4	2899	0.306218739944
+pm10	1	3	Tráfico / Tráfico	5	2899	0.241807008434
+pm10	1	3	Tráfico / Tráfico	6	2899	0.20363279614
+pm10	1	4	Tráfico / Tráfico	-6	2893	0.183409857252
+pm10	1	4	Tráfico / Tráfico	-5	2894	0.219397874999
+pm10	1	4	Tráfico / Tráfico	-4	2895	0.266685894701
+pm10	1	4	Tráfico / Tráfico	-3	2896	0.323955015251
+pm10	1	4	Tráfico / Tráfico	-2	2897	0.400528458211
+pm10	1	4	Tráfico / Tráfico	-1	2899	0.475596946046
+pm10	1	4	Tráfico / Tráfico	0	2899	0.513509527853
+pm10	1	4	Tráfico / Tráfico	1	2899	0.506973132993
+pm10	1	4	Tráfico / Tráfico	2	2899	0.433133378069
+pm10	1	4	Tráfico / Tráfico	3	2899	0.354278813331
+pm10	1	4	Tráfico / Tráfico	4	2899	0.291019751336
+pm10	1	4	Tráfico / Tráfico	5	2899	0.246733969386
+pm10	1	4	Tráfico / Tráfico	6	2899	0.202159444541
+pm10	1	5	Tráfico / Tráfico	-6	2893	0.168888505708
+pm10	1	5	Tráfico / Tráfico	-5	2894	0.212853022961
+pm10	1	5	Tráfico / Tráfico	-4	2895	0.280996259069
+pm10	1	5	Tráfico / Tráfico	-3	2896	0.359082963071
+pm10	1	5	Tráfico / Tráfico	-2	2897	0.448057487814
+pm10	1	5	Tráfico / Tráfico	-1	2899	0.555190025259
+pm10	1	5	Tráfico / Tráfico	0	2899	0.635134185423
+pm10	1	5	Tráfico / Tráfico	1	2899	0.607771770697
+pm10	1	5	Tráfico / Tráfico	2	2899	0.491681305871
+pm10	1	5	Tráfico / Tráfico	3	2899	0.387100963474
+pm10	1	5	Tráfico / Tráfico	4	2899	0.288661252449
+pm10	1	5	Tráfico / Tráfico	5	2899	0.233233393858
+pm10	1	5	Tráfico / Tráfico	6	2899	0.188834972481
+pm10	1	6	Tráfico / Tráfico	-6	2893	0.207049013953
+pm10	1	6	Tráfico / Tráfico	-5	2894	0.260251948661
+pm10	1	6	Tráfico / Tráfico	-4	2895	0.328545317384
+pm10	1	6	Tráfico / Tráfico	-3	2896	0.396827979002
+pm10	1	6	Tráfico / Tráfico	-2	2897	0.473846709722
+pm10	1	6	Tráfico / Tráfico	-1	2899	0.574863264891
+pm10	1	6	Tráfico / Tráfico	0	2899	0.628339624384
+pm10	1	6	Tráfico / Tráfico	1	2899	0.586826727893
+pm10	1	6	Tráfico / Tráfico	2	2899	0.485650950712
+pm10	1	6	Tráfico / Tráfico	3	2899	0.384116883353
+pm10	1	6	Tráfico / Tráfico	4	2899	0.302176071301
+pm10	1	6	Tráfico / Tráfico	5	2899	0.246101886473
+pm10	1	6	Tráfico / Tráfico	6	2899	0.207678950742
+pm10	1	7	Tráfico / Tráfico	-6	2893	0.133791190629
+pm10	1	7	Tráfico / Tráfico	-5	2894	0.167379119857
+pm10	1	7	Tráfico / Tráfico	-4	2895	0.192405390634
+pm10	1	7	Tráfico / Tráfico	-3	2896	0.224859413632
+pm10	1	7	Tráfico / Tráfico	-2	2897	0.289040593955
+pm10	1	7	Tráfico / Tráfico	-1	2899	0.333796513298
+pm10	1	7	Tráfico / Tráfico	0	2899	0.337684362481
+pm10	1	7	Tráfico / Tráfico	1	2899	0.322125581107
+pm10	1	7	Tráfico / Tráfico	2	2899	0.255304837738
+pm10	1	7	Tráfico / Tráfico	3	2899	0.206052437493
+pm10	1	7	Tráfico / Tráfico	4	2899	0.150396583748
+pm10	1	7	Tráfico / Tráfico	5	2899	0.125773698114
+pm10	1	7	Tráfico / Tráfico	6	2899	0.101369381598
+pm10	1	8	Tráfico / Tráfico	-6	2893	0.233819124075
+pm10	1	8	Tráfico / Tráfico	-5	2894	0.295706694017
+pm10	1	8	Tráfico / Tráfico	-4	2895	0.366746829395
+pm10	1	8	Tráfico / Tráfico	-3	2896	0.433574910428
+pm10	1	8	Tráfico / Tráfico	-2	2897	0.503951066104
+pm10	1	8	Tráfico / Tráfico	-1	2899	0.565764566828
+pm10	1	8	Tráfico / Tráfico	0	2899	0.579994134369
+pm10	1	8	Tráfico / Tráfico	1	2899	0.538658432429
+pm10	1	8	Tráfico / Tráfico	2	2899	0.458693583971
+pm10	1	8	Tráfico / Tráfico	3	2899	0.381886435256
+pm10	1	8	Tráfico / Tráfico	4	2899	0.306959744161
+pm10	1	8	Tráfico / Tráfico	5	2899	0.250169124057
+pm10	1	8	Tráfico / Tráfico	6	2899	0.194711834352
+pm10	1	9	Fondo urbano / Tráfico	-6	2893	0.158209102489
+pm10	1	9	Fondo urbano / Tráfico	-5	2894	0.20909272207
+pm10	1	9	Fondo urbano / Tráfico	-4	2895	0.254489409286
+pm10	1	9	Fondo urbano / Tráfico	-3	2896	0.31135691149
+pm10	1	9	Fondo urbano / Tráfico	-2	2897	0.400221779951
+pm10	1	9	Fondo urbano / Tráfico	-1	2899	0.506591647272
+pm10	1	9	Fondo urbano / Tráfico	0	2899	0.555839157435
+pm10	1	9	Fondo urbano / Tráfico	1	2899	0.495205671359
+pm10	1	9	Fondo urbano / Tráfico	2	2899	0.392203841187
+pm10	1	9	Fondo urbano / Tráfico	3	2899	0.299047047355
+pm10	1	9	Fondo urbano / Tráfico	4	2899	0.236676331493
+pm10	1	9	Fondo urbano / Tráfico	5	2899	0.180405393469
+pm10	1	9	Fondo urbano / Tráfico	6	2899	0.128290688003
+pm10	1	10	Tráfico / Tráfico	-6	2893	0.217521302888
+pm10	1	10	Tráfico / Tráfico	-5	2894	0.276682825344
+pm10	1	10	Tráfico / Tráfico	-4	2895	0.346537230262
+pm10	1	10	Tráfico / Tráfico	-3	2896	0.431592900347
+pm10	1	10	Tráfico / Tráfico	-2	2898	0.550421870215
+pm10	1	10	Tráfico / Tráfico	-1	2898	0.667041292378
+pm10	1	10	Tráfico / Tráfico	0	2899	0.720152498073
+pm10	1	10	Tráfico / Tráfico	1	2899	0.660127793668
+pm10	1	10	Tráfico / Tráfico	2	2899	0.563232976729
+pm10	1	10	Tráfico / Tráfico	3	2899	0.457567622584
+pm10	1	10	Tráfico / Tráfico	4	2899	0.375906186786
+pm10	1	10	Tráfico / Tráfico	5	2899	0.295880282256
+pm10	1	10	Tráfico / Tráfico	6	2899	0.228883839685
+pm10	1	11	Fondo rural / Tráfico	-12	2882	0.118696789536
+pm10	1	11	Fondo rural / Tráfico	-11	2883	0.110317552883
+pm10	1	11	Fondo rural / Tráfico	-10	2884	0.10132836795
+pm10	1	11	Fondo rural / Tráfico	-9	2885	0.102337122772
+pm10	1	11	Fondo rural / Tráfico	-8	2886	0.111549830409
+pm10	1	11	Fondo rural / Tráfico	-7	2887	0.116286149353
+pm10	1	11	Fondo rural / Tráfico	-6	2888	0.145160807835
+pm10	1	11	Fondo rural / Tráfico	-5	2889	0.189146207048
+pm10	1	11	Fondo rural / Tráfico	-4	2890	0.239029303711
+pm10	1	11	Fondo rural / Tráfico	-3	2891	0.297710384053
+pm10	1	11	Fondo rural / Tráfico	-2	2892	0.35615465361
+pm10	1	11	Fondo rural / Tráfico	-1	2894	0.385749253964
+pm10	1	11	Fondo rural / Tráfico	0	2894	0.387822454734
+pm10	1	11	Fondo rural / Tráfico	1	2894	0.362452840738
+pm10	1	11	Fondo rural / Tráfico	2	2894	0.318266563143
+pm10	1	11	Fondo rural / Tráfico	3	2894	0.265956327379
+pm10	1	11	Fondo rural / Tráfico	4	2894	0.215973477099
+pm10	1	11	Fondo rural / Tráfico	5	2894	0.166904879769
+pm10	1	11	Fondo rural / Tráfico	6	2894	0.131463364121
+pm10	1	11	Fondo rural / Tráfico	7	2894	0.107089611897
+pm10	1	11	Fondo rural / Tráfico	8	2894	0.0829915085486
+pm10	1	11	Fondo rural / Tráfico	9	2894	0.0723707673176
+pm10	1	11	Fondo rural / Tráfico	10	2894	0.0755222762979
+pm10	1	11	Fondo rural / Tráfico	11	2894	0.0641703149732
+pm10	1	11	Fondo rural / Tráfico	12	2894	0.0502617426767
+pm10	2	3	Tráfico / Tráfico	-6	9099	0.0690382616412
+pm10	2	3	Tráfico / Tráfico	-5	9100	0.108965912995
+pm10	2	3	Tráfico / Tráfico	-4	9101	0.168030779136
+pm10	2	3	Tráfico / Tráfico	-3	9102	0.238796869755
+pm10	2	3	Tráfico / Tráfico	-2	9103	0.354146954692
+pm10	2	3	Tráfico / Tráfico	-1	9104	0.513202302872
+pm10	2	3	Tráfico / Tráfico	0	9106	0.691564578615
+pm10	2	3	Tráfico / Tráfico	1	9105	0.5122433788
+pm10	2	3	Tráfico / Tráfico	2	9105	0.290646470804
+pm10	2	3	Tráfico / Tráfico	3	9105	0.192836524039
+pm10	2	3	Tráfico / Tráfico	4	9105	0.134000012113
+pm10	2	3	Tráfico / Tráfico	5	9105	0.110698462854
+pm10	2	3	Tráfico / Tráfico	6	9105	0.0916176314577
+pm10	2	4	Tráfico / Tráfico	-6	9099	0.038459944582
+pm10	2	4	Tráfico / Tráfico	-5	9100	0.0531793112146
+pm10	2	4	Tráfico / Tráfico	-4	9101	0.0790128073796
+pm10	2	4	Tráfico / Tráfico	-3	9102	0.117803025248
+pm10	2	4	Tráfico / Tráfico	-2	9103	0.201746887859
+pm10	2	4	Tráfico / Tráfico	-1	9104	0.349870567092
+pm10	2	4	Tráfico / Tráfico	0	9106	0.617888251418
+pm10	2	4	Tráfico / Tráfico	1	9105	0.559803926656
+pm10	2	4	Tráfico / Tráfico	2	9105	0.299444502108
+pm10	2	4	Tráfico / Tráfico	3	9105	0.145232341402
+pm10	2	4	Tráfico / Tráfico	4	9105	0.0776664934393
+pm10	2	4	Tráfico / Tráfico	5	9105	0.0469118839115
+pm10	2	4	Tráfico / Tráfico	6	9105	0.0333004448872
+pm10	2	5	Tráfico / Tráfico	-6	9099	0.0941835272402
+pm10	2	5	Tráfico / Tráfico	-5	9100	0.119313551812
+pm10	2	5	Tráfico / Tráfico	-4	9101	0.162959542874
+pm10	2	5	Tráfico / Tráfico	-3	9102	0.23211271176
+pm10	2	5	Tráfico / Tráfico	-2	9103	0.343430944924
+pm10	2	5	Tráfico / Tráfico	-1	9104	0.451068280335
+pm10	2	5	Tráfico / Tráfico	0	9106	0.543101725926
+pm10	2	5	Tráfico / Tráfico	1	9105	0.39405712926
+pm10	2	5	Tráfico / Tráfico	2	9105	0.27742691972
+pm10	2	5	Tráfico / Tráfico	3	9105	0.199138112007
+pm10	2	5	Tráfico / Tráfico	4	9105	0.146655849979
+pm10	2	5	Tráfico / Tráfico	5	9105	0.105281473929
+pm10	2	5	Tráfico / Tráfico	6	9105	0.0742634984182
+pm10	2	6	Tráfico / Tráfico	-6	9099	0.054227530678
+pm10	2	6	Tráfico / Tráfico	-5	9100	0.0777290094183
+pm10	2	6	Tráfico / Tráfico	-4	9101	0.137133801359
+pm10	2	6	Tráfico / Tráfico	-3	9102	0.258833028561
+pm10	2	6	Tráfico / Tráfico	-2	9103	0.48480074162
+pm10	2	6	Tráfico / Tráfico	-1	9104	0.638678408552
+pm10	2	6	Tráfico / Tráfico	0	9106	0.640181513371
+pm10	2	6	Tráfico / Tráfico	1	9105	0.374680290274
+pm10	2	6	Tráfico / Tráfico	2	9105	0.203924142159
+pm10	2	6	Tráfico / Tráfico	3	9105	0.12618130039
+pm10	2	6	Tráfico / Tráfico	4	9105	0.0855118870295
+pm10	2	6	Tráfico / Tráfico	5	9105	0.0637561231347
+pm10	2	6	Tráfico / Tráfico	6	9105	0.0471190357557
+pm10	2	7	Tráfico / Tráfico	-6	9099	0.0457340112495
+pm10	2	7	Tráfico / Tráfico	-5	9100	0.0654000631301
+pm10	2	7	Tráfico / Tráfico	-4	9101	0.111743169192
+pm10	2	7	Tráfico / Tráfico	-3	9102	0.264535426086
+pm10	2	7	Tráfico / Tráfico	-2	9103	0.512318913628
+pm10	2	7	Tráfico / Tráfico	-1	9104	0.549178820097
+pm10	2	7	Tráfico / Tráfico	0	9106	0.600097675729
+pm10	2	7	Tráfico / Tráfico	1	9105	0.372917150027
+pm10	2	7	Tráfico / Tráfico	2	9105	0.190143690684
+pm10	2	7	Tráfico / Tráfico	3	9105	0.107820172753
+pm10	2	7	Tráfico / Tráfico	4	9105	0.0683067168535
+pm10	2	7	Tráfico / Tráfico	5	9105	0.0521156077112
+pm10	2	7	Tráfico / Tráfico	6	9105	0.0406235233767
+pm10	2	8	Tráfico / Tráfico	-6	9099	0.0758442676417
+pm10	2	8	Tráfico / Tráfico	-5	9100	0.0972051599488
+pm10	2	8	Tráfico / Tráfico	-4	9101	0.137952008347
+pm10	2	8	Tráfico / Tráfico	-3	9102	0.219823350777
+pm10	2	8	Tráfico / Tráfico	-2	9103	0.259095398101
+pm10	2	8	Tráfico / Tráfico	-1	9104	0.249513788336
+pm10	2	8	Tráfico / Tráfico	0	9106	0.249121706158
+pm10	2	8	Tráfico / Tráfico	1	9105	0.194813126781
+pm10	2	8	Tráfico / Tráfico	2	9105	0.135754480901
+pm10	2	8	Tráfico / Tráfico	3	9105	0.104308337856
+pm10	2	8	Tráfico / Tráfico	4	9105	0.0791918802238
+pm10	2	8	Tráfico / Tráfico	5	9105	0.0700959678768
+pm10	2	8	Tráfico / Tráfico	6	9105	0.0542244389514
+pm10	2	9	Fondo urbano / Tráfico	-6	9099	0.0774152389005
+pm10	2	9	Fondo urbano / Tráfico	-5	9100	0.100684298338
+pm10	2	9	Fondo urbano / Tráfico	-4	9101	0.137199956033
+pm10	2	9	Fondo urbano / Tráfico	-3	9102	0.186267768298
+pm10	2	9	Fondo urbano / Tráfico	-2	9103	0.237917037977
+pm10	2	9	Fondo urbano / Tráfico	-1	9104	0.300715762851
+pm10	2	9	Fondo urbano / Tráfico	0	9106	0.308988099578
+pm10	2	9	Fondo urbano / Tráfico	1	9105	0.264814395871
+pm10	2	9	Fondo urbano / Tráfico	2	9105	0.220543906332
+pm10	2	9	Fondo urbano / Tráfico	3	9105	0.182135375994
+pm10	2	9	Fondo urbano / Tráfico	4	9105	0.137028197376
+pm10	2	9	Fondo urbano / Tráfico	5	9105	0.100910530088
+pm10	2	9	Fondo urbano / Tráfico	6	9105	0.077702883833
+pm10	2	10	Tráfico / Tráfico	-6	9099	0.0813404483975
+pm10	2	10	Tráfico / Tráfico	-5	9100	0.103330034193
+pm10	2	10	Tráfico / Tráfico	-4	9101	0.153492686034
+pm10	2	10	Tráfico / Tráfico	-3	9102	0.212582976839
+pm10	2	10	Tráfico / Tráfico	-2	9103	0.265405514463
+pm10	2	10	Tráfico / Tráfico	-1	9105	0.342564010756
+pm10	2	10	Tráfico / Tráfico	0	9105	0.345487621453
+pm10	2	10	Tráfico / Tráfico	1	9105	0.28557365653
+pm10	2	10	Tráfico / Tráfico	2	9105	0.213802690568
+pm10	2	10	Tráfico / Tráfico	3	9105	0.170534505455
+pm10	2	10	Tráfico / Tráfico	4	9105	0.131917606312
+pm10	2	10	Tráfico / Tráfico	5	9105	0.0980162610972
+pm10	2	10	Tráfico / Tráfico	6	9105	0.0740648622617
+pm10	2	11	Fondo rural / Tráfico	-12	9088	0.023876720939
+pm10	2	11	Fondo rural / Tráfico	-11	9089	0.0189206493284
+pm10	2	11	Fondo rural / Tráfico	-10	9090	0.0169377223218
+pm10	2	11	Fondo rural / Tráfico	-9	9091	0.0149592309419
+pm10	2	11	Fondo rural / Tráfico	-8	9092	0.0149249397215
+pm10	2	11	Fondo rural / Tráfico	-7	9093	0.0237008531632
+pm10	2	11	Fondo rural / Tráfico	-6	9094	0.0429128506073
+pm10	2	11	Fondo rural / Tráfico	-5	9095	0.118035378882
+pm10	2	11	Fondo rural / Tráfico	-4	9096	0.178866968455
+pm10	2	11	Fondo rural / Tráfico	-3	9097	0.217575084018
+pm10	2	11	Fondo rural / Tráfico	-2	9098	0.235826114335
+pm10	2	11	Fondo rural / Tráfico	-1	9099	0.227369688019
+pm10	2	11	Fondo rural / Tráfico	0	9101	0.208828173686
+pm10	2	11	Fondo rural / Tráfico	1	9100	0.168717333907
+pm10	2	11	Fondo rural / Tráfico	2	9100	0.107783309633
+pm10	2	11	Fondo rural / Tráfico	3	9100	0.126396598669
+pm10	2	11	Fondo rural / Tráfico	4	9100	0.116696650449
+pm10	2	11	Fondo rural / Tráfico	5	9100	0.0723331064567
+pm10	2	11	Fondo rural / Tráfico	6	9100	0.0368544781231
+pm10	2	11	Fondo rural / Tráfico	7	9100	0.0231121372175
+pm10	2	11	Fondo rural / Tráfico	8	9100	0.0202246616073
+pm10	2	11	Fondo rural / Tráfico	9	9100	0.0116358189858
+pm10	2	11	Fondo rural / Tráfico	10	9100	0.0217156061051
+pm10	2	11	Fondo rural / Tráfico	11	9100	0.019975273433
+pm10	2	11	Fondo rural / Tráfico	12	9100	0.0198703871393
+pm10	3	4	Tráfico / Tráfico	-6	9340	0.0992993757981
+pm10	3	4	Tráfico / Tráfico	-5	9341	0.118803443093
+pm10	3	4	Tráfico / Tráfico	-4	9342	0.161515907168
+pm10	3	4	Tráfico / Tráfico	-3	9343	0.214267970296
+pm10	3	4	Tráfico / Tráfico	-2	9344	0.299946847338
+pm10	3	4	Tráfico / Tráfico	-1	9345	0.43773590872
+pm10	3	4	Tráfico / Tráfico	0	9347	0.65800115425
+pm10	3	4	Tráfico / Tráfico	1	9346	0.594063013831
+pm10	3	4	Tráfico / Tráfico	2	9346	0.452999882036
+pm10	3	4	Tráfico / Tráfico	3	9346	0.303857442622
+pm10	3	4	Tráfico / Tráfico	4	9346	0.188615877899
+pm10	3	4	Tráfico / Tráfico	5	9346	0.118623423025
+pm10	3	4	Tráfico / Tráfico	6	9346	0.0777279442321
+pm10	3	5	Tráfico / Tráfico	-6	9340	0.170985715464
+pm10	3	5	Tráfico / Tráfico	-5	9341	0.214833068244
+pm10	3	5	Tráfico / Tráfico	-4	9342	0.25761889583
+pm10	3	5	Tráfico / Tráfico	-3	9343	0.349013522463
+pm10	3	5	Tráfico / Tráfico	-2	9344	0.456822380741
+pm10	3	5	Tráfico / Tráfico	-1	9345	0.577191746206
+pm10	3	5	Tráfico / Tráfico	0	9346	0.63913446194
+pm10	3	5	Tráfico / Tráfico	1	9344	0.52589640953
+pm10	3	5	Tráfico / Tráfico	2	9343	0.400956562342
+pm10	3	5	Tráfico / Tráfico	3	9342	0.315248455361
+pm10	3	5	Tráfico / Tráfico	4	9341	0.239552433376
+pm10	3	5	Tráfico / Tráfico	5	9340	0.178355865674
+pm10	3	5	Tráfico / Tráfico	6	9339	0.127944740692
+pm10	3	6	Tráfico / Tráfico	-6	9340	0.13332171155
+pm10	3	6	Tráfico / Tráfico	-5	9341	0.180602364245
+pm10	3	6	Tráfico / Tráfico	-4	9342	0.240005822271
+pm10	3	6	Tráfico / Tráfico	-3	9343	0.346861282815
+pm10	3	6	Tráfico / Tráfico	-2	9344	0.537204735012
+pm10	3	6	Tráfico / Tráfico	-1	9344	0.680025881729
+pm10	3	6	Tráfico / Tráfico	0	9345	0.709619574822
+pm10	3	6	Tráfico / Tráfico	1	9343	0.536556816223
+pm10	3	6	Tráfico / Tráfico	2	9342	0.384948381705
+pm10	3	6	Tráfico / Tráfico	3	9341	0.265769412313
+pm10	3	6	Tráfico / Tráfico	4	9340	0.18543842782
+pm10	3	6	Tráfico / Tráfico	5	9339	0.139156268279
+pm10	3	6	Tráfico / Tráfico	6	9338	0.104642356577
+pm10	3	7	Tráfico / Tráfico	-6	9340	0.112604446691
+pm10	3	7	Tráfico / Tráfico	-5	9341	0.155176974973
+pm10	3	7	Tráfico / Tráfico	-4	9342	0.18929002379
+pm10	3	7	Tráfico / Tráfico	-3	9343	0.310006818252
+pm10	3	7	Tráfico / Tráfico	-2	9343	0.471992781547
+pm10	3	7	Tráfico / Tráfico	-1	9343	0.531356545397
+pm10	3	7	Tráfico / Tráfico	0	9344	0.635808551057
+pm10	3	7	Tráfico / Tráfico	1	9342	0.469349087846
+pm10	3	7	Tráfico / Tráfico	2	9341	0.348696294021
+pm10	3	7	Tráfico / Tráfico	3	9340	0.230672619366
+pm10	3	7	Tráfico / Tráfico	4	9339	0.159182111695
+pm10	3	7	Tráfico / Tráfico	5	9338	0.121642494377
+pm10	3	7	Tráfico / Tráfico	6	9337	0.0946074820438
+pm10	3	8	Tráfico / Tráfico	-6	9340	0.158843986215
+pm10	3	8	Tráfico / Tráfico	-5	9341	0.198555640255
+pm10	3	8	Tráfico / Tráfico	-4	9342	0.273574694551
+pm10	3	8	Tráfico / Tráfico	-3	9343	0.410373662244
+pm10	3	8	Tráfico / Tráfico	-2	9343	0.468545057494
+pm10	3	8	Tráfico / Tráfico	-1	9343	0.480561636672
+pm10	3	8	Tráfico / Tráfico	0	9344	0.508983338568
+pm10	3	8	Tráfico / Tráfico	1	9342	0.447362917756
+pm10	3	8	Tráfico / Tráfico	2	9341	0.34630676599
+pm10	3	8	Tráfico / Tráfico	3	9340	0.260958008609
+pm10	3	8	Tráfico / Tráfico	4	9339	0.190817342513
+pm10	3	8	Tráfico / Tráfico	5	9338	0.156225763339
+pm10	3	8	Tráfico / Tráfico	6	9337	0.122551526065
+pm10	3	9	Fondo urbano / Tráfico	-6	9340	0.149200568911
+pm10	3	9	Fondo urbano / Tráfico	-5	9341	0.195086780968
+pm10	3	9	Fondo urbano / Tráfico	-4	9342	0.239998835642
+pm10	3	9	Fondo urbano / Tráfico	-3	9343	0.305519529805
+pm10	3	9	Fondo urbano / Tráfico	-2	9344	0.371111813889
+pm10	3	9	Fondo urbano / Tráfico	-1	9345	0.455270854318
+pm10	3	9	Fondo urbano / Tráfico	0	9347	0.454585095921
+pm10	3	9	Fondo urbano / Tráfico	1	9346	0.407636642915
+pm10	3	9	Fondo urbano / Tráfico	2	9346	0.338882631653
+pm10	3	9	Fondo urbano / Tráfico	3	9346	0.284036621835
+pm10	3	9	Fondo urbano / Tráfico	4	9346	0.229396053292
+pm10	3	9	Fondo urbano / Tráfico	5	9346	0.181616719329
+pm10	3	9	Fondo urbano / Tráfico	6	9346	0.147069542843
+pm10	3	10	Tráfico / Tráfico	-6	9340	0.139659397009
+pm10	3	10	Tráfico / Tráfico	-5	9341	0.173908623474
+pm10	3	10	Tráfico / Tráfico	-4	9342	0.231910745789
+pm10	3	10	Tráfico / Tráfico	-3	9343	0.305750662291
+pm10	3	10	Tráfico / Tráfico	-2	9344	0.380274072138
+pm10	3	10	Tráfico / Tráfico	-1	9346	0.479729231064
+pm10	3	10	Tráfico / Tráfico	0	9346	0.469255916496
+pm10	3	10	Tráfico / Tráfico	1	9346	0.403121068881
+pm10	3	10	Tráfico / Tráfico	2	9346	0.326060994355
+pm10	3	10	Tráfico / Tráfico	3	9346	0.267805264597
+pm10	3	10	Tráfico / Tráfico	4	9346	0.207783995708
+pm10	3	10	Tráfico / Tráfico	5	9346	0.156768205165
+pm10	3	10	Tráfico / Tráfico	6	9346	0.122027513662
+pm10	3	11	Fondo rural / Tráfico	-12	9193	0.0798316896217
+pm10	3	11	Fondo rural / Tráfico	-11	9193	0.0761412905709
+pm10	3	11	Fondo rural / Tráfico	-10	9193	0.0649435389387
+pm10	3	11	Fondo rural / Tráfico	-9	9193	0.0694139617159
+pm10	3	11	Fondo rural / Tráfico	-8	9193	0.0711979597694
+pm10	3	11	Fondo rural / Tráfico	-7	9193	0.0854034906714
+pm10	3	11	Fondo rural / Tráfico	-6	9193	0.118418314377
+pm10	3	11	Fondo rural / Tráfico	-5	9193	0.21611551874
+pm10	3	11	Fondo rural / Tráfico	-4	9193	0.319531587052
+pm10	3	11	Fondo rural / Tráfico	-3	9193	0.343665712604
+pm10	3	11	Fondo rural / Tráfico	-2	9193	0.380711701349
+pm10	3	11	Fondo rural / Tráfico	-1	9193	0.414582822266
+pm10	3	11	Fondo rural / Tráfico	0	9194	0.374357759761
+pm10	3	11	Fondo rural / Tráfico	1	9192	0.273457999633
+pm10	3	11	Fondo rural / Tráfico	2	9191	0.210493897658
+pm10	3	11	Fondo rural / Tráfico	3	9190	0.178339339064
+pm10	3	11	Fondo rural / Tráfico	4	9189	0.133491700545
+pm10	3	11	Fondo rural / Tráfico	5	9188	0.0876033758424
+pm10	3	11	Fondo rural / Tráfico	6	9187	0.0576267213629
+pm10	3	11	Fondo rural / Tráfico	7	9186	0.0436641203473
+pm10	3	11	Fondo rural / Tráfico	8	9185	0.0390714814091
+pm10	3	11	Fondo rural / Tráfico	9	9184	0.034787579514
+pm10	3	11	Fondo rural / Tráfico	10	9183	0.0555016979684
+pm10	3	11	Fondo rural / Tráfico	11	9182	0.069048743245
+pm10	3	11	Fondo rural / Tráfico	12	9181	0.0689755475054
+pm10	4	5	Tráfico / Tráfico	-6	9345	0.0865811275957
+pm10	4	5	Tráfico / Tráfico	-5	9345	0.114091373651
+pm10	4	5	Tráfico / Tráfico	-4	9345	0.179969729836
+pm10	4	5	Tráfico / Tráfico	-3	9345	0.291447847021
+pm10	4	5	Tráfico / Tráfico	-2	9345	0.437451468136
+pm10	4	5	Tráfico / Tráfico	-1	9345	0.495009770337
+pm10	4	5	Tráfico / Tráfico	0	9346	0.472866979725
+pm10	4	5	Tráfico / Tráfico	1	9344	0.408036409499
+pm10	4	5	Tráfico / Tráfico	2	9343	0.318765302924
+pm10	4	5	Tráfico / Tráfico	3	9342	0.225675053781
+pm10	4	5	Tráfico / Tráfico	4	9341	0.143164640373
+pm10	4	5	Tráfico / Tráfico	5	9340	0.0931405863997
+pm10	4	5	Tráfico / Tráfico	6	9339	0.0607993072511
+pm10	4	6	Tráfico / Tráfico	-6	9344	0.0616337222068
+pm10	4	6	Tráfico / Tráfico	-5	9344	0.093328059968
+pm10	4	6	Tráfico / Tráfico	-4	9344	0.172358134445
+pm10	4	6	Tráfico / Tráfico	-3	9344	0.327760024332
+pm10	4	6	Tráfico / Tráfico	-2	9344	0.615430746283
+pm10	4	6	Tráfico / Tráfico	-1	9344	0.785775406239
+pm10	4	6	Tráfico / Tráfico	0	9345	0.636555052908
+pm10	4	6	Tráfico / Tráfico	1	9343	0.34777560962
+pm10	4	6	Tráfico / Tráfico	2	9342	0.237385002705
+pm10	4	6	Tráfico / Tráfico	3	9341	0.186437430506
+pm10	4	6	Tráfico / Tráfico	4	9340	0.138911018886
+pm10	4	6	Tráfico / Tráfico	5	9339	0.0807964932359
+pm10	4	6	Tráfico / Tráfico	6	9338	0.0579060467377
+pm10	4	7	Tráfico / Tráfico	-6	9343	0.0481489110353
+pm10	4	7	Tráfico / Tráfico	-5	9343	0.0659230193862
+pm10	4	7	Tráfico / Tráfico	-4	9343	0.130311898173
+pm10	4	7	Tráfico / Tráfico	-3	9343	0.310110752203
+pm10	4	7	Tráfico / Tráfico	-2	9343	0.494851160062
+pm10	4	7	Tráfico / Tráfico	-1	9343	0.580855691926
+pm10	4	7	Tráfico / Tráfico	0	9344	0.605038375138
+pm10	4	7	Tráfico / Tráfico	1	9342	0.287378902078
+pm10	4	7	Tráfico / Tráfico	2	9341	0.197977271844
+pm10	4	7	Tráfico / Tráfico	3	9340	0.129894451854
+pm10	4	7	Tráfico / Tráfico	4	9339	0.112582001708
+pm10	4	7	Tráfico / Tráfico	5	9338	0.0844691611277
+pm10	4	7	Tráfico / Tráfico	6	9337	0.0487689271691
+pm10	4	8	Tráfico / Tráfico	-6	9343	0.0895039234423
+pm10	4	8	Tráfico / Tráfico	-5	9343	0.115213101426
+pm10	4	8	Tráfico / Tráfico	-4	9343	0.178352825737
+pm10	4	8	Tráfico / Tráfico	-3	9343	0.297367981708
+pm10	4	8	Tráfico / Tráfico	-2	9343	0.389574706346
+pm10	4	8	Tráfico / Tráfico	-1	9343	0.551500570467
+pm10	4	8	Tráfico / Tráfico	0	9344	0.563898735457
+pm10	4	8	Tráfico / Tráfico	1	9342	0.334921076681
+pm10	4	8	Tráfico / Tráfico	2	9341	0.232354201068
+pm10	4	8	Tráfico / Tráfico	3	9340	0.175184664717
+pm10	4	8	Tráfico / Tráfico	4	9339	0.132407415793
+pm10	4	8	Tráfico / Tráfico	5	9338	0.0994184858353
+pm10	4	8	Tráfico / Tráfico	6	9337	0.0744535085803
+pm10	4	9	Fondo urbano / Tráfico	-6	9492	0.0675244136466
+pm10	4	9	Fondo urbano / Tráfico	-5	9493	0.101841108484
+pm10	4	9	Fondo urbano / Tráfico	-4	9494	0.176990145147
+pm10	4	9	Fondo urbano / Tráfico	-3	9495	0.284368511684
+pm10	4	9	Fondo urbano / Tráfico	-2	9496	0.369066960684
+pm10	4	9	Fondo urbano / Tráfico	-1	9497	0.412738106362
+pm10	4	9	Fondo urbano / Tráfico	0	9499	0.405849624334
+pm10	4	9	Fondo urbano / Tráfico	1	9497	0.385302120536
+pm10	4	9	Fondo urbano / Tráfico	2	9496	0.344656161834
+pm10	4	9	Fondo urbano / Tráfico	3	9495	0.279266481932
+pm10	4	9	Fondo urbano / Tráfico	4	9494	0.218900311188
+pm10	4	9	Fondo urbano / Tráfico	5	9493	0.173489366616
+pm10	4	9	Fondo urbano / Tráfico	6	9492	0.137516454867
+pm10	4	10	Tráfico / Tráfico	-6	9492	0.0675506350088
+pm10	4	10	Tráfico / Tráfico	-5	9493	0.105486966279
+pm10	4	10	Tráfico / Tráfico	-4	9494	0.18391703224
+pm10	4	10	Tráfico / Tráfico	-3	9495	0.282127240442
+pm10	4	10	Tráfico / Tráfico	-2	9496	0.353115053663
+pm10	4	10	Tráfico / Tráfico	-1	9498	0.438096111765
+pm10	4	10	Tráfico / Tráfico	0	9498	0.428744330545
+pm10	4	10	Tráfico / Tráfico	1	9497	0.365164954323
+pm10	4	10	Tráfico / Tráfico	2	9496	0.29407251326
+pm10	4	10	Tráfico / Tráfico	3	9495	0.233940650229
+pm10	4	10	Tráfico / Tráfico	4	9494	0.156698464829
+pm10	4	10	Tráfico / Tráfico	5	9493	0.109210079203
+pm10	4	10	Tráfico / Tráfico	6	9492	0.0854526334076
+pm10	4	11	Fondo rural / Tráfico	-12	9193	0.0214761947347
+pm10	4	11	Fondo rural / Tráfico	-11	9193	0.0205909749685
+pm10	4	11	Fondo rural / Tráfico	-10	9193	0.0179993189357
+pm10	4	11	Fondo rural / Tráfico	-9	9193	0.0157332508347
+pm10	4	11	Fondo rural / Tráfico	-8	9193	0.0176720485193
+pm10	4	11	Fondo rural / Tráfico	-7	9193	0.0272308810877
+pm10	4	11	Fondo rural / Tráfico	-6	9193	0.0509577779021
+pm10	4	11	Fondo rural / Tráfico	-5	9193	0.117186770902
+pm10	4	11	Fondo rural / Tráfico	-4	9193	0.22238764239
+pm10	4	11	Fondo rural / Tráfico	-3	9193	0.246468319869
+pm10	4	11	Fondo rural / Tráfico	-2	9193	0.253019125285
+pm10	4	11	Fondo rural / Tráfico	-1	9193	0.255058806868
+pm10	4	11	Fondo rural / Tráfico	0	9194	0.237336044483
+pm10	4	11	Fondo rural / Tráfico	1	9192	0.16330385273
+pm10	4	11	Fondo rural / Tráfico	2	9191	0.116867589244
+pm10	4	11	Fondo rural / Tráfico	3	9190	0.0867329601894
+pm10	4	11	Fondo rural / Tráfico	4	9189	0.0616556576531
+pm10	4	11	Fondo rural / Tráfico	5	9188	0.0428435347796
+pm10	4	11	Fondo rural / Tráfico	6	9187	0.0267869569327
+pm10	4	11	Fondo rural / Tráfico	7	9186	0.0203421968744
+pm10	4	11	Fondo rural / Tráfico	8	9185	0.0187249932537
+pm10	4	11	Fondo rural / Tráfico	9	9184	0.0157511664098
+pm10	4	11	Fondo rural / Tráfico	10	9183	0.0188086559724
+pm10	4	11	Fondo rural / Tráfico	11	9182	0.017740529282
+pm10	4	11	Fondo rural / Tráfico	12	9181	0.0175918440419
+pm10	5	6	Tráfico / Tráfico	-6	9339	0.116754099096
+pm10	5	6	Tráfico / Tráfico	-5	9340	0.173203924052
+pm10	5	6	Tráfico / Tráfico	-4	9341	0.252140341096
+pm10	5	6	Tráfico / Tráfico	-3	9342	0.355594479057
+pm10	5	6	Tráfico / Tráfico	-2	9343	0.466878870108
+pm10	5	6	Tráfico / Tráfico	-1	9344	0.568172466711
+pm10	5	6	Tráfico / Tráfico	0	9345	0.729985470934
+pm10	5	6	Tráfico / Tráfico	1	9343	0.587823018227
+pm10	5	6	Tráfico / Tráfico	2	9342	0.422422198829
+pm10	5	6	Tráfico / Tráfico	3	9341	0.294970221438
+pm10	5	6	Tráfico / Tráfico	4	9340	0.214043222862
+pm10	5	6	Tráfico / Tráfico	5	9339	0.168314679192
+pm10	5	6	Tráfico / Tráfico	6	9338	0.136670288037
+pm10	5	7	Tráfico / Tráfico	-6	9339	0.0963891104344
+pm10	5	7	Tráfico / Tráfico	-5	9340	0.140082165707
+pm10	5	7	Tráfico / Tráfico	-4	9341	0.196042123017
+pm10	5	7	Tráfico / Tráfico	-3	9342	0.285075772561
+pm10	5	7	Tráfico / Tráfico	-2	9343	0.383511247803
+pm10	5	7	Tráfico / Tráfico	-1	9343	0.474172752931
+pm10	5	7	Tráfico / Tráfico	0	9344	0.596973696009
+pm10	5	7	Tráfico / Tráfico	1	9342	0.464631568768
+pm10	5	7	Tráfico / Tráfico	2	9341	0.351221042715
+pm10	5	7	Tráfico / Tráfico	3	9340	0.239274693145
+pm10	5	7	Tráfico / Tráfico	4	9339	0.168138216666
+pm10	5	7	Tráfico / Tráfico	5	9338	0.13662948393
+pm10	5	7	Tráfico / Tráfico	6	9337	0.119937405032
+pm10	5	8	Tráfico / Tráfico	-6	9339	0.139881879475
+pm10	5	8	Tráfico / Tráfico	-5	9340	0.190256848429
+pm10	5	8	Tráfico / Tráfico	-4	9341	0.254724109285
+pm10	5	8	Tráfico / Tráfico	-3	9342	0.344374783703
+pm10	5	8	Tráfico / Tráfico	-2	9343	0.423352668594
+pm10	5	8	Tráfico / Tráfico	-1	9343	0.47184109856
+pm10	5	8	Tráfico / Tráfico	0	9344	0.503795990731
+pm10	5	8	Tráfico / Tráfico	1	9342	0.469505972109
+pm10	5	8	Tráfico / Tráfico	2	9341	0.365165296247
+pm10	5	8	Tráfico / Tráfico	3	9340	0.280003652046
+pm10	5	8	Tráfico / Tráfico	4	9339	0.206471334572
+pm10	5	8	Tráfico / Tráfico	5	9338	0.17265336034
+pm10	5	8	Tráfico / Tráfico	6	9337	0.147090529598
+pm10	5	9	Fondo urbano / Tráfico	-6	9339	0.137985186112
+pm10	5	9	Fondo urbano / Tráfico	-5	9340	0.189336441477
+pm10	5	9	Fondo urbano / Tráfico	-4	9341	0.259946544784
+pm10	5	9	Fondo urbano / Tráfico	-3	9342	0.346147438199
+pm10	5	9	Fondo urbano / Tráfico	-2	9343	0.450794525885
+pm10	5	9	Fondo urbano / Tráfico	-1	9344	0.54924580982
+pm10	5	9	Fondo urbano / Tráfico	0	9346	0.60554090076
+pm10	5	9	Fondo urbano / Tráfico	1	9345	0.539412555974
+pm10	5	9	Fondo urbano / Tráfico	2	9345	0.446306854184
+pm10	5	9	Fondo urbano / Tráfico	3	9345	0.355712932349
+pm10	5	9	Fondo urbano / Tráfico	4	9345	0.279571305532
+pm10	5	9	Fondo urbano / Tráfico	5	9345	0.221132732953
+pm10	5	9	Fondo urbano / Tráfico	6	9345	0.177002255281
+pm10	5	10	Tráfico / Tráfico	-6	9339	0.133137061007
+pm10	5	10	Tráfico / Tráfico	-5	9340	0.180114558368
+pm10	5	10	Tráfico / Tráfico	-4	9341	0.243384189964
+pm10	5	10	Tráfico / Tráfico	-3	9342	0.329025170368
+pm10	5	10	Tráfico / Tráfico	-2	9343	0.431315750749
+pm10	5	10	Tráfico / Tráfico	-1	9345	0.543971886168
+pm10	5	10	Tráfico / Tráfico	0	9345	0.601295636905
+pm10	5	10	Tráfico / Tráfico	1	9345	0.551901286461
+pm10	5	10	Tráfico / Tráfico	2	9345	0.477056161604
+pm10	5	10	Tráfico / Tráfico	3	9345	0.379979130551
+pm10	5	10	Tráfico / Tráfico	4	9345	0.273237430409
+pm10	5	10	Tráfico / Tráfico	5	9345	0.211739416342
+pm10	5	10	Tráfico / Tráfico	6	9345	0.173256194436
+pm10	5	11	Fondo rural / Tráfico	-12	9193	0.0370785278887
+pm10	5	11	Fondo rural / Tráfico	-11	9193	0.034509676965
+pm10	5	11	Fondo rural / Tráfico	-10	9193	0.0299590224683
+pm10	5	11	Fondo rural / Tráfico	-9	9193	0.025775752431
+pm10	5	11	Fondo rural / Tráfico	-8	9193	0.0318512799297
+pm10	5	11	Fondo rural / Tráfico	-7	9193	0.0518101054921
+pm10	5	11	Fondo rural / Tráfico	-6	9193	0.0771003161262
+pm10	5	11	Fondo rural / Tráfico	-5	9193	0.146127013164
+pm10	5	11	Fondo rural / Tráfico	-4	9193	0.175601627632
+pm10	5	11	Fondo rural / Tráfico	-3	9193	0.241027458135
+pm10	5	11	Fondo rural / Tráfico	-2	9193	0.291803856089
+pm10	5	11	Fondo rural / Tráfico	-1	9193	0.301111453293
+pm10	5	11	Fondo rural / Tráfico	0	9194	0.290607442801
+pm10	5	11	Fondo rural / Tráfico	1	9192	0.271876981294
+pm10	5	11	Fondo rural / Tráfico	2	9191	0.189709201081
+pm10	5	11	Fondo rural / Tráfico	3	9190	0.199017193496
+pm10	5	11	Fondo rural / Tráfico	4	9189	0.164213224357
+pm10	5	11	Fondo rural / Tráfico	5	9188	0.111144572954
+pm10	5	11	Fondo rural / Tráfico	6	9187	0.0676835055626
+pm10	5	11	Fondo rural / Tráfico	7	9186	0.0518877437438
+pm10	5	11	Fondo rural / Tráfico	8	9185	0.0441268830507
+pm10	5	11	Fondo rural / Tráfico	9	9184	0.0383857909894
+pm10	5	11	Fondo rural / Tráfico	10	9183	0.0287708947585
+pm10	5	11	Fondo rural / Tráfico	11	9182	0.017084422677
+pm10	5	11	Fondo rural / Tráfico	12	9181	0.0200646320102
+pm10	6	7	Tráfico / Tráfico	-6	9338	0.0845281515518
+pm10	6	7	Tráfico / Tráfico	-5	9339	0.108597918148
+pm10	6	7	Tráfico / Tráfico	-4	9340	0.157535262034
+pm10	6	7	Tráfico / Tráfico	-3	9341	0.214930370548
+pm10	6	7	Tráfico / Tráfico	-2	9342	0.391633886213
+pm10	6	7	Tráfico / Tráfico	-1	9343	0.572719846154
+pm10	6	7	Tráfico / Tráfico	0	9344	0.776893400274
+pm10	6	7	Tráfico / Tráfico	1	9342	0.604713729164
+pm10	6	7	Tráfico / Tráfico	2	9341	0.398906404457
+pm10	6	7	Tráfico / Tráfico	3	9340	0.219172413313
+pm10	6	7	Tráfico / Tráfico	4	9339	0.148668318868
+pm10	6	7	Tráfico / Tráfico	5	9338	0.123221506112
+pm10	6	7	Tráfico / Tráfico	6	9337	0.0976312424518
+pm10	6	8	Tráfico / Tráfico	-6	9338	0.139267328207
+pm10	6	8	Tráfico / Tráfico	-5	9339	0.173039527334
+pm10	6	8	Tráfico / Tráfico	-4	9340	0.242066328962
+pm10	6	8	Tráfico / Tráfico	-3	9341	0.292578614367
+pm10	6	8	Tráfico / Tráfico	-2	9342	0.394685829946
+pm10	6	8	Tráfico / Tráfico	-1	9343	0.491639839508
+pm10	6	8	Tráfico / Tráfico	0	9344	0.620710691934
+pm10	6	8	Tráfico / Tráfico	1	9342	0.523378134757
+pm10	6	8	Tráfico / Tráfico	2	9341	0.340454949875
+pm10	6	8	Tráfico / Tráfico	3	9340	0.251436646255
+pm10	6	8	Tráfico / Tráfico	4	9339	0.194707361839
+pm10	6	8	Tráfico / Tráfico	5	9338	0.162697266162
+pm10	6	8	Tráfico / Tráfico	6	9337	0.130747532438
+pm10	6	9	Fondo urbano / Tráfico	-6	9338	0.114255898006
+pm10	6	9	Fondo urbano / Tráfico	-5	9339	0.138971376131
+pm10	6	9	Fondo urbano / Tráfico	-4	9340	0.187322915242
+pm10	6	9	Fondo urbano / Tráfico	-3	9341	0.269255180878
+pm10	6	9	Fondo urbano / Tráfico	-2	9342	0.391064386309
+pm10	6	9	Fondo urbano / Tráfico	-1	9343	0.483716674701
+pm10	6	9	Fondo urbano / Tráfico	0	9345	0.495056762859
+pm10	6	9	Fondo urbano / Tráfico	1	9344	0.452338309407
+pm10	6	9	Fondo urbano / Tráfico	2	9344	0.385470552058
+pm10	6	9	Fondo urbano / Tráfico	3	9344	0.324278693522
+pm10	6	9	Fondo urbano / Tráfico	4	9344	0.252369602893
+pm10	6	9	Fondo urbano / Tráfico	5	9344	0.19293326954
+pm10	6	9	Fondo urbano / Tráfico	6	9344	0.147905841038
+pm10	6	10	Tráfico / Tráfico	-6	9338	0.112902505076
+pm10	6	10	Tráfico / Tráfico	-5	9339	0.138651838971
+pm10	6	10	Tráfico / Tráfico	-4	9340	0.194098019307
+pm10	6	10	Tráfico / Tráfico	-3	9341	0.289773585074
+pm10	6	10	Tráfico / Tráfico	-2	9342	0.409059591056
+pm10	6	10	Tráfico / Tráfico	-1	9344	0.515526932339
+pm10	6	10	Tráfico / Tráfico	0	9344	0.521223135279
+pm10	6	10	Tráfico / Tráfico	1	9344	0.483240364086
+pm10	6	10	Tráfico / Tráfico	2	9344	0.402959719194
+pm10	6	10	Tráfico / Tráfico	3	9344	0.321131587019
+pm10	6	10	Tráfico / Tráfico	4	9344	0.229087474619
+pm10	6	10	Tráfico / Tráfico	5	9344	0.162523277658
+pm10	6	10	Tráfico / Tráfico	6	9344	0.118408759619
+pm10	6	11	Fondo rural / Tráfico	-12	9193	0.0406312576346
+pm10	6	11	Fondo rural / Tráfico	-11	9193	0.0303144161289
+pm10	6	11	Fondo rural / Tráfico	-10	9193	0.0222482385397
+pm10	6	11	Fondo rural / Tráfico	-9	9193	0.0188570113095
+pm10	6	11	Fondo rural / Tráfico	-8	9193	0.0258053689983
+pm10	6	11	Fondo rural / Tráfico	-7	9193	0.043510678953
+pm10	6	11	Fondo rural / Tráfico	-6	9193	0.0579981285174
+pm10	6	11	Fondo rural / Tráfico	-5	9193	0.102688772712
+pm10	6	11	Fondo rural / Tráfico	-4	9193	0.163150694545
+pm10	6	11	Fondo rural / Tráfico	-3	9193	0.258162222453
+pm10	6	11	Fondo rural / Tráfico	-2	9193	0.304419837558
+pm10	6	11	Fondo rural / Tráfico	-1	9193	0.283651639545
+pm10	6	11	Fondo rural / Tráfico	0	9194	0.279058818501
+pm10	6	11	Fondo rural / Tráfico	1	9192	0.248369569585
+pm10	6	11	Fondo rural / Tráfico	2	9191	0.171953154039
+pm10	6	11	Fondo rural / Tráfico	3	9190	0.154366865105
+pm10	6	11	Fondo rural / Tráfico	4	9189	0.119498432365
+pm10	6	11	Fondo rural / Tráfico	5	9188	0.0780743510946
+pm10	6	11	Fondo rural / Tráfico	6	9187	0.0458730372945
+pm10	6	11	Fondo rural / Tráfico	7	9186	0.0380357086987
+pm10	6	11	Fondo rural / Tráfico	8	9185	0.0365692378734
+pm10	6	11	Fondo rural / Tráfico	9	9184	0.0262893595018
+pm10	6	11	Fondo rural / Tráfico	10	9183	0.0229394628266
+pm10	6	11	Fondo rural / Tráfico	11	9182	0.0184237605636
+pm10	6	11	Fondo rural / Tráfico	12	9181	0.0199722594299
+pm10	7	8	Tráfico / Tráfico	-6	9337	0.117572567705
+pm10	7	8	Tráfico / Tráfico	-5	9338	0.156204422798
+pm10	7	8	Tráfico / Tráfico	-4	9339	0.181550165158
+pm10	7	8	Tráfico / Tráfico	-3	9340	0.255687181235
+pm10	7	8	Tráfico / Tráfico	-2	9341	0.330964545581
+pm10	7	8	Tráfico / Tráfico	-1	9342	0.39129731204
+pm10	7	8	Tráfico / Tráfico	0	9344	0.543446597851
+pm10	7	8	Tráfico / Tráfico	1	9342	0.362131429502
+pm10	7	8	Tráfico / Tráfico	2	9341	0.270392623944
+pm10	7	8	Tráfico / Tráfico	3	9340	0.187067102255
+pm10	7	8	Tráfico / Tráfico	4	9339	0.146925125335
+pm10	7	8	Tráfico / Tráfico	5	9338	0.123415954737
+pm10	7	8	Tráfico / Tráfico	6	9337	0.0981692536119
+pm10	7	9	Fondo urbano / Tráfico	-6	9337	0.0801546580481
+pm10	7	9	Fondo urbano / Tráfico	-5	9338	0.0955640983846
+pm10	7	9	Fondo urbano / Tráfico	-4	9339	0.127759338253
+pm10	7	9	Fondo urbano / Tráfico	-3	9340	0.193773215784
+pm10	7	9	Fondo urbano / Tráfico	-2	9341	0.280692092246
+pm10	7	9	Fondo urbano / Tráfico	-1	9342	0.347936376716
+pm10	7	9	Fondo urbano / Tráfico	0	9344	0.364180912052
+pm10	7	9	Fondo urbano / Tráfico	1	9343	0.330536619853
+pm10	7	9	Fondo urbano / Tráfico	2	9343	0.275255899367
+pm10	7	9	Fondo urbano / Tráfico	3	9343	0.23285837348
+pm10	7	9	Fondo urbano / Tráfico	4	9343	0.178647434657
+pm10	7	9	Fondo urbano / Tráfico	5	9343	0.141044802899
+pm10	7	9	Fondo urbano / Tráfico	6	9343	0.106377309053
+pm10	7	10	Tráfico / Tráfico	-6	9337	0.083743720944
+pm10	7	10	Tráfico / Tráfico	-5	9338	0.101492002396
+pm10	7	10	Tráfico / Tráfico	-4	9339	0.143319404052
+pm10	7	10	Tráfico / Tráfico	-3	9340	0.2190879904
+pm10	7	10	Tráfico / Tráfico	-2	9341	0.285145301051
+pm10	7	10	Tráfico / Tráfico	-1	9343	0.365806006049
+pm10	7	10	Tráfico / Tráfico	0	9343	0.375946791746
+pm10	7	10	Tráfico / Tráfico	1	9343	0.358261132984
+pm10	7	10	Tráfico / Tráfico	2	9343	0.284013579652
+pm10	7	10	Tráfico / Tráfico	3	9343	0.230423562955
+pm10	7	10	Tráfico / Tráfico	4	9343	0.16267314845
+pm10	7	10	Tráfico / Tráfico	5	9343	0.12141437691
+pm10	7	10	Tráfico / Tráfico	6	9343	0.0923398826522
+pm10	7	11	Fondo rural / Tráfico	-12	9193	0.0557422100011
+pm10	7	11	Fondo rural / Tráfico	-11	9193	0.0404577318629
+pm10	7	11	Fondo rural / Tráfico	-10	9193	0.0264730259745
+pm10	7	11	Fondo rural / Tráfico	-9	9193	0.027699627182
+pm10	7	11	Fondo rural / Tráfico	-8	9193	0.0299935153002
+pm10	7	11	Fondo rural / Tráfico	-7	9193	0.033707853879
+pm10	7	11	Fondo rural / Tráfico	-6	9193	0.04896899066
+pm10	7	11	Fondo rural / Tráfico	-5	9193	0.0947791029615
+pm10	7	11	Fondo rural / Tráfico	-4	9193	0.1660000715
+pm10	7	11	Fondo rural / Tráfico	-3	9193	0.220786806093
+pm10	7	11	Fondo rural / Tráfico	-2	9193	0.252912578248
+pm10	7	11	Fondo rural / Tráfico	-1	9193	0.245627437721
+pm10	7	11	Fondo rural / Tráfico	0	9194	0.240775047557
+pm10	7	11	Fondo rural / Tráfico	1	9192	0.192520580959
+pm10	7	11	Fondo rural / Tráfico	2	9191	0.138742589463
+pm10	7	11	Fondo rural / Tráfico	3	9190	0.102011564101
+pm10	7	11	Fondo rural / Tráfico	4	9189	0.0699650568117
+pm10	7	11	Fondo rural / Tráfico	5	9188	0.0494700067113
+pm10	7	11	Fondo rural / Tráfico	6	9187	0.0329230044741
+pm10	7	11	Fondo rural / Tráfico	7	9186	0.0310169358432
+pm10	7	11	Fondo rural / Tráfico	8	9185	0.034830002864
+pm10	7	11	Fondo rural / Tráfico	9	9184	0.0317070354902
+pm10	7	11	Fondo rural / Tráfico	10	9183	0.0277532509754
+pm10	7	11	Fondo rural / Tráfico	11	9182	0.0259649588451
+pm10	7	11	Fondo rural / Tráfico	12	9181	0.0266089550564
+pm10	8	9	Fondo urbano / Tráfico	-6	9337	0.0938837020645
+pm10	8	9	Fondo urbano / Tráfico	-5	9338	0.118674522294
+pm10	8	9	Fondo urbano / Tráfico	-4	9339	0.166586427144
+pm10	8	9	Fondo urbano / Tráfico	-3	9340	0.245277119079
+pm10	8	9	Fondo urbano / Tráfico	-2	9341	0.349326735895
+pm10	8	9	Fondo urbano / Tráfico	-1	9342	0.413599747695
+pm10	8	9	Fondo urbano / Tráfico	0	9344	0.437173925402
+pm10	8	9	Fondo urbano / Tráfico	1	9343	0.41395594585
+pm10	8	9	Fondo urbano / Tráfico	2	9343	0.385159864467
+pm10	8	9	Fondo urbano / Tráfico	3	9343	0.334408760246
+pm10	8	9	Fondo urbano / Tráfico	4	9343	0.259845922191
+pm10	8	9	Fondo urbano / Tráfico	5	9343	0.219138729045
+pm10	8	9	Fondo urbano / Tráfico	6	9343	0.178462031824
+pm10	8	10	Tráfico / Tráfico	-6	9337	0.103047721784
+pm10	8	10	Tráfico / Tráfico	-5	9338	0.12730745836
+pm10	8	10	Tráfico / Tráfico	-4	9339	0.175438534269
+pm10	8	10	Tráfico / Tráfico	-3	9340	0.249456117444
+pm10	8	10	Tráfico / Tráfico	-2	9341	0.333131583018
+pm10	8	10	Tráfico / Tráfico	-1	9343	0.383188313881
+pm10	8	10	Tráfico / Tráfico	0	9343	0.423363215606
+pm10	8	10	Tráfico / Tráfico	1	9343	0.41335651376
+pm10	8	10	Tráfico / Tráfico	2	9343	0.376230694947
+pm10	8	10	Tráfico / Tráfico	3	9343	0.31908134025
+pm10	8	10	Tráfico / Tráfico	4	9343	0.24058897536
+pm10	8	10	Tráfico / Tráfico	5	9343	0.189657038723
+pm10	8	10	Tráfico / Tráfico	6	9343	0.151355663592
+pm10	8	11	Fondo rural / Tráfico	-12	9193	0.0472666439129
+pm10	8	11	Fondo rural / Tráfico	-11	9193	0.0466583912188
+pm10	8	11	Fondo rural / Tráfico	-10	9193	0.0431388167862
+pm10	8	11	Fondo rural / Tráfico	-9	9193	0.0474793345268
+pm10	8	11	Fondo rural / Tráfico	-8	9193	0.044342114842
+pm10	8	11	Fondo rural / Tráfico	-7	9193	0.0588663414443
+pm10	8	11	Fondo rural / Tráfico	-6	9193	0.0703808542747
+pm10	8	11	Fondo rural / Tráfico	-5	9193	0.107180881934
+pm10	8	11	Fondo rural / Tráfico	-4	9193	0.167704757436
+pm10	8	11	Fondo rural / Tráfico	-3	9193	0.243668006999
+pm10	8	11	Fondo rural / Tráfico	-2	9193	0.355005076356
+pm10	8	11	Fondo rural / Tráfico	-1	9193	0.387719989883
+pm10	8	11	Fondo rural / Tráfico	0	9194	0.330670368084
+pm10	8	11	Fondo rural / Tráfico	1	9192	0.283231652957
+pm10	8	11	Fondo rural / Tráfico	2	9191	0.195745399299
+pm10	8	11	Fondo rural / Tráfico	3	9190	0.144117183104
+pm10	8	11	Fondo rural / Tráfico	4	9189	0.112401384769
+pm10	8	11	Fondo rural / Tráfico	5	9188	0.0810422396195
+pm10	8	11	Fondo rural / Tráfico	6	9187	0.058030632002
+pm10	8	11	Fondo rural / Tráfico	7	9186	0.0452865265408
+pm10	8	11	Fondo rural / Tráfico	8	9185	0.0438010824527
+pm10	8	11	Fondo rural / Tráfico	9	9184	0.0426165444051
+pm10	8	11	Fondo rural / Tráfico	10	9183	0.0453503242376
+pm10	8	11	Fondo rural / Tráfico	11	9182	0.0415176630325
+pm10	8	11	Fondo rural / Tráfico	12	9181	0.0360747536664
+pm10	9	10	Fondo urbano / Tráfico	-6	9492	0.171423100829
+pm10	9	10	Fondo urbano / Tráfico	-5	9493	0.233293841765
+pm10	9	10	Fondo urbano / Tráfico	-4	9494	0.305487045138
+pm10	9	10	Fondo urbano / Tráfico	-3	9495	0.399756549044
+pm10	9	10	Fondo urbano / Tráfico	-2	9496	0.502492249806
+pm10	9	10	Fondo urbano / Tráfico	-1	9498	0.624501561457
+pm10	9	10	Fondo urbano / Tráfico	0	9498	0.74266927218
+pm10	9	10	Fondo urbano / Tráfico	1	9497	0.673310711109
+pm10	9	10	Fondo urbano / Tráfico	2	9496	0.535225035359
+pm10	9	10	Fondo urbano / Tráfico	3	9495	0.439818259087
+pm10	9	10	Fondo urbano / Tráfico	4	9494	0.334363767775
+pm10	9	10	Fondo urbano / Tráfico	5	9493	0.255153979612
+pm10	9	10	Fondo urbano / Tráfico	6	9492	0.188942833291
+pm10	9	11	Fondo rural / Fondo urbano	-12	9193	0.0365106356746
+pm10	9	11	Fondo rural / Fondo urbano	-11	9193	0.0374037893316
+pm10	9	11	Fondo rural / Fondo urbano	-10	9193	0.0369905214104
+pm10	9	11	Fondo rural / Fondo urbano	-9	9193	0.0366133691068
+pm10	9	11	Fondo rural / Fondo urbano	-8	9193	0.0460162711155
+pm10	9	11	Fondo rural / Fondo urbano	-7	9193	0.0652049330912
+pm10	9	11	Fondo rural / Fondo urbano	-6	9193	0.0936322239455
+pm10	9	11	Fondo rural / Fondo urbano	-5	9193	0.129375735443
+pm10	9	11	Fondo rural / Fondo urbano	-4	9193	0.183899259193
+pm10	9	11	Fondo rural / Fondo urbano	-3	9193	0.239531085418
+pm10	9	11	Fondo rural / Fondo urbano	-2	9193	0.278763241118
+pm10	9	11	Fondo rural / Fondo urbano	-1	9193	0.33841002359
+pm10	9	11	Fondo rural / Fondo urbano	0	9194	0.360142945367
+pm10	9	11	Fondo rural / Fondo urbano	1	9192	0.281877437406
+pm10	9	11	Fondo rural / Fondo urbano	2	9191	0.229670955289
+pm10	9	11	Fondo rural / Fondo urbano	3	9190	0.150796119359
+pm10	9	11	Fondo rural / Fondo urbano	4	9189	0.107841429254
+pm10	9	11	Fondo rural / Fondo urbano	5	9188	0.0671744888775
+pm10	9	11	Fondo rural / Fondo urbano	6	9187	0.0468427508545
+pm10	9	11	Fondo rural / Fondo urbano	7	9186	0.0308328676827
+pm10	9	11	Fondo rural / Fondo urbano	8	9185	0.0245079371721
+pm10	9	11	Fondo rural / Fondo urbano	9	9184	0.0159807514132
+pm10	9	11	Fondo rural / Fondo urbano	10	9183	0.019602553915
+pm10	9	11	Fondo rural / Fondo urbano	11	9182	0.0153948894769
+pm10	9	11	Fondo rural / Fondo urbano	12	9181	0.0177055586954
+pm10	10	11	Fondo rural / Tráfico	-12	9193	0.0293057864846
+pm10	10	11	Fondo rural / Tráfico	-11	9193	0.0309373015125
+pm10	10	11	Fondo rural / Tráfico	-10	9193	0.0352872499954
+pm10	10	11	Fondo rural / Tráfico	-9	9193	0.0327209681436
+pm10	10	11	Fondo rural / Tráfico	-8	9193	0.0350738957911
+pm10	10	11	Fondo rural / Tráfico	-7	9193	0.0517003106737
+pm10	10	11	Fondo rural / Tráfico	-6	9193	0.0790431873307
+pm10	10	11	Fondo rural / Tráfico	-5	9193	0.116291614998
+pm10	10	11	Fondo rural / Tráfico	-4	9193	0.176582968068
+pm10	10	11	Fondo rural / Tráfico	-3	9193	0.239442558227
+pm10	10	11	Fondo rural / Tráfico	-2	9193	0.287923143398
+pm10	10	11	Fondo rural / Tráfico	-1	9193	0.374673311318
+pm10	10	11	Fondo rural / Tráfico	0	9193	0.37160855927
+pm10	10	11	Fondo rural / Tráfico	1	9193	0.293959500616
+pm10	10	11	Fondo rural / Tráfico	2	9191	0.230180945331
+pm10	10	11	Fondo rural / Tráfico	3	9190	0.175296741297
+pm10	10	11	Fondo rural / Tráfico	4	9189	0.110215557708
+pm10	10	11	Fondo rural / Tráfico	5	9188	0.0742069829427
+pm10	10	11	Fondo rural / Tráfico	6	9187	0.0500434022753
+pm10	10	11	Fondo rural / Tráfico	7	9186	0.03882985914
+pm10	10	11	Fondo rural / Tráfico	8	9185	0.0330439758093
+pm10	10	11	Fondo rural / Tráfico	9	9184	0.0247451683617
+pm10	10	11	Fondo rural / Tráfico	10	9183	0.0257196416431
+pm10	10	11	Fondo rural / Tráfico	11	9182	0.0253820779064
+pm10	10	11	Fondo rural / Tráfico	12	9181	0.025419500759
