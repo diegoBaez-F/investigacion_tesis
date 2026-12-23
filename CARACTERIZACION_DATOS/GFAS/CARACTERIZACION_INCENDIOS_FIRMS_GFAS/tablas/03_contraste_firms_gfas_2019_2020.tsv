@@ -1,0 +1,21 @@
+dominio	par_variables	escala	n	pct_ceros_viirs	pct_ceros_gfas	pct_ambos_cero	jaccard_actividad	jaccard_p90	pearson_r_todos	spearman_rho_todos	n_positivos	pearson_r_pos	spearman_rho_pos
+cont_comun	S_V_vs_P_G	celda_dia_0p1deg	47398771	98.47	99.24	98.15	0.24	0.24	0.5151	0.407	210073.0	0.5481	0.5899
+cont_comun	S_V_vs_P_G	diario_regional_731d	731	0.0	0.0	0.0	1.0	0.7011	0.9062	0.9623	731.0	0.9062	0.9623
+cont_comun	S_V_vs_P_G	diario_anomalia_mes_cal	731						0.7797	0.8179			
+cont_comun	S_V_vs_P_G	bloques_7d_no_solapados	104	0.0	0.0	0.0	1.0	1.0	0.9656	0.9871	104.0	0.9656	0.9871
+cont_comun	S_V_vs_P_G	mensual_24m	24	0.0	0.0	0.0	1.0	0.5	0.9847	0.9922	24.0	0.9847	0.9922
+cont_comun	S_V_vs_pm2p5fire	celda_dia_0p1deg	47398771	98.47	99.24	98.15	0.24	0.24	0.4926	0.407	210073.0	0.5212	0.564
+cont_comun	S_V_vs_pm2p5fire	diario_regional_731d	731	0.0	0.0	0.0	1.0	0.7011	0.9026	0.9575	731.0	0.9026	0.9575
+cont_comun	S_V_vs_pm2p5fire	diario_anomalia_mes_cal	731						0.7692	0.7989			
+cont_comun	S_V_vs_pm2p5fire	bloques_7d_no_solapados	104	0.0	0.0	0.0	1.0	1.0	0.9595	0.9851	104.0	0.9595	0.9851
+cont_comun	S_V_vs_pm2p5fire	mensual_24m	24	0.0	0.0	0.0	1.0	0.5	0.982	0.9922	24.0	0.982	0.9922
+wrf_chimere	S_V_vs_P_G	celda_dia_0p1deg	22446817	98.06	99.07	97.71	0.2524	0.2524	0.5255	0.4267	129981.0	0.5622	0.6004
+wrf_chimere	S_V_vs_P_G	diario_regional_731d	731	0.0	0.0	0.0	1.0	0.6444	0.8456	0.9327	731.0	0.8456	0.9327
+wrf_chimere	S_V_vs_P_G	diario_anomalia_mes_cal	731						0.7334	0.8585			
+wrf_chimere	S_V_vs_P_G	bloques_7d_no_solapados	104	0.0	0.0	0.0	1.0	0.8333	0.9491	0.9782	104.0	0.9491	0.9782
+wrf_chimere	S_V_vs_P_G	mensual_24m	24	0.0	0.0	0.0	1.0	1.0	0.9803	0.9878	24.0	0.9803	0.9878
+wrf_chimere	S_V_vs_pm2p5fire	celda_dia_0p1deg	22446817	98.06	99.07	97.71	0.2524	0.2524	0.5162	0.4266	129981.0	0.5507	0.5768
+wrf_chimere	S_V_vs_pm2p5fire	diario_regional_731d	731	0.0	0.0	0.0	1.0	0.6444	0.8464	0.9299	731.0	0.8464	0.9299
+wrf_chimere	S_V_vs_pm2p5fire	diario_anomalia_mes_cal	731						0.734	0.8566			
+wrf_chimere	S_V_vs_pm2p5fire	bloques_7d_no_solapados	104	0.0	0.0	0.0	1.0	0.8333	0.943	0.9754	104.0	0.943	0.9754
+wrf_chimere	S_V_vs_pm2p5fire	mensual_24m	24	0.0	0.0	0.0	1.0	1.0	0.9742	0.987	24.0	0.9742	0.987
