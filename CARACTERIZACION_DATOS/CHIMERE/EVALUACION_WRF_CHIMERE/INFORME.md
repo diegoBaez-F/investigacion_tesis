@@ -1,9 +1,10 @@
 # Evaluación científica sistemática de las simulaciones WRF–CHIMERE (2019–2020 y septiembre de 2024)
 
-**Fecha:** 25 de diciembre de 2026 | **Host:** `cluster` (lectura directa en `cluster` y `compute-0-0`, sin nuevas adquisiciones ni modificaciones en `~/tesis_maestria`)  
+**Fecha:** 25 de diciembre de 2026 | **Host:** `cluster` (lectura directa en `cluster` y `compute-0-0`, sin nuevas adquisiciones ni modificaciones en el manuscrito de `~/tesis_maestria`)  
 **Alcance y reservas respetadas:**
 - Separación estricta entre la campaña **`2019–2020`** (`E01`–`E15`) y el caso extremo independiente **`septiembre de 2024`**.
-- **Sello experimental FIUNA (Partición 2A) respetado íntegramente:** la evaluación química `CHIMERE` vs. `FIUNA cubre_6` se ejecutó **exclusivamente sobre `E01`–`E10` (`desarrollo_completo`, `< 2020-05-01T00:00:00Z`)**, con aserción verificada (`96.423` horas-estación, `max = 2020-04-30 23:00Z`). **`E11`–`E15` (`prueba_principal`) permanecen sellados** respecto de FIUNA `PM₂,₅`.
+- **Sello experimental FIUNA (Partición 2A) respetado íntegramente:** la evaluación química `CHIMERE` vs. `FIUNA cubre_6` se ejecutó **exclusivamente sobre `E01`–`E10` (`desarrollo_completo`, `< 2020-05-01T00:00:00Z`)**, con aserción verificada (`96.423` horas-estación, `max = 2020-04-30 23:00Z`). **`E11`–`E15` (`prueba_principal`) permanecen sellados** respecto de FIUNA `PM₂,₅`. El diagnóstico interno de procesos (`_fem`, `_out` 3D e `IBC`) incluye `E13` únicamente sobre campos simulados y bordes, sin cruzar con observaciones FIUNA.
+- **Correcciones metodológicas consolidadas:** (1) operador horario §4.5.4 (ec. 4.11) estricto, excluyendo los `99` estados terminales sin par consecutivo `t + 1 h`; (2) desfases temporales calculados por desplazamiento de tiempo UTC calendario dentro de cada episodio contiguo; (3) masa y concentración media columnar integradas mediante espesores hidrostáticos reales $\Delta z_k$ (verificados al `1,2 %` contra `hlay` de `end.*.nc`); y (4) delimitación explícita de los períodos MADES `2024-09` (`01–22 sep` con fechas exactas por estación y subventana de trazabilidad ARGENCON `01–16 sep`).
 
 ---
 
@@ -20,7 +21,7 @@ Tabla completa por episodio: [01_wrf_meteo_E01_E15.tsv](tablas/01_wrf_meteo_E01_
 | **`TOTAL E01–E15`** | **3.456** | **+1,32 / 3,10 / 0,932** | **−1,61 / 2,09 / 0,967** | **+0,56 / 1,94 / 0,659** | **33,1 / 32,9** | **+343,8 / 749,3 / 0,749** |
 
 - WRF reproduce con elevada fidelidad la evolución sinóptica de temperatura (`r = 0,932`) y presión (`r = 0,967`), con comportamiento homogéneo entre `E01`–`E10` y `E11`–`E15`.
-- Presenta un sesgo cálido moderado (`+1,32 °C`), sobreestimación de rapidez del viento a `10 m` (`+0,56 m s⁻¹`) y una **capa límite (`PBLH`) sistemáticamente más profunda que `ERA5`** (`+343,8 m`), combinación físicamente compatible con dilución excesiva de aerosoles en superficie.
+- Presenta un sesgo cálido moderado (`+1,32 °C`), mayor rapidez del viento a `10 m` (`+0,56 m s⁻¹`) y una altura de capa límite (`PBLH`) sistemáticamente superior a `ERA5` (`+343,8 m`, comparación diagnóstica inter-modelo). Esta combinación resulta compatible con una mayor dilución vertical y horizontal en superficie, aunque su contribución cuantitativa al sesgo de `PM₂,₅` no puede aislarse sin experimentos de sensibilidad controlados.
 
 ### 1.2. Campaña separada `septiembre de 2024`: correcciones `PSFC → MSLP` y rotación geográfica
 
@@ -28,12 +29,12 @@ Tabla completa: [02_wrf_meteo_202409_correcciones.tsv](tablas/02_wrf_meteo_20240
 
 | Sitio (`2024-09`) | Variable | `n` | Sesgo | MAE | RMSE | `r` | Diagnóstico |
 |---|---|---:|---:|---:|---:|---:|---|
-| Asunción (`WMO 86218`) | `Presión PSFC` (ARGENCON orig.) | 720 | **−11,39** | 11,39 | **11,55** | 0,945 | Error artificial por comparar `PSFC` (`HGT=83,8 m`) con `MSLP` |
-| Asunción (`WMO 86218`) | **`Presión MSLP` (corregida)** | 720 | **−1,86** | 2,00 | **2,73** | 0,944 | Elimina `9,53 hPa` de sesgo artificial; consistente con `2019–2020` |
-| Asunción (`WMO 86218`) | `T2` (°C) | 720 | +3,49 | 4,03 | 5,11 | 0,897 | Sesgo cálido acentuado durante el episodio extremo seco |
-| Asunción (`WMO 86218`) | `WSPD 10 m` (m s⁻¹) | 720 | +0,99 | 1,75 | 2,19 | 0,570 | Sobreestimación de ventilación (en MADES est. 2–7: `+0,75` a `+3,67 m s⁻¹`) |
+| Asunción (`WMO 86218`) | `Presión PSFC` (ARGENCON orig.) | 720 | **−11,39** | 11,39 | **11,55** | 0,945 | Diferencia artificial por comparar `PSFC` (`HGT=83,8 m`) con `MSLP` |
+| Asunción (`WMO 86218`) | **`Presión MSLP` (corregida)** | 720 | **−1,86** | 2,00 | **2,73** | 0,944 | Elimina `9,53 hPa` de error por referencia altimétrica; consistente con `2019–2020` |
+| Asunción (`WMO 86218`) | `T2` (°C) | 720 | +3,49 | 4,03 | 5,11 | 0,897 | Sesgo cálido acentuado durante el episodio seco |
+| Asunción (`WMO 86218`) | `WSPD 10 m` (m s⁻¹) | 720 | +0,99 | 1,75 | 2,19 | 0,570 | Mayor rapidez simulada (en MADES est. 2–7: `+0,75` a `+3,67 m s⁻¹`) |
 | Asunción (`WMO 86218`) | `WDIR` sin rotar vs. rotada (°) | 637 | — | **37,68 vs. 37,85** | — | — | Ángulo Lambert `α = 0,378°` → impacto despreciable (`< 0,2°`) en Asunción |
-| Asunción (`WMO 86218`) | `PBLH` vs. `ERA5 BLH` (m) | 720 | **+660,7** | 720,1 | 1.210,3 | 0,612 | Sesgo positivo casi doble del bienio `2019–2020` |
+| Asunción (`WMO 86218`) | `PBLH` vs. `ERA5 BLH` (m) | 720 | **+660,7** | 720,1 | 1.210,3 | 0,612 | Diferencia positiva inter-modelo cercana al doble del bienio `2019–2020` |
 
 ---
 
@@ -41,36 +42,57 @@ Tabla completa: [02_wrf_meteo_202409_correcciones.tsv](tablas/02_wrf_meteo_20240
 
 Tablas: [03_chimere_fiuna_E01_E10_resumen.tsv](tablas/03_chimere_fiuna_E01_E10_resumen.tsv), [04_chimere_fiuna_estaciones_intracelda_E01_E10.tsv](tablas/04_chimere_fiuna_estaciones_intracelda_E01_E10.tsv). Figura: [fig02_chimere_pm25_E01_E10_y_202409.pdf](figuras/fig02_chimere_pm25_E01_E10_y_202409.pdf).
 
-| Grupo (`E01`–`E10`, deduplicado) | Modo | `n` | Obs. media (P90) | Mod. media (P90) | Sesgo | MAE | RMSE | `r` (`r_col`) | `ρ` (`ρ_col`) | `lag_opt` |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| **`nucleo_urbano_9`** | Sin 24 h inic. | 1.776 | 9,22 (18,75) | 8,61 (14,27) | −0,60 | 4,80 | 8,11 | 0,391 (0,336) | **0,508 (0,480)** | 0 h |
-| **`nucleo_urbano_9`** | Ventana compl. | 1.983 | 9,01 (18,15) | 8,46 (13,94) | −0,55 | 4,72 | 7,91 | 0,385 (0,337) | 0,496 (0,479) | 0 h |
-| **`Cerrito` (Est. 11)** | Sin 24 h inic. | 1.776 | 14,59 (29,42) | 6,16 (10,63) | −8,43 | 10,26 | 23,53 | 0,149 (0,142) | **0,485 (0,475)** | −2 h |
+| Grupo (`E01`–`E10`, deduplicado) | Modo | `n` | Obs. media (P90) | Mod. media (P90) | Sesgo | MAE | RMSE | `r` (`r_col`) | `ρ` (`ρ_col`) | `M_col` (mg m⁻²) | `lag_opt` |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **`nucleo_urbano_9`** | Sin 24 h inic. | 1.776 | 9,22 (18,75) | 8,61 (14,27) | −0,60 | 4,80 | 8,11 | 0,391 (0,242) | **0,508 (0,324)** | 33,73 | 0 h |
+| **`nucleo_urbano_9`** | Ventana compl. | 1.983 | 9,01 (18,15) | 8,46 (13,94) | −0,55 | 4,72 | 7,91 | 0,385 (0,250) | 0,496 (0,342) | 31,63 | 0 h |
+| **`Cerrito` (Est. 11)** | Sin 24 h inic. | 1.776 | 14,59 (29,42) | 6,16 (10,63) | −8,43 | 10,26 | 23,53 | 0,149 (0,110) | **0,485 (0,349)** | 33,08 | −2 h |
 
-- **Magnitud, fase y sensibilidad:** excluir las primeras `24 h` apenas cambia el desempeño global. En `nucleo_urbano_9`, el sesgo medio es pequeño (`−0,60 µg m⁻³`), pero CHIMERE **comprime los extremos (`P90`: `14,27` vs. `18,75 µg m⁻³`)** y presenta episodios con buena concordancia (`E01`: `r=0,737`; `E06`: `r=0,552`; `E10`: `r=0,580`; `E03`: `ρ=0,599`) frente a otros de baja concordancia horaria (`E02`: `r=0,057`, donde HYSPLIT §5.2 mostró `92,1 %` de subsidencia). En `Cerrito`, la subestimación de picos rurales intensos produce un sesgo fuerte (`−8,43 µg m⁻³`) aun conservando concordancia ordinal (`ρ = 0,485`).
-- **Error de representatividad intra-celda (`9 km`):** **cinco estaciones urbanas FIUNA (`2, 4, 5, 6, 7`) comparten la misma celda CHIMERE `(77, 119)`**, recibiendo exactamente la misma serie simulada (`media = 8,61 µg m⁻³`), mientras sus observaciones simultáneas divergen con un **rango horario mediano de `5,62 µg m⁻³` (`P90 = 20,34 µg m⁻³`, `std` mediana `2,30 µg m⁻³`)** y medias que varían entre `7,80` (`Est. 7`) y `13,74 µg m⁻³` (`Est. 6`).
-- **Señal vertical (superficie vs. columna 15 niveles):** la concentración media ponderada por masa de aire en los `15` niveles (`PM25_col`) mantiene una concordancia ordinal casi idéntica a la superficie (`ρ_col = 0,480` vs. `0,508` en `nucleo_urbano_9`; `0,475` vs. `0,485` en `Cerrito`), evidenciando que la columna simulada retiene información sinóptica útil para Eje III.
+- **Magnitud, fase y sensibilidad:** la exclusión de las primeras `24 h` apenas modifica el desempeño global. En `nucleo_urbano_9`, el sesgo medio es moderado (`−0,60 µg m⁻³`), pero CHIMERE comprime la cola superior (`P90`: `14,27` vs. `18,75 µg m⁻³`), con episodios de concordancia moderada a alta (`E01`: `r=0,737`; `E06`: `r=0,552`; `E10`: `r=0,580`; `E03`: `ρ=0,599`) frente a otros de baja concordancia lineal horaria (`E02`: `r=0,057`). En `Cerrito` (`Est. 11`), la subestimación de picos rurales intensos produce un sesgo marcado (`−8,43 µg m⁻³`), aunque conserva concordancia ordinal (`ρ = 0,485`). El desfase horario óptimo en `nucleo_urbano_9` (calculado estrictamente sobre desplazamientos UTC calendario dentro de episodios contiguos) es `0 h`.
+- **Error de representatividad intra-celda (`9 km`):** **cinco estaciones urbanas FIUNA (`2, 4, 5, 6, 7`) comparten la misma celda CHIMERE `(77, 119)`**, recibiendo idéntica serie simulada (`media = 8,61 µg m⁻³`), mientras sus observaciones simultáneas presentan un **rango horario mediano de `5,62 µg m⁻³` (`P90 = 20,34 µg m⁻³`, `std` mediana `2,30 µg m⁻³`)** y medias entre `7,80` (`Est. 7`) y `13,74 µg m⁻³` (`Est. 6`).
+- **Superficie frente a masa columnar verdadera (`M_col`):** al integrar correctamente la columna mediante espesores hidrostáticos $\Delta z_k$, la correlación entre masa columnar total y `PM₂,₅` superficial observada resulta claramente inferior a la de la capa superficial (`ρ_col = 0,324` vs. `0,508` en `nucleo_urbano_9`; `0,349` vs. `0,485` en `Cerrito`), reflejando el desacoplamiento vertical entre aerosoles en superficie y carga troposférica en altura.
 
 ---
 
 ## 3. Bloque B2 — Evaluación separada `septiembre de 2024` (`CHIMERE` vs. `MADES` y `TROPOMI`)
 
-Tabla: [05_chimere_202409_mades_pm25.tsv](tablas/05_chimere_202409_mades_pm25.tsv).
+Tabla completa con fechas exactas por estación y subventana de trazabilidad: [05_chimere_202409_mades_pm25.tsv](tablas/05_chimere_202409_mades_pm25.tsv).
 
-| Ámbito (`2024-09-01..22`, `408 h` válidas) | `n` | Obs. media (P90) | Mod. media (P90) | Sesgo | MAE | RMSE | `r` | `ρ` |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **Región Asunción/Central (est. 1–4)** | 408 | 32,14 (71,30) | 14,22 (26,48) | **−17,92** | 21,28 | 30,78 | 0,408 | **0,647** |
-| **Región CDE/Hernandarias (est. 5–7)** | 408 | 27,21 (58,22) | 9,68 (17,14) | **−17,53** | 19,05 | 26,86 | 0,482 | **0,756** |
-| Rango por estación individual (est. 1–7) | 122–408 | 16,63–52,91 | 7,21–14,57 | −9,41 a −38,44 | 9,93–40,45 | 15,36–51,61 | 0,204–0,532 | 0,231–0,748 |
+| Ventana y ámbito (`2024-09`) | Cobertura efectiva UTC | `n` | Obs. media (P90) | Mod. media (P90) | Sesgo | MAE | RMSE | `r` | `ρ` |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| **CSV completo · Asunción/Central (est. 1–4)** | `09-01 04:00` a `09-22 07:00` | 408 | 32,14 (71,30) | 14,22 (26,48) | **−17,92** | 21,28 | 30,78 | 0,408 | **0,647** |
+| **CSV completo · CDE/Hernandarias (est. 5–7)** | `09-01 04:00` a `09-22 07:00` | 408 | 27,21 (58,22) | 9,68 (17,14) | **−17,53** | 19,05 | 26,86 | 0,482 | **0,756** |
+| Subventana ARGENCON · Asunción/Central (1–4) | `09-01 04:00` a `09-16 23:00` | 299 | 37,14 (74,87) | 16,57 (29,80) | −20,57 | 24,80 | 34,34 | 0,385 | 0,707 |
+| Subventana ARGENCON · CDE/Hernandarias (5–7) | `09-01 04:00` a `09-16 23:00` | 299 | 34,33 (61,32) | 11,16 (19,12) | −23,16 | 24,51 | 31,15 | 0,423 | 0,751 |
+| Rango por estación individual (est. 1–7, CSV) | `09-01` a `09-22` (brechas) | 122–408 | 16,63–52,91 | 7,21–14,57 | −9,41 a −38,44 | 9,93–40,45 | 15,36–51,61 | 0,204–0,532 | 0,231–0,748 |
 
-- **Interpretación física integrada:** en el evento extremo de septiembre de 2024, CHIMERE captura con alta fidelidad la secuencia temporal de las oleadas de humo (`ρ = 0,647` en A/C y `0,756` en CDE/Her.), pero subestima la magnitud en un `56–64 %` (`−17,9` y `−17,5 µg m⁻³`). Esta subestimación coincide coherentemente con tres factores independientes ya cuantificados: (1) el `56,8 %` de las emisiones regionales de `PM₂,₅` ocurrió fuera del dominio Lambert (§5.1); (2) WRF sobreestima `PBLH` en `+660,7 m` y el viento en `+0,99` a `+3,67 m s⁻¹` (exceso de dilución); y (3) la evaluación multiorbital `TROPOMI NO₂/CO` (`28` días, ARGENCON 2026) confirma la concordancia espacial de la pluma regional en columna bajo las reservas del operador AK.
-- **Cobertura pasiva MADES `2024-09`:** en `tesis/data/mades/` existen parquets anuales `pm25_2024.parquet` para estaciones `2, 3, 5, 6, 7` (estación `1` sin parquet 2024); las series pareadas actuales cubren `408 h` válidas entre el `1` y el `22` de septiembre (con brechas instrumentales) y la eventual extensión al mes completo queda condicionada al cierre de la caracterización MADES.
+- **Lectura física prudente:** en el evento extremo de septiembre de 2024, CHIMERE reproduce la secuencia temporal relativa de las oleadas de humo (`ρ = 0,647` en A/C y `0,756` en CDE/Her. en la ventana `01–22 sep`; `0,707` y `0,751` en `01–16 sep`), pero subestima la concentración media en `56–64 %`. Entre los factores físicamente plausibles que concurren en este episodio —sin que el presente diagnóstico permita separar ni cuantificar su peso causal individual sin simulaciones de sensibilidad— destacan: (a) la alta fracción de emisiones regionales externas al dominio Lambert (`56,8 %` en `2024-09`, §5.1) combinada con bordes químicos climatológicos; (b) una capa límite más profunda (`+660,7 m` vs. `ERA5`) y mayor viento en WRF; y (c) incertidumbres propias de factores de emisión, inyección vertical y representatividad local de las estaciones MADES. La evaluación multiorbital `TROPOMI NO₂/CO` (`28` días, ARGENCON 2026) complementa este diagnóstico en columna bajo las reservas del operador AK.
+- **Delimitación y cobertura MADES:** los archivos pareados disponibles cubren `408 h` válidas entre el `1` y el `22` de septiembre (con brechas en `03–06` y `19` sep, y coberturas desiguales por estación: `est. 01` hasta `09-09`, `est. 02` desde `09-12`). La eventual extensión al mes completo (`01–30 sep`) queda condicionada al cierre de la caracterización MADES.
 
 ---
 
-## 4. Productos generados (`EVALUACION_WRF_CHIMERE/`)
+## 4. Diagnóstico físico vertical (`_fem`, `_out` 3D) y condiciones químicas de borde (`IBC`)
 
-- **Scripts:** `scripts/01_evaluar_wrf_meteorologia.py`, `scripts/02_evaluar_chimere_E01_E10_y_202409.py`, `scripts/03_generar_figuras_evaluacion.py`.
-- **Tablas:** `tablas/01_wrf_meteo_E01_E15.tsv`, `tablas/02_wrf_meteo_202409_correcciones.tsv`, `tablas/03_chimere_fiuna_E01_E10_resumen.tsv`, `tablas/04_chimere_fiuna_estaciones_intracelda_E01_E10.tsv`, `tablas/05_chimere_202409_mades_pm25.tsv`.
-- **Figuras (PDF + PNG 300 dpi):** `figuras/fig01_wrf_meteo_E01_E15_y_202409.*`, `figuras/fig02_chimere_pm25_E01_E10_y_202409.*`.
+Tablas completas: [06_chimere_vertical_inyeccion_y_columna.tsv](tablas/06_chimere_vertical_inyeccion_y_columna.tsv), [07_chimere_bordes_quimicos_ibc.tsv](tablas/07_chimere_bordes_quimicos_ibc.tsv). Figura: [fig03_chimere_vertical_y_bordes.pdf](figuras/fig03_chimere_vertical_y_bordes.pdf). Analizado sobre `E01`–`E10` (`desarrollo`) y `E13` (campos internos, sin observaciones FIUNA).
+
+| Episodio (muestra representativa) | `_fem` `0–450 m` (%) | `_fem` `>1.200 m` (%) | `_fem` `z_inj` media (m) | GFAS `mami` (m) | `_out` `M_col` (mg m⁻²) | `_out` `C₁/C_col` (med.) | `_out` masa en PBLH (%) | `_out` masa `>1,2 km` (%) | `CO` borde N (ppb, `std` diaria) | `BC+OC` fino N (µg m⁻³ ref.) | Emisión GFAS externa (%) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **`E01`** (jul. 2019) | 77,6 | 1,2 | 309,0 | 1.450,7 | 14,67 | 3,15 | 22,1 | 73,6 | 185,5 (0,00) | 0,55 | 51,8 |
+| **`E03`** (sep. 2019) | 59,9 | 9,0 | 498,5 | 1.895,4 | 60,16 | 2,40 | 33,7 | 73,4 | 384,2 (0,00) | 1,35 | 46,6 |
+| **`E04`** (sep. 2019) | 61,7 | 9,6 | 497,0 | 2.293,3 | 36,91 | 2,76 | 19,1 | 76,2 | 384,2 (0,00) | 1,35 | 55,3 |
+| **`E08`** (dic.–ene.) | 71,7 | 2,3 | 353,8 | 1.403,8 | 15,03 | 4,02 | 20,2 | 74,8 | 138,8 (3,94) | 0,31 | 27,0 |
+| **`E10`** (mar. 2020) | 65,9 | 5,6 | 422,3 | 1.789,8 | 41,65 | 1,94 | 19,6 | 80,9 | 120,1 (0,00) | 0,29 | 13,6 |
+| **`E13`** (sep.–oct. 2020, sin FIUNA) | 61,9 | 9,4 | 495,7 | 1.769,1 | 48,59 | 2,18 | 21,9 | 76,3 | 365,2 (50,50) | 1,26 | 48,4 |
+
+- **Perfil vertical de inyección `_fem` frente a `mami`/`apt` de GFAS:** en todos los episodios evaluados, CHIMERE distribuye el **`59,9–77,6 %`** de la emisión fina de incendios (`OCAR_fin + BCAR_fin + PPM_fin`) por debajo de `450 m AGL` (`3,1–4,1 %` en la capa superficial `0–18 m`, `21,2–31,1 %` entre `450` y `1.200 m`, `1,2–9,5 %` entre `1.200` y `2.900 m` y `≤ 0,2 %` por encima de `2.900 m`). La altura media ponderada por flujo en `_fem` (`309–499 m AGL`) es marcadamente inferior a la altura `mami` ponderada por masa de GFAS (`1.404–2.293 m`, calculada sobre el `29,6 %` de celdas con altura definida), lo que documenta una fuerte diferencia entre la inyección efectiva implementada en el modelo y los topes de pluma diagnósticos de GFAS.
+- **Estructura vertical de `PM₂,₅` en `_out` (`15` niveles, Asunción):** la capa superficial (`0–18 m`) representa únicamente el **`0,46–0,85 %`** de la masa columnar total (`12,95–60,16 mg m⁻²`), y la capa límite simulada (`pblh` media `857–1.463 m`) concentra el **`19,1–33,7 %`**, mientras que el **`66,7–80,9 %`** de la masa columnar reside por encima de `1.200 m AGL`. La razón mediana superficie/media columnar (`C₁ / C_col`) varía entre `1,94` (`E10`) y `4,14` (`E07`), evidenciando variaciones sustanciales del reparto vertical que fundamentan el uso de predictores verticales/columnares en el Eje III.
+- **Condiciones químicas de borde (`IBC`, `LMDz4-INCA3`):** la desviación estándar diaria intra-mes de `CO` en el borde norte es **exactamente `0,00 ppb`** en todos los episodios contenidos en un solo mes (`E01`, `E02`, `E03`, `E04`, `E07`, `E09`, `E10`), variando únicamente al cruzar un cambio de mes calendario (`E05`, `E06`, `E08`, `E13`). Aunque los bordes incorporan un gradiente estacional norte–sur (`CO_north = 317–384 ppb` frente a `CO_south = 99–110 ppb` en agosto–octubre, con `BC+OC` fino de referencia de `1,05–1,35 µg m⁻³`), su carácter estrictamente climatológico mensual impide representar los pulsos episódicos diarios procedentes de la fracción de emisiones externas al dominio (`46,6–55,3 %` en `E03`, `E04` y `E13`).
+
+---
+
+## 5. Productos consolidados (`EVALUACION_WRF_CHIMERE/`)
+
+- **Scripts:** `scripts/01_evaluar_wrf_meteorologia.py`, `scripts/02_evaluar_chimere_E01_E10_y_202409.py`, `scripts/03_generar_figuras_evaluacion.py`, `scripts/04_diagnostico_vertical_y_bordes_chimere.py`.
+- **Tablas (7 `.tsv`):** `01_wrf_meteo_E01_E15.tsv`, `02_wrf_meteo_202409_correcciones.tsv`, `03_chimere_fiuna_E01_E10_resumen.tsv`, `04_chimere_fiuna_estaciones_intracelda_E01_E10.tsv`, `05_chimere_202409_mades_pm25.tsv`, `06_chimere_vertical_inyeccion_y_columna.tsv`, `07_chimere_bordes_quimicos_ibc.tsv`.
+- **Figuras (PDF + PNG 300 dpi):** `fig01_wrf_meteo_E01_E15_y_202409.*`, `fig02_chimere_pm25_E01_E10_y_202409.*`, `fig03_chimere_vertical_y_bordes.*`.
 - **Integridad:** `SHA256SUMS.txt`.

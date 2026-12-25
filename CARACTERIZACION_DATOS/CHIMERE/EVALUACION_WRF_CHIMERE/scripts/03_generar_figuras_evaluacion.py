@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Genera 2 figuras diagnósticas de evaluación WRF-CHIMERE (PDF + PNG 300 dpi):
-- fig01_wrf_meteo_E01_E15_y_202409: desempeño WRF por episodio (E01-E10 vs E11-E15) y 2024-09.
-- fig02_chimere_pm25_E01_E10_y_202409: CHIMERE vs FIUNA (E01-E10, desarrollo) y sep. 2024 (MADES).
+Genera las figuras diagnósticas de evaluación WRF-CHIMERE (PDF + PNG 300 dpi):
+- fig02_chimere_pm25_E01_E10_y_202409: CHIMERE vs FIUNA (E01-E10, desarrollo) y sep. 2024 (MADES 01-22 sep).
+- fig03_chimere_vertical_y_bordes: diagnóstico vertical (_fem y _out 3D) y bordes químicos IBC (E01-E10 y E13 sin FIUNA).
+Nota: fig01_wrf_meteo_E01_E15_y_202409 ya fue generada y verificada; se preserva sin recalcular salvo invocación explícita.
 """
 
 import pathlib
@@ -23,89 +24,15 @@ FIG_DIR.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({
     "font.size": 9.2,
-    "axes.titlesize": 10.2,
-    "axes.labelsize": 9.2,
-    "legend.fontsize": 8.0,
-    "xtick.labelsize": 8.2,
-    "ytick.labelsize": 8.2,
+    "axes.titlesize": 10.0,
+    "axes.labelsize": 9.0,
+    "legend.fontsize": 7.8,
+    "xtick.labelsize": 8.1,
+    "ytick.labelsize": 8.1,
     "axes.spines.top": False,
     "axes.spines.right": False,
     "figure.dpi": 300,
 })
-
-
-def make_fig01():
-    t1 = pd.read_csv(TAB_DIR / "01_wrf_meteo_E01_E15.tsv", sep="\t")
-    t2 = pd.read_csv(TAB_DIR / "02_wrf_meteo_202409_correcciones.tsv", sep="\t")
-    eps = t1[~t1["grupo"].str.startswith("TOTAL")].copy()
-    x = np.arange(len(eps))
-    labels = eps["grupo"].tolist()
-
-    fig = plt.figure(figsize=(12.6, 6.4), constrained_layout=True)
-    gs = GridSpec(2, 2, figure=fig, width_ratios=[1.5, 1.0])
-
-    # Panel A: Correlaciones T2, MSLP, WSPD y PBLH por episodio
-    ax_a = fig.add_subplot(gs[0, 0])
-    ax_a.plot(x, eps["T2_r"], "o-", color="#d95f02", lw=1.4, label="T2 vs. Meteostat")
-    ax_a.plot(x, eps["MSLP_r"], "s-", color="#386cb0", lw=1.4, label="MSLP vs. Meteostat")
-    ax_a.plot(x, eps["WSPD_r"], "^-", color="#1b9e77", lw=1.4, label="Viento 10 m vs. Meteostat")
-    ax_a.plot(x, eps["PBLH_vs_ERA5_r"], "d--", color="#7570b3", lw=1.3, label="PBLH vs. ERA5 (diag.)")
-    ax_a.axvline(9.5, color="#555555", ls=":", lw=1.2)
-    ax_a.text(4.5, 0.28, "E01–E10 (desarrollo)", ha="center", fontsize=8.0, color="#444444")
-    ax_a.text(12.0, 0.28, "E11–E15 (prueba)", ha="center", fontsize=8.0, color="#444444")
-    ax_a.set_xticks(x)
-    ax_a.set_xticklabels(labels)
-    ax_a.set_ylim(0.0, 1.05)
-    ax_a.set_ylabel("Correlación de Pearson (r)")
-    ax_a.set_title("(a) Correlación horaria WRF en Asunción por episodio (2019–2020)", loc="left", fontweight="bold")
-    ax_a.grid(True, ls=":", alpha=0.4)
-    ax_a.legend(loc="lower left", ncol=2, frameon=True)
-
-    # Panel B: Sesgo T2 y PBLH por episodio
-    ax_b = fig.add_subplot(gs[1, 0])
-    b1 = ax_b.bar(x - 0.18, eps["T2_bias_C"], width=0.36, color="#d95f02", alpha=0.8, label="Sesgo T2 (°C)")
-    ax_b.axhline(0, color="#333333", lw=0.8)
-    ax_b.axvline(9.5, color="#555555", ls=":", lw=1.2)
-    ax_b.set_xticks(x)
-    ax_b.set_xticklabels(labels)
-    ax_b.set_ylabel("Sesgo T2 (°C)", color="#d95f02")
-    ax_b.tick_params(axis="y", colors="#d95f02")
-    ax_b.set_title("(b) Sesgo horario de T2 y de PBLH (WRF − referencia) por episodio", loc="left", fontweight="bold")
-    ax_b.grid(True, axis="y", ls=":", alpha=0.4)
-
-    ax_b2 = ax_b.twinx()
-    ax_b2.spines["top"].set_visible(False)
-    b2 = ax_b2.bar(x + 0.18, eps["PBLH_vs_ERA5_bias_m"], width=0.36, color="#7570b3", alpha=0.75, label="Sesgo PBLH vs. ERA5 (m)")
-    ax_b2.set_ylabel("Sesgo PBLH (m)", color="#7570b3")
-    ax_b2.tick_params(axis="y", colors="#7570b3")
-    ax_b.legend([b1, b2], [b1.get_label(), b2.get_label()], loc="upper left", frameon=True)
-
-    # Panel C: Corrección PSFC vs MSLP y viento en sep. 2024
-    ax_c = fig.add_subplot(gs[:, 1])
-    asu24 = t2[t2["sitio"] == "Asuncion_WMO86218"].set_index("variable")
-    cats = ["Presión PSFC\n(ARGENCON orig.)", "Presión MSLP\n(corregida)", "T2 (°C)", "Viento 10 m\n(m/s)"]
-    keys = ["Presion_PSFC_ARGENCON_orig", "Presion_MSLP_corregida", "T2_C", "WSPD_ms"]
-    biases = [float(asu24.loc[k, "bias"]) for k in keys]
-    rmses = [float(asu24.loc[k, "rmse"]) for k in keys]
-    xc = np.arange(len(cats))
-    ax_c.barh(xc - 0.18, biases, height=0.34, color="#386cb0", label="Sesgo (WRF − obs.)")
-    ax_c.barh(xc + 0.18, rmses, height=0.34, color="#e7298a", alpha=0.8, label="RMSE")
-    ax_c.axvline(0, color="#333333", lw=0.8)
-    for i, (bi, rm) in enumerate(zip(biases, rmses)):
-        ax_c.text(bi - 0.3 if bi < 0 else bi + 0.3, i - 0.18, f"{bi:+.2f}".replace(".", ","), va="center", ha="right" if bi < 0 else "left", fontsize=7.8)
-        ax_c.text(rm + 0.3, i + 0.18, f"{rm:.2f}".replace(".", ","), va="center", ha="left", fontsize=7.8)
-    ax_c.set_yticks(xc)
-    ax_c.set_yticklabels(cats)
-    ax_c.set_xlim(min(biases) - 4.0, max(rmses) + 4.0)
-    ax_c.set_xlabel("Magnitud (hPa, °C o m s⁻¹ según variable)")
-    ax_c.set_title("(c) Sep. 2024 (Asunción): PSFC vs. MSLP", loc="left", fontweight="bold")
-    ax_c.grid(True, axis="x", ls=":", alpha=0.4)
-    ax_c.legend(loc="lower right", frameon=True)
-
-    for ext in ("pdf", "png"):
-        fig.savefig(FIG_DIR / f"fig01_wrf_meteo_E01_E15_y_202409.{ext}", dpi=300)
-    plt.close(fig)
-    print("Generada fig01")
 
 
 def make_fig02():
@@ -147,12 +74,12 @@ def make_fig02():
     ax_b.grid(True, axis="y", ls=":", alpha=0.4)
     ax_b.legend(loc="upper left", frameon=True, fontsize=7.6)
 
-    # Panel C: Serie horaria sep. 2024 (Asunción/Central y CDE/Hernandarias)
+    # Panel C: Serie horaria sep. 2024 (01-22 sep, 408 h válidas con brechas)
     ax_c = fig.add_subplot(gs[1, 0])
     ax_c.plot(pd.to_datetime(s_ac["dt"]), s_ac["obs"], color="#222222", lw=1.2, label="Obs. MADES (est. 1–4)")
     ax_c.plot(pd.to_datetime(s_ac["dt"]), s_ac["mod"], color="#d95f02", lw=1.2, label="CHIMERE (est. 1–4)")
     ax_c.set_ylabel(r"$\mathrm{PM}_{2,5}$ ($\mu\mathrm{g\,m^{-3}}$)")
-    ax_c.set_title("(c) Sep. 2024 · Asunción/Central (r=0,408; ρ=0,647; sesgo=−17,9)", loc="left", fontweight="bold")
+    ax_c.set_title("(c) 01–22 sep. 2024 · Asunción/Central (n=408 h; r=0,408; ρ=0,647)", loc="left", fontweight="bold")
     ax_c.xaxis.set_major_locator(mdates.DayLocator(interval=3))
     ax_c.xaxis.set_major_formatter(mdates.DateFormatter("%d-%b"))
     ax_c.grid(True, ls=":", alpha=0.4)
@@ -162,7 +89,7 @@ def make_fig02():
     ax_d.plot(pd.to_datetime(s_ce["dt"]), s_ce["obs"], color="#222222", lw=1.2, label="Obs. MADES (est. 5–7)")
     ax_d.plot(pd.to_datetime(s_ce["dt"]), s_ce["mod"], color="#1b9e77", lw=1.2, label="CHIMERE (est. 5–7)")
     ax_d.set_ylabel(r"$\mathrm{PM}_{2,5}$ ($\mu\mathrm{g\,m^{-3}}$)")
-    ax_d.set_title("(d) Sep. 2024 · CDE/Hernandarias (r=0,482; ρ=0,756; sesgo=−17,5)", loc="left", fontweight="bold")
+    ax_d.set_title("(d) 01–22 sep. 2024 · CDE/Hernandarias (n=408 h; r=0,482; ρ=0,756)", loc="left", fontweight="bold")
     ax_d.xaxis.set_major_locator(mdates.DayLocator(interval=3))
     ax_d.xaxis.set_major_formatter(mdates.DateFormatter("%d-%b"))
     ax_d.grid(True, ls=":", alpha=0.4)
@@ -174,6 +101,75 @@ def make_fig02():
     print("Generada fig02")
 
 
+def make_fig03():
+    t6 = pd.read_csv(TAB_DIR / "06_chimere_vertical_inyeccion_y_columna.tsv", sep="\t")
+    t7 = pd.read_csv(TAB_DIR / "07_chimere_bordes_quimicos_ibc.tsv", sep="\t")
+    eps = t6["episodio"].tolist()
+    x = np.arange(len(eps))
+
+    fig = plt.figure(figsize=(13.0, 4.4), constrained_layout=True)
+    gs = GridSpec(1, 3, figure=fig)
+
+    # Panel A: Perfil de inyección _fem vs GFAS mami
+    ax_a = fig.add_subplot(gs[0, 0])
+    b1 = ax_a.bar(x, t6["fem_0_450m_pct"], color="#1b9e77", alpha=0.85, label="0–450 m (capas 1–6)")
+    b2 = ax_a.bar(x, t6["fem_450_1200m_pct"], bottom=t6["fem_0_450m_pct"], color="#386cb0", alpha=0.85, label="450–1.200 m (capas 7–8)")
+    b3 = ax_a.bar(x, t6["fem_1200_2900m_pct"] + t6["fem_gt2900m_pct"],
+                  bottom=t6["fem_0_450m_pct"] + t6["fem_450_1200m_pct"], color="#d95f02", alpha=0.85, label=">1.200 m (capas 9–15)")
+    ax_a.axvline(9.5, color="#555555", ls=":", lw=1.1)
+    ax_a.set_xticks(x)
+    ax_a.set_xticklabels(eps, rotation=35, ha="right")
+    ax_a.set_ylim(0, 118)
+    ax_a.set_ylabel("Fracción de emisión _fem (%)")
+    ax_a.set_title("(a) Inyección vertical efectiva (_fem)", loc="left", fontweight="bold")
+    ax_a.legend(loc="upper center", ncol=1, frameon=True, fontsize=7.2)
+    ax_a.grid(True, axis="y", ls=":", alpha=0.35)
+
+    # Panel B: Estructura vertical de masa columnar PM2.5 en Asunción (_out 3D)
+    ax_b = fig.add_subplot(gs[0, 1])
+    ax_b.bar(x - 0.18, t6["out_frac_pbl_pct"], width=0.36, color="#7570b3", alpha=0.85, label="Masa en PBLH (%)")
+    ax_b.bar(x + 0.18, t6["out_frac_gt1200m_pct"], width=0.36, color="#e7298a", alpha=0.8, label="Masa >1.200 m (%)")
+    ax_b.axvline(9.5, color="#555555", ls=":", lw=1.1)
+    ax_b.set_xticks(x)
+    ax_b.set_xticklabels(eps, rotation=35, ha="right")
+    ax_b.set_ylim(0, 102)
+    ax_b.set_ylabel("Fracción de masa columnar (%)")
+    ax_b.set_title("(b) Masa columnar PM₂,₅ en Asunción (_out)", loc="left", fontweight="bold")
+    ax_b.grid(True, axis="y", ls=":", alpha=0.35)
+    ax_b2 = ax_b.twinx()
+    ax_b2.spines["top"].set_visible(False)
+    l_m = ax_b2.plot(x, t6["out_col_mass_mgm2"], "ko--", lw=1.1, ms=3.5, label="M_col (mg m⁻²)")
+    ax_b2.set_ylabel(r"$M_{\mathrm{col}}$ ($\mathrm{mg\,m^{-2}}$)", color="#222222")
+    h1, lab1 = ax_b.get_legend_handles_labels()
+    h2, lab2 = ax_b2.get_legend_handles_labels()
+    ax_b.legend(h1 + h2, lab1 + lab2, loc="upper left", frameon=True, fontsize=7.0)
+
+    # Panel C: Condiciones de borde químicas IBC (CO norte vs sur y % emisión externa GFAS)
+    ax_c = fig.add_subplot(gs[0, 2])
+    ax_c.plot(x, t7["CO_north_ppb"], "o-", color="#d95f02", lw=1.4, label="CO borde norte (ppb)")
+    ax_c.plot(x, t7["CO_south_ppb"], "s-", color="#386cb0", lw=1.3, label="CO borde sur (ppb)")
+    ax_c.axvline(9.5, color="#555555", ls=":", lw=1.1)
+    ax_c.set_xticks(x)
+    ax_c.set_xticklabels(eps, rotation=35, ha="right")
+    ax_c.set_ylim(50, 470)
+    ax_c.set_ylabel("CO en bordes IBC (ppb)")
+    ax_c.set_title("(c) Bordes IBC (LMDz4-INCA3) y emisión externa", loc="left", fontweight="bold")
+    ax_c.grid(True, ls=":", alpha=0.35)
+    ax_c2 = ax_c.twinx()
+    ax_c2.spines["top"].set_visible(False)
+    b_ext = ax_c2.bar(x, t7["gfas_emision_externa_pct"], width=0.42, color="#999999", alpha=0.32, label="Emisión GFAS externa (%)")
+    ax_c2.set_ylim(0, 80)
+    ax_c2.set_ylabel("Emisión GFAS externa (%)", color="#555555")
+    h1, lab1 = ax_c.get_legend_handles_labels()
+    h2, lab2 = ax_c2.get_legend_handles_labels()
+    ax_c.legend(h1 + h2, lab1 + lab2, loc="upper right", frameon=True, fontsize=7.0)
+
+    for ext in ("pdf", "png"):
+        fig.savefig(FIG_DIR / f"fig03_chimere_vertical_y_bordes.{ext}", dpi=300)
+    plt.close(fig)
+    print("Generada fig03")
+
+
 if __name__ == "__main__":
-    make_fig01()
     make_fig02()
+    make_fig03()
