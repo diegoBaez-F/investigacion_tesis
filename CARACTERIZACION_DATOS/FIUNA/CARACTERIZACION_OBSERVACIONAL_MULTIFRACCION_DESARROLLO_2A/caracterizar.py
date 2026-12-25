@@ -218,67 +218,136 @@ def analyze(out, data, meta):
     return pd.DataFrame(monthly),pd.DataFrame(distributions),pd.DataFrame(diurnal),pd.DataFrame(acf),pd.DataFrame(pair_rows),pd.DataFrame(gran),pd.DataFrame(extent),pd.DataFrame(network),pd.DataFrame(group_rows),pd.DataFrame(local)
 
 
-def figures(out, frames, meta):
+def figures(out, frames, meta, only=None):
+    import matplotlib.ticker as mticker
+    from matplotlib.lines import Line2D
+
     monthly,dist,diurnal,acf,pairs,gran,extent,network,groups,local=frames
+    selected=set(only) if only is not None else {'01','02','03','04','05','06','07','08'}
     plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False,'pdf.fonttype':42})
+    def fmt_es(decimals=1, thousands=False):
+        def _f(val, _pos):
+            if abs(val) < 1e-12:
+                val = 0.0
+            if decimals == 0:
+                s = f'{int(round(val)):,}'.replace(',', '.') if thousands else f'{int(round(val))}'
+            else:
+                s = f'{val:,.{decimals}f}' if thousands else f'{val:.{decimals}f}'
+                if thousands:
+                    s = s.replace(',', '_').replace('.', ',').replace('_', '.')
+                else:
+                    s = s.replace('.', ',')
+            return s.replace('-', '−')
+        return mticker.FuncFormatter(_f)
     def save(fig,name):
         fig.savefig(out/'figuras'/f'{name}.pdf',bbox_inches='tight'); fig.savefig(out/'figuras'/f'{name}.png',dpi=145,bbox_inches='tight'); plt.close(fig)
     labels=[f'{s} {meta.loc[s,"nombre_corto"]}' for s in STATIONS]
     palette={s:plt.get_cmap('tab20')((s-1)*2%20) for s in STATIONS}; palette[11]='#264D3C'; palette[9]='#AE6336'
-    fig,axs=plt.subplots(1,3,figsize=(13,6),sharey=True,sharex=True,layout='constrained')
-    for ax,v in zip(axs,FRACTIONS):
-        z=dist[(dist.fraccion==v)&(dist.periodo=='comun_11')].set_index('estacion').loc[STATIONS]
-        y=np.arange(11)
-        for k,c in enumerate(['#366A93' if meta.loc[s,'clase']=='Tráfico' else '#AE6336' if s==9 else '#42846D' for s in STATIONS]):
-            row=z.iloc[k]; ax.hlines(k,row.p5,row.p95,color=c,alpha=.65); ax.hlines(k,row.p25,row.p75,color=c,lw=5); ax.plot(row.p50,k,'o',markerfacecolor='white',markeredgecolor='#23313B',markeredgewidth=1,ms=5)
-        ax.set_title(LABELS[v]); ax.set_xlabel('µg m⁻³'); ax.set_yticks(y,labels); ax.grid(axis='x',alpha=.2); ax.invert_yaxis() if ax is axs[0] else None
-    fig.suptitle('Distribuciones horarias · ventana común 03 UTC 1/1–30/4 de 2020\nP5–P95, intervalo intercuartílico y mediana'); save(fig,'01_distribuciones')
-    fig,axs=plt.subplots(3,1,figsize=(13,10),sharex=True,layout='constrained')
-    for ax,v in zip(axs,FRACTIONS):
-        for st in STATIONS:
-            z=monthly[(monthly.fraccion==v)&(monthly.estacion==st)]; ax.plot(pd.to_datetime(z.mes),z.p50,label=str(st),color=palette[st],lw=2 if st in (9,11) else .9,ls='--' if st==11 else '-')
-        ax.set_ylabel(f'{LABELS[v]} (µg m⁻³)'); ax.grid(alpha=.2)
-    axs[0].legend(title='Estación',ncol=11,fontsize=8); fig.suptitle('Medianas mensuales de la concentración horaria'); save(fig,'02_evolucion_mensual')
-    fig,axs=plt.subplots(3,2,figsize=(12,9),sharex=True,layout='constrained')
-    for k,v in enumerate(FRACTIONS):
-        for j,season in enumerate(['frio_abr_sep','calido_oct_mar']):
-            ax=axs[k,j]; z=diurnal[(diurnal.fraccion==v)&(diurnal.periodo==season)&(diurnal.estacion!=1)]
-            for s in range(2,12):
-                q=z[z.estacion==s]; ax.plot(q.hora_utc,q.p50,color='#8299AD' if s not in (9,11) else '#AE6336' if s==9 else '#42846D',lw=.8 if s not in (9,11) else 2,alpha=.65 if s not in (9,11) else 1,label=({2:'Tráfico',9:'Fondo urbano',11:'Fondo rural'}.get(s)))
-            ax.set_title(f'{LABELS[v]} · {season.replace("_"," ")}'); ax.set_ylabel('µg m⁻³'); ax.grid(alpha=.2)
-    axs[0,0].legend(fontsize=8); axs[-1,0].set_xlabel('Hora UTC (inicio)'); axs[-1,1].set_xlabel('Hora UTC (inicio)'); fig.suptitle('Ciclos horarios de las diez estaciones con archivos desde 2019'); save(fig,'03_ciclos_diurnos')
-    fig,axs=plt.subplots(3,1,figsize=(11,9),sharex=True,sharey=True,layout='constrained')
-    for ax,v in zip(axs,FRACTIONS):
-        z=acf[(acf.fraccion==v)&(acf.estacion!=1)]
-        for prop,color in [('acf_nivel','#236F91'),('acf_anomalia','#D27A36')]:
-            a=z.groupby('lag_horas')[prop].agg(['median',lambda x:x.quantile(.25),lambda x:x.quantile(.75)]); ax.plot(a.index,a['median'],color=color,label=prop.replace('acf_','')); ax.fill_between(a.index,a.iloc[:,1],a.iloc[:,2],color=color,alpha=.12)
-        ax.axhline(0,color='0.5',lw=.8); ax.set_title(LABELS[v]); ax.set_ylabel('Pearson'); ax.grid(alpha=.2)
-    axs[0].legend(); axs[-1].set_xlabel('Desfase (h)'); fig.suptitle('Autocorrelación por pares observados en tiempo físico · núcleo de diez estaciones'); save(fig,'04_dependencia_temporal')
-    fig,axs=plt.subplots(1,3,figsize=(14,5),layout='constrained')
-    for ax,v in zip(axs,FRACTIONS):
-        mat=np.eye(11); z=pairs[(pairs.fraccion==v)&(pairs.periodo=='comun_11')]
-        for row in z.itertuples(): mat[row.estacion_a-1,row.estacion_b-1]=mat[row.estacion_b-1,row.estacion_a-1]=row.spearman_anomalia
-        im=ax.imshow(mat,vmin=-1,vmax=1,cmap='RdBu_r'); ax.set_xticks(range(11),STATIONS); ax.set_yticks(range(11),STATIONS); ax.set_title(LABELS[v]); ax.set_xlabel('Estación')
-    fig.colorbar(im,ax=axs,label='Spearman'); fig.suptitle('Coherencia espacial de anomalías · ventana común de 2020'); save(fig,'05_dependencia_espacial')
-    fig,axs=plt.subplots(2,1,figsize=(12,7),sharex=True,layout='constrained')
-    for ax,f in zip(axs,['fina','gruesa']):
-        z=gran[(gran.fraccion_diferencial==f)&(gran.periodo.str.match(r'^\d{4}-\d{2}$'))]
-        for st in STATIONS:
-            q=z[z.estacion==st]; ax.plot(pd.to_datetime(q.periodo),q.pct_igualdad_positiva,label=str(st),color=palette[st],lw=2 if st==4 else .9,ls='--' if st==11 else '-')
-        ax.set_ylabel('% sobre pares positivos'); ax.set_title('PM₁ = PM₂,₅' if f=='fina' else 'PM₂,₅ = PM₁₀'); ax.grid(alpha=.2)
-    axs[0].legend(title='Estación',ncol=11,fontsize=8); fig.suptitle('Estabilidad de la separación granulométrica · observaciones simultáneas 5 min'); save(fig,'06_estabilidad_granulometrica')
-    fig,axs=plt.subplots(3,1,figsize=(13,8),sharex=True,layout='constrained')
-    for ax,v in zip(axs,FRACTIONS):
-        z=extent[(extent.fraccion==v)&(extent.cohorte=='nucleo_10')&(extent.percentil==90)].copy(); dates=pd.to_datetime(z.inicio_utc,utc=True); ax.plot(dates,z.n_superan,color=COLORS[v],lw=.55,label='Estaciones sobre P90 propio'); ax.fill_between(dates,z.n_validas,10,color='0.6',alpha=.25,label='Estaciones sin hora elegible'); ax.set_ylim(0,10.5); ax.set_ylabel('Estaciones'); ax.set_title(LABELS[v]); ax.grid(alpha=.2)
-    axs[0].legend(ncol=2,fontsize=8); fig.suptitle('Extensión observada de concentraciones elevadas · núcleo de 10 estaciones'); save(fig,'07_extension_episodios')
-    fig,axs=plt.subplots(1,3,figsize=(13,4.5),sharey=True,sharex=True,layout='constrained')
-    z=network[(network.cohorte=='nucleo_10')&(network.percentil==90)&(~network.censurada)]
-    cells=z.groupby(['fraccion','duracion_h','max_estaciones_simultaneas']).max_concentracion_estacion_hora.agg(['size','median']).reset_index()
-    norm=matplotlib.colors.LogNorm(vmin=cells['median'].min(),vmax=cells['median'].max())
-    for ax,v in zip(axs,FRACTIONS):
-        a=cells[cells.fraccion==v]; scatter=ax.scatter(a.duracion_h,a.max_estaciones_simultaneas,s=10+9*np.sqrt(a['size']),c=a['median'],norm=norm,cmap='viridis',alpha=.85,edgecolors='none'); ax.set_title(LABELS[v]); ax.set_xlabel('Duración (h)'); ax.grid(alpha=.2); ax.set_xscale('log')
-    fig.colorbar(scatter,ax=axs,label='Mediana del máximo (µg m⁻³)')
-    axs[0].set_ylabel('Máximo de estaciones simultáneas'); fig.suptitle('Duración, extensión e intensidad de episodios multisitio verificados · P90 local\nTamaño del punto aumenta con la frecuencia de cada combinación'); save(fig,'08_intensidad_persistencia_multisitio')
+
+    if '01' in selected:
+        red11_path=out/'tablas'/'distribuciones_soporte_red_completo.tsv'
+        if red11_path.exists():
+            dist_red11=pd.read_csv(red11_path,sep='\t')
+            dist_01=dist_red11[dist_red11.cohorte=='red_11']
+        else:
+            dist_01=dist[dist.periodo=='comun_11']
+        fig,axs=plt.subplots(1,3,figsize=(13,6),sharey=True,sharex=True,layout='constrained')
+        for ax,v in zip(axs,FRACTIONS):
+            z=dist_01[dist_01.fraccion==v].set_index('estacion').loc[STATIONS]
+            y=np.arange(11)
+            for k,c in enumerate(['#366A93' if meta.loc[s,'clase']=='Tráfico' else '#AE6336' if s==9 else '#42846D' for s in STATIONS]):
+                row=z.iloc[k]; ax.hlines(k,row.p5,row.p95,color=c,alpha=.65); ax.hlines(k,row.p25,row.p75,color=c,lw=5); ax.plot(row.p50,k,'o',markerfacecolor='white',markeredgecolor='#23313B',markeredgewidth=1,ms=5)
+            ax.set_title(LABELS[v]); ax.set_xlabel('µg m⁻³'); ax.set_yticks(y,labels); ax.set_xlim(-1.5,70); ax.set_xticks([0,10,20,30,40,50,60,70]); ax.xaxis.set_major_formatter(fmt_es(0)); ax.grid(axis='x',alpha=.2); ax.invert_yaxis() if ax is axs[0] else None
+        legend_handles=[
+            Line2D([0],[0],color='#366A93',lw=5,label='Tráfico'),
+            Line2D([0],[0],color='#AE6336',lw=5,label='Fondo urbano'),
+            Line2D([0],[0],color='#42846D',lw=5,label='Fondo rural'),
+        ]
+        axs[0].legend(handles=legend_handles,loc='lower right',frameon=True,facecolor='white',framealpha=0.95,fontsize=8.6)
+        fig.suptitle('Distribuciones horarias · ventana común ene.–abr. 2020 · 2.893 h\nP5–P95, intervalo intercuartílico y mediana'); save(fig,'01_distribuciones')
+
+    if '02' in selected:
+        fig,axs=plt.subplots(3,1,figsize=(13,10),sharex=True,layout='constrained')
+        for ax,v in zip(axs,FRACTIONS):
+            for st in STATIONS:
+                z=monthly[(monthly.fraccion==v)&(monthly.estacion==st)]; ax.plot(pd.to_datetime(z.mes),z.p50,label=str(st),color=palette[st],lw=2 if st in (9,11) else .9,ls='--' if st==11 else '-')
+            ax.set_ylabel(f'{LABELS[v]} (µg m⁻³)'); ax.grid(alpha=.2)
+        axs[0].legend(title='Estación',ncol=11,fontsize=8); fig.suptitle('Medianas mensuales de la concentración horaria'); save(fig,'02_evolucion_mensual')
+
+    if '03' in selected:
+        season_titles={'frio_abr_sep':'frío · abr.–sep.','calido_oct_mar':'cálido · oct.–mar.'}
+        row_ylims={'pm1':(0,25,[0,5,10,15,20,25]),'pm25':(0,31,[0,5,10,15,20,25,30]),'pm10':(0,40,[0,5,10,15,20,25,30,35,40])}
+        fig,axs=plt.subplots(3,2,figsize=(12,9),sharex=True,sharey='row',layout='constrained')
+        for k,v in enumerate(FRACTIONS):
+            ylo,yhi,yticks=row_ylims[v]
+            for j,season in enumerate(['frio_abr_sep','calido_oct_mar']):
+                ax=axs[k,j]; z=diurnal[(diurnal.fraccion==v)&(diurnal.periodo==season)&(diurnal.estacion!=1)]
+                for s in range(2,12):
+                    q=z[z.estacion==s]; ax.plot(q.hora_utc,q.p50,color='#8299AD' if s not in (9,11) else '#AE6336' if s==9 else '#42846D',lw=.8 if s not in (9,11) else 2,alpha=.65 if s not in (9,11) else 1,label=({2:'Tráfico',9:'Fondo urbano',11:'Fondo rural'}.get(s)))
+                ax.set_title(f'{LABELS[v]} · {season_titles[season]}')
+                ax.set_ylim(ylo,yhi); ax.set_yticks(yticks); ax.yaxis.set_major_formatter(fmt_es(0))
+                ax.set_xlim(-0.5,23.5); ax.set_xticks([0,3,6,9,12,15,18,21])
+                if j==0: ax.set_ylabel('µg m⁻³')
+                else: ax.tick_params(axis='y',labelleft=True)
+                ax.grid(alpha=.2)
+        axs[0,0].legend(fontsize=8.5,frameon=True,facecolor='white',framealpha=0.95); axs[-1,0].set_xlabel('Hora UTC (inicio)'); axs[-1,1].set_xlabel('Hora UTC (inicio)'); fig.suptitle('Ciclos horarios de las diez estaciones con archivos desde 2019 (núcleo 2–11)'); save(fig,'03_ciclos_diurnos')
+
+    if '04' in selected:
+        fig,axs=plt.subplots(3,1,figsize=(11,9),sharex=True,sharey=True,layout='constrained')
+        for ax,v in zip(axs,FRACTIONS):
+            z=acf[(acf.fraccion==v)&(acf.estacion!=1)]
+            for prop,color,lbl in [('acf_nivel','#236F91','Nivel (mediana e IQR)'),('acf_anomalia','#D27A36','Anomalía (mediana e IQR)')]:
+                a=z.groupby('lag_horas')[prop].agg(['median',lambda x:x.quantile(.25),lambda x:x.quantile(.75)]); ax.plot(a.index,a['median'],color=color,label=lbl); ax.fill_between(a.index,a.iloc[:,1],a.iloc[:,2],color=color,alpha=.14)
+            ax.axhline(0,color='0.5',lw=.8); ax.set_title(LABELS[v]); ax.set_ylabel('Pearson'); ax.yaxis.set_major_formatter(fmt_es(1)); ax.set_xlim(0,170); ax.set_xticks([0,24,48,72,96,120,144,168]); ax.grid(alpha=.2)
+        axs[0].legend(frameon=True,facecolor='white',framealpha=0.95); axs[-1].set_xlabel('Desfase (h)'); fig.suptitle('Autocorrelación por pares observados en tiempo físico · núcleo 2–11 (10 estaciones)\nLínea: mediana entre estaciones · banda sombreada: rango intercuartílico (IQR)'); save(fig,'04_dependencia_temporal')
+
+    if '05' in selected:
+        fig,axs=plt.subplots(1,3,figsize=(14,5),layout='constrained')
+        for ax,v in zip(axs,FRACTIONS):
+            mat=np.eye(11); z=pairs[(pairs.fraccion==v)&(pairs.periodo=='comun_11')]
+            for row in z.itertuples(): mat[row.estacion_a-1,row.estacion_b-1]=mat[row.estacion_b-1,row.estacion_a-1]=row.spearman_anomalia
+            im=ax.imshow(mat,vmin=0.3,vmax=1.0,cmap='YlGnBu'); ax.set_xticks(range(11),STATIONS); ax.set_yticks(range(11),STATIONS); ax.set_title(LABELS[v]); ax.set_xlabel('Estación')
+        axs[0].set_ylabel('Estación')
+        cbar=fig.colorbar(im,ax=axs,label='Correlación de Spearman (anomalías)',ticks=[0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0])
+        cbar.ax.yaxis.set_major_formatter(fmt_es(1))
+        fig.suptitle('Coherencia espacial de anomalías · ventana común de 2020'); save(fig,'05_dependencia_espacial')
+
+    if '06' in selected:
+        month_ticks=pd.to_datetime(['2019-04','2019-06','2019-08','2019-10','2019-12','2020-02','2020-04'])
+        fig,axs=plt.subplots(2,1,figsize=(12,7),sharex=True,layout='constrained')
+        for ax,f in zip(axs,['fina','gruesa']):
+            z=gran[(gran.fraccion_diferencial==f)&(gran.periodo.str.match(r'^\d{4}-\d{2}$'))]
+            for st in STATIONS:
+                q=z[z.estacion==st]; ax.plot(pd.to_datetime(q.periodo),q.pct_igualdad_positiva,label=str(st),color=palette[st],lw=2 if st==4 else .9,ls='--' if st==11 else '-')
+            ax.set_ylabel('% sobre pares positivos'); ax.yaxis.set_major_formatter(fmt_es(1)); ax.set_title('PM₁ = PM₂,₅' if f=='fina' else 'PM₂,₅ = PM₁₀'); ax.grid(alpha=.2)
+        axs[-1].set_xticks(month_ticks); axs[-1].set_xticklabels([d.strftime('%Y-%m') for d in month_ticks])
+        axs[0].legend(title='Estación',ncol=11,fontsize=8); fig.suptitle('Estabilidad de la separación granulométrica · observaciones simultáneas 5 min'); save(fig,'06_estabilidad_granulometrica')
+
+    if '07' in selected:
+        fig,axs=plt.subplots(3,1,figsize=(13,8),sharex=True,layout='constrained')
+        for ax,v in zip(axs,FRACTIONS):
+            z=extent[(extent.fraccion==v)&(extent.cohorte=='nucleo_10')&(extent.percentil==90)].copy(); dates=pd.to_datetime(z.inicio_utc,utc=True); ax.plot(dates,z.n_superan,color=COLORS[v],lw=.55,label='Estaciones sobre P90 propio'); ax.fill_between(dates,z.n_validas,10,color='0.6',alpha=.25,label='Estaciones sin hora elegible'); ax.set_ylim(0,10.5); ax.set_ylabel('Estaciones'); ax.set_title(LABELS[v]); ax.grid(alpha=.2)
+        axs[0].legend(ncol=2,fontsize=8); fig.suptitle('Extensión observada de concentraciones elevadas · núcleo de 10 estaciones'); save(fig,'07_extension_episodios')
+
+    if '08' in selected:
+        fig,axs=plt.subplots(1,3,figsize=(13.2,4.6),sharey=True,sharex=True,layout='constrained')
+        z=network[(network.cohorte=='nucleo_10')&(network.percentil==90)&(~network.censurada)]
+        cells=z.groupby(['fraccion','duracion_h','max_estaciones_simultaneas']).max_concentracion_estacion_hora.agg(['size','median']).reset_index()
+        norm=matplotlib.colors.LogNorm(vmin=cells['median'].min(),vmax=cells['median'].max())
+        for ax,v in zip(axs,FRACTIONS):
+            a=cells[cells.fraccion==v]; scatter=ax.scatter(a.duracion_h,a.max_estaciones_simultaneas,s=10+9*np.sqrt(a['size']),c=a['median'],norm=norm,cmap='viridis',alpha=.85,edgecolors='none')
+            ax.set_title(LABELS[v]); ax.set_xlabel('Duración (h)'); ax.grid(alpha=.2); ax.set_xscale('log')
+            ax.set_xlim(0.85,36); ax.set_xticks([1,2,5,10,20,30]); ax.xaxis.set_major_formatter(fmt_es(0)); ax.xaxis.set_minor_formatter(mticker.NullFormatter())
+            ax.set_yticks([2,3,4,5,6,7,8,9,10])
+        size_handles=[
+            axs[1].scatter([],[],s=10+9*np.sqrt(n),color='#555555',alpha=0.78,edgecolors='none',label=f'n = {n}')
+            for n in (1,5,20,100)
+        ]
+        axs[1].legend(handles=size_handles,title='Frecuencia',loc='lower right',frameon=True,facecolor='white',framealpha=0.95,fontsize=8.2,title_fontsize=8.5,labelspacing=0.65,borderpad=0.5)
+        cbar=fig.colorbar(scatter,ax=axs,label='Mediana del máximo (µg m⁻³)',ticks=[30,100,300,1000,2500])
+        cbar.ax.yaxis.set_major_formatter(fmt_es(0,thousands=True))
+        cbar.ax.minorticks_off()
+        axs[0].set_ylabel('Máximo de estaciones simultáneas'); fig.suptitle('Duración, extensión e intensidad de episodios multisitio verificados · núcleo 2–11 (10 estaciones), P90 local'); save(fig,'08_intensidad_persistencia_multisitio')
 
 
 def main():
