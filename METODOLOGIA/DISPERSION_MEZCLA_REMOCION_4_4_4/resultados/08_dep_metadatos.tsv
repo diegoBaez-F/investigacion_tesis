@@ -1,0 +1,431 @@
+variable	units	dimensions	episode
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E01
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E01
+topc	mm	time_counter y x	E01
+vaero	cm/s	time_counter nbins y x	E01
+vsed	cm/s	time_counter nbins bottom_top y x	E01
+aerr	s/m	time_counter y x	E01
+O3_gasWET	g/cm2/6hours	time_counter y x	E01
+O3_gasDRY	g/cm2/6hours	time_counter y x	E01
+cutoff_00	m	9.99999993922529e-09	E01
+cutoff_01	m	2.2007100142218405e-08	E01
+cutoff_02	m	4.843125012143901e-08	E01
+cutoff_03	m	1.0658320093170914e-07	E01
+cutoff_04	m	2.345585983221099e-07	E01
+cutoff_05	m	5.161955982657673e-07	E01
+cutoff_06	m	1.1359969676050241e-06	E01
+cutoff_07	m	2.499999936844688e-06	E01
+cutoff_08	m	4.999999873689376e-06	E01
+cutoff_09	m	9.999999747378752e-06	E01
+cutoff_10	m	3.9999998989515007e-05	E01
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E02
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E02
+topc	mm	time_counter y x	E02
+vaero	cm/s	time_counter nbins y x	E02
+vsed	cm/s	time_counter nbins bottom_top y x	E02
+aerr	s/m	time_counter y x	E02
+O3_gasWET	g/cm2/6hours	time_counter y x	E02
+O3_gasDRY	g/cm2/6hours	time_counter y x	E02
+cutoff_00	m	9.99999993922529e-09	E02
+cutoff_01	m	2.2007100142218405e-08	E02
+cutoff_02	m	4.843125012143901e-08	E02
+cutoff_03	m	1.0658320093170914e-07	E02
+cutoff_04	m	2.345585983221099e-07	E02
+cutoff_05	m	5.161955982657673e-07	E02
+cutoff_06	m	1.1359969676050241e-06	E02
+cutoff_07	m	2.499999936844688e-06	E02
+cutoff_08	m	4.999999873689376e-06	E02
+cutoff_09	m	9.999999747378752e-06	E02
+cutoff_10	m	3.9999998989515007e-05	E02
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E03
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E03
+topc	mm	time_counter y x	E03
+vaero	cm/s	time_counter nbins y x	E03
+vsed	cm/s	time_counter nbins bottom_top y x	E03
+aerr	s/m	time_counter y x	E03
+O3_gasWET	g/cm2/6hours	time_counter y x	E03
+O3_gasDRY	g/cm2/6hours	time_counter y x	E03
+cutoff_00	m	9.99999993922529e-09	E03
+cutoff_01	m	2.2007100142218405e-08	E03
+cutoff_02	m	4.843125012143901e-08	E03
+cutoff_03	m	1.0658320093170914e-07	E03
+cutoff_04	m	2.345585983221099e-07	E03
+cutoff_05	m	5.161955982657673e-07	E03
+cutoff_06	m	1.1359969676050241e-06	E03
+cutoff_07	m	2.499999936844688e-06	E03
+cutoff_08	m	4.999999873689376e-06	E03
+cutoff_09	m	9.999999747378752e-06	E03
+cutoff_10	m	3.9999998989515007e-05	E03
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E04
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E04
+topc	mm	time_counter y x	E04
+vaero	cm/s	time_counter nbins y x	E04
+vsed	cm/s	time_counter nbins bottom_top y x	E04
+aerr	s/m	time_counter y x	E04
+O3_gasWET	g/cm2/6hours	time_counter y x	E04
+O3_gasDRY	g/cm2/6hours	time_counter y x	E04
+cutoff_00	m	9.99999993922529e-09	E04
+cutoff_01	m	2.2007100142218405e-08	E04
+cutoff_02	m	4.843125012143901e-08	E04
+cutoff_03	m	1.0658320093170914e-07	E04
+cutoff_04	m	2.345585983221099e-07	E04
+cutoff_05	m	5.161955982657673e-07	E04
+cutoff_06	m	1.1359969676050241e-06	E04
+cutoff_07	m	2.499999936844688e-06	E04
+cutoff_08	m	4.999999873689376e-06	E04
+cutoff_09	m	9.999999747378752e-06	E04
+cutoff_10	m	3.9999998989515007e-05	E04
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E05
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E05
+topc	mm	time_counter y x	E05
+vaero	cm/s	time_counter nbins y x	E05
+vsed	cm/s	time_counter nbins bottom_top y x	E05
+aerr	s/m	time_counter y x	E05
+O3_gasWET	g/cm2/6hours	time_counter y x	E05
+O3_gasDRY	g/cm2/6hours	time_counter y x	E05
+cutoff_00	m	9.99999993922529e-09	E05
+cutoff_01	m	2.2007100142218405e-08	E05
+cutoff_02	m	4.843125012143901e-08	E05
+cutoff_03	m	1.0658320093170914e-07	E05
+cutoff_04	m	2.345585983221099e-07	E05
+cutoff_05	m	5.161955982657673e-07	E05
+cutoff_06	m	1.1359969676050241e-06	E05
+cutoff_07	m	2.499999936844688e-06	E05
+cutoff_08	m	4.999999873689376e-06	E05
+cutoff_09	m	9.999999747378752e-06	E05
+cutoff_10	m	3.9999998989515007e-05	E05
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E06
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E06
+topc	mm	time_counter y x	E06
+vaero	cm/s	time_counter nbins y x	E06
+vsed	cm/s	time_counter nbins bottom_top y x	E06
+aerr	s/m	time_counter y x	E06
+O3_gasWET	g/cm2/6hours	time_counter y x	E06
+O3_gasDRY	g/cm2/6hours	time_counter y x	E06
+cutoff_00	m	9.99999993922529e-09	E06
+cutoff_01	m	2.2007100142218405e-08	E06
+cutoff_02	m	4.843125012143901e-08	E06
+cutoff_03	m	1.0658320093170914e-07	E06
+cutoff_04	m	2.345585983221099e-07	E06
+cutoff_05	m	5.161955982657673e-07	E06
+cutoff_06	m	1.1359969676050241e-06	E06
+cutoff_07	m	2.499999936844688e-06	E06
+cutoff_08	m	4.999999873689376e-06	E06
+cutoff_09	m	9.999999747378752e-06	E06
+cutoff_10	m	3.9999998989515007e-05	E06
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E07
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E07
+topc	mm	time_counter y x	E07
+vaero	cm/s	time_counter nbins y x	E07
+vsed	cm/s	time_counter nbins bottom_top y x	E07
+aerr	s/m	time_counter y x	E07
+O3_gasWET	g/cm2/6hours	time_counter y x	E07
+O3_gasDRY	g/cm2/6hours	time_counter y x	E07
+cutoff_00	m	9.99999993922529e-09	E07
+cutoff_01	m	2.2007100142218405e-08	E07
+cutoff_02	m	4.843125012143901e-08	E07
+cutoff_03	m	1.0658320093170914e-07	E07
+cutoff_04	m	2.345585983221099e-07	E07
+cutoff_05	m	5.161955982657673e-07	E07
+cutoff_06	m	1.1359969676050241e-06	E07
+cutoff_07	m	2.499999936844688e-06	E07
+cutoff_08	m	4.999999873689376e-06	E07
+cutoff_09	m	9.999999747378752e-06	E07
+cutoff_10	m	3.9999998989515007e-05	E07
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E08
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E08
+topc	mm	time_counter y x	E08
+vaero	cm/s	time_counter nbins y x	E08
+vsed	cm/s	time_counter nbins bottom_top y x	E08
+aerr	s/m	time_counter y x	E08
+O3_gasWET	g/cm2/6hours	time_counter y x	E08
+O3_gasDRY	g/cm2/6hours	time_counter y x	E08
+cutoff_00	m	9.99999993922529e-09	E08
+cutoff_01	m	2.2007100142218405e-08	E08
+cutoff_02	m	4.843125012143901e-08	E08
+cutoff_03	m	1.0658320093170914e-07	E08
+cutoff_04	m	2.345585983221099e-07	E08
+cutoff_05	m	5.161955982657673e-07	E08
+cutoff_06	m	1.1359969676050241e-06	E08
+cutoff_07	m	2.499999936844688e-06	E08
+cutoff_08	m	4.999999873689376e-06	E08
+cutoff_09	m	9.999999747378752e-06	E08
+cutoff_10	m	3.9999998989515007e-05	E08
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E09
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E09
+topc	mm	time_counter y x	E09
+vaero	cm/s	time_counter nbins y x	E09
+vsed	cm/s	time_counter nbins bottom_top y x	E09
+aerr	s/m	time_counter y x	E09
+O3_gasWET	g/cm2/6hours	time_counter y x	E09
+O3_gasDRY	g/cm2/6hours	time_counter y x	E09
+cutoff_00	m	9.99999993922529e-09	E09
+cutoff_01	m	2.2007100142218405e-08	E09
+cutoff_02	m	4.843125012143901e-08	E09
+cutoff_03	m	1.0658320093170914e-07	E09
+cutoff_04	m	2.345585983221099e-07	E09
+cutoff_05	m	5.161955982657673e-07	E09
+cutoff_06	m	1.1359969676050241e-06	E09
+cutoff_07	m	2.499999936844688e-06	E09
+cutoff_08	m	4.999999873689376e-06	E09
+cutoff_09	m	9.999999747378752e-06	E09
+cutoff_10	m	3.9999998989515007e-05	E09
+BCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+DUST_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+OCAR_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+PPM_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+AnA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+AnBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+BiA1D_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+BiBmP_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+ISOPA1_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+H2SO4_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+HNO3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+NH3_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+WATER_aerbinDRY	g/cm2/6hours	time_counter nbins y x	E10
+BCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+DUST_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+OCAR_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+PPM_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+AnA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+AnBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+BiA1D_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+BiBmP_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+ISOPA1_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+H2SO4_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+HNO3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+NH3_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+WATER_aerbinWET	g/cm2/6hours	time_counter nbins y x	E10
+topc	mm	time_counter y x	E10
+vaero	cm/s	time_counter nbins y x	E10
+vsed	cm/s	time_counter nbins bottom_top y x	E10
+aerr	s/m	time_counter y x	E10
+O3_gasWET	g/cm2/6hours	time_counter y x	E10
+O3_gasDRY	g/cm2/6hours	time_counter y x	E10
+cutoff_00	m	9.99999993922529e-09	E10
+cutoff_01	m	2.2007100142218405e-08	E10
+cutoff_02	m	4.843125012143901e-08	E10
+cutoff_03	m	1.0658320093170914e-07	E10
+cutoff_04	m	2.345585983221099e-07	E10
+cutoff_05	m	5.161955982657673e-07	E10
+cutoff_06	m	1.1359969676050241e-06	E10
+cutoff_07	m	2.499999936844688e-06	E10
+cutoff_08	m	4.999999873689376e-06	E10
+cutoff_09	m	9.999999747378752e-06	E10
+cutoff_10	m	3.9999998989515007e-05	E10

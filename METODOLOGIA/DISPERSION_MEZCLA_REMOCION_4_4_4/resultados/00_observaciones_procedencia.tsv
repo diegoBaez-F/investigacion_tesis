@@ -1,0 +1,39 @@
+family	path	size	sha256	n	extraction	first	last
+DINAC	/home/dbaez/tesis/data/meteostat_2019_2020/estaciones/86218_2019_2020.csv.gz	162452	48c18473fdae5dda2e58b7b1666bf2f2488716500dfacf0b0d9ac01ad41eefcb				
+FIUNA_horario_desarrollo	/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/FIUNA/CARACTERIZACION_OBSERVACIONAL_MULTIFRACCION_DESARROLLO_2A/productos/horario_desarrollo_2A.parquet	13088882	620d0f99b43b8fd475b6734a389f98c643a2d5572a66990a21398d0b705d7316				
+ERA5_largo	/home/dbaez/pm25_ml_experiment/03_data_curated/era5_blh_asu_hourly.parquet	805037	6a357724c04e9e533434229569acd3dc6eb0c824936d85992c13cec413fee7d1				
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion1.parquet			34812	76f644ee1452806ad6b65097b2255c787f2c13fdca434d6d9ad0fd27909ee273		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion2.parquet			109281	c9d7a9d821f972e2e04880a46e676ae9e7e5d4979cee9e4b888344d69b492599		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion3.parquet			112178	454f97774206167c77232421283284f1bc84756542a79d590a5cbfb7cb82baa8		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion4.parquet			114000	0f8b29d5b1501650f200367cea17912cb8992b1582b7a4955fa4fe5a39e271ab		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion5.parquet			112160	3171b5e6e0531ed25c4df6dc4b2688781f53f615a54fb42d06ed088d59bd7112		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion6.parquet			112150	917aa1b86ef1bf2338b79b64608205baf0ff2bf02872089435736a7bb8ce4585		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion7.parquet			112142	c519ed5c1f5f96d58715c9fd777db31e87d862cf67175f33ef65f284c4bdae2a		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion8.parquet			112134	4f935de9acfd544545b6c3fb2d2e147ff864990929b48fb141ba051672fdb4b1		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion9.parquet			114000	3b743732c806bc166bdb8f47775255d004bf71fa99c475956a1c1eb75a0f1fce		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion10.parquet			114000	5b54b6c1dcb5b7260e43eeff3184be25bba3134052e9872de9cebc5760e7ab87		
+FIUNA_D_desarrollo	/home/dbaez/pm25_ml_experiment/02_data_intermediate/sensores_bajo_costo/fiuna_intermedio_propio_v1/D/Estacion11.parquet			110405	7cab76b28dfdb56f90f66116bd2c047cdbb32dad3b50816f493e8430122f9c2e		
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_01.nc	496335908		744	587752eedbe96473874acd5a8a1b3e05ac104f85e4eb2d35b224d3457c1160f4	2019-01-01 00:00:00+00:00	2019-01-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_02.nc	450512347		672	8d7b67ebe3811470884fbdaa7a7bbbc1f14438f7b73206ef323a08b874b3445c	2019-02-01 00:00:00+00:00	2019-02-28 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_03.nc	497031504		744	148f72be0eeeeeb210e5f4b9e927f2f0b68746385db0d0ef3eacecb9d082e9b2	2019-03-01 00:00:00+00:00	2019-03-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_04.nc	481757657		720	960de297461e6c663d49e752e0a5bfa5c2b444542f146cbe1140a9786e4859e0	2019-04-01 00:00:00+00:00	2019-04-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_05.nc	497462547		744	df8cdab394eccb87bfef3e4f2a88f9f9ea594b88e73e8e83c512c79300c501aa	2019-05-01 00:00:00+00:00	2019-05-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_06.nc	483232907		720	392919a764cf103c5b3d7b3aa2bbf00d1eeefe9a0cd1c703a9b5dcf8a26b7591	2019-06-01 00:00:00+00:00	2019-06-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_07.nc	500934591		744	97a0b7c327a5bb012c06b2d3a99961237827589ed96a3039d51b6db855a15e83	2019-07-01 00:00:00+00:00	2019-07-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_08.nc	498878178		744	17e2cedf686a3fa95265e7ada111da80611be76dcd259cc68fa46135cc193c30	2019-08-01 00:00:00+00:00	2019-08-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_09.nc	483881094		720	6d341907934a33203e3b42bf99db50584b7f51cd33e4c05d09d8fbdfdbee15e2	2019-09-01 00:00:00+00:00	2019-09-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_10.nc	499635191		744	74b2dcf5afc854cd4da82b34d8d8594467085eb45ec732e71e1ecdde4c63e65d	2019-10-01 00:00:00+00:00	2019-10-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_11.nc	482470151		720	2a2030a1bda021779f3bc51bbbe2e821b1d1b6767985ce23ad277f3807367348	2019-11-01 00:00:00+00:00	2019-11-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2019_12.nc	497835208		744	0159bf97e068ce3463ab58f66b88eedc6fc8893db4cd2ad594e7406659e940b9	2019-12-01 00:00:00+00:00	2019-12-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_01.nc	498338245		744	43de08e2bbcc11886bb7d05bd475ead2d99789ae63a78978426858eb2cc0c26e	2020-01-01 00:00:00+00:00	2020-01-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_02.nc	466564797		696	0c8941e1d7f0ea113ab5d15af7576d760bbe7ccb645ed0d3c7a0f4c7e9bcc8d7	2020-02-01 00:00:00+00:00	2020-02-29 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_03.nc	499405071		744	5bfc103ab9d204bf8374dcea64a097cbd5c35b7a10665242e11b0f7ba97b9c59	2020-03-01 00:00:00+00:00	2020-03-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_04.nc	482015594		720	ac069151bf36b0aeb56b87d0a9a371178c080e1fbcbcff9f36db0b573c765bda	2020-04-01 00:00:00+00:00	2020-04-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_05.nc	498035050		744	9acd52f212ce100236d768901bb2275a9db43fcd44678a01b5a17a17da001198	2020-05-01 00:00:00+00:00	2020-05-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_06.nc	483781291		720	8be1317ffa3bb41ef8f72278d61e4b4f1ab89deb82441da419225d9418b1eec9	2020-06-01 00:00:00+00:00	2020-06-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_07.nc	500109437		744	96456102330013775ed5ba2f023963488963f1640daa27a983c040c6b66268a5	2020-07-01 00:00:00+00:00	2020-07-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_08.nc	499817892		744	95f11d0df31393867b12aa09c958c18563eccb9c3588a00656a4021afab759ca	2020-08-01 00:00:00+00:00	2020-08-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_09.nc	483232456		720	e9a9eca2871d7354dfb54aa7b393b954a44638f67fb3e7850366d7cfff82b5f4	2020-09-01 00:00:00+00:00	2020-09-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_10.nc	497433939		744	5d6e7b317ba3575723419ee75be3203c91ff8c0effe6f950bbfcbd16e93b3387	2020-10-01 00:00:00+00:00	2020-10-31 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_11.nc	481300282		720	4abb875ce1cb1638195b817f1245fbc84917a69b239bcc47af2211c4654290cd	2020-11-01 00:00:00+00:00	2020-11-30 23:00:00+00:00
+ERA5_blh	/home/dbaez/tesis/data/era5/raw/surface/era5_surface_2020_12.nc	498007012		744	1815183677e2044c821dd461f7dc523d9009d3176440d9c8fb33326a54dfe42e	2020-12-01 00:00:00+00:00	2020-12-31 23:00:00+00:00

@@ -1,0 +1,133 @@
+site	semester	fraction	support	n	rho_within
+Estacion1	1	pm1	conjunto	2900	0.1212994848
+Estacion1	1	pm1	≤80%	2437	0.1133427831
+Estacion1	1	pm25	conjunto	2900	0.1192315268
+Estacion1	1	pm25	≤80%	2437	0.1167731522
+Estacion1	1	pm10	conjunto	2900	0.09009597872
+Estacion1	1	pm10	≤80%	2437	0.1038406808
+Estacion1	2	pm1	conjunto	0	
+Estacion1	2	pm1	≤80%	0	
+Estacion1	2	pm25	conjunto	0	
+Estacion1	2	pm25	≤80%	0	
+Estacion1	2	pm10	conjunto	0	
+Estacion1	2	pm10	≤80%	0	
+Estacion10	1	pm1	conjunto	5084	0.1084690782
+Estacion10	1	pm1	≤80%	3673	0.0729534131
+Estacion10	1	pm25	conjunto	5084	0.09026832502
+Estacion10	1	pm25	≤80%	3673	0.06517700914
+Estacion10	1	pm10	conjunto	5084	0.007288045281
+Estacion10	1	pm10	≤80%	3673	-0.01377663369
+Estacion10	2	pm1	conjunto	4415	0.006587148875
+Estacion10	2	pm1	≤80%	3721	0.006017970409
+Estacion10	2	pm25	conjunto	4415	-0.01402215731
+Estacion10	2	pm25	≤80%	3721	-0.01163564166
+Estacion10	2	pm10	conjunto	4415	-0.1356155671
+Estacion10	2	pm10	≤80%	3721	-0.1323765584
+Estacion11	1	pm1	conjunto	0	
+Estacion11	1	pm1	≤80%	0	
+Estacion11	1	pm25	conjunto	0	
+Estacion11	1	pm25	≤80%	0	
+Estacion11	1	pm10	conjunto	0	
+Estacion11	1	pm10	≤80%	0	
+Estacion11	2	pm1	conjunto	0	
+Estacion11	2	pm1	≤80%	0	
+Estacion11	2	pm25	conjunto	0	
+Estacion11	2	pm25	≤80%	0	
+Estacion11	2	pm10	conjunto	0	
+Estacion11	2	pm10	≤80%	0	
+Estacion2	1	pm1	conjunto	4691	0.08517024212
+Estacion2	1	pm1	≤80%	3578	-0.007779318374
+Estacion2	1	pm25	conjunto	4691	0.05785872728
+Estacion2	1	pm25	≤80%	3578	-0.02307352513
+Estacion2	1	pm10	conjunto	4691	-0.09053446386
+Estacion2	1	pm10	≤80%	3578	-0.1086548028
+Estacion2	2	pm1	conjunto	4415	0.1090185787
+Estacion2	2	pm1	≤80%	3762	0.07046977778
+Estacion2	2	pm25	conjunto	4415	0.04104560281
+Estacion2	2	pm25	≤80%	3762	0.01430189176
+Estacion2	2	pm10	conjunto	4415	-0.1737594137
+Estacion2	2	pm10	≤80%	3762	-0.1620181773
+Estacion3	1	pm1	conjunto	4932	0.1078789785
+Estacion3	1	pm1	≤80%	3596	0.001034221402
+Estacion3	1	pm25	conjunto	4932	0.1034996441
+Estacion3	1	pm25	≤80%	3596	0.002997865494
+Estacion3	1	pm10	conjunto	4932	0.05589918634
+Estacion3	1	pm10	≤80%	3596	-0.03121531877
+Estacion3	2	pm1	conjunto	4415	0.1457205411
+Estacion3	2	pm1	≤80%	3608	0.1074823369
+Estacion3	2	pm25	conjunto	4415	0.1432335881
+Estacion3	2	pm25	≤80%	3608	0.1107238726
+Estacion3	2	pm10	conjunto	4415	0.07761220476
+Estacion3	2	pm10	≤80%	3608	0.05748197898
+Estacion4	1	pm1	conjunto	5084	0.1811935919
+Estacion4	1	pm1	≤80%	3569	0.05201966008
+Estacion4	1	pm25	conjunto	5084	0.1752285172
+Estacion4	1	pm25	≤80%	3569	0.05429890366
+Estacion4	1	pm10	conjunto	5084	0.111751335
+Estacion4	1	pm10	≤80%	3569	0.004302473092
+Estacion4	2	pm1	conjunto	4415	0.1131458444
+Estacion4	2	pm1	≤80%	3567	0.08539971731
+Estacion4	2	pm25	conjunto	4415	0.1008959452
+Estacion4	2	pm25	≤80%	3567	0.07769072829
+Estacion4	2	pm10	conjunto	4415	0.00343532323
+Estacion4	2	pm10	≤80%	3567	-0.01606647348
+Estacion5	1	pm1	conjunto	4931	0.01534109781
+Estacion5	1	pm1	≤80%	3897	-0.05090650672
+Estacion5	1	pm25	conjunto	4931	0.006942919832
+Estacion5	1	pm25	≤80%	3897	-0.0509151237
+Estacion5	1	pm10	conjunto	4931	-0.04058842783
+Estacion5	1	pm10	≤80%	3897	-0.08403288173
+Estacion5	2	pm1	conjunto	4415	-0.02610469094
+Estacion5	2	pm1	≤80%	3838	-0.02847224515
+Estacion5	2	pm25	conjunto	4415	-0.0369338136
+Estacion5	2	pm25	≤80%	3838	-0.03464356085
+Estacion5	2	pm10	conjunto	4415	-0.1183716574
+Estacion5	2	pm10	≤80%	3838	-0.1136044715
+Estacion6	1	pm1	conjunto	4930	0.04448845242
+Estacion6	1	pm1	≤80%	3787	-0.0134827142
+Estacion6	1	pm25	conjunto	4930	0.03388754067
+Estacion6	1	pm25	≤80%	3787	-0.01582931981
+Estacion6	1	pm10	conjunto	4930	-0.03863255208
+Estacion6	1	pm10	≤80%	3787	-0.06794831882
+Estacion6	2	pm1	conjunto	4415	0.02339022707
+Estacion6	2	pm1	≤80%	3726	0.02290755076
+Estacion6	2	pm25	conjunto	4415	0.01070222287
+Estacion6	2	pm25	≤80%	3726	0.01394355771
+Estacion6	2	pm10	conjunto	4415	-0.09947791558
+Estacion6	2	pm10	≤80%	3726	-0.09885955667
+Estacion7	1	pm1	conjunto	4929	0.007539853286
+Estacion7	1	pm1	≤80%	3982	-0.08404073531
+Estacion7	1	pm25	conjunto	4929	-0.006442638196
+Estacion7	1	pm25	≤80%	3982	-0.09052095502
+Estacion7	1	pm10	conjunto	4929	-0.06952117266
+Estacion7	1	pm10	≤80%	3982	-0.1550013594
+Estacion7	2	pm1	conjunto	4415	-0.01010015815
+Estacion7	2	pm1	≤80%	3867	-0.03481611449
+Estacion7	2	pm25	conjunto	4415	-0.02666422967
+Estacion7	2	pm25	≤80%	3867	-0.04956562065
+Estacion7	2	pm10	conjunto	4415	-0.1197948774
+Estacion7	2	pm10	≤80%	3867	-0.1466675157
+Estacion8	1	pm1	conjunto	4929	0.05244274601
+Estacion8	1	pm1	≤80%	3984	-0.03292837989
+Estacion8	1	pm25	conjunto	4929	0.03852412809
+Estacion8	1	pm25	≤80%	3984	-0.0394249353
+Estacion8	1	pm10	conjunto	4929	-0.03360644519
+Estacion8	1	pm10	≤80%	3984	-0.0927318265
+Estacion8	2	pm1	conjunto	4415	0.03114610316
+Estacion8	2	pm1	≤80%	3879	0.02843744593
+Estacion8	2	pm25	conjunto	4415	0.02359418427
+Estacion8	2	pm25	≤80%	3879	0.02233893691
+Estacion8	2	pm10	conjunto	4415	-0.06638938852
+Estacion8	2	pm10	≤80%	3879	-0.0657005504
+Estacion9	1	pm1	conjunto	5084	0.2250139489
+Estacion9	1	pm1	≤80%	3130	0.1168718725
+Estacion9	1	pm25	conjunto	5084	0.214412134
+Estacion9	1	pm25	≤80%	3130	0.1151804382
+Estacion9	1	pm10	conjunto	5084	0.1419379441
+Estacion9	1	pm10	≤80%	3130	0.03485836771
+Estacion9	2	pm1	conjunto	4415	0.132035974
+Estacion9	2	pm1	≤80%	3480	0.1093942039
+Estacion9	2	pm25	conjunto	4415	0.1141948158
+Estacion9	2	pm25	≤80%	3480	0.09811736246
+Estacion9	2	pm10	conjunto	4415	-0.01013419127
+Estacion9	2	pm10	≤80%	3480	-0.0255609078

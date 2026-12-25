@@ -1,0 +1,16 @@
+episode,window_start,window_end_exclusive,expected_daily_blocks,wrfout_by_node,chimere_out_by_node,fire_emissions_by_node,status,notes
+E01,2019-07-19,2019-07-26,7,compute-0-0:8,compute-0-0:7,cluster:7,aparentemente completo por nombres,
+E02,2019-08-19,2019-08-29,10,compute-0-0:11,compute-0-0:10,cluster:10,aparentemente completo por nombres,
+E03,2019-09-06,2019-09-13,7,compute-0-0:8,compute-0-0:6,cluster:6; compute-0-0:6,parcial en ventana nominal,E03/E04 comparten 2019-09-12; asignación por inicio más reciente; protocolo previo acepta seis días E03
+E04,2019-09-12,2019-09-20,8,compute-0-0:9,compute-0-0:8,cluster:8; compute-0-0:8,aparentemente completo por nombres,
+E05,2019-09-27,2019-10-04,7,compute-0-0:8,compute-0-0:7,cluster:7,aparentemente completo por nombres,
+E06,2019-10-30,2019-11-06,7,compute-0-0:8,compute-0-0:7,cluster:7,aparentemente completo por nombres,
+E07,2019-12-17,2019-12-24,7,compute-0-0:8,compute-0-0:7,cluster:7; compute-0-0:7,aparentemente completo por nombres,
+E08,2019-12-28,2020-01-04,7,cluster:8,cluster:7,cluster:7,aparentemente completo por nombres,
+E09,2020-02-05,2020-02-12,7,cluster:8; compute-0-0:8,compute-0-0:7,cluster:7; compute-0-0:7,aparentemente completo por nombres,
+E10,2020-03-02,2020-03-19,17,cluster:18,cluster:17,cluster:17,aparentemente completo por nombres,
+E11,2020-07-27,2020-08-03,7,cluster:8; compute-0-0:8,compute-0-0:7,cluster:7; compute-0-0:7,aparentemente completo por nombres,
+E12,2020-08-24,2020-08-31,7,cluster:8,cluster:7,cluster:7,aparentemente completo por nombres,existen carpetas de respaldo de intentos abortados; esta clasificación solo cuenta productos principales
+E13,2020-09-02,2020-10-05,33,cluster:34; compute-0-0:34,compute-0-0:25,cluster:33; compute-0-0:33,en ejecución; CHIMERE parcial,simulación activa declarada por el usuario; instantánea puede cambiar; no se inspeccionó el bloque abierto
+E14,2020-10-11,2020-10-18,7,compute-0-0:8,compute-0-0:7,cluster:7; compute-0-0:7,aparentemente completo por nombres,
+E15,2020-11-20,2020-11-27,7,compute-0-0:8,compute-0-0:7,cluster:7; compute-0-0:7,aparentemente completo por nombres,protocolo previo acepta seis días; hay un séptimo bloque en el nodo remoto
