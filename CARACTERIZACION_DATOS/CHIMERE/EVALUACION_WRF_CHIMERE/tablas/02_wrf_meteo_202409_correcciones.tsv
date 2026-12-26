@@ -6,15 +6,15 @@ Asuncion_WMO86218	WSPD_ms	720	0.991	1.748	2.192	0.5701
 Asuncion_WMO86218	WDIR_raw_sin_rotar_deg	637		37.68		
 Asuncion_WMO86218	WDIR_rotada_COSALPHA_deg	637		37.85		
 Asuncion_WMO86218	PBLH_vs_ERA5_m	720	660.652	720.052	1210.252	0.612
-MADES_station_02	WSPD_ms	224	1.781	1.973	2.404	0.5286
-MADES_station_02	WDIR_ARGENCON_deg	217		37.3		
-MADES_station_03	WSPD_ms	397	0.747	1.848	2.286	0.3585
-MADES_station_03	WDIR_ARGENCON_deg	388		45.41		
-MADES_station_04	WSPD_ms	507	3.669	3.676	4.122	0.2927
-MADES_station_04	WDIR_ARGENCON_deg	351		47.64		
-MADES_station_05	WSPD_ms	471	2.378	2.409	2.891	0.2036
-MADES_station_05	WDIR_ARGENCON_deg	354		86.7		
-MADES_station_06	WSPD_ms	472	2.318	2.369	2.816	0.3271
-MADES_station_06	WDIR_ARGENCON_deg	380		44.95		
-MADES_station_07	WSPD_ms	507	3.001	3.013	3.507	0.2709
-MADES_station_07	WDIR_ARGENCON_deg	454		40.05		
+MADES_station_02	WSPD_ms_UTC_corregido	224	1.747	2.082	2.528	0.382
+MADES_station_02	WDIR_rotada_UTC_corregido_deg	219		40.62		
+MADES_station_03	WSPD_ms_UTC_corregido	396	0.802	1.64	2.023	0.5193
+MADES_station_03	WDIR_rotada_UTC_corregido_deg	387		37.57		
+MADES_station_04	WSPD_ms_UTC_corregido	506	3.664	3.676	4.045	0.5022
+MADES_station_04	WDIR_rotada_UTC_corregido_deg	351		54.79		
+MADES_station_05	WSPD_ms_UTC_corregido	470	2.364	2.386	2.783	0.4463
+MADES_station_05	WDIR_rotada_UTC_corregido_deg	355		81.47		
+MADES_station_06	WSPD_ms_UTC_corregido	471	2.299	2.304	2.65	0.5808
+MADES_station_06	WDIR_rotada_UTC_corregido_deg	379		40.57		
+MADES_station_07	WSPD_ms_UTC_corregido	506	3.016	3.02	3.476	0.4569
+MADES_station_07	WDIR_rotada_UTC_corregido_deg	455		39.39		

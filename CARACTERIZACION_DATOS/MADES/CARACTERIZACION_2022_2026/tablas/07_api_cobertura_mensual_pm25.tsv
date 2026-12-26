@@ -1,0 +1,228 @@
+station_id	estacion	tecnologia	polo	mes	horas_validas	horas_mes	cobertura_pct	p25	p50	p75	p90	p95	max	media	ceros_h	negativos_h
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2025-12	235	744	31.59	0.0	5.37	13.32	23.77	30.41	65.06	5.76	29	40
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-01	744	744	100.0	0.0	0.0	0.0	0.0	0.0	0.02	0.0	743	0
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-02	671	672	99.85	0.0	12.88	32.58	57.07	69.51	110.18	17.69	92	118
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-03	744	744	100.0	0.0	0.0	12.31	36.77	51.31	300.84	9.37	405	76
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-04	574	720	79.72	-4.47	6.96	23.06	40.03	53.59	222.24	10.04	1	195
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-05	698	744	93.82	-3.31	11.27	31.05	57.28	76.86	155.85	14.71	0	212
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-06	720	720	100.0	1.57	7.76	19.16	42.8	62.56	151.55	3.82	1	151
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-07	744	744	100.0	5.77	9.72	14.44	21.81	26.62	54.65	-4.69	0	24
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-08	436	744	58.6	5.64	8.57	13.23	19.47	23.83	51.82	10.33	0	6
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-09	720	720	100.0	6.08	8.99	14.16	26.54	37.73	71.73	12.38	0	19
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-10	744	744	100.0	2.9	5.39	9.3	13.35	17.86	50.81	6.74	0	59
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-11	720	720	100.0	2.77	5.84	11.36	19.24	23.62	44.08	5.9	0	97
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	2026-12	147	744	19.76	1.34	4.98	7.92	14.99	18.53	25.21	5.2	0	29
+2	Costanera de Asunción	Oizom	Asunción/Central	2023-11	138	720	19.17	4.27	5.86	8.08	10.76	12.11	19.32	6.57	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2023-12	744	744	100.0	3.72	6.0	8.76	12.1	15.3	49.2	7.01	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-01	433	744	58.2	4.85	7.0	10.55	15.58	20.13	41.3	8.69	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-02	696	696	100.0	5.29	8.03	12.28	18.7	23.02	52.19	9.85	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-03	743	744	99.87	4.18	6.73	10.9	19.89	30.19	65.39	9.73	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-04	720	720	100.0	3.12	5.16	7.83	11.88	15.64	52.32	6.31	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-05	590	744	79.3	2.48	4.36	8.62	13.84	18.27	85.75	6.42	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-06	720	720	100.0	6.4	9.24	14.94	22.26	26.92	62.27	11.67	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-07	616	744	82.8	6.2	10.74	18.21	26.66	34.32	79.0	13.68	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-08	612	744	82.26	5.22	16.29	32.12	45.3	56.98	80.05	20.86	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-09	224	720	31.11	9.48	13.69	19.8	28.63	44.04	65.62	16.85	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-10	743	744	99.87	5.49	7.99	12.9	20.58	29.93	108.57	11.9	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-11	720	720	100.0	3.71	5.29	8.17	13.63	18.02	43.18	7.0	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2024-12	570	744	76.61	2.98	4.42	6.48	10.34	13.67	27.66	5.47	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-01	744	744	100.0	4.42	7.79	12.3	18.04	23.51	69.27	9.8	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-02	672	672	100.0	3.21	4.82	8.53	13.74	17.89	37.32	6.63	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-03	744	744	100.0	4.09	6.94	12.49	18.14	23.27	60.16	9.29	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-04	718	720	99.72	3.27	5.82	13.35	25.36	34.03	61.76	10.34	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-05	744	744	100.0	3.51	5.31	8.05	12.81	15.72	147.56	6.89	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-06	720	720	100.0	2.92	4.83	8.12	12.13	14.02	20.68	5.95	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-07	744	744	100.0	4.8	8.34	13.62	20.59	26.45	54.34	10.27	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-08	404	744	54.3	4.91	9.03	13.03	20.08	24.27	53.87	10.2	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-11	379	720	52.64	2.9	4.75	8.07	15.02	21.42	36.88	6.98	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2025-12	609	744	81.85	2.95	4.11	6.37	10.88	16.09	34.66	5.78	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-01	741	744	99.6	4.75	6.82	10.55	16.31	22.25	47.58	8.86	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-02	670	672	99.7	6.62	10.24	17.02	27.13	32.82	182.96	13.85	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-03	251	744	33.74	0.0	0.0	5.78	12.17	17.21	63.76	3.77	180	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-04	334	720	46.39	3.34	5.01	7.75	11.73	13.74	31.49	6.13	0	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-05	744	744	100.0	3.87	6.2	9.84	15.16	19.74	43.38	7.67	55	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-06	714	720	99.17	0.0	0.0	0.0	0.0	0.0	0.0	0.0	714	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-07	724	744	97.31	0.0	0.0	0.0	0.0	0.0	0.0	0.0	724	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-08	163	744	21.91	0.0	0.0	0.0	0.0	0.0	0.0	0.0	163	0
+2	Costanera de Asunción	Oizom	Asunción/Central	2026-09	340	720	47.22	0.0	0.0	0.0	0.0	0.0	0.0	0.0	340	0
+3	Villa Elisa	Oizom	Asunción/Central	2023-11	1	720	0.14	6.48	6.48	6.48	6.48	6.48	6.48	6.48	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2023-12	706	744	94.89	6.59	9.95	14.88	22.51	28.1	61.36	12.16	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-01	744	744	100.0	6.92	10.23	16.99	28.16	36.99	79.4	13.97	9	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-02	696	696	100.0	8.3	12.38	18.36	31.01	38.17	79.16	15.65	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-03	743	744	99.87	6.86	10.42	17.69	31.4	38.47	79.91	14.3	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-04	720	720	100.0	4.88	7.46	11.39	16.02	22.37	104.35	9.33	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-05	665	744	89.38	2.97	5.54	9.79	16.07	20.16	55.58	7.61	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-06	720	720	100.0	7.31	10.66	17.0	25.93	32.58	57.55	13.64	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-07	744	744	100.0	5.96	11.25	17.81	27.4	34.4	113.69	14.16	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-08	744	744	100.0	6.91	18.72	32.68	49.29	62.26	121.07	23.25	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-09	491	720	68.19	12.37	22.21	51.74	75.61	85.0	170.49	33.33	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-10	743	744	99.87	7.32	10.48	17.92	29.49	36.04	157.16	16.08	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-11	720	720	100.0	5.09	7.27	10.9	19.34	24.8	67.18	9.87	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2024-12	744	744	100.0	3.9	6.52	11.4	17.84	23.05	74.22	9.1	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-01	744	744	100.0	6.56	11.26	17.06	25.45	30.76	70.8	13.2	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-02	672	672	100.0	5.26	7.12	10.02	17.28	24.49	52.03	9.35	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-03	744	744	100.0	5.23	8.23	15.12	24.97	32.24	87.11	11.75	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-04	718	720	99.72	4.4	7.99	16.19	31.05	41.71	104.22	13.23	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-05	744	744	100.0	4.5	6.67	9.79	16.05	21.9	169.93	8.8	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-06	719	720	99.86	2.97	4.88	7.55	11.27	14.57	36.35	5.89	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-07	744	744	100.0	5.75	9.82	15.1	24.59	33.23	77.34	12.25	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-08	432	744	58.06	5.61	10.03	14.14	20.85	24.31	51.87	10.9	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-11	381	720	52.92	4.13	6.52	10.38	16.75	23.78	50.69	8.36	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2025-12	610	744	81.99	2.98	4.49	7.36	12.39	21.41	60.37	6.79	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-01	744	744	100.0	4.87	7.38	11.63	20.04	28.6	128.01	10.12	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-02	672	672	100.0	6.84	9.96	16.48	26.44	35.66	134.41	13.79	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-03	744	744	100.0	5.96	9.67	15.49	25.2	32.93	77.94	12.49	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-04	720	720	100.0	3.42	6.17	10.37	18.6	25.37	72.61	8.83	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-05	744	744	100.0	5.79	8.85	14.06	21.19	28.39	77.27	11.31	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-06	720	720	100.0	4.15	6.76	11.29	17.14	24.38	52.4	8.97	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-07	744	744	100.0	5.34	8.52	12.01	17.51	22.51	69.17	10.0	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-08	744	744	100.0	4.9	8.01	11.84	18.55	22.65	58.54	9.6	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-09	720	720	100.0	4.57	8.37	14.34	28.7	45.11	156.42	13.51	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-10	744	744	100.0	2.96	5.05	8.22	13.18	18.9	53.41	6.87	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-11	719	720	99.86	4.08	6.25	9.33	13.98	19.06	63.86	7.92	0	0
+3	Villa Elisa	Oizom	Asunción/Central	2026-12	147	744	19.76	2.37	4.41	6.98	10.65	12.5	22.03	5.33	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2023-11	17	720	2.36	3.3	4.63	7.25	10.14	12.98	17.41	5.97	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2023-12	708	744	95.16	5.78	8.84	14.04	23.01	34.76	99.88	12.61	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-01	744	744	100.0	5.63	8.73	15.12	27.31	36.48	91.1	12.79	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-02	696	696	100.0	6.87	10.93	18.66	31.61	44.92	93.39	15.33	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-03	656	744	88.17	6.75	10.49	21.28	36.08	45.09	80.28	16.2	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-04	720	720	100.0	4.18	6.75	10.51	17.61	28.76	120.45	9.22	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-05	744	744	100.0	2.82	5.71	9.53	16.08	21.72	44.74	7.44	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-06	720	720	100.0	6.61	10.35	17.97	29.46	38.99	80.26	13.98	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-07	744	744	100.0	5.83	10.67	19.56	31.53	38.39	86.41	14.62	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-08	735	744	98.79	7.09	17.89	31.47	43.64	51.39	98.03	21.27	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-09	506	720	70.28	9.0	17.17	38.8	52.41	57.56	81.94	24.12	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-10	743	744	99.87	6.62	10.48	17.13	27.04	37.24	89.36	14.12	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-11	720	720	100.0	5.04	7.2	10.69	20.2	28.26	57.32	9.97	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2024-12	744	744	100.0	4.08	6.0	10.77	18.05	25.75	60.43	8.95	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-01	672	744	90.32	4.22	6.89	10.81	14.76	17.96	53.78	8.29	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-02	236	672	35.12	4.13	6.12	9.79	14.71	17.95	31.88	7.9	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-03	744	744	100.0	5.56	9.58	17.92	31.53	46.86	96.39	14.66	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-04	718	720	99.72	4.97	8.28	16.69	29.29	40.46	78.4	13.09	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-05	665	744	89.38	5.53	8.52	13.56	23.63	31.42	68.87	11.45	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-06	2	720	0.28	13.67	13.92	14.17	14.32	14.37	14.42	13.92	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-07	216	744	29.03	6.75	9.87	14.32	22.7	27.75	38.8	11.79	0	0
+4	Campus UNA (hist.)	Oizom	Asunción/Central	2025-12	364	744	48.92	1.75	3.96	6.84	13.76	21.54	40.05	5.68	79	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2023-12	254	744	34.14	5.24	7.87	14.61	31.29	51.01	104.42	13.85	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-01	744	744	100.0	3.54	5.05	7.68	14.98	28.46	164.2	8.76	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-02	696	696	100.0	3.81	4.99	7.37	12.98	19.2	47.58	6.87	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-03	743	744	99.87	3.09	4.71	7.16	13.21	20.7	73.69	6.89	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-04	720	720	100.0	4.19	6.24	8.59	13.26	17.66	97.91	7.59	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-05	744	744	100.0	2.24	4.52	7.2	10.19	12.95	36.99	5.41	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-06	720	720	100.0	4.05	6.34	8.81	12.35	16.32	35.01	7.21	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-07	744	744	100.0	3.61	7.07	9.97	14.78	18.68	49.18	8.14	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-08	744	744	100.0	4.5	8.68	18.87	26.89	34.03	124.92	12.88	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-09	506	720	70.28	5.84	18.23	38.23	56.73	64.72	117.41	24.81	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-10	743	744	99.87	2.69	4.44	9.17	17.0	30.85	115.18	8.98	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-11	720	720	100.0	2.62	3.68	5.19	7.55	10.28	37.98	4.58	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2024-12	744	744	100.0	2.38	3.42	5.09	11.68	20.78	74.32	5.92	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-01	744	744	100.0	3.61	4.77	6.96	11.73	17.82	61.06	6.6	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-02	672	672	100.0	2.88	3.79	5.29	7.12	9.17	18.94	4.43	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-03	744	744	100.0	4.4	5.78	9.34	16.16	23.5	63.68	8.44	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-04	718	720	99.72	2.9	4.09	6.84	13.46	19.32	61.96	6.35	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-05	744	744	100.0	3.27	5.77	8.66	13.18	17.95	47.86	7.02	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-06	720	720	100.0	2.96	4.68	7.09	11.32	14.31	30.14	5.85	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-07	744	744	100.0	6.1	10.06	18.09	35.15	50.96	257.45	16.43	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-08	744	744	100.0	8.05	11.5	18.06	34.42	44.68	86.69	15.81	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-09	717	720	99.58	6.74	10.37	14.59	21.3	27.53	63.44	12.01	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-10	744	744	100.0	5.16	8.1	13.88	23.93	33.69	246.15	12.31	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-11	720	720	100.0	5.39	7.56	13.11	26.78	38.49	121.92	12.43	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2025-12	744	744	100.0	4.81	6.77	10.02	20.38	30.89	109.4	10.3	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2026-01	741	744	99.6	5.32	7.2	11.9	23.47	36.87	143.32	11.93	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2026-02	672	672	100.0	5.6	7.97	14.08	22.78	33.51	84.15	11.85	0	0
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	2026-03	147	744	19.76	7.55	9.59	13.61	18.71	22.69	35.57	11.51	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2023-12	5	744	0.67	4.2	9.02	11.66	11.83	11.89	11.94	7.97	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-01	514	744	69.09	2.27	3.3	5.52	9.29	12.7	59.63	4.91	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-02	696	696	100.0	2.94	3.88	5.88	10.23	13.17	33.83	5.27	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-03	743	744	99.87	2.63	3.54	4.78	8.32	13.56	36.69	4.71	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-04	720	720	100.0	3.54	5.03	7.15	11.22	16.21	75.1	6.35	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-05	744	744	100.0	2.5	4.22	6.68	11.22	18.06	75.82	6.22	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-06	720	720	100.0	3.63	4.98	7.31	11.53	13.4	41.0	6.17	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-07	744	744	100.0	5.05	7.59	10.92	16.85	22.29	71.95	9.28	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-08	744	744	100.0	4.45	8.15	19.32	28.87	39.17	166.6	13.56	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-09	506	720	70.28	8.1	23.4	45.66	65.98	77.82	138.97	29.98	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-10	743	744	99.87	4.36	6.67	11.89	20.96	33.03	132.35	11.52	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-11	720	720	100.0	2.7	3.77	5.84	7.93	9.84	32.5	4.69	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2024-12	744	744	100.0	2.23	3.01	4.95	8.29	12.66	28.69	4.41	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-01	744	744	100.0	2.54	3.48	5.15	8.05	12.7	32.25	4.6	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-02	672	672	100.0	1.88	2.36	3.11	4.31	5.2	28.31	2.83	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-03	744	744	100.0	3.17	4.41	6.74	12.32	17.53	73.98	6.25	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-04	716	720	99.44	2.28	3.38	5.33	7.76	10.79	28.98	4.45	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-05	744	744	100.0	2.35	3.61	5.5	8.24	11.76	58.11	4.62	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-06	720	720	100.0	2.08	3.24	5.61	10.25	12.74	37.46	4.65	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-07	743	744	99.87	4.46	7.3	14.37	31.32	62.37	563.66	18.17	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-08	744	744	100.0	6.39	8.71	13.57	36.27	59.52	572.84	19.18	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-09	717	720	99.58	5.31	8.33	12.51	17.91	25.98	81.89	10.27	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-10	744	744	100.0	4.27	6.4	12.02	20.02	32.94	208.39	11.33	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-11	720	720	100.0	3.88	6.08	10.1	23.6	38.72	112.15	10.33	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2025-12	744	744	100.0	3.68	5.23	7.81	17.12	23.79	100.47	8.2	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2026-01	741	744	99.6	4.12	5.71	8.9	17.33	27.75	99.65	8.72	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2026-02	672	672	100.0	4.19	5.86	10.05	16.48	22.57	69.72	8.63	0	0
+6	Itaipú Piscicultura	Oizom	Alto Paraná	2026-03	147	744	19.76	5.68	7.08	11.25	16.91	22.28	32.04	9.39	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2023-12	277	744	37.23	4.29	5.55	7.93	12.07	16.8	31.61	7.0	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-01	744	744	100.0	2.62	3.77	5.62	8.11	10.4	83.52	4.96	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-02	696	696	100.0	2.85	3.7	4.85	7.45	9.02	25.89	4.44	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-03	743	744	99.87	2.46	3.26	4.09	5.38	6.22	15.48	3.51	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-04	720	720	100.0	3.12	4.27	6.07	7.75	9.34	26.6	4.77	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-05	744	744	100.0	2.03	3.3	4.72	6.2	8.13	76.06	4.05	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-06	720	720	100.0	3.09	3.94	5.35	6.98	8.77	13.36	4.42	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-07	744	744	100.0	3.73	5.08	6.77	9.65	11.51	29.76	5.63	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-08	744	744	100.0	2.31	5.35	12.04	18.13	24.4	54.42	8.36	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-09	506	720	70.28	4.49	15.07	29.53	45.83	54.1	107.57	19.85	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-10	647	744	86.96	2.58	3.79	7.19	14.07	23.56	95.4	7.53	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-11	720	720	100.0	1.68	2.25	3.03	4.13	4.93	18.42	2.59	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2024-12	744	744	100.0	1.8	2.76	3.88	6.13	8.95	26.49	3.49	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-01	744	744	100.0	2.92	3.77	5.43	8.27	12.1	52.03	4.93	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-02	672	672	100.0	2.0	2.44	3.09	4.14	5.06	21.01	2.73	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-03	744	744	100.0	3.18	3.87	4.89	6.82	11.42	45.93	4.73	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-04	718	720	99.72	2.1	2.93	4.58	6.04	7.62	27.03	3.71	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-05	744	744	100.0	2.09	3.42	4.86	6.33	7.38	26.64	3.74	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-06	720	720	100.0	2.13	3.45	5.07	8.15	10.54	28.08	4.21	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-07	743	744	99.87	4.33	7.0	10.37	21.04	30.18	75.68	9.82	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-08	744	744	100.0	5.93	8.91	12.18	20.86	31.61	103.57	11.39	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-09	717	720	99.58	5.34	8.2	11.56	15.15	18.76	60.43	9.32	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-10	744	744	100.0	4.32	6.36	11.11	19.96	29.63	106.37	9.96	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-11	720	720	100.0	4.25	6.22	8.8	13.91	17.47	48.46	7.67	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2025-12	744	744	100.0	3.68	5.06	7.05	11.68	17.94	117.57	7.03	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2026-01	741	744	99.6	4.09	5.41	6.88	10.65	15.39	69.4	6.59	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2026-02	672	672	100.0	3.84	5.26	7.67	10.41	13.54	54.23	6.46	0	0
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	2026-03	147	744	19.76	5.71	6.86	9.22	12.68	14.89	71.43	8.52	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2025-12	155	744	20.83	2.33	4.0	7.49	16.65	18.86	33.8	6.29	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-01	155	744	20.83	4.73	7.56	10.21	14.06	19.07	31.58	8.45	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-02	194	672	28.87	5.13	7.97	11.93	16.01	16.86	40.93	9.07	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-03	605	744	81.32	2.93	5.49	8.76	13.57	17.87	38.44	6.8	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-04	720	720	100.0	1.59	2.96	5.49	8.11	11.95	27.71	4.08	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-05	738	744	99.19	2.9	4.71	8.38	12.37	14.52	27.62	6.15	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-06	718	720	99.72	2.32	3.9	6.31	10.01	13.76	26.54	5.06	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-07	739	744	99.33	3.93	5.4	7.77	11.76	16.2	37.4	6.64	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-08	742	744	99.73	3.73	5.76	8.65	13.21	16.5	47.82	6.97	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-09	718	720	99.72	3.67	5.71	9.86	16.16	21.72	41.81	7.93	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-10	537	744	72.18	1.97	3.16	5.43	9.76	13.73	39.1	4.67	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-11	713	720	99.03	2.4	3.74	6.08	11.44	14.6	38.31	5.26	0	0
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	2026-12	144	744	19.35	1.43	2.66	4.91	6.93	8.6	11.8	3.41	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2025-12	155	744	20.83	2.12	3.72	7.01	16.07	18.99	32.45	5.96	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-01	155	744	20.83	5.12	7.96	11.38	15.49	22.36	39.42	9.37	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-02	194	672	28.87	5.65	9.47	13.74	19.05	21.29	50.74	10.52	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-03	705	744	94.76	3.22	6.03	9.88	16.09	21.15	39.0	7.66	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-04	720	720	100.0	1.76	3.3	5.96	9.45	13.47	29.4	4.66	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-05	739	744	99.33	3.21	5.33	9.52	14.4	18.65	43.84	7.37	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-06	396	720	55.0	2.38	3.93	6.48	9.02	11.43	21.39	4.8	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-07	535	744	71.91	4.71	6.64	9.66	14.28	18.34	34.71	7.87	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-08	744	744	100.0	4.3	7.31	11.07	16.84	20.69	49.34	8.68	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-09	717	720	99.58	4.07	6.52	9.88	16.93	21.14	51.48	8.24	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-10	537	744	72.18	2.15	3.55	5.88	8.84	11.94	37.6	4.59	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-11	716	720	99.44	2.72	3.87	5.82	9.58	13.68	26.63	5.03	0	0
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	2026-12	144	744	19.35	1.64	3.63	7.56	10.02	12.12	17.5	4.69	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2025-12	124	744	16.67	2.62	4.65	8.43	17.15	19.42	37.93	6.91	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-01	140	744	18.82	5.49	8.09	12.28	17.39	26.61	36.98	9.83	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-02	169	672	25.15	5.26	8.3	12.36	15.91	18.97	41.45	9.35	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-03	669	744	89.92	3.03	5.36	8.99	13.77	17.83	37.74	6.84	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-04	715	720	99.31	1.7	3.13	5.52	8.44	12.07	27.83	4.18	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-05	737	744	99.06	3.04	4.79	7.68	11.1	13.09	27.59	5.85	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-06	720	720	100.0	1.93	3.04	5.09	7.2	9.04	16.64	3.78	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-07	603	744	81.05	2.86	4.12	6.09	8.3	9.61	21.04	4.75	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-08	280	744	37.63	2.38	4.26	6.7	9.78	11.97	17.09	4.98	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-09	718	720	99.72	2.87	4.33	7.11	11.45	16.64	41.89	5.94	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-10	743	744	99.87	1.49	2.31	3.98	6.56	8.61	32.82	3.28	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-11	717	720	99.58	1.68	2.58	3.91	5.9	8.57	21.15	3.26	0	0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	2026-12	144	744	19.35	0.88	1.92	4.19	5.52	6.36	10.29	2.56	0	0

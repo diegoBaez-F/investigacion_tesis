@@ -1,0 +1,290 @@
+station_id	estacion	tecnologia	polo	covariable	regimen	n_horas	spearman_pm25	pearson_pm25	p50_covariable	p90_covariable
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	co	Est. seca (jul.-oct.)	2404	0.2015	0.421	406.359	746.031
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	co	Resto del año (nov.-jun.)	3066	0.1531	0.1815	795.127	2131.914
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	co	Todo (2024-2026)	5470	0.1756	0.2623	502.211	2016.461
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	no	Est. seca (jul.-oct.)	2536	0.1985	0.4481	-0.131	17.463
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	no	Resto del año (nov.-jun.)	3066	0.4359	0.3625	0.485	36.868
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	no	Todo (2024-2026)	5602	0.3721	0.3836	0.175	26.335
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	no2	Est. seca (jul.-oct.)	2536	0.324	0.454	8.08	15.713
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	no2	Resto del año (nov.-jun.)	3066	0.3114	0.2502	7.973	16.289
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	no2	Todo (2024-2026)	5602	0.3112	0.2637	8.027	16.044
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	o3	Est. seca (jul.-oct.)	2536	-0.0789	-0.1357	18.618	29.609
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	o3	Resto del año (nov.-jun.)	3062	-0.043	0.0175	15.445	32.842
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	o3	Todo (2024-2026)	5598	-0.1267	0.0034	16.993	30.736
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	so2	Est. seca (jul.-oct.)	2536	0.0211	0.2105	0.17	0.503
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	so2	Resto del año (nov.-jun.)	3066	0.0545	0.1471	-0.172	5.925
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	so2	Todo (2024-2026)	5602	0.0428	0.2024	0.093	5.733
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	temperature	Est. seca (jul.-oct.)	1754	0.0766	-0.045	20.931	29.355
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	temperature	Resto del año (nov.-jun.)	2341	-0.0288	-0.0723	22.769	31.261
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	temperature	Todo (2024-2026)	4095	0.032	-0.0372	21.762	30.498
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	relative_humidity	Est. seca (jul.-oct.)	1754	-0.0944	0.0138	73.213	93.352
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	relative_humidity	Resto del año (nov.-jun.)	2341	0.0797	0.1	78.882	94.228
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	relative_humidity	Todo (2024-2026)	4095	0.0504	0.1006	76.7	94.005
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	pressure	Est. seca (jul.-oct.)	1754	-0.137	-0.0938	751.893	757.825
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	pressure	Resto del año (nov.-jun.)	2106	0.0585	0.0904	752.297	759.101
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	pressure	Todo (2024-2026)	3860	-0.0019	0.0701	752.118	758.719
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	wind_speed	Est. seca (jul.-oct.)	2536	-0.1829	-0.2204	0.656	3.048
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	wind_speed	Resto del año (nov.-jun.)	3066	-0.0763	-0.1333	0.489	2.277
+1	Parque Guasú (ref.)	Thermo Fisher	Asunción/Central	wind_speed	Todo (2024-2026)	5602	-0.1252	-0.1573	0.546	2.65
+2	Costanera de Asunción	Oizom	Asunción/Central	co	Est. seca (jul.-oct., pre-cambio CO)	3343	0.6812	0.5878	0.633	1.065
+2	Costanera de Asunción	Oizom	Asunción/Central	co	Resto del año (nov.-jun., pre-cambio CO)	9534	0.5502	0.6213	0.577	0.891
+2	Costanera de Asunción	Oizom	Asunción/Central	co	Todo (pre-cambio CO)	12877	0.6006	0.6146	0.589	0.934
+2	Costanera de Asunción	Oizom	Asunción/Central	co	Post-cambio CO (2025-2026)	3222	0.2437	0.2789	529.187	790.875
+2	Costanera de Asunción	Oizom	Asunción/Central	co	Septiembre 2024	224	0.5168	0.6156	0.735	0.963
+2	Costanera de Asunción	Oizom	Asunción/Central	no	Est. seca (jul.-oct.)	3289	-0.0556	0.0073	11.742	32.324
+2	Costanera de Asunción	Oizom	Asunción/Central	no	Resto del año (nov.-jun.)	12671	-0.0409	0.0028	22.005	44.393
+2	Costanera de Asunción	Oizom	Asunción/Central	no	Todo (2024-2026)	15960	-0.0765	-0.0365	19.838	42.469
+2	Costanera de Asunción	Oizom	Asunción/Central	no	Septiembre 2024	224	-0.0769	-0.0873	13.408	40.784
+2	Costanera de Asunción	Oizom	Asunción/Central	no2	Est. seca (jul.-oct.)	3352	0.5064	0.4454	25.262	55.065
+2	Costanera de Asunción	Oizom	Asunción/Central	no2	Resto del año (nov.-jun.)	11990	0.2443	0.1688	40.233	89.88
+2	Costanera de Asunción	Oizom	Asunción/Central	no2	Todo (2024-2026)	15342	0.2331	0.1471	35.306	84.816
+2	Costanera de Asunción	Oizom	Asunción/Central	no2	Septiembre 2024	224	0.2368	0.4636	27.648	58.861
+2	Costanera de Asunción	Oizom	Asunción/Central	o3	Est. seca (jul.-oct.)	3323	0.2092	0.2988	14.005	41.155
+2	Costanera de Asunción	Oizom	Asunción/Central	o3	Resto del año (nov.-jun.)	11465	0.0152	-0.0044	17.654	44.331
+2	Costanera de Asunción	Oizom	Asunción/Central	o3	Todo (2024-2026)	14788	0.0495	0.081	16.754	43.753
+2	Costanera de Asunción	Oizom	Asunción/Central	o3	Septiembre 2024	224	0.028	0.2265	29.077	52.053
+2	Costanera de Asunción	Oizom	Asunción/Central	so2	Est. seca (jul.-oct.)	3352	0.6688	0.6237	10.03	20.239
+2	Costanera de Asunción	Oizom	Asunción/Central	so2	Resto del año (nov.-jun.)	12253	0.2465	0.2637	16.917	31.977
+2	Costanera de Asunción	Oizom	Asunción/Central	so2	Todo (2024-2026)	15605	0.2331	0.24	14.409	30.611
+2	Costanera de Asunción	Oizom	Asunción/Central	so2	Septiembre 2024	224	0.4569	0.4852	14.535	20.943
+2	Costanera de Asunción	Oizom	Asunción/Central	temperature	Est. seca (jul.-oct.)	3352	0.3042	0.2793	22.66	31.413
+2	Costanera de Asunción	Oizom	Asunción/Central	temperature	Resto del año (nov.-jun.)	13027	0.1067	0.0589	27.501	36.388
+2	Costanera de Asunción	Oizom	Asunción/Central	temperature	Todo (2024-2026)	16379	0.0832	0.054	26.672	35.71
+2	Costanera de Asunción	Oizom	Asunción/Central	temperature	Septiembre 2024	224	0.1145	0.3258	24.584	31.192
+2	Costanera de Asunción	Oizom	Asunción/Central	relative_humidity	Est. seca (jul.-oct.)	3352	-0.0359	-0.0558	66.85	88.075
+2	Costanera de Asunción	Oizom	Asunción/Central	relative_humidity	Resto del año (nov.-jun.)	13027	-0.1495	-0.0852	69.668	88.378
+2	Costanera de Asunción	Oizom	Asunción/Central	relative_humidity	Todo (2024-2026)	16379	-0.1317	-0.0789	69.106	88.331
+2	Costanera de Asunción	Oizom	Asunción/Central	relative_humidity	Septiembre 2024	224	0.0692	-0.0585	66.38	84.186
+2	Costanera de Asunción	Oizom	Asunción/Central	pressure	Est. seca (jul.-oct.)	3343	-0.3571	-0.3795	1007.481	1016.083
+2	Costanera de Asunción	Oizom	Asunción/Central	pressure	Resto del año (nov.-jun.)	12431	-0.1248	-0.0045	1002.603	1010.367
+2	Costanera de Asunción	Oizom	Asunción/Central	pressure	Todo (2024-2026)	15774	-0.1005	-0.0116	1003.403	1012.992
+2	Costanera de Asunción	Oizom	Asunción/Central	pressure	Septiembre 2024	224	-0.2442	-0.4933	1004.087	1011.829
+2	Costanera de Asunción	Oizom	Asunción/Central	wind_speed	Est. seca (jul.-oct.)	3352	0.029	0.0632	6.489	15.339
+2	Costanera de Asunción	Oizom	Asunción/Central	wind_speed	Resto del año (nov.-jun.)	13010	-0.1605	0.0721	5.964	12.828
+2	Costanera de Asunción	Oizom	Asunción/Central	wind_speed	Todo (2024-2026)	16362	-0.1033	0.0618	6.07	13.206
+2	Costanera de Asunción	Oizom	Asunción/Central	wind_speed	Septiembre 2024	224	-0.2588	-0.2289	8.986	15.019
+3	Villa Elisa	Oizom	Asunción/Central	co	Est. seca (jul.-oct., pre-cambio CO)	3898	0.5297	0.5143	0.635	1.386
+3	Villa Elisa	Oizom	Asunción/Central	co	Resto del año (nov.-jun., pre-cambio CO)	10093	0.448	0.4891	0.591	1.206
+3	Villa Elisa	Oizom	Asunción/Central	co	Todo (pre-cambio CO)	13991	0.4741	0.4955	0.603	1.252
+3	Villa Elisa	Oizom	Asunción/Central	co	Post-cambio CO (2025-2026)	6436	0.3252	0.2685	430.11	644.547
+3	Villa Elisa	Oizom	Asunción/Central	co	Septiembre 2024	491	0.6388	0.5686	0.714	1.533
+3	Villa Elisa	Oizom	Asunción/Central	no	Est. seca (jul.-oct.)	6850	0.102	0.1698	25.685	57.468
+3	Villa Elisa	Oizom	Asunción/Central	no	Resto del año (nov.-jun.)	16294	0.0764	0.14	26.099	60.899
+3	Villa Elisa	Oizom	Asunción/Central	no	Todo (2024-2026)	23144	0.0855	0.1465	25.951	60.102
+3	Villa Elisa	Oizom	Asunción/Central	no	Septiembre 2024	491	0.2396	0.2922	25.062	65.551
+3	Villa Elisa	Oizom	Asunción/Central	no2	Est. seca (jul.-oct.)	6850	0.5096	0.4628	32.837	76.217
+3	Villa Elisa	Oizom	Asunción/Central	no2	Resto del año (nov.-jun.)	16294	0.3316	0.2695	47.781	105.522
+3	Villa Elisa	Oizom	Asunción/Central	no2	Todo (2024-2026)	23144	0.3503	0.2766	44.039	95.84
+3	Villa Elisa	Oizom	Asunción/Central	no2	Septiembre 2024	491	0.475	0.5084	55.44	94.887
+3	Villa Elisa	Oizom	Asunción/Central	o3	Est. seca (jul.-oct.)	6850	0.3151	0.3114	1.22	22.571
+3	Villa Elisa	Oizom	Asunción/Central	o3	Resto del año (nov.-jun.)	16294	0.0983	0.1036	7.081	42.499
+3	Villa Elisa	Oizom	Asunción/Central	o3	Todo (2024-2026)	23144	0.1314	0.0992	4.525	35.461
+3	Villa Elisa	Oizom	Asunción/Central	o3	Septiembre 2024	491	0.1373	0.1592	13.485	35.131
+3	Villa Elisa	Oizom	Asunción/Central	so2	Est. seca (jul.-oct.)	6850	0.4949	0.5595	5.126	18.682
+3	Villa Elisa	Oizom	Asunción/Central	so2	Resto del año (nov.-jun.)	16294	0.2243	0.2866	14.317	35.886
+3	Villa Elisa	Oizom	Asunción/Central	so2	Todo (2024-2026)	23144	0.2335	0.2713	9.718	32.838
+3	Villa Elisa	Oizom	Asunción/Central	so2	Septiembre 2024	491	0.6851	0.5893	13.299	28.297
+3	Villa Elisa	Oizom	Asunción/Central	temperature	Est. seca (jul.-oct.)	6850	0.3966	0.3347	21.621	31.221
+3	Villa Elisa	Oizom	Asunción/Central	temperature	Resto del año (nov.-jun.)	16294	0.2389	0.1207	26.779	36.492
+3	Villa Elisa	Oizom	Asunción/Central	temperature	Todo (2024-2026)	23144	0.2387	0.1449	25.419	35.322
+3	Villa Elisa	Oizom	Asunción/Central	temperature	Septiembre 2024	491	0.6013	0.6213	23.761	32.669
+3	Villa Elisa	Oizom	Asunción/Central	relative_humidity	Est. seca (jul.-oct.)	6850	-0.3165	-0.2698	70.917	94.197
+3	Villa Elisa	Oizom	Asunción/Central	relative_humidity	Resto del año (nov.-jun.)	16294	-0.3048	-0.1868	73.062	94.183
+3	Villa Elisa	Oizom	Asunción/Central	relative_humidity	Todo (2024-2026)	23144	-0.3067	-0.2145	72.438	94.183
+3	Villa Elisa	Oizom	Asunción/Central	relative_humidity	Septiembre 2024	491	-0.4362	-0.4846	63.597	87.115
+3	Villa Elisa	Oizom	Asunción/Central	pressure	Est. seca (jul.-oct.)	6850	-0.2877	-0.0277	997.566	1005.904
+3	Villa Elisa	Oizom	Asunción/Central	pressure	Resto del año (nov.-jun.)	16294	-0.1146	0.0123	993.84	1001.653
+3	Villa Elisa	Oizom	Asunción/Central	pressure	Todo (2024-2026)	23144	-0.1378	-0.005	994.284	1003.163
+3	Villa Elisa	Oizom	Asunción/Central	pressure	Septiembre 2024	491	-0.5625	0.1257	994.002	1003.151
+3	Villa Elisa	Oizom	Asunción/Central	wind_speed	Est. seca (jul.-oct.)	6634	0.1597	0.0912	2.412	14.455
+3	Villa Elisa	Oizom	Asunción/Central	wind_speed	Resto del año (nov.-jun.)	15364	-0.0801	0.015	3.957	9.038
+3	Villa Elisa	Oizom	Asunción/Central	wind_speed	Todo (2024-2026)	21998	0.0001	0.0166	3.466	10.154
+3	Villa Elisa	Oizom	Asunción/Central	wind_speed	Septiembre 2024	415	-0.2484	-0.2464	11.429	24.08
+4	Campus UNA (hist.)	Oizom	Asunción/Central	co	Est. seca (jul.-oct., pre-cambio CO)	2944	0.6907	0.6327	0.857	1.953
+4	Campus UNA (hist.)	Oizom	Asunción/Central	co	Resto del año (nov.-jun., pre-cambio CO)	8781	0.4855	0.3474	0.824	1.608
+4	Campus UNA (hist.)	Oizom	Asunción/Central	co	Todo (pre-cambio CO)	11725	0.535	0.4492	0.83	1.673
+4	Campus UNA (hist.)	Oizom	Asunción/Central	co	Post-cambio CO (2025-2026)	260	0.8102	0.6452	637.667	835.4
+4	Campus UNA (hist.)	Oizom	Asunción/Central	co	Septiembre 2024	506	0.7072	0.6862	0.967	2.051
+4	Campus UNA (hist.)	Oizom	Asunción/Central	no2	Est. seca (jul.-oct.)	2944	0.123	0.1472	77.43	131.463
+4	Campus UNA (hist.)	Oizom	Asunción/Central	no2	Resto del año (nov.-jun.)	9145	0.2817	0.2823	48.026	100.653
+4	Campus UNA (hist.)	Oizom	Asunción/Central	no2	Todo (2024-2026)	12089	0.2772	0.2789	51.857	113.122
+4	Campus UNA (hist.)	Oizom	Asunción/Central	no2	Septiembre 2024	506	0.1302	0.1051	83.548	130.663
+4	Campus UNA (hist.)	Oizom	Asunción/Central	o3	Est. seca (jul.-oct.)	2944	0.1978	0.1968	11.219	48.298
+4	Campus UNA (hist.)	Oizom	Asunción/Central	o3	Resto del año (nov.-jun.)	9145	0.1649	0.133	33.328	56.72
+4	Campus UNA (hist.)	Oizom	Asunción/Central	o3	Todo (2024-2026)	12089	0.0991	0.0759	30.978	54.907
+4	Campus UNA (hist.)	Oizom	Asunción/Central	o3	Septiembre 2024	506	0.1343	0.1719	19.153	53.762
+4	Campus UNA (hist.)	Oizom	Asunción/Central	temperature	Est. seca (jul.-oct.)	2944	0.3222	0.292	21.636	32.703
+4	Campus UNA (hist.)	Oizom	Asunción/Central	temperature	Resto del año (nov.-jun.)	9145	0.0569	0.0235	27.372	36.273
+4	Campus UNA (hist.)	Oizom	Asunción/Central	temperature	Todo (2024-2026)	12089	0.052	0.0393	26.135	35.598
+4	Campus UNA (hist.)	Oizom	Asunción/Central	temperature	Septiembre 2024	506	0.3599	0.4261	22.352	32.834
+4	Campus UNA (hist.)	Oizom	Asunción/Central	relative_humidity	Est. seca (jul.-oct.)	2944	-0.0779	-0.0893	72.156	92.6
+4	Campus UNA (hist.)	Oizom	Asunción/Central	relative_humidity	Resto del año (nov.-jun.)	9145	-0.0214	0.0363	71.843	93.867
+4	Campus UNA (hist.)	Oizom	Asunción/Central	relative_humidity	Todo (2024-2026)	12089	-0.031	0.0015	71.909	93.637
+4	Campus UNA (hist.)	Oizom	Asunción/Central	relative_humidity	Septiembre 2024	506	-0.1227	-0.2053	69.703	87.62
+4	Campus UNA (hist.)	Oizom	Asunción/Central	pressure	Est. seca (jul.-oct.)	2944	-0.4606	-0.4425	1001.807	1011.95
+4	Campus UNA (hist.)	Oizom	Asunción/Central	pressure	Resto del año (nov.-jun.)	9065	-0.0432	-0.0601	998.151	1003.89
+4	Campus UNA (hist.)	Oizom	Asunción/Central	pressure	Todo (2024-2026)	12009	-0.0868	-0.1316	998.702	1007.241
+4	Campus UNA (hist.)	Oizom	Asunción/Central	pressure	Septiembre 2024	506	-0.6138	-0.58	998.605	1007.372
+4	Campus UNA (hist.)	Oizom	Asunción/Central	wind_speed	Est. seca (jul.-oct.)	2871	-0.3355	-0.2746	4.266	7.293
+4	Campus UNA (hist.)	Oizom	Asunción/Central	wind_speed	Resto del año (nov.-jun.)	9105	-0.065	0.1395	5.027	24.08
+4	Campus UNA (hist.)	Oizom	Asunción/Central	wind_speed	Todo (2024-2026)	11976	-0.1631	0.0772	4.858	11.831
+4	Campus UNA (hist.)	Oizom	Asunción/Central	wind_speed	Septiembre 2024	506	-0.3733	-0.326	4.526	7.421
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	co	Est. seca (jul.-oct., pre-cambio CO)	4225	0.6506	0.5694	0.554	1.091
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	co	Resto del año (nov.-jun., pre-cambio CO)	10173	0.5191	0.5319	0.457	0.766
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	co	Todo (pre-cambio CO)	14398	0.5861	0.5789	0.479	0.859
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	co	Post-cambio CO (2025-2026)	4485	0.6165	0.5759	501.975	896.906
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	co	Septiembre 2024	506	0.7739	0.7398	0.635	1.161
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no	Est. seca (jul.-oct.)	5686	0.0416	-0.0319	19.409	46.116
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no	Resto del año (nov.-jun.)	13196	0.0201	0.1095	13.859	34.496
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no	Todo (2024-2026)	18882	0.0613	0.06	15.444	37.919
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no	Septiembre 2024	506	-0.253	-0.3293	16.601	39.603
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no2	Est. seca (jul.-oct.)	5686	0.4528	0.3783	6.907	31.138
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no2	Resto del año (nov.-jun.)	13197	0.0932	0.0691	22.188	65.707
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no2	Todo (2024-2026)	18883	0.0876	0.0572	16.108	60.014
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	no2	Septiembre 2024	506	0.5138	0.4202	17.225	57.041
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	o3	Est. seca (jul.-oct.)	5686	-0.0383	-0.0206	48.702	73.138
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	o3	Resto del año (nov.-jun.)	13197	0.2764	0.1901	18.722	59.611
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	o3	Todo (2024-2026)	18883	0.2663	0.1674	25.623	64.815
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	o3	Septiembre 2024	506	-0.0643	0.0169	35.309	70.421
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	so2	Est. seca (jul.-oct.)	5686	0.0191	0.1637	2.399	9.942
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	so2	Resto del año (nov.-jun.)	13196	-0.0134	-0.0297	8.686	15.655
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	so2	Todo (2024-2026)	18882	-0.1179	-0.0297	6.826	14.724
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	so2	Septiembre 2024	506	0.6993	0.6392	4.847	11.076
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	temperature	Est. seca (jul.-oct.)	5686	0.3595	0.2115	20.0	29.65
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	temperature	Resto del año (nov.-jun.)	13197	0.0347	-0.0436	25.979	35.408
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	temperature	Todo (2024-2026)	18883	0.017	-0.0226	24.578	34.312
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	temperature	Septiembre 2024	506	0.5503	0.5518	23.04	32.219
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	relative_humidity	Est. seca (jul.-oct.)	5686	-0.0323	0.0071	76.693	94.64
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	relative_humidity	Resto del año (nov.-jun.)	13197	0.024	0.0835	77.831	94.397
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	relative_humidity	Todo (2024-2026)	18883	-0.0045	0.0396	77.524	94.64
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	relative_humidity	Septiembre 2024	506	-0.3914	-0.4691	69.893	91.161
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	pressure	Est. seca (jul.-oct.)	5437	-0.2386	0.147	991.363	997.751
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	pressure	Resto del año (nov.-jun.)	12920	-0.1339	-0.1062	986.816	992.376
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	pressure	Todo (2024-2026)	18357	-0.0269	0.0608	987.679	995.28
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	pressure	Septiembre 2024	506	-0.6308	-0.569	987.766	994.23
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	wind_speed	Est. seca (jul.-oct.)	5510	-0.2258	0.1097	1.832	8.11
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	wind_speed	Resto del año (nov.-jun.)	12415	-0.3815	0.0277	3.594	69.742
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	wind_speed	Todo (2024-2026)	17925	-0.3607	0.0015	3.232	25.546
+5	Itaipú Km 3,5 (CDE)	Oizom	Alto Paraná	wind_speed	Septiembre 2024	470	-0.4329	-0.3681	3.813	6.088
+6	Itaipú Piscicultura	Oizom	Alto Paraná	co	Est. seca (jul.-oct., pre-cambio CO)	4224	0.6794	0.5018	0.573	0.828
+6	Itaipú Piscicultura	Oizom	Alto Paraná	co	Resto del año (nov.-jun., pre-cambio CO)	9941	0.5094	0.4945	0.543	0.674
+6	Itaipú Piscicultura	Oizom	Alto Paraná	co	Todo (pre-cambio CO)	14165	0.565	0.4484	0.549	0.714
+6	Itaipú Piscicultura	Oizom	Alto Paraná	co	Post-cambio CO (2025-2026)	4485	0.5641	0.5413	487.723	668.484
+6	Itaipú Piscicultura	Oizom	Alto Paraná	co	Septiembre 2024	506	0.8277	0.8483	0.663	0.918
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no	Est. seca (jul.-oct.)	5685	-0.0638	-0.002	5.732	19.825
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no	Resto del año (nov.-jun.)	12964	-0.1051	-0.0501	8.974	29.189
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no	Todo (2024-2026)	18649	-0.1421	-0.042	7.377	27.013
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no	Septiembre 2024	506	-0.2057	-0.2088	0.43	23.41
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no2	Est. seca (jul.-oct.)	5685	0.278	0.0463	4.194	31.658
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no2	Resto del año (nov.-jun.)	12965	-0.0691	-0.0452	18.109	55.657
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no2	Todo (2024-2026)	18650	-0.1056	-0.0644	12.22	51.882
+6	Itaipú Piscicultura	Oizom	Alto Paraná	no2	Septiembre 2024	506	0.1209	0.0406	11.724	37.421
+6	Itaipú Piscicultura	Oizom	Alto Paraná	o3	Est. seca (jul.-oct.)	5685	-0.0728	0.0213	13.243	41.549
+6	Itaipú Piscicultura	Oizom	Alto Paraná	o3	Resto del año (nov.-jun.)	12965	-0.236	-0.1196	24.651	46.19
+6	Itaipú Piscicultura	Oizom	Alto Paraná	o3	Todo (2024-2026)	18650	-0.2619	-0.0743	22.348	44.557
+6	Itaipú Piscicultura	Oizom	Alto Paraná	o3	Septiembre 2024	506	0.3467	0.4785	30.922	59.579
+6	Itaipú Piscicultura	Oizom	Alto Paraná	so2	Est. seca (jul.-oct.)	5685	0.217	0.1535	9.264	20.416
+6	Itaipú Piscicultura	Oizom	Alto Paraná	so2	Resto del año (nov.-jun.)	12964	0.2627	0.1579	8.809	18.352
+6	Itaipú Piscicultura	Oizom	Alto Paraná	so2	Todo (2024-2026)	18649	0.2396	0.1081	8.867	19.309
+6	Itaipú Piscicultura	Oizom	Alto Paraná	so2	Septiembre 2024	506	0.6892	0.7005	5.553	10.973
+6	Itaipú Piscicultura	Oizom	Alto Paraná	temperature	Est. seca (jul.-oct.)	5685	0.0535	-0.0486	20.947	30.402
+6	Itaipú Piscicultura	Oizom	Alto Paraná	temperature	Resto del año (nov.-jun.)	12965	-0.1157	-0.1477	25.628	35.05
+6	Itaipú Piscicultura	Oizom	Alto Paraná	temperature	Todo (2024-2026)	18650	-0.1851	-0.1436	24.512	34.037
+6	Itaipú Piscicultura	Oizom	Alto Paraná	temperature	Septiembre 2024	506	0.4486	0.4682	22.517	31.922
+6	Itaipú Piscicultura	Oizom	Alto Paraná	relative_humidity	Est. seca (jul.-oct.)	5685	0.2229	0.1215	80.027	95.696
+6	Itaipú Piscicultura	Oizom	Alto Paraná	relative_humidity	Resto del año (nov.-jun.)	12965	0.1601	0.2037	82.369	95.78
+6	Itaipú Piscicultura	Oizom	Alto Paraná	relative_humidity	Todo (2024-2026)	18650	0.1526	0.1047	81.718	95.765
+6	Itaipú Piscicultura	Oizom	Alto Paraná	relative_humidity	Septiembre 2024	506	-0.2634	-0.3635	74.162	92.23
+6	Itaipú Piscicultura	Oizom	Alto Paraná	pressure	Est. seca (jul.-oct.)	5685	-0.2384	-0.083	991.468	998.05
+6	Itaipú Piscicultura	Oizom	Alto Paraná	pressure	Resto del año (nov.-jun.)	12965	-0.0527	-0.052	986.95	992.608
+6	Itaipú Piscicultura	Oizom	Alto Paraná	pressure	Todo (2024-2026)	18650	0.0556	0.0401	987.914	995.592
+6	Itaipú Piscicultura	Oizom	Alto Paraná	pressure	Septiembre 2024	506	-0.5405	-0.4905	988.073	994.516
+6	Itaipú Piscicultura	Oizom	Alto Paraná	wind_speed	Est. seca (jul.-oct.)	4738	-0.0062	0.3464	3.619	18.429
+6	Itaipú Piscicultura	Oizom	Alto Paraná	wind_speed	Resto del año (nov.-jun.)	9926	-0.4213	0.0236	3.607	10.658
+6	Itaipú Piscicultura	Oizom	Alto Paraná	wind_speed	Todo (2024-2026)	14664	-0.2744	0.0949	3.614	11.473
+6	Itaipú Piscicultura	Oizom	Alto Paraná	wind_speed	Septiembre 2024	471	-0.0399	-0.0093	4.776	8.974
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	co	Est. seca (jul.-oct., pre-cambio CO)	4128	0.7153	0.7209	0.43	0.618
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	co	Resto del año (nov.-jun., pre-cambio CO)	10173	0.3359	0.4829	0.363	0.436
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	co	Todo (pre-cambio CO)	14301	0.5268	0.697	0.372	0.513
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	co	Post-cambio CO (2025-2026)	4485	0.3752	0.5595	461.963	569.185
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	co	Septiembre 2024	506	0.8285	0.8562	0.502	0.747
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no	Est. seca (jul.-oct.)	5589	-0.0949	-0.0604	8.331	15.039
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no	Resto del año (nov.-jun.)	13196	-0.2307	-0.1199	7.461	13.463
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no	Todo (2024-2026)	18785	-0.1181	-0.0196	7.707	13.986
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no	Septiembre 2024	506	-0.1026	-0.1976	10.092	16.218
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no2	Est. seca (jul.-oct.)	5589	-0.129	-0.0015	10.465	44.463
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no2	Resto del año (nov.-jun.)	13197	-0.1845	-0.1253	26.741	46.836
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no2	Todo (2024-2026)	18786	-0.2529	-0.1173	24.593	46.077
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	no2	Septiembre 2024	506	0.1986	0.2128	32.934	48.635
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	o3	Est. seca (jul.-oct.)	5589	0.176	0.2208	16.762	32.049
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	o3	Resto del año (nov.-jun.)	13197	-0.1375	-0.1481	15.654	29.538
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	o3	Todo (2024-2026)	18786	-0.0202	0.0755	15.996	30.163
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	o3	Septiembre 2024	506	0.3527	0.512	20.304	49.73
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	so2	Est. seca (jul.-oct.)	5589	-0.0224	0.1715	0.612	8.117
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	so2	Resto del año (nov.-jun.)	13196	-0.1885	-0.1475	7.36	11.955
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	so2	Todo (2024-2026)	18785	-0.2745	-0.0896	5.905	11.297
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	so2	Septiembre 2024	506	0.5893	0.596	4.854	10.701
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	temperature	Est. seca (jul.-oct.)	5589	0.2215	0.1798	20.393	27.911
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	temperature	Resto del año (nov.-jun.)	13197	0.0139	-0.0307	25.481	32.388
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	temperature	Todo (2024-2026)	18786	-0.0749	-0.0618	24.362	31.545
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	temperature	Septiembre 2024	506	0.4859	0.5067	21.565	29.452
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	relative_humidity	Est. seca (jul.-oct.)	5589	0.144	0.0021	82.616	91.594
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	relative_humidity	Resto del año (nov.-jun.)	13197	0.1134	0.1215	83.203	91.454
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	relative_humidity	Todo (2024-2026)	18786	0.1111	0.0301	83.006	91.493
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	relative_humidity	Septiembre 2024	506	-0.2756	-0.4247	78.672	88.613
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	pressure	Est. seca (jul.-oct.)	5589	-0.322	-0.2636	989.81	996.158
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	pressure	Resto del año (nov.-jun.)	13197	-0.1181	-0.1245	985.177	990.75
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	pressure	Todo (2024-2026)	18786	-0.0169	-0.0394	986.15	993.671
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	pressure	Septiembre 2024	506	-0.5567	-0.5021	986.232	992.656
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	wind_speed	Est. seca (jul.-oct.)	5589	-0.0565	0.0548	2.543	7.148
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	wind_speed	Resto del año (nov.-jun.)	12047	-0.347	-0.0365	3.535	13.188
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	wind_speed	Todo (2024-2026)	17636	-0.2944	-0.0305	3.26	9.906
+7	Itaipú Tati Yupi	Oizom	Alto Paraná	wind_speed	Septiembre 2024	506	0.0384	-0.0062	3.911	5.885
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	temperature	Est. seca (jul.-oct.)	2735	0.1594	0.1038	21.003	30.424
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	temperature	Resto del año (nov.-jun.)	2581	-0.0753	-0.0945	21.737	29.141
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	temperature	Todo (2024-2026)	5316	0.0401	0.014	21.298	29.768
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Est. seca (jul.-oct.)	2735	-0.1951	-0.1043	74.764	95.008
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Resto del año (nov.-jun.)	2581	0.0059	0.0277	82.177	96.191
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Todo (2024-2026)	5316	-0.114	-0.0597	78.995	95.586
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	pressure	Est. seca (jul.-oct.)	2735	-0.1916	-0.1788	1000.726	1008.666
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	pressure	Resto del año (nov.-jun.)	2581	0.0871	0.0409	1003.567	1012.932
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	pressure	Todo (2024-2026)	5316	-0.0587	-0.0831	1001.928	1011.45
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Est. seca (jul.-oct.)	2735	-0.2989	-0.3054	3.226	6.84
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Resto del año (nov.-jun.)	2581	-0.4746	-0.3546	2.399	7.168
+8	FIUNA (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Todo (2024-2026)	5316	-0.3761	-0.3215	2.898	6.989
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	temperature	Est. seca (jul.-oct.)	2533	0.1959	0.1394	22.31	30.872
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	temperature	Resto del año (nov.-jun.)	3924	-0.0673	-0.1313	24.09	32.445
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	temperature	Todo (2024-2026)	6457	0.0134	-0.0355	23.556	31.674
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Est. seca (jul.-oct.)	2533	-0.1738	-0.0926	70.756	90.976
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Resto del año (nov.-jun.)	3924	-0.02	0.0262	80.899	95.612
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Todo (2024-2026)	6457	-0.1113	-0.0447	76.268	94.301
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	pressure	Est. seca (jul.-oct.)	2533	-0.2103	-0.1834	1005.98	1013.678
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	pressure	Resto del año (nov.-jun.)	3924	-0.0309	-0.0333	1003.399	1011.728
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	pressure	Todo (2024-2026)	6457	-0.0726	-0.0784	1004.332	1012.777
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Est. seca (jul.-oct.)	2533	-0.1307	-0.1541	6.241	12.109
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Resto del año (nov.-jun.)	3924	-0.3666	-0.3015	3.15	9.041
+9	Costanera Norte (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Todo (2024-2026)	6457	-0.2132	-0.1904	4.448	10.411
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	co	Est. seca (jul.-oct.)	1954	0.4621	0.4512	215.378	485.344
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	co	Resto del año (nov.-jun.)	3734	0.4779	0.4004	237.06	646.538
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	co	Todo (2024-2026)	5688	0.4737	0.4149	229.622	589.204
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	no2	Est. seca (jul.-oct.)	1959	0.1751	0.3482	6.823	17.017
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	no2	Resto del año (nov.-jun.)	3738	0.3595	0.3267	6.426	17.699
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	no2	Todo (2024-2026)	5697	0.3005	0.3325	6.579	17.508
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	o3	Est. seca (jul.-oct.)	1954	-0.0733	-0.1042	28.703	47.814
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	o3	Resto del año (nov.-jun.)	3734	-0.3062	-0.2194	22.328	42.74
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	o3	Todo (2024-2026)	5688	-0.2303	-0.1885	24.713	44.928
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	so2	Est. seca (jul.-oct.)	1959	0.3588	0.4274	5.975	31.965
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	so2	Resto del año (nov.-jun.)	3738	0.4788	0.3753	2.362	44.047
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	so2	Todo (2024-2026)	5697	0.4353	0.3878	3.267	39.0
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	temperature	Est. seca (jul.-oct.)	1954	0.0302	0.026	21.128	29.987
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	temperature	Resto del año (nov.-jun.)	3734	-0.0182	-0.0254	23.383	32.129
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	temperature	Todo (2024-2026)	5688	0.0026	-0.0041	22.572	31.347
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Est. seca (jul.-oct.)	1954	-0.1513	-0.0948	73.782	95.387
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Resto del año (nov.-jun.)	3734	-0.0577	-0.0545	83.013	97.011
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	relative_humidity	Todo (2024-2026)	5688	-0.0838	-0.0602	79.965	96.606
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	pressure	Est. seca (jul.-oct.)	1954	-0.0792	-0.1083	1002.709	1010.786
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	pressure	Resto del año (nov.-jun.)	3734	0.0293	-0.0211	1002.185	1011.394
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	pressure	Todo (2024-2026)	5688	-0.0078	-0.0503	1002.376	1011.35
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Est. seca (jul.-oct.)	2341	-0.2346	-0.2129	4.881	12.775
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Resto del año (nov.-jun.)	4135	-0.354	-0.2537	2.382	8.706
+10	Parque Guasú (Kunak)	Kunak AirPro	Asunción/Central	wind_speed	Todo (2024-2026)	6476	-0.3079	-0.2389	3.246	10.511

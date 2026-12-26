@@ -477,11 +477,12 @@ def run_b1_e01_e10():
 
 def run_b2_2024_09():
     """
-    Consolida evaluación sep. 2024 frente a MADES delimitando explícitamente:
-    - ventana completa disponible en los CSV pareados (2024-09-01..22, con fechas
-      exactas inicio_utc y fin_utc por estación/región);
-    - subventana de referencia ARGENCON (2024-09-01..16, <= 2024-09-16 23:59Z)
-      para trazabilidad.
+    Consolida evaluación sep. 2024 frente a MADES en UTC real, aplicando la
+    restauración determinista de -5 h a las marcas observadas de los CSV ARGENCON
+    (verificada con max|diff|=0,000000 frente a raw/ - 4 h en Est. 2-7 y alineación
+    completa de los 122 registros en Est. 1) y emparejando con CHIMERE (ya en UTC):
+    - ventana completa pareada en UTC real (2024-09-01..22, con fechas exactas);
+    - subventana de referencia ARGENCON (2024-09-01..16, <= 2024-09-16 23:59Z).
     """
     st_dfs = {}
     rows_t5 = []
@@ -495,15 +496,20 @@ def run_b2_2024_09():
         tcol = [c for c in df.columns if "time" in c.lower() or "date" in c.lower()][0]
         ocol = [c for c in df.columns if "obs" in c.lower() or "mades" in c.lower()][0]
         mcol = [c for c in df.columns if "chim" in c.lower() or "mod" in c.lower()][0]
-        df["dt"] = pd.to_datetime(df[tcol], utc=True)
-        df = df.rename(columns={ocol: "obs", mcol: "mod"})[["dt", "obs", "mod"]].dropna().sort_values("dt")
-        st_dfs[sid] = df
-        ms = eval_metrics(df["mod"].to_numpy(), df["obs"].to_numpy())
+        dt_csv = pd.to_datetime(df[tcol], utc=True)
+        # Observado desplazado -5 h a UTC real; modelado permanece en su marca UTC real
+        obs_s = pd.Series(pd.to_numeric(df[ocol], errors="coerce").to_numpy(), index=dt_csv - pd.Timedelta(hours=5), name="obs")
+        mod_s = pd.Series(pd.to_numeric(df[mcol], errors="coerce").to_numpy(), index=dt_csv, name="mod")
+        obs_s = obs_s[~obs_s.index.duplicated(keep="first")]
+        mod_s = mod_s[~mod_s.index.duplicated(keep="first")]
+        df_al = pd.concat([obs_s, mod_s], axis=1, sort=True).dropna().sort_index().rename_axis("dt").reset_index()
+        st_dfs[sid] = df_al
+        ms = eval_metrics(df_al["mod"].to_numpy(), df_al["obs"].to_numpy())
         rows_t5.append({
             "ventana": "csv_completo_01_22",
             "ambito": f"MADES_estacion_{sid:02d}",
-            "inicio_utc": df["dt"].min().strftime("%Y-%m-%d %H:%M"),
-            "fin_utc": df["dt"].max().strftime("%Y-%m-%d %H:%M"),
+            "inicio_utc": df_al["dt"].min().strftime("%Y-%m-%d %H:%M"),
+            "fin_utc": df_al["dt"].max().strftime("%Y-%m-%d %H:%M"),
             **ms,
         })
 
@@ -535,10 +541,12 @@ def run_b2_2024_09():
 
     t5 = pd.DataFrame(rows_t5)
     t5.to_csv(TAB_DIR / "05_chimere_202409_mades_pm25.tsv", sep="\t", index=False)
-    print("Guardada tabla 05 (MADES 2024-09):", len(t5), "filas")
+    print("Guardada tabla 05 (MADES 2024-09, UTC corregido):", len(t5), "filas")
     print(t5.to_string(index=False))
 
 
 if __name__ == "__main__":
-    run_b1_e01_e10()
+    import sys
+    if "--only-202409" not in sys.argv:
+        run_b1_e01_e10()
     run_b2_2024_09()

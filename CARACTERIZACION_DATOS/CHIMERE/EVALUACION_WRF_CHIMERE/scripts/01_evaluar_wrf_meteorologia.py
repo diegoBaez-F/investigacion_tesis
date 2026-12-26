@@ -372,18 +372,58 @@ def run_2024_09():
     alpha_deg = float(np.rad2deg(np.arctan2(m["sinalpha"].iloc[0], m["cosalpha"].iloc[0])))
     print(f"Ángulo de rotación Lambert en Asunción (WMO 86218): {alpha_deg:.3f} deg | HGT={m['hgt_m'].iloc[0]:.1f} m")
 
-    # También revisar estaciones MADES 2..7 (diferencia dirección sin rotar vs rotada)
+    # También revisar estaciones MADES 2..7 alineando marcas observadas a UTC real (-5 h sobre CSV ARGENCON)
+    # y emparejando contra WRF 2024-09 completo (rotado a coordenadas geográficas, sin pérdida en brechas).
+    mades_coords = {
+        "station_02": (-25.272770, -57.611011),
+        "station_03": (-25.376899, -57.584752),
+        "station_04": (-25.333600, -57.513900),
+        "station_05": (-25.510050, -54.632652),
+        "station_06": (-25.442667, -54.628304),
+        "station_07": (-25.367102, -54.579906),
+    }
+    wrf_mades = {k: [] for k in mades_coords}
+    mades_ij = {}
+    for fp in files24:
+        with nc.Dataset(fp) as ds:
+            if not mades_ij:
+                xlat = ds.variables["XLAT"][0]
+                xlon = ds.variables["XLONG"][0]
+                for st_name, (slat, slon) in mades_coords.items():
+                    mades_ij[st_name] = np.unravel_index(np.argmin((xlat - slat) ** 2 + (xlon - slon) ** 2), xlat.shape)
+            for st_name, (siy, six) in mades_ij.items():
+                wrf_mades[st_name].extend(wrf_derived_point(ds, siy, six))
+
     for st_csv in sorted(VAL_MET_2024.glob("mades_wrf_wind_station_*_202409.csv")):
         st_name = st_csv.stem.replace("mades_wrf_wind_", "").replace("_202409", "")
         sdf = pd.read_csv(st_csv)
+        tcol_s = [c for c in sdf.columns if "time" in c.lower() or "date" in c.lower()][0]
         wsc = [c for c in sdf.columns if "obs" in c.lower() and ("speed" in c.lower() or "wspd" in c.lower())][0]
         wdc = [c for c in sdf.columns if "obs" in c.lower() and "dir" in c.lower()][0]
-        mwsc = [c for c in sdf.columns if ("wrf" in c.lower() or "mod" in c.lower()) and ("speed" in c.lower() or "wspd" in c.lower())][0]
-        mwdc = [c for c in sdf.columns if ("wrf" in c.lower() or "mod" in c.lower()) and "dir" in c.lower()][0]
-        ms = scalar_metrics(sdf[mwsc].to_numpy(dtype=np.float64), sdf[wsc].to_numpy(dtype=np.float64))
-        na, mdir = angular_mae(sdf[mwdc].to_numpy(dtype=np.float64), sdf[wdc].to_numpy(dtype=np.float64), sdf[wsc].to_numpy(dtype=np.float64))
-        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WSPD_ms", **ms})
-        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WDIR_ARGENCON_deg", "n": na, "bias": np.nan, "mae": mdir, "rmse": np.nan, "r": np.nan})
+        # Restauración determinista a UTC real: los CSV ARGENCON acumularon +5 h respecto de UTC real
+        # (+4 h en raw/ durante invierno 2024 + 1 h al re-localizar -03:00 como Etc/GMT+4).
+        obs_s = pd.DataFrame(
+            {
+                "obs_wspd": pd.to_numeric(sdf[wsc], errors="coerce").to_numpy(dtype=np.float64),
+                "obs_wdir": pd.to_numeric(sdf[wdc], errors="coerce").to_numpy(dtype=np.float64),
+            },
+            index=pd.to_datetime(sdf[tcol_s], utc=True) - pd.Timedelta(hours=5),
+        )
+        obs_s = obs_s[~obs_s.index.duplicated(keep="first")].sort_index()
+
+        w_st = pd.DataFrame(wrf_mades[st_name])
+        w_st["dt"] = pd.to_datetime(w_st["datetime_utc"], utc=True)
+        w_st = w_st.drop_duplicates(subset=["dt"]).sort_values("dt").set_index("dt")
+
+        joined = obs_s.join(w_st[["wspd_ms", "wdir_rot_deg"]], how="inner")
+        ms = scalar_metrics(joined["wspd_ms"].to_numpy(dtype=np.float64), joined["obs_wspd"].to_numpy(dtype=np.float64))
+        na, mdir = angular_mae(
+            joined["wdir_rot_deg"].to_numpy(dtype=np.float64),
+            joined["obs_wdir"].to_numpy(dtype=np.float64),
+            joined["obs_wspd"].to_numpy(dtype=np.float64),
+        )
+        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WSPD_ms_UTC_corregido", **ms})
+        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WDIR_rotada_UTC_corregido_deg", "n": na, "bias": np.nan, "mae": mdir, "rmse": np.nan, "r": np.nan})
 
     out24 = pd.DataFrame(res_rows)
     out24.to_csv(TAB_DIR / "02_wrf_meteo_202409_correcciones.tsv", sep="\t", index=False)
@@ -392,5 +432,7 @@ def run_2024_09():
 
 
 if __name__ == "__main__":
-    run_2019_2020()
+    import sys
+    if "--only-202409" not in sys.argv:
+        run_2019_2020()
     run_2024_09()

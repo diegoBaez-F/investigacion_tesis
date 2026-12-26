@@ -1,0 +1,4 @@
+anio	pares_numericos	pares_no_negativos	pares_positivos	inversiones_todos_n	inversiones_todos_pct	inversiones_no_neg_n	inversiones_no_neg_pct	inversiones_pos_n	inversiones_pos_pct	igualdades_pos_n	igualdades_cero_n	mediana_pm10_menos_pm25	mediana_cociente_pm25_pm10_pos	iqr_cociente_pm25_pm10_pos	spearman_pm25_pm10_pos	pearson_pm25_pm10_pos
+2021	7182	7042	7027	145	2.019	128	1.818	124	1.765	5	4	14.15	0.4943	0.2535	0.8876	0.9255
+2022	8283	7849	7822	405	4.89	236	3.007	227	2.902	7	4	18.2	0.3845	0.2817	0.7122	0.0122
+2023	8737	8275	8193	370	4.235	329	3.976	319	3.894	3	0	16.7	0.4214	0.291	0.8104	0.7192

@@ -204,12 +204,20 @@ def make_fig02():
     )
 
     # Panel C y D: Series horarias sep. 2024 reindexadas sobre malla continua (ruptura en brechas)
+    t5 = pd.read_csv(TAB_DIR / "05_chimere_202409_mades_pm25.tsv", sep="\t")
+    r_ac = t5[(t5["ventana"] == "csv_completo_01_22") & (t5["ambito"] == "Region_Asuncion_Central_1_4")].iloc[0]
+    r_ce = t5[(t5["ventana"] == "csv_completo_01_22") & (t5["ambito"] == "Region_CDE_Hernandarias_5_7")].iloc[0]
+    fmt3 = lambda v: f"{float(v):.3f}".replace(".", ",")
+
     ax_c = fig.add_subplot(gs[1, 0])
     ax_c.plot(s_ac["dt"], s_ac["obs"], color="#222222", lw=1.2, label="Obs. MADES (est. 1–4)")
     ax_c.plot(s_ac["dt"], s_ac["mod"], color="#d95f02", lw=1.2, label="CHIMERE (est. 1–4)")
     ax_c.set_ylabel("PM₂,₅ (µg m⁻³)")
     ax_c.yaxis.set_major_formatter(comma_fmt(0))
-    ax_c.set_title("(c) 01–22 sep. 2024 · Asunción/Central (n=408 h; r=0,408; ρ=0,647)", loc="left", fontweight="bold")
+    ax_c.set_title(
+        f"(c) 01–22 sep. 2024 · Asunción/Central (n={int(r_ac['n'])} h; r={fmt3(r_ac['r'])}; ρ={fmt3(r_ac['rho'])})",
+        loc="left", fontweight="bold",
+    )
     ax_c.xaxis.set_major_locator(mdates.DayLocator(interval=3))
     ax_c.xaxis.set_major_formatter(FuncFormatter(fecha_es_fmt))
     ax_c.grid(True, ls=":", alpha=0.4)
@@ -220,7 +228,10 @@ def make_fig02():
     ax_d.plot(s_ce["dt"], s_ce["mod"], color="#1b9e77", lw=1.2, label="CHIMERE (est. 5–7)")
     ax_d.set_ylabel("PM₂,₅ (µg m⁻³)")
     ax_d.yaxis.set_major_formatter(comma_fmt(0))
-    ax_d.set_title("(d) 01–22 sep. 2024 · CDE/Hernandarias (n=408 h; r=0,482; ρ=0,756)", loc="left", fontweight="bold")
+    ax_d.set_title(
+        f"(d) 01–22 sep. 2024 · CDE/Hernandarias (n={int(r_ce['n'])} h; r={fmt3(r_ce['r'])}; ρ={fmt3(r_ce['rho'])})",
+        loc="left", fontweight="bold",
+    )
     ax_d.xaxis.set_major_locator(mdates.DayLocator(interval=3))
     ax_d.xaxis.set_major_formatter(FuncFormatter(fecha_es_fmt))
     ax_d.grid(True, ls=":", alpha=0.4)
@@ -332,6 +343,10 @@ def make_fig03():
 
 
 if __name__ == "__main__":
-    make_fig01()
-    make_fig02()
-    make_fig03()
+    import sys
+    if "--only-fig02" in sys.argv:
+        make_fig02()
+    else:
+        make_fig01()
+        make_fig02()
+        make_fig03()

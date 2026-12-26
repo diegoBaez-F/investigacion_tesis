@@ -1,0 +1,70 @@
+periodo	filtro	est_a	est_b	nombre_a	nombre_b	tec_a	tec_b	categoria	dist_km	n_horas	spearman_nivel_h	pearson_nivel_h	spearman_anom_h	pearson_anom_h	n_dias	spearman_diario	pearson_diario
+2024_2025	todos	2	3	Costanera de Asunción	Villa Elisa	Oizom	Oizom	Asunción/Central -- Asunción/Central	11.88	13849	0.8515	0.8116	0.8366	0.8063	572	0.9147	0.9309
+2024_2025	todos	2	4	Costanera de Asunción	Campus UNA (hist.)	Oizom	Oizom	Asunción/Central -- Asunción/Central	11.88	10917	0.8283	0.7158	0.7716	0.6982	448	0.8468	0.8435
+2024_2025	todos	2	5	Costanera de Asunción	Itaipú Km 3,5 (CDE)	Oizom	Oizom	Inter-polo	300.34	13865	0.4896	0.3667	0.4374	0.3263	573	0.5619	0.5024
+2024_2025	todos	2	6	Costanera de Asunción	Itaipú Piscicultura	Oizom	Oizom	Inter-polo	300.3	13632	0.4305	0.2062	0.3773	0.1935	563	0.4971	0.3637
+2024_2025	todos	2	7	Costanera de Asunción	Itaipú Tati Yupi	Oizom	Oizom	Inter-polo	304.84	13768	0.3606	0.2851	0.3304	0.2709	568	0.4001	0.4448
+2024_2025	todos	3	4	Villa Elisa	Campus UNA (hist.)	Oizom	Oizom	Asunción/Central -- Asunción/Central	8.59	11995	0.839	0.7916	0.8071	0.7761	495	0.8875	0.8985
+2024_2025	todos	3	5	Villa Elisa	Itaipú Km 3,5 (CDE)	Oizom	Oizom	Inter-polo	296.78	14982	0.4799	0.4813	0.4495	0.4556	623	0.5437	0.646
+2024_2025	todos	3	6	Villa Elisa	Itaipú Piscicultura	Oizom	Oizom	Inter-polo	297.02	14749	0.3912	0.2724	0.369	0.2756	613	0.4588	0.4986
+2024_2025	todos	3	7	Villa Elisa	Itaipú Tati Yupi	Oizom	Oizom	Inter-polo	301.89	14885	0.3228	0.4071	0.3147	0.411	618	0.3585	0.6154
+2024_2025	todos	4	5	Campus UNA (hist.)	Itaipú Km 3,5 (CDE)	Oizom	Oizom	Inter-polo	290.02	12089	0.5294	0.4801	0.4769	0.4461	500	0.6258	0.617
+2024_2025	todos	4	6	Campus UNA (hist.)	Itaipú Piscicultura	Oizom	Oizom	Inter-polo	290.12	11857	0.4086	0.2763	0.3433	0.2706	490	0.4388	0.4583
+2024_2025	todos	4	7	Campus UNA (hist.)	Itaipú Tati Yupi	Oizom	Oizom	Inter-polo	294.85	11993	0.3337	0.3531	0.2993	0.3534	495	0.3505	0.5318
+2024_2025	todos	5	6	Itaipú Km 3,5 (CDE)	Itaipú Piscicultura	Oizom	Oizom	Alto Paraná -- Alto Paraná	7.51	17090	0.7962	0.632	0.7674	0.6324	712	0.8413	0.8488
+2024_2025	todos	5	7	Itaipú Km 3,5 (CDE)	Itaipú Tati Yupi	Oizom	Oizom	Alto Paraná -- Alto Paraná	16.75	17226	0.7584	0.6697	0.7369	0.6673	717	0.8189	0.8697
+2024_2025	todos	6	7	Itaipú Piscicultura	Itaipú Tati Yupi	Oizom	Oizom	Alto Paraná -- Alto Paraná	9.71	16993	0.8136	0.6321	0.7955	0.6255	707	0.849	0.8099
+2026	todos	1	2	Parque Guasú (ref.)	Costanera de Asunción	Thermo Fisher	Oizom	Asunción/Central -- Asunción/Central	6.54	4627	-0.0863	0.0643	0.0734	0.0692	191	-0.0025	0.1788
+2026	todos	1	3	Parque Guasú (ref.)	Villa Elisa	Thermo Fisher	Oizom	Asunción/Central -- Asunción/Central	13.02	7661	0.3282	0.059	0.3314	0.0575	318	0.5232	0.16
+2026	todos	1	5	Parque Guasú (ref.)	Itaipú Km 3,5 (CDE)	Thermo Fisher	Oizom	Inter-polo	293.98	1559	0.1133	0.0599	0.0917	0.0427	65	0.1579	0.1536
+2026	todos	1	6	Parque Guasú (ref.)	Itaipú Piscicultura	Thermo Fisher	Oizom	Inter-polo	293.9	1559	0.0835	0.0873	0.0484	0.0641	65	0.1584	0.153
+2026	todos	1	7	Parque Guasú (ref.)	Itaipú Tati Yupi	Thermo Fisher	Oizom	Inter-polo	298.41	1559	0.0982	0.0572	0.0566	0.03	65	0.1324	0.1145
+2026	todos	1	8	Parque Guasú (ref.)	FIUNA (Kunak)	Thermo Fisher	Kunak AirPro	Asunción/Central -- Asunción/Central	8.31	6223	0.3937	0.0593	0.3903	0.058	240	0.7027	0.1413
+2026	todos	1	9	Parque Guasú (ref.)	Costanera Norte (Kunak)	Thermo Fisher	Kunak AirPro	Asunción/Central -- Asunción/Central	7.72	5802	0.3689	0.0644	0.3526	0.0612	229	0.6597	0.1891
+2026	todos	1	10	Parque Guasú (ref.)	Parque Guasú (Kunak)	Thermo Fisher	Kunak AirPro	Asunción/Central -- Asunción/Central	0.07	6163	0.3444	0.0577	0.3385	0.0579	244	0.6444	0.1624
+2026	todos	2	3	Costanera de Asunción	Villa Elisa	Oizom	Oizom	Asunción/Central -- Asunción/Central	11.88	4681	0.294	0.4043	0.3215	0.3676	194	0.3498	0.498
+2026	todos	2	5	Costanera de Asunción	Itaipú Km 3,5 (CDE)	Oizom	Oizom	Inter-polo	300.34	1555	0.3522	0.2253	0.1675	0.1249	65	0.3869	0.3783
+2026	todos	2	6	Costanera de Asunción	Itaipú Piscicultura	Oizom	Oizom	Inter-polo	300.3	1555	0.2607	0.1537	0.0807	0.0652	65	0.2864	0.2702
+2026	todos	2	7	Costanera de Asunción	Itaipú Tati Yupi	Oizom	Oizom	Inter-polo	304.84	1555	0.2226	0.0923	0.0824	0.0162	65	0.256	0.1337
+2026	todos	2	8	Costanera de Asunción	FIUNA (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	11.87	3595	0.1595	0.3351	0.0747	0.2382	138	0.082	0.1836
+2026	todos	2	9	Costanera de Asunción	Costanera Norte (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	1.23	3085	0.1733	0.3669	0.0809	0.2661	115	0.0926	0.2181
+2026	todos	2	10	Costanera de Asunción	Parque Guasú (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	6.6	3385	0.3212	0.4957	0.164	0.313	129	0.3223	0.4526
+2026	todos	3	5	Villa Elisa	Itaipú Km 3,5 (CDE)	Oizom	Oizom	Inter-polo	296.78	1560	0.4699	0.252	0.3274	0.1568	65	0.4864	0.351
+2026	todos	3	6	Villa Elisa	Itaipú Piscicultura	Oizom	Oizom	Inter-polo	297.02	1560	0.3358	0.1832	0.1965	0.1177	65	0.332	0.2975
+2026	todos	3	7	Villa Elisa	Itaipú Tati Yupi	Oizom	Oizom	Inter-polo	301.89	1560	0.3308	0.167	0.2184	0.1075	65	0.339	0.2347
+2026	todos	3	8	Villa Elisa	FIUNA (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	8.57	6723	0.7948	0.6685	0.77	0.6372	262	0.8724	0.7901
+2026	todos	3	9	Villa Elisa	Costanera Norte (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	11.7	6302	0.7812	0.6311	0.7602	0.6034	251	0.8575	0.7572
+2026	todos	3	10	Villa Elisa	Parque Guasú (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	13.07	6354	0.7871	0.6778	0.7681	0.6545	253	0.8911	0.8071
+2026	todos	5	6	Itaipú Km 3,5 (CDE)	Itaipú Piscicultura	Oizom	Oizom	Alto Paraná -- Alto Paraná	7.51	1560	0.7783	0.7407	0.6733	0.7062	65	0.7285	0.8016
+2026	todos	5	7	Itaipú Km 3,5 (CDE)	Itaipú Tati Yupi	Oizom	Oizom	Alto Paraná -- Alto Paraná	16.75	1560	0.7035	0.469	0.5774	0.4169	65	0.595	0.552
+2026	todos	6	7	Itaipú Piscicultura	Itaipú Tati Yupi	Oizom	Oizom	Alto Paraná -- Alto Paraná	9.71	1560	0.832	0.6075	0.7714	0.5721	65	0.8626	0.7769
+2026	todos	8	9	FIUNA (Kunak)	Costanera Norte (Kunak)	Kunak AirPro	Kunak AirPro	Asunción/Central -- Asunción/Central	12.55	6175	0.9007	0.8136	0.8848	0.7969	239	0.9307	0.9019
+2026	todos	8	10	FIUNA (Kunak)	Parque Guasú (Kunak)	Kunak AirPro	Kunak AirPro	Asunción/Central -- Asunción/Central	8.31	6024	0.8801	0.8173	0.8575	0.801	235	0.8774	0.8529
+2026	todos	9	10	Costanera Norte (Kunak)	Parque Guasú (Kunak)	Kunak AirPro	Kunak AirPro	Asunción/Central -- Asunción/Central	7.79	5576	0.8929	0.8535	0.8791	0.8418	219	0.9093	0.8897
+2026	sin_fallas_cero_neg	1	2	Parque Guasú (ref.)	Costanera de Asunción	Thermo Fisher	Oizom	Asunción/Central -- Asunción/Central	6.54	1195	0.3129	0.2645	0.2929	0.2563	32	0.3981	0.5106
+2026	sin_fallas_cero_neg	1	3	Parque Guasú (ref.)	Villa Elisa	Thermo Fisher	Oizom	Asunción/Central -- Asunción/Central	13.02	5435	0.5074	0.3353	0.5086	0.3348	200	0.782	0.593
+2026	sin_fallas_cero_neg	1	5	Parque Guasú (ref.)	Itaipú Km 3,5 (CDE)	Thermo Fisher	Oizom	Inter-polo	293.98	583	0.2391	0.1364	0.1088	0.0851	21		
+2026	sin_fallas_cero_neg	1	6	Parque Guasú (ref.)	Itaipú Piscicultura	Thermo Fisher	Oizom	Inter-polo	293.9	583	0.2033	0.2053	0.1208	0.1564	21		
+2026	sin_fallas_cero_neg	1	7	Parque Guasú (ref.)	Itaipú Tati Yupi	Thermo Fisher	Oizom	Inter-polo	298.41	583	0.2315	0.1274	0.1304	0.0713	21		
+2026	sin_fallas_cero_neg	1	8	Parque Guasú (ref.)	FIUNA (Kunak)	Thermo Fisher	Kunak AirPro	Asunción/Central -- Asunción/Central	8.31	4882	0.4763	0.3126	0.465	0.3173	177	0.7173	0.5675
+2026	sin_fallas_cero_neg	1	9	Parque Guasú (ref.)	Costanera Norte (Kunak)	Thermo Fisher	Kunak AirPro	Asunción/Central -- Asunción/Central	7.72	4400	0.4396	0.3253	0.4204	0.3199	155	0.6775	0.6156
+2026	sin_fallas_cero_neg	1	10	Parque Guasú (ref.)	Parque Guasú (Kunak)	Thermo Fisher	Kunak AirPro	Asunción/Central -- Asunción/Central	0.07	4779	0.5251	0.3939	0.5092	0.3992	171	0.7978	0.6867
+2026	sin_fallas_cero_neg	2	3	Costanera de Asunción	Villa Elisa	Oizom	Oizom	Asunción/Central -- Asunción/Central	11.88	2514	0.769	0.5667	0.7117	0.5093	104	0.8294	0.8344
+2026	sin_fallas_cero_neg	2	5	Costanera de Asunción	Itaipú Km 3,5 (CDE)	Oizom	Oizom	Inter-polo	300.34	1479	0.4472	0.2391	0.2341	0.1277	62	0.484	0.4323
+2026	sin_fallas_cero_neg	2	6	Costanera de Asunción	Itaipú Piscicultura	Oizom	Oizom	Inter-polo	300.3	1479	0.358	0.1804	0.1628	0.086	62	0.4029	0.3688
+2026	sin_fallas_cero_neg	2	7	Costanera de Asunción	Itaipú Tati Yupi	Oizom	Oizom	Inter-polo	304.84	1479	0.3453	0.1488	0.1928	0.0632	62	0.406	0.314
+2026	sin_fallas_cero_neg	2	8	Costanera de Asunción	FIUNA (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	11.87	1445	0.7848	0.6672	0.6755	0.5945	48	0.8604	0.8445
+2026	sin_fallas_cero_neg	2	9	Costanera de Asunción	Costanera Norte (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	1.23	1446	0.7938	0.635	0.6851	0.5774	48	0.8333	0.8012
+2026	sin_fallas_cero_neg	2	10	Costanera de Asunción	Parque Guasú (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	6.6	1403	0.786	0.6445	0.6623	0.5461	48	0.8649	0.8514
+2026	sin_fallas_cero_neg	3	5	Villa Elisa	Itaipú Km 3,5 (CDE)	Oizom	Oizom	Inter-polo	296.78	1560	0.4699	0.252	0.3274	0.1568	65	0.4864	0.351
+2026	sin_fallas_cero_neg	3	6	Villa Elisa	Itaipú Piscicultura	Oizom	Oizom	Inter-polo	297.02	1560	0.3358	0.1832	0.1965	0.1177	65	0.332	0.2975
+2026	sin_fallas_cero_neg	3	7	Villa Elisa	Itaipú Tati Yupi	Oizom	Oizom	Inter-polo	301.89	1560	0.3308	0.167	0.2184	0.1075	65	0.339	0.2347
+2026	sin_fallas_cero_neg	3	8	Villa Elisa	FIUNA (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	8.57	6723	0.7948	0.6685	0.77	0.6372	262	0.8724	0.7901
+2026	sin_fallas_cero_neg	3	9	Villa Elisa	Costanera Norte (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	11.7	6302	0.7812	0.6311	0.7602	0.6034	251	0.8575	0.7572
+2026	sin_fallas_cero_neg	3	10	Villa Elisa	Parque Guasú (Kunak)	Oizom	Kunak AirPro	Asunción/Central -- Asunción/Central	13.07	6354	0.7871	0.6778	0.7681	0.6545	253	0.8911	0.8071
+2026	sin_fallas_cero_neg	5	6	Itaipú Km 3,5 (CDE)	Itaipú Piscicultura	Oizom	Oizom	Alto Paraná -- Alto Paraná	7.51	1560	0.7783	0.7407	0.6733	0.7062	65	0.7285	0.8016
+2026	sin_fallas_cero_neg	5	7	Itaipú Km 3,5 (CDE)	Itaipú Tati Yupi	Oizom	Oizom	Alto Paraná -- Alto Paraná	16.75	1560	0.7035	0.469	0.5774	0.4169	65	0.595	0.552
+2026	sin_fallas_cero_neg	6	7	Itaipú Piscicultura	Itaipú Tati Yupi	Oizom	Oizom	Alto Paraná -- Alto Paraná	9.71	1560	0.832	0.6075	0.7714	0.5721	65	0.8626	0.7769
+2026	sin_fallas_cero_neg	8	9	FIUNA (Kunak)	Costanera Norte (Kunak)	Kunak AirPro	Kunak AirPro	Asunción/Central -- Asunción/Central	12.55	6175	0.9007	0.8136	0.8848	0.7969	239	0.9307	0.9019
+2026	sin_fallas_cero_neg	8	10	FIUNA (Kunak)	Parque Guasú (Kunak)	Kunak AirPro	Kunak AirPro	Asunción/Central -- Asunción/Central	8.31	6024	0.8801	0.8173	0.8575	0.801	235	0.8774	0.8529
+2026	sin_fallas_cero_neg	9	10	Costanera Norte (Kunak)	Parque Guasú (Kunak)	Kunak AirPro	Kunak AirPro	Asunción/Central -- Asunción/Central	7.79	5576	0.8929	0.8535	0.8791	0.8418	219	0.9093	0.8897
