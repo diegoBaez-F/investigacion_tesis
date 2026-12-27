@@ -1,0 +1,178 @@
+{
+  "sha256_configuracion": "d851795a61c62c78042acb66c896f5fe62e5e3a7d58ec54a02725df144cc3e12",
+  "limite_relativo": 0.1,
+  "n_alertas": 12,
+  "controles_h1": [
+    {
+      "division": "division_1",
+      "casos_de_validacion": 15360,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2019-10-28T23:00:00+00:00",
+      "inicio_de_validacion": "2019-10-29T00:00:00+00:00",
+      "fin_exclusivo": "2020-01-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    },
+    {
+      "division": "division_2",
+      "casos_de_validacion": 15801,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2019-12-31T23:00:00+00:00",
+      "inicio_de_validacion": "2020-01-01T00:00:00+00:00",
+      "fin_exclusivo": "2020-03-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    },
+    {
+      "division": "division_3",
+      "casos_de_validacion": 16088,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2020-02-29T23:00:00+00:00",
+      "inicio_de_validacion": "2020-03-01T00:00:00+00:00",
+      "fin_exclusivo": "2020-05-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    },
+    {
+      "division": "complementaria",
+      "casos_de_validacion": 14640,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2019-08-31T23:00:00+00:00",
+      "inicio_de_validacion": "2019-09-01T00:00:00+00:00",
+      "fin_exclusivo": "2019-11-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    }
+  ],
+  "sensibilidades_de_alertas": [
+    {
+      "division": "division_2",
+      "familia": "arboles_absolutos",
+      "nivel": "N1",
+      "retraso_h": 0,
+      "p99_del_error_absoluto_de_persistencia": 17.220199166666664,
+      "n_sin_cola_superior": 14256,
+      "reduccion_mae_sin_cola_superior": 0.11034662741432999,
+      "n_con_ultima_hora": 14400,
+      "reduccion_mae_con_ultima_hora": 0.12017532018006893
+    },
+    {
+      "division": "division_2",
+      "familia": "arboles_absolutos",
+      "nivel": "N2",
+      "retraso_h": 0,
+      "p99_del_error_absoluto_de_persistencia": 17.220199166666664,
+      "n_sin_cola_superior": 14256,
+      "reduccion_mae_sin_cola_superior": 0.12300839586222967,
+      "n_con_ultima_hora": 14400,
+      "reduccion_mae_con_ultima_hora": 0.1324764736786863
+    },
+    {
+      "division": "division_2",
+      "familia": "arboles_absolutos",
+      "nivel": "N3",
+      "retraso_h": 3,
+      "p99_del_error_absoluto_de_persistencia": 17.220199166666664,
+      "n_sin_cola_superior": 14256,
+      "reduccion_mae_sin_cola_superior": 0.11956196839445088,
+      "n_con_ultima_hora": 14400,
+      "reduccion_mae_con_ultima_hora": 0.12997394639621918
+    },
+    {
+      "division": "division_2",
+      "familia": "arboles_absolutos",
+      "nivel": "N3",
+      "retraso_h": 6,
+      "p99_del_error_absoluto_de_persistencia": 17.220199166666664,
+      "n_sin_cola_superior": 14256,
+      "reduccion_mae_sin_cola_superior": 0.12097822931345403,
+      "n_con_ultima_hora": 14400,
+      "reduccion_mae_con_ultima_hora": 0.1309392499258739
+    },
+    {
+      "division": "division_2",
+      "familia": "arboles_absolutos",
+      "nivel": "N4",
+      "retraso_h": 3,
+      "p99_del_error_absoluto_de_persistencia": 17.220199166666664,
+      "n_sin_cola_superior": 14256,
+      "reduccion_mae_sin_cola_superior": 0.1231216986396454,
+      "n_con_ultima_hora": 14400,
+      "reduccion_mae_con_ultima_hora": 0.13288726111652738
+    },
+    {
+      "division": "division_2",
+      "familia": "arboles_absolutos",
+      "nivel": "N4",
+      "retraso_h": 6,
+      "p99_del_error_absoluto_de_persistencia": 17.220199166666664,
+      "n_sin_cola_superior": 14256,
+      "reduccion_mae_sin_cola_superior": 0.11171400852900137,
+      "n_con_ultima_hora": 14400,
+      "reduccion_mae_con_ultima_hora": 0.12246123996486091
+    },
+    {
+      "division": "division_3",
+      "familia": "arboles_absolutos",
+      "nivel": "N1",
+      "retraso_h": 0,
+      "p99_del_error_absoluto_de_persistencia": 28.22341916666665,
+      "n_sin_cola_superior": 15911,
+      "reduccion_mae_sin_cola_superior": 0.10222218867055555,
+      "n_con_ultima_hora": 16057,
+      "reduccion_mae_con_ultima_hora": 0.11242860131454002
+    },
+    {
+      "division": "division_3",
+      "familia": "arboles_absolutos",
+      "nivel": "N2",
+      "retraso_h": 0,
+      "p99_del_error_absoluto_de_persistencia": 28.22341916666665,
+      "n_sin_cola_superior": 15911,
+      "reduccion_mae_sin_cola_superior": 0.11282120315689115,
+      "n_con_ultima_hora": 16057,
+      "reduccion_mae_con_ultima_hora": 0.12508351832463793
+    },
+    {
+      "division": "division_3",
+      "familia": "arboles_absolutos",
+      "nivel": "N3",
+      "retraso_h": 3,
+      "p99_del_error_absoluto_de_persistencia": 28.22341916666665,
+      "n_sin_cola_superior": 15911,
+      "reduccion_mae_sin_cola_superior": 0.11334138683009465,
+      "n_con_ultima_hora": 16057,
+      "reduccion_mae_con_ultima_hora": 0.12565357411758726
+    },
+    {
+      "division": "division_3",
+      "familia": "arboles_absolutos",
+      "nivel": "N3",
+      "retraso_h": 6,
+      "p99_del_error_absoluto_de_persistencia": 28.22341916666665,
+      "n_sin_cola_superior": 15911,
+      "reduccion_mae_sin_cola_superior": 0.11292273396671737,
+      "n_con_ultima_hora": 16057,
+      "reduccion_mae_con_ultima_hora": 0.1252018302783463
+    },
+    {
+      "division": "division_3",
+      "familia": "arboles_absolutos",
+      "nivel": "N4",
+      "retraso_h": 3,
+      "p99_del_error_absoluto_de_persistencia": 28.22341916666665,
+      "n_sin_cola_superior": 15911,
+      "reduccion_mae_sin_cola_superior": 0.09893068963093765,
+      "n_con_ultima_hora": 16057,
+      "reduccion_mae_con_ultima_hora": 0.11458086396940759
+    },
+    {
+      "division": "division_3",
+      "familia": "arboles_absolutos",
+      "nivel": "N4",
+      "retraso_h": 6,
+      "p99_del_error_absoluto_de_persistencia": 28.22341916666665,
+      "n_sin_cola_superior": 15911,
+      "reduccion_mae_sin_cola_superior": 0.11501467540268007,
+      "n_con_ultima_hora": 16057,
+      "reduccion_mae_con_ultima_hora": 0.1282393968043084
+    }
+  ],
+  "resultado_controles_temporales": "sin entradas posteriores al corte en los controles ejecutados"
+}

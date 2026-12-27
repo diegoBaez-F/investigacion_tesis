@@ -1,0 +1,16 @@
+{
+  "origenes_perturbados": [
+    "2019-04-03T12:00Z",
+    "2019-09-01T00:00Z",
+    "2019-10-29T00:00Z",
+    "2020-01-01T04:00Z",
+    "2020-03-01T00:00Z",
+    "2020-04-29T12:00Z"
+  ],
+  "comparaciones_niveles_con_n1_aparte": 72,
+  "casos_sinteticos_exclusion_por_minuto": 2,
+  "registros_fiuna": 96423,
+  "ultima_hora_entrada_nominal": "2020-04-30T23:00:00+00:00",
+  "verificacion": "correcta",
+  "sha256_configuracion": "d851795a61c62c78042acb66c896f5fe62e5e3a7d58ec54a02725df144cc3e12"
+}
