@@ -30,6 +30,25 @@ class Case:
     refs: dict[str, np.ndarray]
 
 
+FAMILIES = ("cresta", "arboles", "arboles_absolutos")
+
+
+def family_criterion(config, family):
+    return next(spec for spec in config["criterios"].values() if family in spec["familias"])
+
+
+def schedule_error(errors, metric):
+    return np.sqrt(np.square(errors).mean()) if metric == "rmse" else np.abs(errors).mean()
+
+
+def mean_profile(pm, train, block_key):
+    trained = pm.loc[train]
+    seasonal = trained.set_axis(block_key(trained.index)).groupby(level=[0, 1]).mean()
+    fallback = trained.groupby(trained.index.hour).mean()
+    full = seasonal.reindex(block_key(pm.index)).set_axis(pm.index)
+    return full.fillna(fallback.reindex(pm.index.hour).set_axis(pm.index))
+
+
 class Development:
     def __init__(self, repo, directory, config, digest):
         self.var, _, self.ref, self.episodes = import_diagnostico(repo)
@@ -51,8 +70,13 @@ class Development:
             count = np.isfinite(self.history[w][:, :w]).sum(axis=1).reshape(len(self.grid), 11)
             assert np.array_equal(self.coverage[w], count >= w * config["cobertura_minima_historia"])
         self.last = self.pm.ffill().shift(1).to_numpy()
-        self.profiles = {fold: self.ref.cycle_profile(self.pm, self.grid < self.dates(fold)[0])[1]
-                         for fold in config["divisiones"]}
+        self.profiles = {}
+        for fold in config["divisiones"]:
+            train = self.grid < self.dates(fold)[0]
+            self.profiles[fold] = {
+                "ciclo_media": mean_profile(self.pm, train, self.ref.block_key),
+                "ciclo_mediana": pd.DataFrame(self.ref.cycle_profile(self.pm, train)[1], index=self.grid),
+            }
 
     def dates(self, fold):
         return tuple(pd.Timestamp(date, tz="UTC") for date in self.config["divisiones"][fold])
@@ -75,14 +99,15 @@ class Development:
         finish = date + self.var.HOUR
         y = self.pm.shift(1-h).to_numpy()
         day = self.pm.shift(25-h).to_numpy()
-        cyc = pd.DataFrame(self.profiles[fold]).shift(1-h).to_numpy()
+        cycles = {name: profile.shift(1-h).to_numpy() for name,profile in self.profiles[fold].items()}
         train = {w: np.flatnonzero((finish < cutoff)[:, None] & np.isfinite(y) & self.coverage[w])
                  for w in self.windows}
         eval_mask = (self.grid >= cutoff)[:, None] & (finish <= end)[:, None] & np.isfinite(y)
         for w in self.windows:
             eval_mask &= self.coverage[w]
         eval_mask &= np.isfinite(self.last)
-        common_mask = eval_mask & np.isfinite(day) & np.isfinite(cyc)
+        assert np.array_equal(np.isfinite(cycles["ciclo_media"]), np.isfinite(cycles["ciclo_mediana"]))
+        common_mask = eval_mask & np.isfinite(day) & np.isfinite(cycles["ciclo_media"])
         eval_ids = np.flatnonzero(eval_mask)
         assert (self.grid[eval_ids//11] >= cutoff).all() and (date[eval_ids//11] < self.var.STOP).all()
         assert (finish[eval_ids//11] <= end).all()
@@ -91,7 +116,7 @@ class Development:
         assert len(eval_ids) and common_mask.any()
         return Case(train, eval_ids, common_mask.ravel()[eval_ids], y.ravel(),
                     {"persistencia": self.last.ravel()[eval_ids], "dia_anterior": day.ravel()[eval_ids],
-                     "ciclo_horario": cyc.ravel()[eval_ids]})
+                     **{name: values.ravel()[eval_ids] for name,values in cycles.items()}})
 
 
 def imputation(x_train, x_eval):
@@ -110,18 +135,19 @@ def standardize(a, b):
     return (a-mu)/scale, (b-mu)/scale
 
 
-def tree_params(config):
+def tree_params(config, family):
     spec = config["arboles"]
     params = {k: v for k, v in spec.items() if k not in ("biblioteca", "max_arboles")}
     seed = config["semillas"]["arboles"]
-    params.update(objective="regression_l2", metric="l1", verbosity=-1, seed=seed,
+    criterion = family_criterion(config, family)
+    params.update(objective=criterion["objetivo"], metric=criterion["error"], verbosity=-1, seed=seed,
                   data_random_seed=seed, feature_fraction_seed=seed, bagging_seed=seed,
                   extra_seed=seed, feature_pre_filter=False)
     return params
 
 
-def train_booster(x, y, config, rounds, valid=None):
-    params = tree_params(config)
+def train_booster(x, y, config, family, rounds, valid=None):
+    params = tree_params(config, family)
     training = lgb.Dataset(x, label=y)
     log = {}
     kwargs = {}
@@ -129,7 +155,10 @@ def train_booster(x, y, config, rounds, valid=None):
         kwargs = {"valid_sets": [lgb.Dataset(valid[0], label=valid[1], reference=training)],
                   "valid_names": ["evaluacion"], "callbacks": [lgb.record_evaluation(log)]}
     booster = lgb.train(params, training, num_boost_round=rounds, **kwargs)
-    return booster, np.asarray(log.get("evaluacion", {}).get("l1", []), dtype=float)
+    expected = "rmse" if params["metric"] == "rmse" else "l1"
+    if valid is not None and expected not in log["evaluacion"]:
+        raise ValueError(f"La curva de {family} no contiene {expected}")
+    return booster, np.asarray(log.get("evaluacion", {}).get(expected, []), dtype=float)
 
 
 def tree_structure(booster, rounds, config):
@@ -173,19 +202,20 @@ def tune_job(repo, temp, config, digest, fold, h, level, w):
     x, z, excluded = imputation(data.matrix(w, level, delay, ids), data.matrix(w, level, delay, val))
     y, target = case.y[ids], case.y[val]
     a, b = standardize(x, z)
-    curve_ridge = []
+    curves = {"cresta": []}
     for alpha in grid_alpha(config):
         model = Ridge(alpha=len(y)*alpha, solver="cholesky").fit(a, y)
-        curve_ridge.append(np.abs(model.predict(b)-target).mean())
+        curves["cresta"].append(schedule_error(model.predict(b)-target, "rmse"))
     rounds = config["arboles"]["max_arboles"]
-    booster, curve = train_booster(x, y, config, rounds, (z, target))
-    if len(curve) < rounds:
-        assert len(curve) and booster.current_iteration() == len(curve)
-        curve = np.pad(curve, (0, rounds-len(curve)), mode="edge")
-    model_file = temp / "curvas" / f"{fold}_{h}_{level}_{w}.txt"
-    booster.save_model(str(model_file))
+    for family in ("arboles", "arboles_absolutos"):
+        booster, curve = train_booster(x, y, config, family, rounds, (z, target))
+        if len(curve) < rounds:
+            assert len(curve) and booster.current_iteration() == len(curve)
+            curve = np.pad(curve, (0, rounds-len(curve)), mode="edge")
+        curves[family] = curve
+        booster.save_model(str(temp/"curvas"/f"{fold}_{h}_{level}_{w}_{family}.txt"))
     print(f"Selección · {fold}, {h} h, {level}, {w} h", flush=True)
-    return (fold, h, level, w, np.asarray(curve_ridge), curve, len(y), len(target), excluded)
+    return fold, h, level, w, curves, len(target)
 
 
 def choose(rows, config):
@@ -194,19 +224,19 @@ def choose(rows, config):
     for (h, level), group in itertools.groupby(sorted(rows, key=lambda r: (r[1],r[2],r[3],r[0])),
                                                key=lambda r: (r[1],r[2])):
         items = list(group)
-        for fam, idx in (("cresta", 4), ("arboles", 5)):
+        for fam in FAMILIES:
             possibilities = []
             for w, subset in itertools.groupby(items, key=lambda r: r[3]):
                 selected = list(subset)
                 assert len(selected) == 3
-                avg = np.mean([r[idx] for r in selected], axis=0)
+                avg = np.mean([r[4][fam] for r in selected], axis=0)
                 j = (len(avg)-1-np.argmin(avg[::-1])) if fam == "cresta" else np.argmin(avg)
                 possibilities.append((float(avg[j]), w, int(j), selected))
             loss, w, j, candidates = min(possibilities, key=lambda p: (p[0],p[1]))
             value = float(grid_alpha(config)[j]) if fam == "cresta" else j+1
             result[(h,level,fam)] = (w, value)
-            detail.append((h, level, fam, w, value, loss, *[float(row[idx][j]) for row in candidates],
-                           *[row[7] for row in candidates]))
+            detail.append((h, level, fam, family_criterion(config,fam)["error"], w, value, loss,
+                           *[float(row[4][fam][j]) for row in candidates], *[row[5] for row in candidates]))
     return result, detail
 
 
@@ -216,7 +246,7 @@ def predict_job(repo, temp, config, digest, fold, h, level, delay, selection):
     eval_ids = case.eval
     scores = {}
     support = []
-    for family in ("cresta", "arboles"):
+    for family in FAMILIES:
         window, param = selection[(h,level,family)]
         ids = case.train[window]
         x, test, excluded = imputation(data.matrix(window,level,delay,ids),
@@ -228,9 +258,9 @@ def predict_job(repo, temp, config, digest, fold, h, level, delay, selection):
             structure = ("NA",)*3
         else:
             if fold != "complementaria" and delay != 6:
-                booster = lgb.Booster(model_file=str(temp/"curvas"/f"{fold}_{h}_{level}_{window}.txt"))
+                booster = lgb.Booster(model_file=str(temp/"curvas"/f"{fold}_{h}_{level}_{window}_{family}.txt"))
             else:
-                booster, _ = train_booster(x,y,config,int(param))
+                booster, _ = train_booster(x,y,config,family,int(param))
             structure = tree_structure(booster,int(param),config)
             score = booster.predict(test,num_iteration=int(param),num_threads=2)
         assert len(score) == len(eval_ids) and np.isfinite(score).all()
@@ -259,7 +289,7 @@ def main():
     with Parallel(n_jobs=args.procesos, verbose=5) as pool:
         rows = pool(delayed(tune_job)(*common_args,*key) for key in keys)
         selection, detail = choose(rows,config)
-        pd.DataFrame(detail, columns="horizonte nivel familia ventana_h parametro mae_promedio mae_v1 mae_v2 mae_v3 n_v1 n_v2 n_v3".split()
+        pd.DataFrame(detail, columns="horizonte nivel familia metrica ventana_h parametro error_promedio error_v1 error_v2 error_v3 n_v1 n_v2 n_v3".split()
                      ).to_csv(args.salida/"seleccion.tsv",sep="\t",index=False,float_format="%.9g")
         targets = [(fold,h,level,lag) for fold,h,level in itertools.product(
             config["divisiones"],config["horizontes_h"],config["niveles"])

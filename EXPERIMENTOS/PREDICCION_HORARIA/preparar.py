@@ -25,8 +25,8 @@ def import_diagnostico(repo):
 def config_guard(config_path):
     data = config_path.read_bytes()
     digest = hashlib.sha256(data).hexdigest()
-    if digest != "92f7715f7f2537aefca004773e31b7a7ec54e85a87a5dba4cb0e02de853aad13":
-        raise ValueError("La configuración no coincide con el commit previo al ajuste a87ac9f")
+    if digest != "d851795a61c62c78042acb66c896f5fe62e5e3a7d58ec54a02725df144cc3e12":
+        raise ValueError("La configuración no coincide con el registro previo al ajuste de la corrida 2")
     return json.loads(data), digest
 
 

@@ -9,14 +9,13 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from ajustar import Development
+from ajustar import Development, FAMILIES, family_criterion, schedule_error
 from preparar import config_guard
 
 GROUPS = ("once", "desde_2019", "cerrito")
-FAMILIES = ("cresta", "arboles")
 PANELS = ("tres_referencias", "modelos_y_persistencia")
 REFERENCES = (("referencia", "persistencia", 0), ("referencia", "dia_anterior", 0),
-              ("referencia", "ciclo_horario", 0))
+              ("referencia", "ciclo_media", 0), ("referencia", "ciclo_mediana", 0))
 
 
 def model_keys(config):
@@ -158,40 +157,71 @@ def block_weights(config, durations):
 
 
 def contrast(chunks, key, base, h, group, season, scope, phase, state, weights, config):
+    metric = family_criterion(config, key[0])["error"]
     means,numbers = {},{}
-    boot_sum,boot_count = 0.,0.
-    total,n = 0.,0
+    boot_a,boot_b,boot_count = 0.,0.,0.
+    total_a,total_b,n = 0.,0.,0
     for fold,rec in chunks:
         use = subset(rec,group,"tres_referencias",season,scope,phase)
         use &= np.isfinite(rec["err"][key]) & np.isfinite(rec["err"][base])
-        dif = np.abs(rec["err"][key][use])-np.abs(rec["err"][base][use])
+        new,old = rec["err"][key][use],rec["err"][base][use]
+        loss_a,loss_b = (np.square(new),np.square(old)) if metric=="rmse" else (np.abs(new),np.abs(old))
         days = rec["days"][use]
         count = np.bincount(days,minlength=rec["n_days"])
-        daily = np.bincount(days,weights=dif,minlength=rec["n_days"])
-        numbers[fold],means[fold] = len(dif),dif.mean() if len(dif) else np.nan
-        if len(dif):
-            boot_sum += weights[fold]@daily
+        numbers[fold],means[fold] = len(new), (
+            schedule_error(new,metric)-schedule_error(old,metric) if len(new) else np.nan
+        )
+        if len(new):
+            daily_a = np.bincount(days,weights=loss_a,minlength=rec["n_days"])
+            daily_b = np.bincount(days,weights=loss_b,minlength=rec["n_days"])
+            boot_a += weights[fold]@daily_a
+            boot_b += weights[fold]@daily_b
             boot_count += weights[fold]@count
-            total += dif.sum()
-            n += len(dif)
+            total_a += loss_a.sum()
+            total_b += loss_b.sum()
+            n += len(new)
+    observed,low,high = np.nan,np.nan,np.nan
     if n:
-        fraction = boot_sum[boot_count>0]/boot_count[boot_count>0]
+        valid = boot_count>0
+        draw_a,draw_b = boot_a[valid]/boot_count[valid],boot_b[valid]/boot_count[valid]
+        if metric=="rmse":
+            fraction = np.sqrt(draw_a)-np.sqrt(draw_b)
+            observed = np.sqrt(total_a/n)-np.sqrt(total_b/n)
+        else:
+            fraction = draw_a-draw_b
+            observed = (total_a-total_b)/n
         alpha = (1-config["remuestreo"]["nivel"])/2
-        low,high = np.quantile(fraction,[alpha,1-alpha]) if len(fraction) else (np.nan,np.nan)
-    else:
-        low,high = np.nan,np.nan
+        if len(fraction):
+            low,high = np.quantile(fraction,[alpha,1-alpha])
     rule = "no_aplica"
     if state == "tres_validaciones":
         rule = "no_evaluable" if not all(numbers.values()) else (
             "si" if all(v<0 for v in means.values()) and high<0 else "no")
     divs = ("division_1","division_2","division_3","complementaria")
-    return (state,h,group,season,scope,phase,*key,*base,n,total/n if n else np.nan,
+    return (state,h,group,season,scope,phase,metric,*key,*base,n,observed,
             low,high,rule,*[numbers.get(f,np.nan) for f in divs],*[means.get(f,np.nan) for f in divs])
 
 
-def sequences(fam):
-    zero = [((fam,"N1",0),("referencia","persistencia",0)),
-            ((fam,"N2",0),(fam,"N1",0))]
+def best_references(chunks,h,config):
+    choices,details = {},[]
+    for name,criterion in config["criterios"].items():
+        metric=criterion["error"]
+        options=(*REFERENCES[:2],("referencia","ciclo_"+criterion["ciclo"],0))
+        scores=[]
+        counts=[int(rec["common"].sum()) for _,rec in chunks]
+        assert min(counts)>0
+        for option in options:
+            values=[schedule_error(rec["err"][option][rec["common"]],metric) for _,rec in chunks]
+            scores.append((float(np.mean(values)),values,option))
+        choice=min(scores,key=lambda item:item[0])[2]
+        choices[name]=choice
+        details.extend((h,name,metric,option[1],avg,*values,*counts,option==choice)
+                       for avg,values,option in scores)
+    return choices,details
+
+
+def sequences(fam, reference):
+    zero = [((fam,"N1",0),reference),((fam,"N2",0),(fam,"N1",0))]
     lags = [pair for l in (3,6) for pair in (
         ((fam,"N3",l),(fam,"N2",0)),((fam,"N4",l),(fam,"N3",l)),((fam,"N4",l),(fam,"N2",0)))]
     return zero+lags
@@ -231,7 +261,7 @@ def main():
     args = p.parse_args()
     config,digest = config_guard(Path(__file__).with_name("configuracion.json"))
     data = Development(args.repo,args.temporal,config,digest)
-    table,event_table,criteria,alerts = [],[],[],[]
+    table,event_table,criteria,alerts,reference_table = [],[],[],[],[]
     info = {}
     for fold in config["divisiones"]:
         info[fold],rows = regions(data,fold)
@@ -243,6 +273,8 @@ def main():
         individual = [(fold,[(fold,record)]) for fold,record in cases.items()]
         combined = [*individual,("desarrollo_validado",others)]
         additional = individual[-1][1]
+        references,ref_rows = best_references(others,h,config)
+        reference_table.extend(ref_rows)
         weights = block_weights(config,{f:r["n_days"] for f,r in cases.items()})
         if h == 1:
             alerts = h1_audit(combined,config)
@@ -261,7 +293,8 @@ def main():
                     metrics(chunks,key,label,h,group,"tres_referencias",season,scope,phase,table)
         for state,chunks in (("tres_validaciones",others),("complementaria",additional)):
             for fam in FAMILIES:
-                for key,base in sequences(fam):
+                criterion_name = "complementario" if fam == "arboles_absolutos" else "principal"
+                for key,base in sequences(fam,references[criterion_name]):
                     for group in GROUPS:
                         criteria.append(contrast(chunks,key,base,h,group,"todas","todas","todas",state,weights,config))
                     if key[1]=="N4" and base[1]=="N2":
@@ -278,9 +311,11 @@ def main():
     write(args.salida,"eventos_evaluacion",event_table,
           "division evento inicio_utc fin_exclusivo_utc duracion_h tipo max_simultaneas_sobre_p90 max_episodios_simultaneos estaciones_con_episodio n_episodios estaciones_hora_episodio")
     write(args.salida,"ganancias",criteria,
-          "evaluacion horizonte grupo temporada tipo_evento fase familia nivel retraso_h familia_base nivel_base retraso_base_h n delta_mae ic95_inf ic95_sup cumple n_v1 n_v2 n_v3 n_complementaria delta_v1 delta_v2 delta_v3 delta_complementaria")
+          "evaluacion horizonte grupo temporada tipo_evento fase metrica familia nivel retraso_h familia_base nivel_base retraso_base_h n delta_error ic95_inf ic95_sup cumple n_v1 n_v2 n_v3 n_complementaria delta_v1 delta_v2 delta_v3 delta_complementaria")
     write(args.salida,"alertas_h1",alerts,
           "division familia nivel retraso_h n reduccion_mae n_ultima_hora reduccion_mae_ultima_hora activa_revision")
+    write(args.salida,"referencias_n1",reference_table,
+          "horizonte analisis metrica referencia error_promedio error_v1 error_v2 error_v3 n_v1 n_v2 n_v3 elegida")
     proof = json.loads((args.temporal/"control_temporal.json").read_text())
     (args.salida.parent/"CONTROL_TEMPORAL.json").write_text(json.dumps(proof,indent=2)+"\n")
 
