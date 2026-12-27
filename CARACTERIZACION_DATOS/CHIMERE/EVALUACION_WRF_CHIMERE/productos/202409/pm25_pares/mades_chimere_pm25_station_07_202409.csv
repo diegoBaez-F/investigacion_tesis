@@ -405,4 +405,3 @@ time_utc,station_code,station_name,variable,observed,modelled
 2024-09-22 03:00:00+00:00,7,Itaipú Tati Yupi,PM25,8.835833333333333,7.06775
 2024-09-22 04:00:00+00:00,7,Itaipú Tati Yupi,PM25,8.72,7.4458847
 2024-09-22 05:00:00+00:00,7,Itaipú Tati Yupi,PM25,8.703333333333333,7.359079
-2024-09-22 06:00:00+00:00,7,Itaipú Tati Yupi,PM25,8.468,6.605427

@@ -405,4 +405,3 @@ time_utc,station_code,station_name,variable,observed,modelled
 2024-09-22 03:00:00+00:00,6,Itaipú Piscicultura,PM25,11.956666666666665,7.085706
 2024-09-22 04:00:00+00:00,6,Itaipú Piscicultura,PM25,13.667499999999999,7.480711
 2024-09-22 05:00:00+00:00,6,Itaipú Piscicultura,PM25,13.487499999999999,7.529792
-2024-09-22 06:00:00+00:00,6,Itaipú Piscicultura,PM25,13.278,6.8584094

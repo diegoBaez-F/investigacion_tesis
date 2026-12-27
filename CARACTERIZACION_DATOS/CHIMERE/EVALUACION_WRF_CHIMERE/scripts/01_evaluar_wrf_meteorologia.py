@@ -320,7 +320,8 @@ def run_2019_2020():
     print(out_df.tail(3).to_string(index=False))
 
 
-def mades_wind_declared_utc(station_path):
+def mades_wind_declared_utc(station_path, minimum=6):
+    """Viento horario vectorial en UTC; `minimum` solo actúa sobre series subhorarias."""
     start = pd.Timestamp("2024-09-01 04:00Z")
     end = pd.Timestamp("2024-10-01 04:00Z")
     inputs = {}
@@ -337,7 +338,10 @@ def mades_wind_declared_utc(station_path):
     angle = np.deg2rad(native["wind_direction"])
     speed = native["wind_speed"] / 3.6
     vectors = pd.DataFrame({"u": -speed * np.sin(angle), "v": -speed * np.cos(angle)})
-    mean = vectors.resample("h").mean().dropna()
+    bins = vectors.resample("h")
+    mean = bins.mean().dropna()
+    if vectors.index.to_series().sort_values().diff().median() < pd.Timedelta(hours=1):
+        mean = mean[bins.size().reindex(mean.index) >= minimum]
     return pd.DataFrame({
         "obs_wspd": np.hypot(mean.u, mean.v),
         "obs_wdir": (np.rad2deg(np.arctan2(-mean.u, -mean.v)) + 360) % 360,

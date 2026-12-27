@@ -69,3 +69,17 @@ La propagación del error de posición y la permanencia de errores comunes a tod
 
 **No incluido por no poder comprobarse:** Stein et al. (2015) y Draxler y Hess (1997, 1998) no están en la biblioteca local. El editor (BAMS) y NOAA ARL rechazaron la descarga (HTTP 403). Se retiró la cita `stein2015borrador` y no se describe el esquema numérico propio de HYSPLIT ni el paso de tiempo o la interpolación. Si se incorporan los PDF a la biblioteca, conviene completar ese pasaje y la cita de la Metodología.
 
+## Cálculo de la trayectoria en HYSPLIT según Stein et al. (2015) (27 de diciembre de 2026)
+
+El PDF del artículo se incorporó a la biblioteca (`biblioteca_tesis/noaa_54765_DS1.pdf`). Queda sin efecto el apartado «No incluido por no poder comprobarse» de la sección anterior en lo que respecta a Stein. Se añade a §2.2.2 la ecuación `eq:hysplit_posicion` (2.25 en la compilación de §§2.1–2.6) y la entrada `stein2015borrador`.
+
+| Afirmación | Localizador (BAMS 96, 2059–2077) |
+|---|---|
+| Enfoque híbrido lagrangiano y euleriano | p. 2059. |
+| Nueva posición por el promedio de la velocidad en la posición inicial y en la primera estimación; las trayectorias consideran solo la advección | p. 2065, ec. (1). |
+| Componente turbulenta añadida después de la advección, a partir de la varianza de la velocidad y la escala de tiempo lagrangiana | p. 2065, ecs. (2)–(3). |
+| Una trayectoria no representa la mezcla turbulenta; el cálculo hacia atrás supone reversibilidad y se pierde si la trayectoria media toca el suelo | p. 2066. |
+| Preprocesadores que convierten los campos meteorológicos a un formato compatible | p. 2067. |
+
+La ecuación (1) de Stein se transcribe con `u` por `V` y `X` por `P_mean`, según la notación del capítulo. El artículo remite al suplemento y a Draxler y Hess (1998), no consultados, para otros detalles; no se describen el paso de tiempo ni la interpolación. Las opciones de movimiento vertical y el caso Camp Fire siguen citados con Li et al. (2020).
+

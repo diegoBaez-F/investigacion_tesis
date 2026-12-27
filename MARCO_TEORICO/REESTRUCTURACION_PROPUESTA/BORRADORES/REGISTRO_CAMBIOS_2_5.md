@@ -52,6 +52,6 @@ La siguiente es la §2.6, con diseño cronológico, comparadores, dependencia de
 
 ## Restitución de la ecuación de LSTM (27 de diciembre de 2026, por instrucción del autor)
 
-- La ecuación `eq:c5_lstm` y su explicación vuelven a §2.5.2 (ecuación 2.69 en la compilación de §§2.1–2.6 con la §2.2 ampliada). Se recupera el texto publicado en `5c01718` y se nombran las compuertas y los símbolos. Las demás condensaciones se mantienen.
+- La ecuación `eq:c5_lstm` y su explicación vuelven a §2.5.2 (ecuación 2.70 en la compilación de §§2.1–2.6 con la §2.2 ampliada). Se recupera el texto publicado en `5c01718` y se nombran las compuertas y los símbolos. Las demás condensaciones se mantienen.
 - La ficha de LSTM en [FICHAS_MODELOS.md](FICHAS_MODELOS.md) remite ahora al borrador para evitar duplicar la ecuación.
 - No se volvieron a cotejar las publicaciones originales de LSTM y GRU.

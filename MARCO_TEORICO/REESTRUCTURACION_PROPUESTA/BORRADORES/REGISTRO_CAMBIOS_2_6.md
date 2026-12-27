@@ -34,7 +34,7 @@ Las citas de `hastie2009c3`, `gneitingraftery2007`, `thorarinschuhen2018c7`, `sh
 
 ## Compilación
 
-XeLaTeX y Biber sobre las §§2.1–2.6, con la bibliografía y las figuras de la base y las figuras propias de `figuras/`: 56 páginas, §2.6 desde la p. 43, ecuaciones 2.77–2.82 (recompilado tras ampliar §2.2). Sin advertencias, referencias indefinidas ni desbordamientos en el registro final. Salida: [REVISION_CAPITULO_2.pdf](REVISION_CAPITULO_2.pdf). La numeración es la de la compilación aislada.
+XeLaTeX y Biber sobre las §§2.1–2.6, con la bibliografía y las figuras de la base y las figuras propias de `figuras/`: 56 páginas, §2.6 desde la p. 43, ecuaciones 2.78–2.83 (recompilado tras incorporar el cálculo de HYSPLIT en §2.2). Sin advertencias, referencias indefinidas ni desbordamientos en el registro final. Salida: [REVISION_CAPITULO_2.pdf](REVISION_CAPITULO_2.pdf). La numeración es la de la compilación aislada.
 
 ## Decisiones para el autor
 
