@@ -1,6 +1,6 @@
 # Borradores provisionales del capítulo 2 · §§2.1–2.6
 
-Registro del 27 de diciembre de 2026. Las seis secciones son **borradores provisionales**. No están incorporadas al manuscrito (base `3fd95028b3d006fac7286e9d51909afdd378312e`) y su texto, extensión y traslados a anexo siguen abiertos a revisión del autor.
+Registro del 27 de diciembre de 2026. Las seis secciones son **borradores provisionales**. Se incorporaron como **capítulo 2 provisional** en `tesis_maestria` (commit `7e62d0b`), con las claves bibliográficas sin el sufijo `borrador`. Su texto, extensión y traslados a anexo siguen abiertos a revisión del autor. La base anterior es `3fd95028b3d006fac7286e9d51909afdd378312e`.
 
 | Sección | Borrador | Registro de cambios |
 |---|---|---|

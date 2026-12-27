@@ -50,3 +50,22 @@ Las líneas se refieren a **capitulos/02_marco_teorico.tex** salvo indicación e
 La prueba aislada emplea el preámbulo y la bibliografía de la base, más [REFERENCIAS_2_2.bib](REFERENCIAS_2_2.bib). Las dos figuras propuestas son **fig_02_ciclo_capa_limite.pdf** y **fig_02_solapamiento_vertical.pdf**, ya preservadas. Las etiquetas de la sección y de la figura de solapamiento conservan su función para las remisiones desde procesos estocásticos e integración. Antes de una integración se revisará si remisiones a expresiones ampliadas, como el cierre de gradiente y el balance de caja, apuntan a la expresión abreviada o a la derivación completa. También se cotejarán las remisiones a los elementos cuyo destino queda abierto. Los números del borrador dependen de su futura composición.
 
 La compilación conjunta con la §2.1 ajustada produjo 19 páginas con bibliografía, 28 ecuaciones numeradas y 29 entradas bibliográficas. Se revisaron las citas, las figuras del ciclo diurno y del solapamiento vertical y la tabla de magnitudes. La última pasada no emitió avisos de referencias indefinidas ni desbordamientos. Esta prueba se hizo en una copia temporal. El manuscrito de origen conserva su SHA y su PDF coincide con la copia preservada.
+
+## Ampliación de retrotrayectorias (27 de diciembre de 2026, por instrucción del autor)
+
+El último párrafo de §2.2.2 se reemplaza por dos párrafos y la ecuación `eq:retrotrayectoria_integral` (2.24 en la compilación de §§2.1–2.6).
+
+| Afirmación | Fuente local leída y localizador |
+|---|---|
+| Forma integral de la retrotrayectoria | Seinfeld y Pandis (2016), §25.4, ecs. (25.39)–(25.41). |
+| Trayectorias frente a líneas de corriente | Holton (2004), §3.3. |
+| Marco lagrangiano, dispersión y deposición; opciones de movimiento vertical; sensibilidad en el caso Camp Fire | Li et al. (2020), introducción, tabla 1, §2.2.3 y §3.1.2. El resultado es sobre altura de pluma en simulaciones de dispersión, no sobre error de retrotrayectorias. |
+| Errores numéricos y meteorológicos; conjunto con campos desplazados | Mulena et al. (2024), §3.1.2. |
+| Convección no resuelta | Wallace y Hobbs (2006), §8.1.4. |
+| Función de contribución potencial de fuentes | Seinfeld y Pandis (2016), §26.4.1. |
+| Modo retrospectivo de partículas y relación fuente–receptor | Pisso et al. (2019), introducción. Entrada nueva `pisso2019flexpart`. |
+
+La propagación del error de posición y la permanencia de errores comunes a todos los miembros son inferencias propias.
+
+**No incluido por no poder comprobarse:** Stein et al. (2015) y Draxler y Hess (1997, 1998) no están en la biblioteca local. El editor (BAMS) y NOAA ARL rechazaron la descarga (HTTP 403). Se retiró la cita `stein2015borrador` y no se describe el esquema numérico propio de HYSPLIT ni el paso de tiempo o la interpolación. Si se incorporan los PDF a la biblioteca, conviene completar ese pasaje y la cita de la Metodología.
+
