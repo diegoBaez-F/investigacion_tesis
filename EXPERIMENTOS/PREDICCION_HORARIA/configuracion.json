@@ -1,0 +1,41 @@
+{
+  "protocolo": "tesis_maestria@9913e3d8617991cde59bf00e4d6d9d4f97427649",
+  "insumos_diagnostico": "investigacion_tesis@9dd65fd5d2f83ae2817e372d337a2f2c75cbb16d",
+  "inicio_utc": "2019-04-01T00:00:00Z",
+  "fin_exclusivo_utc": "2020-05-01T00:00:00Z",
+  "divisiones": {
+    "division_1": ["2019-10-29", "2020-01-01"],
+    "division_2": ["2020-01-01", "2020-03-01"],
+    "division_3": ["2020-03-01", "2020-05-01"],
+    "complementaria": ["2019-09-01", "2019-11-01"]
+  },
+  "horizontes_h": [1, 3, 6, 12, 24],
+  "niveles": ["N1", "N2", "N3", "N4"],
+  "ventanas_h": [24, 48],
+  "cobertura_minima_historia": 0.75,
+  "imputacion": "mediana_por_columna_del_entrenamiento",
+  "latencia_focos_h": [3, 6],
+  "latencia_seleccion_h": 3,
+  "objetivo_ajuste": "perdida_cuadratica",
+  "metrica_seleccion_y_criterio": "MAE",
+  "cresta": {"lambda_min": 0.01, "lambda_max": 100, "n_logaritmicos": 9},
+  "arboles": {
+    "biblioteca": "lightgbm",
+    "device_type": "cpu",
+    "max_depth": 4,
+    "num_leaves": 16,
+    "min_data_in_leaf": 200,
+    "min_sum_hessian_in_leaf": 200,
+    "learning_rate": 0.05,
+    "max_bin": 63,
+    "max_arboles": 2000,
+    "num_threads": 2,
+    "deterministic": true,
+    "force_col_wise": true
+  },
+  "semillas": {"arboles": 2833, "remuestreo": 9137, "control_futuro": 1905},
+  "remuestreo": {"longitud_dias": 7, "replicas": 2000, "nivel": 0.95},
+  "alerta_ganancia_relativa_h1": 0.10,
+  "episodios": {"percentil": 90, "duracion_min_h": 6, "regional_estaciones_simultaneas": 3, "disipacion_h": 6},
+  "temporada_quemas_meses": [7, 8, 9, 10]
+}

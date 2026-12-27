@@ -1,0 +1,2 @@
+92f7715f7f2537aefca004773e31b7a7ec54e85a87a5dba4cb0e02de853aad13  configuracion.json
+54875d06334b2d67f24c1f2dcd8076afbf4b3de08bda849e97548beae2a617cc  PROTOCOLO.md
