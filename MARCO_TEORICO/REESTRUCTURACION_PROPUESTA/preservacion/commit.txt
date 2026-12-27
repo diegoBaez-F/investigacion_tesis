@@ -1,0 +1,7 @@
+commit 3fd95028b3d006fac7286e9d51909afdd378312e
+Author:     Diego Ramon Baez <diego.baez@fiuna.edu.py>
+AuthorDate: Sat Dec 26 23:00:04 2026 -0300
+Commit:     Diego Ramon Baez <diego.baez@fiuna.edu.py>
+CommitDate: Sat Dec 26 23:00:04 2026 -0300
+
+    Consolida la variabilidad satelital de incendios y emisiones en §5.3.1

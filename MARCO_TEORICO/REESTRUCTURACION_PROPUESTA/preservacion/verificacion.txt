@@ -1,0 +1,33 @@
+2026-12-26T23:25:20-03:00
+## main...github/main
+3fd95028b3d006fac7286e9d51909afdd378312e
+ec260e33bcb1b7f361090684d7553c4cf4cce879
+3fd95028b3d006fac7286e9d51909afdd378312e
+
+preservacion/manuscrito_local_3fd9502.pdf
+Producer:        xdvipdfmx (20210609)
+Pages:           274
+File size:       10122357 bytes
+5aa25c09ea8493076de77c4dd46f0b1f985212c49a0a2b54ffbe52b21fc34a63  preservacion/manuscrito_local_3fd9502.pdf
+
+/tmp/tesis-restauracion-3fd9502.5NP8gx/tesis_3fd9502/main.pdf
+Producer:        xdvipdfmx (20210609)
+Pages:           274
+File size:       10122367 bytes
+1a7675d55e11de43f6ec6fa44593d1408cf36c8bca7503a406cbdd9a23b9a109  /tmp/tesis-restauracion-3fd9502.5NP8gx/tesis_3fd9502/main.pdf
+50b9130b3efab8506ca1a6664913b5df154ad199041fbfef6c4da57d2d03b992  /tmp/tesis-restauracion-3fd9502.5NP8gx/tesis_3fd9502/cap2_local.txt
+50b9130b3efab8506ca1a6664913b5df154ad199041fbfef6c4da57d2d03b992  /tmp/tesis-restauracion-3fd9502.5NP8gx/tesis_3fd9502/cap2_rest.txt
+7b3908e41453ef001a28ba54fb6ab991ffdaa8d6e34a9bb087ed85ff6168e5c9  ../AUDITORIA_ESTRUCTURAL.md
+
+
+Latexmk, John Collins, 20 November 2021. Version 4.76
+XeTeX 3.141592653-2.6-0.999993 (TeX Live 2022/dev/Debian)
+kpathsea version 6.3.4/dev
+biber version: 2.17
+
+Advertencias de referencia o cita en el registro final de XeLaTeX
+
+Render 42 ppp en grises, páginas PDF 7–165 (159 páginas), restauración y copia local idénticas
+c0cac0cc539d03e2202d8d848ba7520698a477e2683970374aadd9ed1bed2724  -
+
+Comprobación final: 123 entradas del TAR idénticas al árbol original, 16.608.144 bytes descomprimidos y PDF capturado idéntico a main.pdf. El TAR contiene el SHA del commit en el encabezado PAX.

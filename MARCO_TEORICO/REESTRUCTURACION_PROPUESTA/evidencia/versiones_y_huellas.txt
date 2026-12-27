@@ -1,0 +1,139 @@
+2026-12-26T23:25:19-03:00
+1c0097c605f545d2c155ec3124eb61640c5505c976faa437730f3dd34c27477c  /opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/config/namelist.input
+353b263dd04c2d75b2541f0a03a04a6d7c76299d2bae15cc5d5e6a02eec91dcd  /opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_FNL_FULL/namelist.input
+9733e75240654652d64292becba3925f6322bdfd7e426ede622e28caf331340e  /opt/apps/chimere/projects/paraguay_fire_2024/09_chimere_config/chimere.par.paraguay_fnl_cams_gfas_E10_2020
+a0c2e9eecb7497bba551bfeef4e0b069aad49702e5fe65d38e7d948094b5d8dd  /opt/apps/chimere/projects/paraguay_fire_2024/09_chimere_config/chimere.par.paraguay_fnl_cams_gfas
+fee6f6e413da7cf4c100e08480610013c4c9a8e255cf0b353aae6c4bcf163476  /opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0000
+a63634117fced22790a1b1db0a2461f2166be35be9896f0254504aea061315e4  /opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_FNL_FULL/rsl.out.0000
+e13ffec0f216a85ea14c2dbfa11b47ca54ca3223bb364f24723c1d50951e8e95  /opt/apps/chimere/projects/paraguay_fire_2024/02_logs/chimere/E10_2020/chimere_E10_2020030200_24h.log
+7f921ec078cef72dc9d7146c6c95f378061719fb3b1fb814d619e7fe18a1e9be  /opt/apps/chimere/projects/paraguay_fire_2024/02_logs/chimere/chimere_paraguay_2024091100_24h_nsconcs6_supervisor_20260609_061510.log
+e87b7c62f33437242c4eaf63fd6a5357ac891d91a7414bc4989ec2459e204c71  /opt/apps/chimere/src/chimere_v2023r3/src/meteo-prepwrf.F90
+e87b7c62f33437242c4eaf63fd6a5357ac891d91a7414bc4989ec2459e204c71  /opt/apps/chimere/src/chimere_v2023r3/build/meteo-prepwrf.F90
+463e5c0176235083f79a9ea53b7e37b2d327d97fdef802a271dab11455b5150f  /opt/apps/chimere/src/chimere_v2023r3/src/worker.F90
+ff2f9d3d0e35c044ee346182c0d7a29d3fbf98225ee93df0e3af1de517a6d528  /opt/apps/chimere/src/chimere_v2023r3/src/checkcfl.F90
+90548c7f019d691897ee27f01e40511b9d172b53b5d1ffeefdffdd0d1436a7ec  /opt/apps/chimere/src/chimere_v2023r3/src/transport.F90
+7e9afedd1980aaf0fc8eb6c2d8b2924aa557411f107e3d216dd42285140ff869  /opt/apps/chimere/src/chimere_v2023r3/src/finevmet.F90
+d46565c9f3e6a2c165d4c162c98e09b0628006607ba2591695d66616fcdbbd01  /opt/apps/chimere/src/chimere_v2023r3/src/kernel_fires.F90
+6d0aedfce8fff001206da90d2820cb3b9ce9a23e98a07cad3948a5b895b12513  /opt/apps/chimere/src/chimere_v2023r3/build/chimere.e
+
+/opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/wrfout_d01_2020-03-02_00:00:00
+	west_east = 219 ;
+	south_north = 199 ;
+	bottom_top = 44 ;
+	float ZNU(Time, bottom_top) ;
+	float ZNW(Time, bottom_top_stag) ;
+	float P(Time, bottom_top, south_north, west_east) ;
+	float PB(Time, bottom_top, south_north, west_east) ;
+	float P_HYD(Time, bottom_top, south_north, west_east) ;
+	float PSFC(Time, south_north, west_east) ;
+	float C1H(Time, bottom_top) ;
+	float C2H(Time, bottom_top) ;
+	float C1F(Time, bottom_top_stag) ;
+	float C2F(Time, bottom_top_stag) ;
+	float C3H(Time, bottom_top) ;
+	float C4H(Time, bottom_top) ;
+	float C3F(Time, bottom_top_stag) ;
+	float C4F(Time, bottom_top_stag) ;
+		:TITLE = " OUTPUT FROM WRF V4.3.3 MODEL" ;
+		:HYBRID_OPT = 2 ;
+
+/opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_FNL_FULL/wrfout_d01_2024-09-11_00:00:00
+	west_east = 219 ;
+	south_north = 199 ;
+	bottom_top = 44 ;
+	float ZNU(Time, bottom_top) ;
+	float ZNW(Time, bottom_top_stag) ;
+	float P(Time, bottom_top, south_north, west_east) ;
+	float PB(Time, bottom_top, south_north, west_east) ;
+	float P_HYD(Time, bottom_top, south_north, west_east) ;
+	float PSFC(Time, south_north, west_east) ;
+	float C1H(Time, bottom_top) ;
+	float C2H(Time, bottom_top) ;
+	float C1F(Time, bottom_top_stag) ;
+	float C2F(Time, bottom_top_stag) ;
+	float C3H(Time, bottom_top) ;
+	float C4H(Time, bottom_top) ;
+	float C3F(Time, bottom_top_stag) ;
+	float C4F(Time, bottom_top_stag) ;
+		:TITLE = " OUTPUT FROM WRF V4.3.3 MODEL" ;
+		:HYBRID_OPT = 2 ;
+
+/opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0000
+5:Configuring physics suite 'conus'
+7:         mp_physics:      8
+8:         cu_physics:      6
+9:      ra_lw_physics:      4
+10:      ra_sw_physics:      4
+11:     bl_pbl_physics:      2
+12:  sf_sfclay_physics:      2
+13: sf_surface_physics:      2
+15:  Domain # 1: dx =  9000.000 m
+16:WRF V4.3.3 MODEL
+17:No git found or not a git repository, git commit version not available.
+
+/opt/apps/chimere/projects/paraguay_fire_2024/06_wrf/WRF_FNL_FULL/rsl.out.0000
+5:Configuring physics suite 'conus'
+7:         mp_physics:      8
+8:         cu_physics:      6
+9:      ra_lw_physics:      4
+10:      ra_sw_physics:      4
+11:     bl_pbl_physics:      2
+12:  sf_sfclay_physics:      2
+13: sf_surface_physics:      2
+15:  Domain # 1: dx =  9000.000 m
+16:WRF V4.3.3 MODEL
+17:No git found or not a git repository, git commit version not available.
+
+/opt/apps/chimere/projects/paraguay_fire_2024/02_logs/chimere/E10_2020/chimere_E10_2020030200_24h.log
+3:Parameter file: /opt/apps/chimere/projects/paraguay_fire_2024/09_chimere_config/chimere.par.paraguay_fnl_cams_gfas_E10_2020
+51:   Chemistry data dir: /opt/apps/chimere/src/chimere_v2023r3/chemprep/inputdata.2101000210021.10
+116:Now in /opt/apps/chimere/src/chimere_v2023r3
+156:Now in the TMP simulation directory:
+189:./xios_server.exe 2 ./chimere.e 16 ./wrf 0
+258:Wed Sep  9 22:57:06 2026[1,2]<stdout>:    WRF and CHIMERE are using the same horizontal grid
+
+/opt/apps/chimere/projects/paraguay_fire_2024/02_logs/chimere/chimere_paraguay_2024091100_24h_nsconcs6_supervisor_20260609_061510.log
+3:Parameter file: /opt/apps/chimere/projects/paraguay_fire_2024/09_chimere_config/chimere.par.paraguay_fnl_cams_gfas
+52:   Chemistry data dir: /opt/apps/chimere/src/chimere_v2023r3/chemprep/inputdata.2101000200021.10
+112:Now in /opt/apps/chimere/src/chimere_v2023r3
+154:Now in the TMP simulation directory:
+187:./xios_server.exe 2 ./chimere.e 16 ./wrf 0
+255:Tue Jun  9 06:17:29 2026[1,2]<stdout>:    WRF and CHIMERE are using the same horizontal grid
+b8d98903a57b6c664b5a5016a27ab587962d21081ae79c44cf2ff55fc84367cf  /opt/apps/chimere/src/chimere_v2023r3/src/calc_turb.F90
+56014545b786e630a012be85315092d6141f525cea37b72c7fac8ea73831d385  /opt/apps/chimere/src/chimere_v2023r3/src/interp_tools.F90
+7ef30837b5109bf0e3b6ae066278841c06681c7812a2ced4bde56accf370aa95  /opt/apps/chimere/src/chimere_v2023r3/WRFV4_cpl/dyn_em/start_em.F
+
+/opt/apps/chimere/projects/paraguay_fire_2024/08_chimere_runs_2019_2020/chim_paraguay_fnl_cams_gfas_2020030200_24_out.nc
+	bottom_top = 15 ;
+	time_counter = UNLIMITED ; // (24 currently)
+		PM25:units = "ug/m3" ;
+		PM25:online_operation = "instant" ;
+		PM25:interval_write = "1 h" ;
+		PM25:cell_methods = "time: point" ;
+		PM25:coordinates = "time_instant nav_lat nav_lon" ;
+		:timeStamp = "2026-Sep-10 01:58:05 GMT" ;
+		:CHIMERE_version = "chimere_v2023r3" ;
+		:Online = "0" ;
+		:Physical_timestep = "20" ;
+		:Chemical_timestep = "20" ;
+		:Labchem = "2101100210021.10" ;
+
+/opt/apps/chimere/projects/paraguay_fire_2024/08_chimere_runs/chim_paraguay_fnl_cams_gfas_2024091100_24_out.nc
+	bottom_top = 15 ;
+	time_counter = UNLIMITED ; // (24 currently)
+		PM25:units = "ug/m3" ;
+		PM25:online_operation = "instant" ;
+		PM25:interval_write = "1 h" ;
+		PM25:cell_methods = "time: point" ;
+		PM25:coordinates = "time_instant nav_lat nav_lon" ;
+		:timeStamp = "2026-Jun-09 09:18:31 GMT" ;
+		:CHIMERE_version = "chimere_v2023r3" ;
+		:Online = "0" ;
+		:Physical_timestep = "20" ;
+		:Chemical_timestep = "20" ;
+		:Labchem = "2101100200021.10" ;
+
+c68a652705969779ee6b8a4917fe4afe63b7557450658f3abc6ee60f6b21db42  /opt/apps/chimere/src/chimere_v2023r3/src/ciom_mod.F90
+6367f7b27a818c99b94d0172348a9f31ffaf1e9904160b5fbaff14eadfa501e3  /opt/apps/chimere/src/chimere_v2023r3/scripts/make-chemistry.sh
+e0a6224016e71e846f8b1ee129c5369a7e4217447e4b543ad8653f49561b8ec8  /opt/apps/chimere/src/chimere_v2023r3/WRFV4_cpl/Registry/Registry.EM_COMMON
+b7439169ef2f8e7beba2d3e7012311c4c690a3ac1683c1e062c12d69876ab7a8  /opt/apps/chimere/src/chimere_v2023r3/WRFV4_cpl/phys/module_cu_tiedtke.F

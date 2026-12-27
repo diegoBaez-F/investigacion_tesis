@@ -1,0 +1,402 @@
+bloque	archivo	línea	comando	clave_bib	localizador_original	línea_referencias_bib
+D01	capitulos/02_aprendizaje_profundo_secuencial.tex	7	parencite	prince2023c5		355
+D01	capitulos/02_aprendizaje_profundo_secuencial.tex	17	parencite	goodfellow2016c5		349
+D01	capitulos/02_aprendizaje_profundo_secuencial.tex	43	parencites	hochreiter1997c5		362
+D01	capitulos/02_aprendizaje_profundo_secuencial.tex	43	parencites	goodfellow2016c5	[\S~10.10]	349
+D01	capitulos/02_aprendizaje_profundo_secuencial.tex	45	parencite	cho2014c5	[ecs.~(5)--(8)]	373
+D01	capitulos/02_aprendizaje_profundo_secuencial.tex	53	parencite	bai2018c5		382
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	56	parencite	bahdanau2015c5	[\S~3.1]	390
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	65	parencite	vaswani2017c5		399
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	70	parencite	vaswani2017c5		399
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	93	parencite	vaswani2017c5	[\S~3.2.2, pp.~4--5]	399
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	97	parencite	ba2016c5		459
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	106	parencites	vaswani2017c5	[\S~3.1]	399
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	106	parencites	xiong2020c5	[\S\S~2--3]	467
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	111	parencite	nie2023c5		407
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	111	parencite	liu2024c5		415
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	120	parencite	kim2022c5	[\S~3 y apéndice A.8]	423
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	126	parencite	lim2020tft		262
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	130	parencite	zeng2023c5		431
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	130	parencite	oreshkin2020c5		441
+D02	capitulos/02_aprendizaje_profundo_secuencial.tex	130	parencite	challu2023c5		450
+S01	capitulos/02_aprendizaje_supervisado_ensambles.tex	28	parencite	lim2020tft		262
+S02	capitulos/02_aprendizaje_supervisado_ensambles.tex	41	parencite	hastie2009c3	[\S\S~9.2.2--9.2.3, pp.~307--310]	299
+S02	capitulos/02_aprendizaje_supervisado_ensambles.tex	50	parencite	hastie2009c3		299
+S02	capitulos/02_aprendizaje_supervisado_ensambles.tex	57	parencite	breiman2001rf		318
+S02	capitulos/02_aprendizaje_supervisado_ensambles.tex	57	parencite	hastie2009c3		299
+S02	capitulos/02_aprendizaje_supervisado_ensambles.tex	72	parencite	hastie2009c3	[\S\S~15.2 y 15.4.1, pp.~588 y 597--598]	299
+S02	capitulos/02_aprendizaje_supervisado_ensambles.tex	96	parencite	breiman2001rf	[\S~3.1, p.~11]	318
+S03	capitulos/02_aprendizaje_supervisado_ensambles.tex	112	parencite	friedman2001gbm	[\S\S~2--4 y 5, pp.~1191--1196 y 1203]	329
+S03	capitulos/02_aprendizaje_supervisado_ensambles.tex	117	parencite	friedman2001gbm	[\S\S~4.1--4.2, pp.~1194--1196]	329
+S03	capitulos/02_aprendizaje_supervisado_ensambles.tex	132	parencite	chen2016xgboost	[\S\S~2.1--2.3, ecs.~(1)--(7)]	340
+F01	capitulos/02_fundamentos_probabilisticos_pronostico.tex	6	cite	lim2020tft	[Sección~3, ec.~(1), pp.~5--6 de la versión consultada]	262
+F01	capitulos/02_fundamentos_probabilisticos_pronostico.tex	14	cite	brockwell2016		191
+F01	capitulos/02_fundamentos_probabilisticos_pronostico.tex	39	cite	durrett2019	[Secciones~1.3 y 1.7, pp.~15 y 38]	200
+F01	capitulos/02_fundamentos_probabilisticos_pronostico.tex	41	cite	williams1991		209
+F01	capitulos/02_fundamentos_probabilisticos_pronostico.tex	53	cite	williams1991	[Sección~10.6, p.~96]	209
+F02	capitulos/02_fundamentos_probabilisticos_pronostico.tex	132	cite	gneiting2010point	[Sección~3.3, p.~21 de la versión consultada]	271
+F02	capitulos/02_fundamentos_probabilisticos_pronostico.tex	144	cite	lim2020tft		262
+F02	capitulos/02_fundamentos_probabilisticos_pronostico.tex	152	cite	brockwell2016	[Sección~3.3.1, p.~91]	191
+F03	capitulos/02_fundamentos_probabilisticos_pronostico.tex	175	cite	gneiting2010point	[ecs.~(5)--(6)]	271
+F03	capitulos/02_fundamentos_probabilisticos_pronostico.tex	203	cite	gneiting2010point	[Sección~3.3, ec.~(24), p.~21 de la versión consultada]	271
+F03	capitulos/02_fundamentos_probabilisticos_pronostico.tex	221	cite	wilks2006	[Sección~7.8.1, p.~322, ecs.~(7.61a)--(7.61b)]	280
+F04	capitulos/02_fundamentos_probabilisticos_pronostico.tex	269	cite	gneitingraftery2007	[ecs.~(6)--(7)]	288
+F04	capitulos/02_fundamentos_probabilisticos_pronostico.tex	280	cites	gneitingraftery2007	[Sección~3.1, ej.~1 y tabla~1, pp.~363 y 365]	288
+F04	capitulos/02_fundamentos_probabilisticos_pronostico.tex	280	cites	wilks2006	[Sección~7.4.2, p.~284, ec.~(7.34)]	280
+F04	capitulos/02_fundamentos_probabilisticos_pronostico.tex	310	cite	gneitingraftery2007	[Secciones~2.1 y 4.1, ec.~(19), pp.~360 y 365]	288
+F04	capitulos/02_fundamentos_probabilisticos_pronostico.tex	317	cites	gneitingraftery2007	[ecs.~(20)--(21)]	288
+F04	capitulos/02_fundamentos_probabilisticos_pronostico.tex	317	cites	wilks2006	[ecs.~(7.50a)--(7.50b)]	280
+F04	capitulos/02_fundamentos_probabilisticos_pronostico.tex	378	cite	gneitingraftery2007	[Sección~6.1, p.~370, ec.~(42)]	288
+G01	capitulos/02_generalizacion_modelos_referencia.tex	16	cite	hastie2009c3		299
+G01	capitulos/02_generalizacion_modelos_referencia.tex	41	cite	hastie2009c3	[Sección~7.3, ec.~(7.9), p.~223]	299
+G01	capitulos/02_generalizacion_modelos_referencia.tex	53	cite	hastie2009c3	[ecs.~(3.41)--(3.47)]	299
+G01	capitulos/02_generalizacion_modelos_referencia.tex	55	cite	hastie2009c3	[sección~3.4.1, ec.~(3.50), p.~68]	299
+G01	capitulos/02_generalizacion_modelos_referencia.tex	58	textcite	hastie2022interpolacion	[secciones~2--3]	308
+G02	capitulos/02_generalizacion_modelos_referencia.tex	85	cite	wilks2006	[Secciones~5.2.4 y 8.3.5, ecs.~(5.12)--(5.13) y (8.36)--(8.41), pp.~144 y 363--364]	280
+G02	capitulos/02_generalizacion_modelos_referencia.tex	96	cite	wilks2006	[p.~364, ec.~(8.40)]	280
+G03	capitulos/02_generalizacion_modelos_referencia.tex	119	cite	wilks2006		280
+G03	capitulos/02_generalizacion_modelos_referencia.tex	119	cite	brockwell2016		191
+G04	capitulos/02_generalizacion_modelos_referencia.tex	173	cite	shumway2011	[Sección~6.1, ecs.~(6.1)--(6.4), pp.~319--320]	181
+I02	capitulos/02_integracion_validacion.tex	8	parencite	reichstein2019c7		567
+I02	capitulos/02_integracion_validacion.tex	17	parencite	menut2021c7		577
+I02	capitulos/02_integracion_validacion.tex	21	parencite	glahnlowry1972c7		587
+I02	capitulos/02_integracion_validacion.tex	44	parencite	willard2023c7		598
+I02	capitulos/02_integracion_validacion.tex	55	parencite	raissi2019c7		609
+I03	capitulos/02_integracion_validacion.tex	73	parencite	gneitingraftery2007		288
+I04	capitulos/02_integracion_validacion.tex	96	textcite	tashman2000c7		619
+I04	capitulos/02_integracion_validacion.tex	100	textcite	bergmeir2018c7	[secc.~3]	630
+I04	capitulos/02_integracion_validacion.tex	115	textcite	dieboldmariano1995c7	[secc.~1.1]	640
+I04	capitulos/02_integracion_validacion.tex	115	parencite	clarkwest2005c7		651
+I05	capitulos/02_integracion_validacion.tex	126	parencite	lerch2017c7		661
+I05	capitulos/02_integracion_validacion.tex	134	parencite	wilks2006	[p.~286]	280
+I05	capitulos/02_integracion_validacion.tex	141	parencite	thorarinschuhen2018c7	[secc.~6.2]	672
+I06	capitulos/02_integracion_validacion.tex	167	parencite	shmueli2010c7		683
+I06	capitulos/02_integracion_validacion.tex	169	parencite	strobl2008c7	[seccs.~2.3--2.5]	694
+M01	capitulos/02_marco_teorico.tex	7	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	7	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	7	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	7	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	7	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	9	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	9	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	9	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	9	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	11	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	11	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	13	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	13	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	15	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	15	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	15	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	15	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	15	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	17	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	17	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	17	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	17	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	17	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	19	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	19	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	19	cite	vallero2008		12
+M01	capitulos/02_marco_teorico.tex	21	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	21	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	33	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	38	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	43	cite	seinfeld2016	[Sección~2.1, pp.~19--22]	2
+M01	capitulos/02_marco_teorico.tex	47	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	52	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	54	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	59	cite	seinfeld2016		2
+M01	capitulos/02_marco_teorico.tex	61	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	63	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	63	cite	vallero2008		12
+M02	capitulos/02_marco_teorico.tex	63	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	63	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	65	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	70	cite	seinfeld2016	[Figura~1.4, p.~15]	2
+M02	capitulos/02_marco_teorico.tex	76	cite	seinfeld2016	[Tabla~1.1, p.~16]	2
+M02	capitulos/02_marco_teorico.tex	97	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	97	cite	vallero2008		12
+M02	capitulos/02_marco_teorico.tex	97	cite	vallero2008		12
+M02	capitulos/02_marco_teorico.tex	97	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	97	cite	vallero2008		12
+M02	capitulos/02_marco_teorico.tex	99	cite	vallero2008		12
+M02	capitulos/02_marco_teorico.tex	99	cite	seinfeld2016		2
+M02	capitulos/02_marco_teorico.tex	99	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	101	cite	seinfeld2016		2
+M03	capitulos/02_marco_teorico.tex	101	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	101	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	103	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	115	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	130	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	135	cite	vallero2008	[Figura~8.3, p.~269]	12
+M03	capitulos/02_marco_teorico.tex	139	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	141	cite	vallero2008		12
+M03	capitulos/02_marco_teorico.tex	143	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	150	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	150	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	150	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	150	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	150	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	152	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	165	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	167	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	177	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	184	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	184	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	184	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	189	cite	seinfeld2016	[Figura~8.10, p.~342]	2
+M04	capitulos/02_marco_teorico.tex	193	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	193	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	193	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	193	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	193	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	193	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	195	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	195	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	195	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	195	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	195	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	197	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	197	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	197	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	197	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	197	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	197	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	197	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	197	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	199	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	199	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	199	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	199	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	201	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	201	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	201	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	201	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	203	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	203	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	203	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	207	cite	seinfeld2016	[Tabla~8.7, p.~353]	2
+M04	capitulos/02_marco_teorico.tex	243	cite	seinfeld2016	[pp.~53–54, 342–343, 352, 354]	2
+M04	capitulos/02_marco_teorico.tex	244	cite	seinfeld2016	[pp.~52, 346, 352, 410]	2
+M04	capitulos/02_marco_teorico.tex	245	cite	seinfeld2016	[pp.~53, 352]	2
+M04	capitulos/02_marco_teorico.tex	249	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	249	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	249	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	249	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	251	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	251	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	251	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	251	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	251	cite	seinfeld2016		2
+M04	capitulos/02_marco_teorico.tex	251	cite	vallero2008		12
+M04	capitulos/02_marco_teorico.tex	253	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	258	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	260	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	260	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	270	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	274	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	274	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	282	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	282	cite	vallero2008		12
+M05	capitulos/02_marco_teorico.tex	289	cite	seinfeld2016	[Secciones~9.1--9.3 y~9.7]	2
+M05	capitulos/02_marco_teorico.tex	293	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	297	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	302	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	302	cite	vallero2008		12
+M05	capitulos/02_marco_teorico.tex	304	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	304	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	309	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	309	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	309	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	309	cite	vallero2008		12
+M05	capitulos/02_marco_teorico.tex	309	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	317	cite	seinfeld2016		2
+M05	capitulos/02_marco_teorico.tex	317	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	319	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	326	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	328	cite	seinfeld2016	[p.~498]	2
+M06	capitulos/02_marco_teorico.tex	335	cite	seinfeld2016	[ecuación~12.43, p.~502]	2
+M06	capitulos/02_marco_teorico.tex	351	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	360	cite	seinfeld2016	[p.~554]	2
+M06	capitulos/02_marco_teorico.tex	364	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	369	cite	seinfeld2016	[Figura~10.4, p.~410]	2
+M06	capitulos/02_marco_teorico.tex	375	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	377	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	379	cite	seinfeld2016		2
+M06	capitulos/02_marco_teorico.tex	381	cite	seinfeld2016	[ecuación~13.86, pp.~559--560]	2
+M06	capitulos/02_marco_teorico.tex	390	cite	seinfeld2016	[ecuaciones~13.61 y~13.86, pp.~553 y~559]	2
+M06	capitulos/02_marco_teorico.tex	403	cite	seinfeld2016	[Tabla~13.4, p.~559]	2
+M07	capitulos/02_marco_teorico.tex	477	cite	usepa2016fr	[Sección~II.C.1, nota~23, p.~58014]	31
+M07	capitulos/02_marco_teorico.tex	496	cite	vallero2008		12
+M07	capitulos/02_marco_teorico.tex	498	cite	vallero2008		12
+M07	capitulos/02_marco_teorico.tex	498	cite	finlaysonpitts2000		43
+M07	capitulos/02_marco_teorico.tex	498	cite	wmo2016aerosol		52
+M07	capitulos/02_marco_teorico.tex	511	cite	wmo2016aerosol	[p.~10]	52
+M08	capitulos/02_marco_teorico.tex	528	cite	wmo2016aerosol		52
+M08	capitulos/02_marco_teorico.tex	537	cite	vallero2008		12
+M08	capitulos/02_marco_teorico.tex	537	cite	usepa2025appL	[apartados~1.1, 2.1--2.2 y~12.1]	22
+M08	capitulos/02_marco_teorico.tex	537	cite	finlaysonpitts2000		43
+M08	capitulos/02_marco_teorico.tex	564	cite	vallero2008	[p.~488]	12
+M08	capitulos/02_marco_teorico.tex	564	cite	usepa2025appL	[apartado~8.2]	22
+M08	capitulos/02_marco_teorico.tex	566	cite	seinfeld2016		2
+M08	capitulos/02_marco_teorico.tex	568	cite	finlaysonpitts2000	[pp.~612--613, ecuaciones~(S) y~(T)]	43
+M08	capitulos/02_marco_teorico.tex	589	cite	finlaysonpitts2000		43
+M08	capitulos/02_marco_teorico.tex	601	cite	usepa1999io13	[p.~1.3-20]	66
+M08	capitulos/02_marco_teorico.tex	612	cite	usepa1999io13	[pp.~1.3-3 y~1.3-5]	66
+M08	capitulos/02_marco_teorico.tex	612	cite	wmo2016aerosol		52
+M08	capitulos/02_marco_teorico.tex	614	cite	vallero2008		12
+M09	capitulos/02_marco_teorico.tex	623	cite	holton2004	[ec.~(2.1)]	78
+M09	capitulos/02_marco_teorico.tex	623	cite	jacobson2005	[ecs.~(3.5), (3.12) y (3.13)]	88
+M09	capitulos/02_marco_teorico.tex	635	cite	holton2004	[ecs.~(2.30) y (2.31)]	78
+M09	capitulos/02_marco_teorico.tex	643	cite	holton2004	[pp.~44--45, ec.~(2.32)]	78
+M09	capitulos/02_marco_teorico.tex	661	cite	holton2004	[pp.~45--46, ecs.~(2.33) y (2.34)]	78
+M09	capitulos/02_marco_teorico.tex	663	cite	jacobson2005	[ecs.~(3.14)--(3.29)]	88
+M09	capitulos/02_marco_teorico.tex	665	cite	jacobson2005	[ecs.~(3.24)--(3.26)]	88
+M09	capitulos/02_marco_teorico.tex	672	cite	jacobson2005	[Sección~3.3, p.~68, ecs.~(3.30)--(3.32)]	88
+M10	capitulos/02_marco_teorico.tex	727	cite	holton2004	[Sección~1.6, pp.~19--20, ecs.~(1.17)--(1.18)]	78
+M10	capitulos/02_marco_teorico.tex	729	cite	holton2004	[ecs.~(2.37)--(2.42)]	78
+M10	capitulos/02_marco_teorico.tex	748	cite	holton2004	[pp.~50--51, ecs.~(2.43)--(2.46)]	78
+M10	capitulos/02_marco_teorico.tex	760	cite	holton2004	[pp.~51--52, ecs.~(2.47)--(2.49)]	78
+M10	capitulos/02_marco_teorico.tex	760	cite	wallacehobbs2006	[p.~106, ec.~(3.114)]	98
+M10	capitulos/02_marco_teorico.tex	771	cite	holton2004	[Sección~2.7.3]	78
+M10	capitulos/02_marco_teorico.tex	783	cite	wallacehobbs2006	[ecs.~(3.15)--(3.16) y (3.59)--(3.60)]	98
+M10	capitulos/02_marco_teorico.tex	793	cite	wallacehobbs2006	[Sección~3.2, p.~69, ecs.~(3.23)--(3.25)]	98
+M10	capitulos/02_marco_teorico.tex	795	cite	seinfeld2016	[p.~671, ecs.~(16.43)--(16.46)]	2
+M10	capitulos/02_marco_teorico.tex	825	cite	wallacehobbs2006	[ecs.~(3.92)--(3.97)]	98
+M10	capitulos/02_marco_teorico.tex	835	cite	wallacehobbs2006		98
+M10	capitulos/02_marco_teorico.tex	835	cite	seinfeld2016		2
+M10	capitulos/02_marco_teorico.tex	842	cite	stull1988	[p.~7, ecs.~(1.5.1a)--(1.5.1c)]	108
+M10	capitulos/02_marco_teorico.tex	858	cite	wallacehobbs2006	[ejercicios~3.50--3.51, pp.~106--107, y~3.63, p.~110]	98
+M10	capitulos/02_marco_teorico.tex	858	cite	seinfeld2016	[pp.~676--677, ecs.~(16.66)--(16.73)]	2
+M10	capitulos/02_marco_teorico.tex	860	cite	wallacehobbs2006		98
+M10	capitulos/02_marco_teorico.tex	871	cite	wallacehobbs2006		98
+M11	capitulos/02_marco_teorico.tex	877	cite	holton2004	[ecs.~(2.5)--(2.8)]	78
+M11	capitulos/02_marco_teorico.tex	887	cite	holton2004		78
+M11	capitulos/02_marco_teorico.tex	890	cite	holton2004	[Ec.~(2.23), p.~40, y Sección~3.1.1, pp.~57--58]	78
+M11	capitulos/02_marco_teorico.tex	909	cite	holton2004	[ecs.~(3.8)--(3.10) y (3.15)--(3.17)]	78
+M11	capitulos/02_marco_teorico.tex	922	cite	holton2004		78
+M11	capitulos/02_marco_teorico.tex	927	cite	holton2004	[ecs.~(3.25)--(3.34)]	78
+M11	capitulos/02_marco_teorico.tex	943	cite	holton2004		78
+M11	capitulos/02_marco_teorico.tex	946	cite	holton2004	[ecs.~(5.20)--(5.23)]	78
+M11	capitulos/02_marco_teorico.tex	973	cite	holton2004	[ecs.~(3.36)--(3.41)]	78
+M11	capitulos/02_marco_teorico.tex	978	cite	wallacehobbs2006	[p.~291, ecs.~(7.32)--(7.34)]	98
+M11	capitulos/02_marco_teorico.tex	980	cite	holton2004	[p.~59, ec.~(3.5)]	78
+M11	capitulos/02_marco_teorico.tex	996	cite	holton2004		78
+M11	capitulos/02_marco_teorico.tex	996	cite	wallacehobbs2006		98
+M11	capitulos/02_marco_teorico.tex	998	cite	vera2006salljex	[pp.~70--71, figs.~8--9]	118
+M11	capitulos/02_marco_teorico.tex	1000	cite	wangfu2004sallj	[Secciones~2--4, figs.~4, 5 y~9]	129
+M11	capitulos/02_marco_teorico.tex	1000	cite	insel2010andes	[Sección~4.2, fig.~7]	140
+M11	capitulos/02_marco_teorico.tex	1000	cite	stull1988		108
+M12	capitulos/02_marco_teorico.tex	1006	cite	wallacehobbs2006		98
+M12	capitulos/02_marco_teorico.tex	1008	cite	stull1988		108
+M12	capitulos/02_marco_teorico.tex	1018	cite	stull1988	[Secciones~2.4.2 y 2.4.3, pp.~37--42]	108
+M12	capitulos/02_marco_teorico.tex	1020	cite	stull1988		108
+M12	capitulos/02_marco_teorico.tex	1030	cite	aluie2013	[versión de autor, p.~7, ec.~(9), y p.~8, ec.~(20)]	150
+M12	capitulos/02_marco_teorico.tex	1064	cite	jacobson2005	[pp.~71--72, ecs.~(3.43)--(3.49)]	88
+M12	capitulos/02_marco_teorico.tex	1083	cites	holton2004	[p.~123, ec.~(5.19) y nota~3]	78
+M12	capitulos/02_marco_teorico.tex	1083	cites	stull1988	[p.~90, ec.~(3.4.3c)]	108
+M12	capitulos/02_marco_teorico.tex	1085	cite	stull1988	[Sección~10.7.1, p.~428, ecs.~(10.7.1a)--(10.7.1c)]	108
+M12	capitulos/02_marco_teorico.tex	1085	cite	holton2004	[p.~120, nota~2]	78
+M12	capitulos/02_marco_teorico.tex	1088	cite	wallacehobbs2006	[ecs.~(9.10)--(9.12)]	98
+M12	capitulos/02_marco_teorico.tex	1100	cites	stull1988	[Sección~6.4.1, pp.~203--204, ec.~(6.4.1b)]	108
+M12	capitulos/02_marco_teorico.tex	1100	cites	seinfeld2016	[Sección~16.4.3, pp.~690--692, ecs.~(16.110) y (16.111)]	2
+M12	capitulos/02_marco_teorico.tex	1102	cite	seinfeld2016		2
+M12	capitulos/02_marco_teorico.tex	1105	cite	holton2004		78
+M12	capitulos/02_marco_teorico.tex	1116	cite	stull1988		108
+M12	capitulos/02_marco_teorico.tex	1126	cite	aluie2013	[versión de autor, pp.~4--5, ecs.~(6)--(7), y p.~7, ecs.~(9)--(12)]	150
+M13	capitulos/02_marco_teorico.tex	1134	cite	stull1988		108
+M13	capitulos/02_marco_teorico.tex	1136	cite	stull1988		108
+M13	capitulos/02_marco_teorico.tex	1138	cite	vallero2008	[p.~540]	12
+M13	capitulos/02_marco_teorico.tex	1141	cites	holton2004	[ecs.~(5.14)--(5.15)]	78
+M13	capitulos/02_marco_teorico.tex	1141	cites	stull1988	[ecs.~(5.1a--b)]	108
+M13	capitulos/02_marco_teorico.tex	1164	cite	jacobson2005	[p.~243, ec.~(8.39)]	88
+M13	capitulos/02_marco_teorico.tex	1164	cite	holton2004		78
+M13	capitulos/02_marco_teorico.tex	1164	cite	stull1988		108
+M13	capitulos/02_marco_teorico.tex	1178	cite	jacobson2005	[pp.~241--242, ecs.~(8.32)--(8.34)]	88
+M13	capitulos/02_marco_teorico.tex	1180	cite	seinfeld2016		2
+M13	capitulos/02_marco_teorico.tex	1180	cites	stull1988	[pp.~180--181, ecs.~(5.7a--c)]	108
+M13	capitulos/02_marco_teorico.tex	1180	cites	wallacehobbs2006	[pp.~383--384, ecs.~(9.14) y (9.16)]	98
+M13	capitulos/02_marco_teorico.tex	1183	cites	stull1988	[pp.~9--17, fig.~1.7]	108
+M13	capitulos/02_marco_teorico.tex	1183	cites	wallacehobbs2006	[pp.~398--399, fig.~9.21]	98
+M13	capitulos/02_marco_teorico.tex	1197	cite	stull1988	[p.~457, ecs.~(11.2.3a--c)]	108
+M13	capitulos/02_marco_teorico.tex	1205	cites	stull1988	[p.~457, ecs.~(11.2.3a--c)]	108
+M13	capitulos/02_marco_teorico.tex	1205	cites	wallacehobbs2006	[pp.~399--401, ecs.~(9.27) y (9.29)--(9.32)]	98
+M13	capitulos/02_marco_teorico.tex	1207	cite	stull1988		108
+M13	capitulos/02_marco_teorico.tex	1210	cite	stull1988	[Sección~12.5.3, pp.~523--526]	108
+M13	capitulos/02_marco_teorico.tex	1223	cite	stull1988		108
+M13	capitulos/02_marco_teorico.tex	1291	cite	seinfeld2016	[pp.~1016--1017, ecs.~(25.10)--(25.14)]	2
+M14	capitulos/02_marco_teorico.tex	1328	cite	holton2004		78
+M14	capitulos/02_marco_teorico.tex	1328	cite	seinfeld2016		2
+M14	capitulos/02_marco_teorico.tex	1359	cite	seinfeld2016		2
+M14	capitulos/02_marco_teorico.tex	1381	cite	seinfeld2016	[ecs.~(18.9)--(18.12) y (25.48)--(25.73)]	2
+M14	capitulos/02_marco_teorico.tex	1385	cite	seinfeld2016	[Secciones~18.2--18.3, pp.~766--767, ecs.~(18.5)--(18.8)]	2
+M14	capitulos/02_marco_teorico.tex	1397	cites	seinfeld2016	[Sección~18.7.2, pp.~780--783, ecs.~(18.66)--(18.81)]	2
+M14	capitulos/02_marco_teorico.tex	1397	cites	hanna1982dispersion	[Sección~5-2, pp.~36--38, ecs.~(5.2)--(5.8)]	161
+M14	capitulos/02_marco_teorico.tex	1419	cite	hanna1982dispersion	[Sección~5-2, pp.~37--38, ec.~(5.10)]	161
+M14	capitulos/02_marco_teorico.tex	1423	cites	seinfeld2016	[p.~783, ecs.~(18.80)--(18.81)]	2
+M14	capitulos/02_marco_teorico.tex	1423	cites	hanna1982dispersion	[p.~37, ecs.~(5.7)--(5.8)]	161
+M14	capitulos/02_marco_teorico.tex	1437	cite	hanna1982dispersion	[p.~37]	161
+M14	capitulos/02_marco_teorico.tex	1448	cite	hanna1982dispersion		161
+M14	capitulos/02_marco_teorico.tex	1448	cite	stull1988		108
+M14	capitulos/02_marco_teorico.tex	1461	cite	seinfeld2016		2
+M14	capitulos/02_marco_teorico.tex	1461	cite	hanna1982dispersion		161
+M14	capitulos/02_marco_teorico.tex	1485	cite	hanna1982dispersion	[Secciones~6-2--6-3, pp.~41--42, ecs.~(6.5)--(6.8)]	161
+M14	capitulos/02_marco_teorico.tex	1490	cite	wallacehobbs2006	[figs.~8.29--8.30]	98
+M14	capitulos/02_marco_teorico.tex	1494	cite	wallacehobbs2006		98
+M14	capitulos/02_marco_teorico.tex	1496	cites	seinfeld2016	[Sección~25.4, pp.~1024--1026, ecs.~(25.39)--(25.47)]	2
+M14	capitulos/02_marco_teorico.tex	1496	cites	vallero2008		12
+M15	capitulos/02_marco_teorico.tex	1503	cites	vera2006salljex	[figs.~8--9]	118
+M15	capitulos/02_marco_teorico.tex	1503	cites	wangfu2004sallj	[figs.~5 y 9]	129
+M15	capitulos/02_marco_teorico.tex	1503	cites	insel2010andes	[fig.~7]	140
+M15	capitulos/02_marco_teorico.tex	1554	cite	seinfeld2016	[Sección~24.5, p.~981, ecs.~(24.24)--(24.25)]	2
+M15	capitulos/02_marco_teorico.tex	1559	cite	freitas2007plumerise		171
+M15	capitulos/02_marco_teorico.tex	1559	cite	freitas2007plumerise	[secciones~5.1--5.2]	171
+M15	capitulos/02_marco_teorico.tex	1588	cite	seinfeld2016		2
+M15	capitulos/02_marco_teorico.tex	1596	cite	seinfeld2016		2
+M15	capitulos/02_marco_teorico.tex	1605	cite	seinfeld2016	[Sección~25.4, p.~1026]	2
+M15	capitulos/02_marco_teorico.tex	1607	cite	seinfeld2016		2
+M15	capitulos/02_marco_teorico.tex	1616	cite	seinfeld2016	[Sección~20.3, pp.~872--873, ecs.~(20.58)--(20.61)]	2
+M15	capitulos/02_marco_teorico.tex	1636	cite	seinfeld2016	[ecs.~(20.50)--(20.52) y fig.~20.7]	2
+T01	capitulos/02_preentrenamiento_transferencia.tex	6	textcite	PanYang2010	[seccs.~2.2--2.3]	478
+T01	capitulos/02_preentrenamiento_transferencia.tex	32	parencite	Hu2022LoRA	[secc.~4.1]	489
+T02	capitulos/02_preentrenamiento_transferencia.tex	58	parencite	Ansari2024Chronos	[secc.~3.1]	497
+T02	capitulos/02_preentrenamiento_transferencia.tex	77	parencite	Ansari2024Chronos	[seccs.~3.2--3.3]	497
+T02	capitulos/02_preentrenamiento_transferencia.tex	95	parencite	Goswami2024MOMENT		556
+T02	capitulos/02_preentrenamiento_transferencia.tex	108	parencite	Ansari2024Chronos		497
+T02	capitulos/02_preentrenamiento_transferencia.tex	108	parencite	Ansari2025Chronos2	[seccs.~3.1--3.4]	505
+T02	capitulos/02_preentrenamiento_transferencia.tex	110	textcite	Das2024TimesFM		515
+T02	capitulos/02_preentrenamiento_transferencia.tex	110	parencite	GoogleTimesFM10Card		526
+T02	capitulos/02_preentrenamiento_transferencia.tex	112	parencite	Woo2024Moirai		535
+T02	capitulos/02_preentrenamiento_transferencia.tex	112	textcite	Ekambaram2024TTM		546
+P01	capitulos/02_procesos_estocasticos.tex	31	cites	shumway2011	[Secciones~1.2--1.3]	181
+P01	capitulos/02_procesos_estocasticos.tex	31	cites	brockwell2016	[Sección~1.3]	191
+P01	capitulos/02_procesos_estocasticos.tex	31	cites	durrett2019	[Sección~2.1 y teorema A.3.1]	200
+P01	capitulos/02_procesos_estocasticos.tex	46	cite	williams1991		209
+P02	capitulos/02_procesos_estocasticos.tex	49	cite	shumway2011		181
+P02	capitulos/02_procesos_estocasticos.tex	61	cite	shumway2011		181
+P02	capitulos/02_procesos_estocasticos.tex	72	cite	shumway2011		181
+P02	capitulos/02_procesos_estocasticos.tex	72	cite	brockwell2016		191
+P02	capitulos/02_procesos_estocasticos.tex	85	cite	brockwell2016	[teorema~2.1.1, pp.~41--42]	191
+P02	capitulos/02_procesos_estocasticos.tex	107	cites	shumway2011	[Secciones~1.4--1.5, pp.~20 y 24--25]	181
+P02	capitulos/02_procesos_estocasticos.tex	107	cites	hsieh2023	[Sección~11.6.1, pp.~402--403]	218
+P02	capitulos/02_procesos_estocasticos.tex	119	cite	vonstorch1999	[Sección~15.4, pp.~346--347]	226
+P03	capitulos/02_procesos_estocasticos.tex	137	cites	durrett2019		200
+P03	capitulos/02_procesos_estocasticos.tex	137	cites	williams1991	[Sección~9.2, p.~84]	209
+P03	capitulos/02_procesos_estocasticos.tex	137	cite	williams1991		209
+P03	capitulos/02_procesos_estocasticos.tex	149	cite	durrett2019	[Sección~4.1.2, pp.~210--213]	200
+P03	capitulos/02_procesos_estocasticos.tex	151	cite	durrett2019	[teoremas~4.1.16--4.1.18, pp.~214--215]	200
+P03	capitulos/02_procesos_estocasticos.tex	170	cite	shumway2011		181
+P03	capitulos/02_procesos_estocasticos.tex	172	cite	durrett2019	[Teorema~4.1.15, p.~213]	200
+P03	capitulos/02_procesos_estocasticos.tex	184	cite	brockwell1987	[Sección~2.7, pp.~63--64, ecs.~(2.7.13)--(2.7.15)]	235
+P03	capitulos/02_procesos_estocasticos.tex	198	cite	boydvandenberghe2004	[Apéndice~A.5.4, p.~649]	244
+P03	capitulos/02_procesos_estocasticos.tex	206	cite	brockwell1987	[Sección~2.7, pp.~64--65]	235
+P03	capitulos/02_procesos_estocasticos.tex	208	cite	brockwell1987	[Sección~2.7, ejemplo~2.7.1, pp.~64--65]	235
+P03	capitulos/02_procesos_estocasticos.tex	213	cite	brockwell1987	[Ejemplo~2.7.1, pp.~64--65]	235
+P04	capitulos/02_procesos_estocasticos.tex	235	cite	durrett2019		200
+P04	capitulos/02_procesos_estocasticos.tex	244	cite	durrett2019	[teorema~6.2.1 y ejercicio~6.2.1]	200
+P04	capitulos/02_procesos_estocasticos.tex	258	cite	hamilton1994	[Sección~3.1, pp.~46--47]	253
+P04	capitulos/02_procesos_estocasticos.tex	260	cite	shumway2011	[Sección~1.6, ec.~(1.33), p.~28]	181
+P04	capitulos/02_procesos_estocasticos.tex	262	cite	shumway2011	[Sección~1.6, pp.~28--30, ecs.~(1.34)--(1.35)]	181
+P04	capitulos/02_procesos_estocasticos.tex	297	cite	durrett2019	[Secciones~6.1--6.2, pp.~333--335]	200
+P04	capitulos/02_procesos_estocasticos.tex	313	cite	durrett2019		200
