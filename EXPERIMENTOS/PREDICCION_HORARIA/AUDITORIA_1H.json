@@ -1,0 +1,45 @@
+{
+  "sha256_configuracion": "92f7715f7f2537aefca004773e31b7a7ec54e85a87a5dba4cb0e02de853aad13",
+  "limite_relativo": 0.1,
+  "n_alertas": 0,
+  "controles_h1": [
+    {
+      "division": "division_1",
+      "casos_de_validacion": 15360,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2019-10-28T23:00:00+00:00",
+      "inicio_de_validacion": "2019-10-29T00:00:00+00:00",
+      "fin_exclusivo": "2020-01-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    },
+    {
+      "division": "division_2",
+      "casos_de_validacion": 15801,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2019-12-31T23:00:00+00:00",
+      "inicio_de_validacion": "2020-01-01T00:00:00+00:00",
+      "fin_exclusivo": "2020-03-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    },
+    {
+      "division": "division_3",
+      "casos_de_validacion": 16088,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2020-02-29T23:00:00+00:00",
+      "inicio_de_validacion": "2020-03-01T00:00:00+00:00",
+      "fin_exclusivo": "2020-05-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    },
+    {
+      "division": "complementaria",
+      "casos_de_validacion": 14640,
+      "casos_reconstruidos_independientemente": 252,
+      "max_cierre_del_objetivo_de_entrenamiento": "2019-08-31T23:00:00+00:00",
+      "inicio_de_validacion": "2019-09-01T00:00:00+00:00",
+      "fin_exclusivo": "2019-11-01T00:00:00+00:00",
+      "prueba_invariancia_entrenamiento": true
+    }
+  ],
+  "sensibilidades_de_alertas": [],
+  "resultado_controles_temporales": "sin entradas posteriores al corte en los controles ejecutados"
+}
