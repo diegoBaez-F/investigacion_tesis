@@ -27,3 +27,11 @@ Base del manuscrito **3fd95028b3d006fac7286e9d51909afdd378312e**. La [propuesta 
 ## Comprobación y continuidad
 
 Se compiló el conjunto §§2.1–2.4 con XeLaTeX y Biber en una copia de trabajo utilizando el preámbulo y la bibliografía de la base, además de los suplementos de §§2.2 y 2.3. El control produjo 38 páginas con bibliografía y resolvió 59 etiquetas de ecuación. La última pasada carece de advertencias de referencias indefinidas y desbordamientos. El siguiente paso editorial es revisar si este bloque ofrece el nivel requerido de detalle matemático y decidir, para las secciones siguientes, cuáles referencias y pérdidas pasan al protocolo experimental. La delimitación, los conjuntos de ajuste y la disponibilidad real permanecen documentados en Metodología. La revisión no implicó acceso a observaciones reservadas ni ajuste de modelos.
+
+## Revisión del 27 de diciembre de 2026 (Claude Sonnet 5.6, por instrucción del autor)
+
+- §2.4.1 define proceso estocástico y estacionariedad estricta, con su relación con la estacionariedad débil.
+- §2.4.3 formula AR(p) y ARX(p,q) con sus supuestos. Esto sustituye la decisión registrada arriba de reservar la forma ARX para anexo o protocolo. La solución de caja discreta continúa en anexo.
+- §2.4.3 distingue capacidad predictiva de causalidad.
+- Se eliminan del borrador las menciones a H2 y H3. Se conserva la distinción entre pronóstico con información disponible al emitir y estimación retrospectiva. La vinculación de ambas tareas con las hipótesis permanece en este registro y en Metodología.
+- Las definiciones y formulaciones condensan la base y las fuentes ya citadas, sin nuevo cotejo de las publicaciones originales.

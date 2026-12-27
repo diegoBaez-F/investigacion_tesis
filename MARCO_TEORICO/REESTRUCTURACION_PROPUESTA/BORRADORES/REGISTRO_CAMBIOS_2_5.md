@@ -42,3 +42,10 @@ El [archivo de restauración](../preservacion/tesis_3fd9502.tar.gz) conserva las
 ## Continuidad
 
 La siguiente es la §2.6, con diseño cronológico, comparadores, dependencia de las pérdidas, ablación, episodios y puente a H1–H3 (bloques G01–G04, P04, F03–F04 e I04–I07 del mapa).
+
+## Revisión del 27 de diciembre de 2026 (por instrucción del autor)
+
+- Se condensan los párrafos de recurrencia, de arquitecturas particulares y de modelos preentrenados en los principios que los diferencian. Las descripciones individuales, con la ecuación de LSTM, pasan a [FICHAS_MODELOS.md](FICHAS_MODELOS.md). La etiqueta de esa ecuación deja de existir en el borrador.
+- Los párrafos de convolución, atención, normalización reversible, adaptación y procedencia se mantienen.
+- Se eliminan las menciones a H2 y H3, incluida la alusión a sus hipótesis en la introducción. El cierre distingue pronóstico y estimación retrospectiva. La correspondencia con las hipótesis permanece en este registro.
+- La compilación y la numeración indicadas arriba corresponden a la versión anterior (commit `5c01718`).

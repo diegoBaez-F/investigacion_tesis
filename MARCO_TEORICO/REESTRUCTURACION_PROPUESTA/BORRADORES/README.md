@@ -10,6 +10,8 @@ Registro del 27 de diciembre de 2026. Las cinco secciones son **borradores provi
 | §2.4 | [Series temporales y pronóstico](BORRADOR_2_4_SERIES_TEMPORALES_PRONOSTICO.tex) | [2.4](REGISTRO_CAMBIOS_2_4.md) |
 | §2.5 | [Modelos de aprendizaje e información física](BORRADOR_2_5_MODELOS_APRENDIZAJE_INFORMACION_FISICA.tex) | [2.5](REGISTRO_CAMBIOS_2_5.md) |
 
+Las descripciones individuales de modelos de la §2.5 están en [FICHAS_MODELOS.md](FICHAS_MODELOS.md).
+
 ## Contenido no publicado
 
 - `../preservacion/tesis_3fd9502.tar.gz` y `../preservacion/manuscrito_local_3fd9502.pdf` se conservan sólo en la copia local. Los enlaces a ellos no resuelven en el remoto y `../SHA256SUMS.txt` los sigue listando, por lo que su verificación falla para esos dos archivos en un clon.

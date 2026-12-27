@@ -14,6 +14,15 @@ Sea \(Y_{s,n}\) el registro horario de la estación \(s\) y \(I_n=[t_n-\Delta t,
 \end{equation}
 \(\mathcal X\) reúne el estado físico pertinente y \(\mathcal U\) las condiciones instrumentales y de procesamiento. \(\mathsf H\) representa la adquisición y \(\mathsf P\) la transformación aplicable a la versión \(v\). Si las entradas se representan como elementos aleatorios, las aplicaciones se suponen medibles. El soporte depende de la integración y de las lecturas que intervienen. Una media de una hora con cobertura incompleta representa en principio el soporte observado bajo la regla de agregación. Las marcas, los tramos válidos y la versión utilizada se conservan como atributos distintos del valor de concentración.
 
+Un proceso estocástico es una familia de variables aleatorias \(\{Y_{s,n}\}_{n\in\mathcal T}\) definidas sobre un mismo espacio de probabilidad \((\Omega,\mathcal F,\mathbb P)\) e indexadas, en este caso, por la retícula horaria \(\mathcal T\). Para un resultado \(\omega\), la sucesión \(n\mapsto Y_{s,n}(\omega)\) es una trayectoria, y el registro disponible es un segmento finito, posiblemente incompleto, de una de ellas \cite{brockwell2016}. El proceso es estrictamente estacionario si sus leyes finito-dimensionales son invariantes ante desplazamientos,
+\begin{equation}
+ (Y_{s,n_1},\ldots,Y_{s,n_k})
+ \overset{d}{=}
+ (Y_{s,n_1+r},\ldots,Y_{s,n_k+r}),
+ \label{eq:c2_estacionariedad_estricta}
+\end{equation}
+para todo \(k\ge1\), todos los índices \(n_1,\ldots,n_k\) y todo desplazamiento \(r\) que los mantenga en \(\mathcal T\). Con segundos momentos finitos, esta propiedad implica la estacionariedad débil. El recíproco no vale en general, aunque sí para procesos gaussianos, cuyas leyes quedan determinadas por las medias y las covarianzas \cite{shumway2011}.
+
 Para un proceso de segundo orden, la dependencia entre dos registros de una estación se describe mediante \(K_s(m,n)=\operatorname{Cov}(Y_{s,m},Y_{s,n})\). La estacionariedad débil exige media constante, segundos momentos finitos y covarianza que dependa sólo del desfase. Bajo esas hipótesis, \(\gamma_s(\ell)=K_s(n+\ell,n)\) y \(r_s(\ell)=\gamma_s(\ell)/\gamma_s(0)\) si \(\gamma_s(0)>0\). Para dos componentes o estaciones, la convención
 \begin{equation}
   \Gamma_{ij}(\ell)=\operatorname{Cov}(Y_{i,n+\ell},Y_{j,n}),
@@ -89,7 +98,7 @@ Para una regla conjuntamente medible \(f_h\), las características \(\Phi_{s,n}\
 \end{equation}
 La medibilidad conjunta permite componer las aplicaciones y asegura que el valor emitido pertenece a esa información. La verificación empírica de la admisibilidad requiere además conocer qué versiones se consultaron y cómo se estimaron las transformaciones del ajuste. Una observación, su versión corregida y un reanálisis pueden referirse a la misma hora y haber llegado en momentos distintos. Un campo pronosticado puede tener validez futura y estar disponible al corte, con la inicialización y la anticipación que correspondan. La ausencia de hora verificable de acceso para un producto retrospectivo restringe su interpretación como predictor operativo.
 
-En la comparación de H2, tanto la historia de concentraciones como la meteorología y los indicadores de incendios o transporte deben respetar esa procedencia. En H3, una reconstrucción puede aportar información a la estimación de las concentraciones de un episodio separado del ajuste. Su evaluación como pronóstico requiere además que el campo y los insumos que lo generaron hubieran estado accesibles al corte. La misma variable puede por ello sustentar un diagnóstico retrospectivo y quedar fuera de una tarea de emisión anticipada.
+En un pronóstico, tanto la historia de concentraciones como la meteorología y los indicadores de incendios o transporte deben respetar esa procedencia. En una estimación retrospectiva, una reconstrucción puede aportar información sobre las concentraciones de un episodio separado del ajuste. Su evaluación como pronóstico requiere además que el campo y los insumos que lo generaron hubieran estado accesibles al corte. La misma variable puede por ello sustentar un diagnóstico retrospectivo y quedar fuera de una tarea de emisión anticipada.
 
 \subsection{Estimando por horizonte, pérdidas y referencias}
 \label{subsec:estimando_perdidas_referencias}
@@ -117,7 +126,9 @@ Si \(\mathcal G_0\subseteq\mathcal G_1\) representan, respectivamente, la histor
          -\mathbb E[Y\mid\mathcal G_0]\bigr)^2\right]\ge0 .
   \label{eq:valor_informacion_pronostico}
 \end{equation}
-\(R_j^*\) es el riesgo cuadrático ideal sobre una misma población y variable objetivo. La igualdad indica que la información adicional no cambia la media condicional en esa población. Una regla ajustada puede perder precisión al añadir covariables debido al tamaño de muestra, al ajuste, a datos faltantes o a cambios de régimen. H2 se contrasta por diferencias de pérdidas observadas en comparaciones controladas y por horizonte. La identidad ideal aporta la definición de valor informativo y no identifica el desempeño de un algoritmo particular \cite{williams1991,hastie2009c3}.
+\(R_j^*\) es el riesgo cuadrático ideal sobre una misma población y variable objetivo. La igualdad indica que la información adicional no cambia la media condicional en esa población. Una regla ajustada puede perder precisión al añadir covariables debido al tamaño de muestra, al ajuste, a datos faltantes o a cambios de régimen. El aporte observado se contrasta por diferencias de pérdidas en comparaciones controladas y por horizonte. La identidad ideal aporta la definición de valor informativo y no identifica el desempeño de un algoritmo particular \cite{williams1991,hastie2009c3}.
+
+La identidad anterior describe capacidad predictiva en una población, con una pérdida, un horizonte y una información de partida determinados. Que una covariable reduzca el error no implica que modificarla cambiaría la concentración. La mejora puede provenir de un forzante meteorológico común, de una asociación propia del período o de que la covariable resume otra no observada. A la inversa, la ausencia de mejora no descarta un efecto físico, cuya señal puede estar ya contenida en la historia o quedar oculta por el error de estimación. Una interpretación causal requiere supuestos adicionales sobre el mecanismo y un diseño que permita separar explicaciones alternativas.
 
 La referencia de persistencia utiliza el último registro horario comparable disponible al corte. Si la observación del origen \(Y_{s,n}\) está disponible, su error al horizonte \(h\) es el incremento \(Y_{s,n+h}-Y_{s,n}\). En un modelo débilmente estacionario centrado, con observación inmediata y \(\gamma_s(0)>0\), la pérdida cuadrática esperada de esta referencia es
 \begin{equation}
@@ -130,6 +141,22 @@ Su cálculo real se hace sobre los orígenes y versiones admisibles. Una referen
   n+h-p_d\left\lceil h/p_d\right\rceil .
   \label{eq:c3_homologo}
 \end{equation}
-En una serie horaria con ciclo diario, \(p_d=24\). Si hay retrasos o ausencias, la búsqueda se restringe a homólogos válidos recibidos al corte y su cobertura se registra. Un modelo autorregresivo o ARX puede servir como referencia de complejidad intermedia. Si se usa a varios pasos, las covariables futuras deben proceder de predicciones admisibles o integrarse respecto de su distribución condicional. Las observaciones realizadas después del corte forman parte de la verificación, según su función definida \cite{wilks2006,brockwell2016}.
+En una serie horaria con ciclo diario, \(p_d=24\). Si hay retrasos o ausencias, la búsqueda se restringe a homólogos válidos recibidos al corte y su cobertura se registra. Los modelos autorregresivos proporcionan referencias de complejidad intermedia. Un modelo AR\((p)\) para una estación escribe
+\begin{equation}
+ Y_{s,n+1}=c_s+\sum_{i=1}^{p}\phi_{s,i}\,Y_{s,n+1-i}+\varepsilon_{s,n+1},
+ \label{eq:c2_ar}
+\end{equation}
+donde la innovación tiene media nula condicionada a la historia \(\sigma(Y_{s,m}:m\le n)\) y varianza finita y constante. Bajo estos supuestos, la suma que precede a \(\varepsilon_{s,n+1}\) es la media condicional a un paso. Si las raíces de \(1-\sum_{i=1}^{p}\phi_{s,i}z^i\) tienen módulo mayor que uno, existe una solución débilmente estacionaria que depende sólo de las innovaciones presentes y pasadas. Si las innovaciones son además independientes e idénticamente distribuidas, esa solución es estrictamente estacionaria \cite{brockwell2016,shumway2011}.
+
+Un modelo ARX\((p,q)\) añade un vector de covariables \(\mathbf X_{s,m}\) con \(q\) retardos,
+\begin{equation}
+ Y_{s,n+1}=c_s+\sum_{i=1}^{p}\phi_{s,i}\,Y_{s,n+1-i}
+   +\sum_{j=1}^{q}\boldsymbol\beta_{s,j}^{\mathsf T}\mathbf X_{s,n+1-j}
+   +\varepsilon_{s,n+1}.
+ \label{eq:c2_arx}
+\end{equation}
+Supone una relación lineal en los parámetros, coeficientes estables en el período de ajuste y aplicación, momentos de segundo orden finitos e innovación de media nula condicionada a la historia conjunta \(\sigma(Y_{s,m},\mathbf X_{s,m}:m\le n)\). Esta condición es secuencial y no exige exogeneidad estricta respecto de las covariables futuras. La identificación de los coeficientes requiere además regresores sin dependencia lineal exacta. La estabilidad del polinomio autorregresivo no basta para la estacionariedad de \(Y\), que depende también del comportamiento de las covariables. Los retardos escritos suponen que sus valores ya se recibieron al corte. En caso contrario, la regla debe formularse con los últimos registros disponibles. Los coeficientes \(\boldsymbol\beta_{s,j}\) describen asociaciones condicionales y no constituyen por sí solos efectos causales.
+
+A varios pasos, la aplicación recursiva de estos modelos requiere que las covariables futuras procedan de predicciones admisibles o se integren respecto de su distribución condicional. El ajuste directo por horizonte estima una regla distinta con la información del origen. Las observaciones realizadas después del corte forman parte de la verificación, según su función definida \cite{wilks2006,brockwell2016}.
 
 En una comparación a horizonte fijo, ambas reglas se evalúan sobre pares estación--origen con emisión y objetivo verificable para las dos, dejando constancia de la cobertura de cada una. Pérdidas pareadas sobre ese soporte permiten interpretar una diferencia sin mezclar horas de distinta dificultad. La generalización a otros orígenes, estaciones o episodios depende de la población efectivamente representada. El diseño cronológico y la incertidumbre de las diferencias de desempeño corresponden al bloque de validación.
