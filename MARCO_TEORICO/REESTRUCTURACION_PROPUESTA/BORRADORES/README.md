@@ -1,6 +1,6 @@
-# Borradores provisionales del capítulo 2 · §§2.1–2.5
+# Borradores provisionales del capítulo 2 · §§2.1–2.6
 
-Registro del 27 de diciembre de 2026. Las cinco secciones son **borradores provisionales**. No están incorporadas al manuscrito (base `3fd95028b3d006fac7286e9d51909afdd378312e`) y su texto, extensión y traslados a anexo siguen abiertos a revisión del autor.
+Registro del 27 de diciembre de 2026. Las seis secciones son **borradores provisionales**. No están incorporadas al manuscrito (base `3fd95028b3d006fac7286e9d51909afdd378312e`) y su texto, extensión y traslados a anexo siguen abiertos a revisión del autor.
 
 | Sección | Borrador | Registro de cambios |
 |---|---|---|
@@ -9,8 +9,11 @@ Registro del 27 de diciembre de 2026. Las cinco secciones son **borradores provi
 | §2.3 | [Fundamentos de WRF y CHIMERE](BORRADOR_2_3_FUNDAMENTOS_WRF_CHIMERE.tex) | [2.3](REGISTRO_CAMBIOS_2_3.md) |
 | §2.4 | [Series temporales y pronóstico](BORRADOR_2_4_SERIES_TEMPORALES_PRONOSTICO.tex) | [2.4](REGISTRO_CAMBIOS_2_4.md) |
 | §2.5 | [Modelos de aprendizaje e información física](BORRADOR_2_5_MODELOS_APRENDIZAJE_INFORMACION_FISICA.tex) | [2.5](REGISTRO_CAMBIOS_2_5.md) |
+| §2.6 | [Evaluación y validación de pronósticos](BORRADOR_2_6_EVALUACION_VALIDACION.tex) | [2.6](REGISTRO_CAMBIOS_2_6.md) |
 
 Las descripciones individuales de modelos de la §2.5 están en [FICHAS_MODELOS.md](FICHAS_MODELOS.md).
+
+La compilación conjunta de las seis secciones está en [REVISION_CAPITULO_2.pdf](REVISION_CAPITULO_2.pdf).
 
 ## Contenido no publicado
 

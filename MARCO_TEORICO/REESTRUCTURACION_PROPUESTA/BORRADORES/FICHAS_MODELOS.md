@@ -5,16 +5,7 @@ Descripciones individuales trasladadas desde el [borrador de la §2.5](BORRADOR_
 ## Unidades recurrentes
 
 ### LSTM
-Introduce una celda de memoria regulada por compuertas. Una forma sin conexiones directas de la celda a las compuertas es
-
-$$
-\begin{aligned}
-(i_t,f_t,o_t)&=\sigma(Wx_t+Uh_{t-1}+b), & g_t&=\tanh(W_gx_t+U_gh_{t-1}+b_g),\\
-c_t&=f_t\odot c_{t-1}+i_t\odot g_t, & h_t&=o_t\odot\tanh(c_t),
-\end{aligned}
-$$
-
-donde la primera expresión agrupa tres transformaciones afines distintas. La actualización aditiva de $c_t$ favorece la persistencia de información cuando $f_t$ se aproxima a uno. La compuerta de olvido corresponde a una formulación posterior al trabajo original.
+La ecuación y su explicación están en la §2.5 del [borrador](BORRADOR_2_5_MODELOS_APRENDIZAJE_INFORMACION_FISICA.tex).
 Fuentes: `hochreiter1997c5`; `goodfellow2016c5`, §10.10.
 
 ### GRU
