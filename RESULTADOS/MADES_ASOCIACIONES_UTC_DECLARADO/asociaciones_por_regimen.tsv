@@ -1,0 +1,64 @@
+fila	tecnologia	regimen_figura	regimen_tabla_13	covariable	rho_vigente	rho_publicado	delta_rho	rho_min	rho_max	pearson_mediano	n_estaciones	n_estaciones_publicado	estaciones	estaciones_publicado	horas_min_estacion	horas_max_estacion	horas_estacion_vigente	horas_estacion_publicado
+0	Oizom	Septiembre 2024	Septiembre 2024	co	0.73325	0.74055	-0.00730	0.51680	0.82560	0.71040	6	6	2,3,4,5,6,7	2,3,4,5,6,7	224.00000	510.00000	2759	2739
+0	Oizom	Septiembre 2024	Septiembre 2024	no	-0.17690	-0.10260	-0.07430	-0.33130	0.23940	-0.22920	5	5	2,3,5,6,7	2,3,5,6,7	224.00000	510.00000	2249	2233
+0	Oizom	Septiembre 2024	Septiembre 2024	no2	0.21915	0.21770	0.00145	0.12280	0.51440	0.31665	6	6	2,3,4,5,6,7	2,3,4,5,6,7	224.00000	510.00000	2759	2739
+0	Oizom	Septiembre 2024	Septiembre 2024	o3	0.13210	0.13580	-0.00370	-0.06610	0.35250	0.19810	6	6	2,3,4,5,6,7	2,3,4,5,6,7	224.00000	510.00000	2759	2739
+0	Oizom	Septiembre 2024	Septiembre 2024	so2	0.64810	0.68510	-0.03700	0.45690	0.68450	0.58910	5	5	2,3,5,6,7	2,3,5,6,7	224.00000	510.00000	2249	2233
+0	Oizom	Septiembre 2024	Septiembre 2024	temperature	0.46640	0.46725	-0.00085	0.11450	0.59670	0.48645	6	6	2,3,4,5,6,7	2,3,4,5,6,7	224.00000	510.00000	2759	2739
+0	Oizom	Septiembre 2024	Septiembre 2024	relative_humidity	-0.27030	-0.26950	-0.00080	-0.43430	0.06920	-0.39330	6	6	2,3,4,5,6,7	2,3,4,5,6,7	224.00000	510.00000	2759	2739
+0	Oizom	Septiembre 2024	Septiembre 2024	pressure	-0.55570	-0.55960	0.00390	-0.62820	-0.24420	-0.49695	6	6	2,3,4,5,6,7	2,3,4,5,6,7	224.00000	510.00000	2759	2739
+0	Oizom	Septiembre 2024	Septiembre 2024	wind_speed	-0.25360	-0.25360	0.00000	-0.42750	0.04150	-0.23870	6	6	2,3,4,5,6,7	2,3,4,5,6,7	224.00000	510.00000	2612	2592
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct., pre-cambio CO)	co	0.67980	0.68030	-0.00050	0.52790	0.71560	0.57880	6	6	2,3,4,5,6,7	2,3,4,5,6,7	2944.00000	4228.00000	22777	22762
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	no	-0.01900	-0.05560	0.03660	-0.06050	0.10120	-0.00400	5	5	2,3,5,6,7	2,3,5,6,7	3292.00000	6853.00000	27100	27099
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	no2	0.36570	0.36540	0.00030	-0.13000	0.50860	0.26285	6	6	2,3,4,5,6,7	2,3,4,5,6,7	2944.00000	6853.00000	30112	30106
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	o3	0.18700	0.18690	0.00010	-0.07480	0.31370	0.20910	6	6	2,3,4,5,6,7	2,3,4,5,6,7	2944.00000	6853.00000	30083	30077
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	so2	0.17540	0.21700	-0.04160	-0.06170	0.66900	0.14490	5	5	2,3,5,6,7	2,3,5,6,7	3355.00000	6853.00000	27163	27162
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	temperature	0.31405	0.31320	0.00085	0.05610	0.39680	0.24635	6	6	2,3,4,5,6,7	2,3,4,5,6,7	2944.00000	6853.00000	30112	30106
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	relative_humidity	-0.03325	-0.03410	0.00085	-0.31620	0.22250	-0.02600	6	6	2,3,4,5,6,7	2,3,4,5,6,7	2944.00000	6853.00000	30112	30106
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	pressure	-0.30700	-0.30485	-0.00215	-0.46070	-0.23970	-0.17495	6	6	2,3,4,5,6,7	2,3,4,5,6,7	2944.00000	6853.00000	29857	29848
+1	Oizom	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	wind_speed	-0.03260	-0.03135	-0.00125	-0.33500	0.15890	0.07735	6	6	2,3,4,5,6,7	2,3,4,5,6,7	2871.00000	6637.00000	28700	28694
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun., pre-cambio CO)	co	0.49755	0.49745	0.00010	0.33590	0.55030	0.49210	6	6	2,3,4,5,6,7	2,3,4,5,6,7	8783.00000	10173.00000	58694	58695
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	no	-0.04140	-0.04090	-0.00050	-0.19530	0.07690	0.00240	5	5	2,3,5,6,7	2,3,5,6,7	12671.00000	16294.00000	68327	68321
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	no2	0.16805	0.16875	-0.00070	-0.18390	0.33190	0.11840	6	6	2,3,4,5,6,7	2,3,4,5,6,7	9147.00000	16294.00000	76796	76788
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	o3	0.05710	0.05675	0.00035	-0.23580	0.27670	0.04990	6	6	2,3,4,5,6,7	2,3,4,5,6,7	9147.00000	16294.00000	76271	76263
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	so2	0.16310	0.22430	-0.06120	-0.23880	0.24570	0.09770	5	5	2,3,5,6,7	2,3,5,6,7	12253.00000	16294.00000	67909	67903
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	temperature	0.04540	0.04580	-0.00040	-0.11610	0.23880	-0.00395	6	6	2,3,4,5,6,7	2,3,4,5,6,7	9147.00000	16294.00000	77833	77825
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	relative_humidity	0.00110	0.00130	-0.00020	-0.30490	0.16010	0.05975	6	6	2,3,4,5,6,7	2,3,4,5,6,7	9147.00000	16294.00000	77833	77825
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	pressure	-0.11575	-0.11635	0.00060	-0.13360	-0.04360	-0.05600	6	6	2,3,4,5,6,7	2,3,4,5,6,7	9067.00000	16294.00000	76877	76872
+2	Oizom	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	wind_speed	-0.25380	-0.25375	-0.00005	-0.42130	-0.06480	0.02560	6	6	2,3,4,5,6,7	2,3,4,5,6,7	9107.00000	15363.00000	71873	71867
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	co	0.46230	0.46210	0.00020	0.46230	0.46230	0.45110	1	1	10	10	1954.00000	1954.00000	1954	1954
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	no							0	0					0	0
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	no2	0.17560	0.17510	0.00050	0.17560	0.17560	0.34810	1	1	10	10	1959.00000	1959.00000	1959	1959
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	o3	-0.07500	-0.07330	-0.00170	-0.07500	-0.07500	-0.10440	1	1	10	10	1954.00000	1954.00000	1954	1954
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	so2	0.35910	0.35880	0.00030	0.35910	0.35910	0.42740	1	1	10	10	1959.00000	1959.00000	1959	1959
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	temperature	0.15800	0.15940	-0.00140	0.02660	0.19550	0.10310	3	3	8,9,10	8,9,10	1954.00000	2735.00000	7219	7222
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	relative_humidity	-0.17350	-0.17380	0.00030	-0.19380	-0.14850	-0.09370	3	3	8,9,10	8,9,10	1954.00000	2735.00000	7219	7222
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	pressure	-0.19050	-0.19160	0.00110	-0.20990	-0.07690	-0.17830	3	3	8,9,10	8,9,10	1954.00000	2735.00000	7219	7222
+3	Kunak AirPro	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	wind_speed	-0.23300	-0.23460	0.00160	-0.29760	-0.12980	-0.21230	3	3	8,9,10	8,9,10	2341.00000	2735.00000	7606	7609
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	co	0.47790	0.47790	0.00000	0.47790	0.47790	0.40040	1	1	10	10	3734.00000	3734.00000	3734	3734
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	no							0	0					0	0
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	no2	0.35920	0.35950	-0.00030	0.35920	0.35920	0.32670	1	1	10	10	3738.00000	3738.00000	3738	3738
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	o3	-0.30530	-0.30620	0.00090	-0.30530	-0.30530	-0.21920	1	1	10	10	3734.00000	3734.00000	3734	3734
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	so2	0.47870	0.47880	-0.00010	0.47870	0.47870	0.37530	1	1	10	10	3738.00000	3738.00000	3738	3738
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	temperature	-0.06660	-0.06730	0.00070	-0.07280	-0.01690	-0.09290	3	3	8,9,10	8,9,10	2581.00000	3927.00000	10242	10239
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	relative_humidity	-0.02090	-0.02000	-0.00090	-0.05890	0.00340	0.02490	3	3	8,9,10	8,9,10	2581.00000	3927.00000	10242	10239
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	pressure	0.02830	0.02930	-0.00100	-0.03120	0.08550	-0.02140	3	3	8,9,10	8,9,10	2581.00000	3927.00000	10242	10239
+4	Kunak AirPro	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	wind_speed	-0.36650	-0.36660	0.00010	-0.47500	-0.35510	-0.30170	3	3	8,9,10	8,9,10	2581.00000	4135.00000	10643	10640
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	co	0.20150	0.20150	0.00000	0.20150	0.20150	0.42100	1	1	1	1	2404.00000	2404.00000	2404	2404
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	no	0.19850	0.19850	0.00000	0.19850	0.19850	0.44810	1	1	1	1	2536.00000	2536.00000	2536	2536
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	no2	0.32400	0.32400	0.00000	0.32400	0.32400	0.45400	1	1	1	1	2536.00000	2536.00000	2536	2536
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	o3	-0.07890	-0.07890	0.00000	-0.07890	-0.07890	-0.13570	1	1	1	1	2536.00000	2536.00000	2536	2536
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	so2	0.02110	0.02110	0.00000	0.02110	0.02110	0.21050	1	1	1	1	2536.00000	2536.00000	2536	2536
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	temperature	0.07660	0.07660	0.00000	0.07660	0.07660	-0.04500	1	1	1	1	1754.00000	1754.00000	1754	1754
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	relative_humidity	-0.09440	-0.09440	0.00000	-0.09440	-0.09440	0.01380	1	1	1	1	1754.00000	1754.00000	1754	1754
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	pressure	-0.13700	-0.13700	0.00000	-0.13700	-0.13700	-0.09380	1	1	1	1	1754.00000	1754.00000	1754	1754
+5	Thermo Fisher	Est. seca (jul.-oct.)	Est. seca (jul.-oct.)	wind_speed	-0.18290	-0.18290	0.00000	-0.18290	-0.18290	-0.22040	1	1	1	1	2536.00000	2536.00000	2536	2536
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	co	0.15310	0.15310	0.00000	0.15310	0.15310	0.18150	1	1	1	1	3066.00000	3066.00000	3066	3066
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	no	0.43590	0.43590	0.00000	0.43590	0.43590	0.36250	1	1	1	1	3066.00000	3066.00000	3066	3066
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	no2	0.31140	0.31140	0.00000	0.31140	0.31140	0.25020	1	1	1	1	3066.00000	3066.00000	3066	3066
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	o3	-0.04300	-0.04300	0.00000	-0.04300	-0.04300	0.01750	1	1	1	1	3062.00000	3062.00000	3062	3062
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	so2	0.05450	0.05450	0.00000	0.05450	0.05450	0.14710	1	1	1	1	3066.00000	3066.00000	3066	3066
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	temperature	-0.02880	-0.02880	0.00000	-0.02880	-0.02880	-0.07230	1	1	1	1	2341.00000	2341.00000	2341	2341
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	relative_humidity	0.07970	0.07970	0.00000	0.07970	0.07970	0.10000	1	1	1	1	2341.00000	2341.00000	2341	2341
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	pressure	0.05850	0.05850	0.00000	0.05850	0.05850	0.09040	1	1	1	1	2106.00000	2106.00000	2106	2106
+6	Thermo Fisher	Resto del año (nov.-jun.)	Resto del año (nov.-jun.)	wind_speed	-0.07630	-0.07630	0.00000	-0.07630	-0.07630	-0.13330	1	1	1	1	3066.00000	3066.00000	3066	3066

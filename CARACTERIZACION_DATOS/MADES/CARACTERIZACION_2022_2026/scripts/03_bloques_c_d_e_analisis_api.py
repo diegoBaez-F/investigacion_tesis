@@ -8,13 +8,16 @@ No calibra entre redes ni imputa ausencias; separa regimenes homogeneos de CO en
 from __future__ import annotations
 
 import math
+import os
 from pathlib import Path
 import numpy as np
 import pandas as pd
 
-OUT_DIR = Path("/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/MADES/CARACTERIZACION_2022_2026")
+OUT_DIR = Path(__file__).resolve().parents[1]
 TAB_DIR = OUT_DIR / "tablas"
-CACHE_DIR = Path("/tmp/mades_2022_2026_cache")
+CACHE_DIR = Path(os.environ.get(
+    "MADES_PRODUCT_DIR", "/home/dbaez/tesis/data/mades/productos_temporales/utc_declarado_20261226",
+))
 
 STATIONS = {
     1: ("Parque Guasú (ref.)", "Thermo Fisher", "Asunción/Central", -25.265044, -57.546559),
@@ -29,14 +32,14 @@ STATIONS = {
     10: ("Parque Guasú (Kunak)", "Kunak AirPro", "Asunción/Central", -25.264727, -57.545960),
 }
 
-# Verified Oizom CO ~1000x unit-step UTC timestamps (mg/m3 -> ug/m3 or ppm -> ppb)
+# Primera hora del tramo de nueva escala en el UTC declarado; unidad aún abierta.
 OIZOM_CO_STEP_UTC = {
     2: pd.Timestamp("2025-11-15 03:00:00", tz="UTC"),
     3: pd.Timestamp("2025-11-15 04:00:00", tz="UTC"),
     4: pd.Timestamp("2025-12-09 03:00:00", tz="UTC"),
-    5: pd.Timestamp("2025-09-01 00:00:00", tz="UTC"),
-    6: pd.Timestamp("2025-09-01 00:00:00", tz="UTC"),
-    7: pd.Timestamp("2025-09-01 00:00:00", tz="UTC"),
+    5: pd.Timestamp("2025-09-01 06:00:00", tz="UTC"),
+    6: pd.Timestamp("2025-09-01 06:00:00", tz="UTC"),
+    7: pd.Timestamp("2025-09-01 06:00:00", tz="UTC"),
 }
 DINAC_PARQUET = Path("/home/dbaez/pm25_ml_experiment/03_data_curated/dinac_meteostat_asu_hourly.parquet")
 
@@ -198,9 +201,9 @@ def main() -> None:
             sub_windows = [("2026_completo", None, None)]
             if (sa, sb) == (1, 10) and var_name == "pm25":
                 sub_windows = [
-                    ("feb_nov_2026_completo", pd.Timestamp("2026-01-01", tz="UTC"), pd.Timestamp("2027-01-01", tz="UTC")),
-                    ("feb_may_2026_anomalo", pd.Timestamp("2026-01-01", tz="UTC"), pd.Timestamp("2026-06-01", tz="UTC")),
-                    ("jun_nov_2026_estabilizado", pd.Timestamp("2026-06-01", tz="UTC"), pd.Timestamp("2027-01-01", tz="UTC")),
+                    ("2026_completo", pd.Timestamp("2026-01-01", tz="UTC"), pd.Timestamp("2027-01-01", tz="UTC")),
+                    ("antes_junio_2026", pd.Timestamp("2026-01-01", tz="UTC"), pd.Timestamp("2026-06-01", tz="UTC")),
+                    ("desde_junio_2026", pd.Timestamp("2026-06-01", tz="UTC"), pd.Timestamp("2027-01-01", tz="UTC")),
                 ]
             for sub_lbl, w0, w1 in sub_windows:
                 if w0 is not None:
@@ -208,7 +211,7 @@ def main() -> None:
                     c_w = clean_p[(clean_p.index >= w0) & (clean_p.index < w1)]
                 else:
                     r_w, c_w = raw_p, clean_p
-                modes = [("sin_neg_ni_ceros_persist", c_w)] if sub_lbl != "2026_completo" and sub_lbl != "feb_nov_2026_completo" else [("todas_horas_comunes", r_w), ("sin_neg_ni_ceros_persist", c_w)]
+                modes = [("sin_neg_ni_ceros_persist", c_w)] if sub_lbl != "2026_completo" else [("todas_horas_comunes", r_w), ("sin_neg_ni_ceros_persist", c_w)]
                 for mode_lbl, p_df in modes:
                     if len(p_df) < 100:
                         continue
@@ -220,6 +223,8 @@ def main() -> None:
                     d_a = va.groupby(va.index.normalize()).agg(["count", "mean"])
                     d_b = vb.groupby(vb.index.normalize()).agg(["count", "mean"])
                     d_ab = pd.concat([d_a[d_a["count"] >= 18]["mean"].rename("a"), d_b[d_b["count"] >= 18]["mean"].rename("b")], axis=1).dropna()
+                    pos_d = d_ab[(d_ab["a"] > 0) & (d_ab["b"] > 0)]
+                    ratio_d_med = float((pos_d["b"] / pos_d["a"]).median()) if len(pos_d) >= 15 else np.nan
                     prox_rows.append(
                         {
                             "variable": var_name,
@@ -228,12 +233,15 @@ def main() -> None:
                             "descripcion": desc,
                             "dist_km": round(dist, 2),
                             "filtro": mode_lbl,
+                            "inicio_utc": p_df.index.min().strftime("%Y-%m-%d %H:%M"),
+                            "fin_utc": p_df.index.max().strftime("%Y-%m-%d %H:%M"),
                             "n_horas": len(p_df),
                             "p50_a": round(float(va.median()), 2),
                             "p50_b": round(float(vb.median()), 2),
                             "p90_a": round(float(va.quantile(0.90)), 2),
                             "p90_b": round(float(vb.quantile(0.90)), 2),
                             "cociente_med_b_sobre_a": round(ratio_med, 3) if not np.isnan(ratio_med) else np.nan,
+                            "cociente_med_d_b_sobre_a": round(ratio_d_med, 3) if not np.isnan(ratio_d_med) else np.nan,
                             "dif_med_b_menos_a": round(diff_med, 2),
                             "spearman_h": round(safe_corr(va, vb, "spearman"), 4),
                             "pearson_h": round(safe_corr(va, vb, "pearson"), 4),
@@ -354,8 +362,12 @@ def main() -> None:
                     gr1 = gr[gr["pm1"] > 0]
                     r1_25 = gr1["pm1"] / gr1["pm25"]
                     c1 = round(float(r1_25.median()), 4) if len(r1_25) else np.nan
+                    n_trip = int(len(gr1))
+                    inv_1_25_pct = round(100.0 * float((gr1["pm1"] > gr1["pm25"]).mean()), 2) if len(gr1) else np.nan
                 else:
                     c1 = np.nan
+                    n_trip = 0
+                    inv_1_25_pct = np.nan
                 mf_reg_rows.append(
                     {
                         "station_id": st_id,
@@ -366,9 +378,11 @@ def main() -> None:
                         "umbral_p50_pm25": round(q50, 2),
                         "umbral_p90_pm25": round(q90, 2),
                         "n_horas": len(gr),
+                        "n_triplete": n_trip,
                         "p50_pm25": round(float(gr["pm25"].median()), 2),
                         "p50_pm10": round(float(gr["pm10"].median()), 2),
                         "coc_pm1_pm25_p50": c1,
+                        "inv_pm1_gt_pm25_pct": inv_1_25_pct,
                         "coc_pm25_pm10_p50": round(float(r25_10.median()), 4),
                         "coc_pm25_pm10_iqr": round(float(r25_10.quantile(0.75) - r25_10.quantile(0.25)), 4),
                     }
@@ -490,6 +504,7 @@ def main() -> None:
             )
 
     # Part 2: Bounded 2026 precipitation diagnostic in Est 1 (rainfall) and Est 2 (rain)
+    # Uses a continuous hourly UTC grid so t+1h and t+3h are exact temporal differences (no row-shifts across gaps).
     for st_id in [1, 2]:
         gst = h[(h["station_id"] == st_id) & (h["hour_utc"] >= pd.Timestamp("2025-12-01", tz="UTC"))]
         pw = gst.pivot(index="hour_utc", columns="variable", values="val").sort_index()
@@ -499,14 +514,24 @@ def main() -> None:
         pm_c = pw["pm25"].copy()
         zf = flag_zero_flatlines(pm_c.dropna(), min_len=12).reindex(pm_c.index).fillna(False).astype(bool)
         pm_c[(pm_c < 0) | zf] = np.nan
-        pw["pm25_c"] = pm_c
-        pw["pm25_lag1"] = pm_c.shift(-1)
-        pw["pm25_lag3"] = pm_c.shift(-3)
 
-        sub_r = pw[["rain", "pm25_c", "pm25_lag1", "pm25_lag3"]].dropna(subset=["rain", "pm25_c"])
+        grid = pd.date_range(pw.index.min(), pw.index.max(), freq="h", tz="UTC")
+        df_g = pd.DataFrame(index=grid)
+        df_g["rain"] = pw["rain"].reindex(grid)
+        df_g["rain_m1h"] = df_g["rain"].shift(+1)
+        df_g["pm25_c"] = pm_c.reindex(grid)
+        df_g["pm25_m1h"] = df_g["pm25_c"].shift(+1)
+        df_g["pm25_p1h"] = df_g["pm25_c"].shift(-1)
+        df_g["pm25_p3h"] = df_g["pm25_c"].shift(-3)
+
+        sub_r = df_g.dropna(subset=["rain", "pm25_c"])
         wet = sub_r[sub_r["rain"] > 0]
         dry = sub_r[sub_r["rain"] == 0]
-        for lbl, col_pm in [("lluvia_2026_simultanea", "pm25_c"), ("lluvia_2026_post_1h", "pm25_lag1"), ("lluvia_2026_post_3h", "pm25_lag3")]:
+        for lbl, col_pm in [
+            ("lluvia_2026_simultanea", "pm25_c"),
+            ("lluvia_2026_post_1h_utc_real", "pm25_p1h"),
+            ("lluvia_2026_post_3h_utc_real", "pm25_p3h"),
+        ]:
             w_v = wet[col_pm].dropna()
             d_v = dry[col_pm].dropna()
             ep_rows.append(
@@ -526,6 +551,62 @@ def main() -> None:
                     "razon_p50_obj_sobre_ref": round(float(w_v.median() / d_v.median()), 3) if (len(w_v) and len(d_v) and d_v.median() > 0) else np.nan,
                 }
             )
+
+        # Strictly paired common cohort (t, t+1h, t+3h all valid on real UTC grid), global and pre/post June 2026
+        if st_id == 1:
+            paired = sub_r.dropna(subset=["pm25_c", "pm25_p1h", "pm25_p3h"])
+            for reg_lbl, mask_r in [
+                ("todo", pd.Series(True, index=paired.index)),
+                ("antes_junio", paired.index < pd.Timestamp("2026-06-01", tz="UTC")),
+                ("desde_junio", paired.index >= pd.Timestamp("2026-06-01", tz="UTC")),
+            ]:
+                pr_w = paired[mask_r & (paired["rain"] > 0)]
+                pr_d = paired[mask_r & (paired["rain"] == 0)]
+                for lag_lbl, col_pm in [("t0", "pm25_c"), ("post_1h", "pm25_p1h"), ("post_3h", "pm25_p3h")]:
+                    wv, dv = pr_w[col_pm], pr_d[col_pm]
+                    ep_rows.append(
+                        {
+                            "bloque": f"lluvia_cohorte_pareada_{reg_lbl}_{lag_lbl}",
+                            "station_id": st_id,
+                            "estacion": STATIONS[st_id][0],
+                            "polo": STATIONS[st_id][2],
+                            "variable": "pm25 (cohorte comun t,t+1h,t+3h UTC)",
+                            "n_objetivo": len(wv),
+                            "p50_objetivo": round(float(wv.median()), 3) if len(wv) else np.nan,
+                            "p90_objetivo": round(float(wv.quantile(0.90)), 3) if len(wv) else np.nan,
+                            "max_objetivo": round(float(wv.max()), 3) if len(wv) else np.nan,
+                            "n_referencia": len(dv),
+                            "p50_referencia": round(float(dv.median()), 3) if len(dv) else np.nan,
+                            "p90_referencia": round(float(dv.quantile(0.90)), 3) if len(dv) else np.nan,
+                            "razon_p50_obj_sobre_ref": round(float(wv.median() / dv.median()), 3) if (len(wv) and len(dv) and dv.median() > 0) else np.nan,
+                        }
+                    )
+            # Rain onset hours (rain(t)>0 and rain(t-1h)==0) comparing t+3h vs t-1h on real UTC grid
+            on_df = df_g.dropna(subset=["rain", "rain_m1h", "pm25_m1h", "pm25_c", "pm25_p1h", "pm25_p3h"])
+            on_ev = on_df[(on_df["rain"] > 0) & (on_df["rain_m1h"] == 0)]
+            for reg_lbl, mask_o in [
+                ("todo", pd.Series(True, index=on_ev.index)),
+                ("antes_junio", on_ev.index < pd.Timestamp("2026-06-01", tz="UTC")),
+                ("desde_junio", on_ev.index >= pd.Timestamp("2026-06-01", tz="UTC")),
+            ]:
+                sub_o = on_ev[mask_o]
+                ep_rows.append(
+                    {
+                        "bloque": f"inicio_lluvia_t3h_vs_tm1h_{reg_lbl}",
+                        "station_id": st_id,
+                        "estacion": STATIONS[st_id][0],
+                        "polo": STATIONS[st_id][2],
+                        "variable": "pm25 (t+3h vs t-1h en inicio de lluvia)",
+                        "n_objetivo": len(sub_o),
+                        "p50_objetivo": round(float(sub_o["pm25_p3h"].median()), 3) if len(sub_o) else np.nan,
+                        "p90_objetivo": round(float(sub_o["pm25_p3h"].quantile(0.90)), 3) if len(sub_o) else np.nan,
+                        "max_objetivo": round(float(sub_o["pm25_p3h"].max()), 3) if len(sub_o) else np.nan,
+                        "n_referencia": len(sub_o),
+                        "p50_referencia": round(float(sub_o["pm25_m1h"].median()), 3) if len(sub_o) else np.nan,
+                        "p90_referencia": round(float(sub_o["pm25_m1h"].quantile(0.90)), 3) if len(sub_o) else np.nan,
+                        "razon_p50_obj_sobre_ref": round(float(sub_o["pm25_p3h"].median() / sub_o["pm25_m1h"].median()), 3) if (len(sub_o) and sub_o["pm25_m1h"].median() > 0) else np.nan,
+                    }
+                )
 
     df_ep = pd.DataFrame(ep_rows)
     df_ep.to_csv(TAB_DIR / "14_api_episodio_septiembre_2024_y_lluvia_2026.tsv", sep="\t", index=False)
@@ -560,29 +641,10 @@ def main() -> None:
                 best_r, best_lg = r, lg
         return n0, best_lg, r0, best_r
 
-    # 1. Deterministic clock restoration segments and post-correction thermal verification
+    # Comparación descriptiva. No interviene en la construcción de las marcas.
     tramos_verif = [
-        (2, "2024-Verano (ene-mar23)", "2024-01-01", "2024-03-24", "raw y ctrl <2025-11-15: -3 h (UTC-3 verano)", "DINAC"),
-        (2, "2024-Invierno (mar24-oct05)", "2024-03-24", "2024-10-06", "raw y ctrl <2025-11-15: -4 h (UTC-4 invierno)", "DINAC"),
-        (2, "2024-Oct06-Dic", "2024-10-06", "2025-01-01", "raw y ctrl <2025-11-15: -3 h (Ley 7354/2024)", "DINAC"),
-        (2, "2025-Ene-Ago", "2025-01-01", "2025-09-01", "raw y ctrl <2025-11-15: -3 h (UTC-3 permanente)", "DINAC"),
-        (2, "2025-Nov15-Dic", "2025-11-15", "2026-01-01", "sin corrimiento (0 h; API ya en UTC)", "DINAC"),
-        (3, "2024-Verano (ene-mar23)", "2024-01-01", "2024-03-24", "raw y ctrl <2025-11-15: -3 h (UTC-3 verano)", "DINAC"),
-        (3, "2024-Invierno (mar24-oct05)", "2024-03-24", "2024-10-06", "raw y ctrl <2025-11-15: -4 h (UTC-4 invierno)", "DINAC"),
-        (3, "2024-Oct06-Dic", "2024-10-06", "2025-01-01", "raw y ctrl <2025-11-15: -3 h (Ley 7354/2024)", "DINAC"),
-        (3, "2025-Ene-Ago", "2025-01-01", "2025-09-01", "raw y ctrl <2025-11-15: -3 h (UTC-3 permanente)", "DINAC"),
-        (3, "2025-Nov15-Dic", "2025-11-15", "2026-01-01", "sin corrimiento (0 h; API ya en UTC)", "DINAC"),
-        (4, "2024-Invierno (mar24-oct05)", "2024-03-24", "2024-10-06", "raw y ctrl <2025-11-15: -4 h (UTC-4 invierno)", "DINAC"),
-        (4, "2025-Ene-Jul", "2025-01-01", "2025-08-01", "raw y ctrl <2025-11-15: -3 h (UTC-3 permanente)", "DINAC"),
-        (5, "2024-Invierno (mar24-oct05)", "2024-03-24", "2024-10-06", "raw/hist_pm10: -4 h; ctrl ya en UTC (0 h)", "Est2"),
-        (5, "2025-Ene-Ago", "2025-01-01", "2025-09-01", "raw/hist_pm10: -3 h (Ley 7354/2024); ctrl 0 h", "Est2"),
-        (6, "2024-Invierno (mar24-oct05)", "2024-03-24", "2024-10-06", "raw/hist_pm10: -4 h; ctrl ya en UTC (0 h)", "Est2"),
-        (7, "2024-Invierno (mar24-oct05)", "2024-03-24", "2024-10-06", "raw/hist_pm10: -4 h; ctrl ya en UTC (0 h)", "Est2"),
-        (8, "2026-Feb20-Dic (continuo)", "2026-02-20", "2026-12-31", "marcas 2026: -3 h determinista (inicio disperso ene-feb19 documentado)", "Est1"),
-        (9, "2026-Feb20-Dic (continuo)", "2026-02-20", "2026-12-31", "marcas 2026: -3 h determinista (inicio disperso ene-feb19 documentado)", "Est1"),
-        (10, "2026-Feb20-Dic (continuo)", "2026-02-20", "2026-12-31", "marcas 2026: -3 h determinista (inicio disperso ene-feb19 documentado)", "Est1"),
-        (2, "2026-Completo", "2026-01-01", "2026-12-31", "sin corrimiento (0 h; API ya en UTC)", "Est1"),
-        (3, "2026-Completo", "2026-01-01", "2026-12-31", "sin corrimiento (0 h; API ya en UTC)", "Est1"),
+        (st, str(year), f"{year}-01-01", f"{year+1}-01-01", "UTC declarado", "DINAC")
+        for st in t_w.columns for year in (2024, 2025, 2026)
     ]
     for st_id, per_lbl, t0, t1, regla, ref_name in tramos_verif:
         if st_id not in t_w.columns:
@@ -600,7 +662,7 @@ def main() -> None:
         pk_hr = int(s.groupby(s.index.hour).mean().idxmax())
         diag_rows.append(
             {
-                "tipo_diagnostico": "verificacion_reloj_post_correccion",
+                "tipo_diagnostico": "contraste_termico_descriptivo_utc_declarado",
                 "station_id": st_id,
                 "estacion": STATIONS[st_id][0],
                 "tecnologia": STATIONS[st_id][1],
@@ -621,7 +683,7 @@ def main() -> None:
         prof = g.groupby("hr")["val"].mean()
         diag_rows.append(
             {
-                "tipo_diagnostico": "pico_solar_temperatura_utc_post",
+                "tipo_diagnostico": "hora_maximo_medio_temperatura_utc_declarado",
                 "station_id": st_id,
                 "estacion": STATIONS[st_id][0],
                 "tecnologia": STATIONS[st_id][1],

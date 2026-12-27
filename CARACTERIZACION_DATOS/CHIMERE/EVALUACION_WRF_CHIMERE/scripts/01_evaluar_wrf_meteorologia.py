@@ -17,9 +17,7 @@ import pandas as pd
 import netCDF4 as nc
 from scipy.stats import pearsonr
 
-OUT_ROOT = pathlib.Path(
-    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE"
-)
+OUT_ROOT = pathlib.Path(__file__).resolve().parents[1]
 TAB_DIR = OUT_ROOT / "tablas"
 TAB_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -90,6 +88,8 @@ def wrf_derived_point(ds, iy, ix):
                 "mslp_hpa": float(mslp_hpa[k]),
                 "wspd_ms": float(wspd[k]),
                 "wdir_rot_deg": float(wdir_rot[k]),
+                "u10_earth_ms": float(u_earth[k]),
+                "v10_earth_ms": float(v_earth[k]),
                 "wdir_raw_deg": float(wdir_raw[k]),
                 "pblh_m": float(pblh[k]),
                 "hgt_m": float(hgt[k]),
@@ -172,6 +172,8 @@ for ep in {sorted(ep_codes)!r}:
                     "datetime_utc": ts, "t2_c": float(t_c[k]), "rh2_pct": float(rh2[k]),
                     "psfc_hpa": float(psfc[k]/100.0), "mslp_hpa": float(mslp[k]),
                     "wspd_ms": float(wspd[k]), "wdir_rot_deg": float(wdir_rot[k]),
+                "u10_earth_ms": float(u_earth[k]),
+                "v10_earth_ms": float(v_earth[k]),
                     "wdir_raw_deg": float(wdir_raw[k]), "pblh_m": float(pblh[k]),
                     "hgt_m": float(hgt[k])
                 }})
@@ -318,6 +320,31 @@ def run_2019_2020():
     print(out_df.tail(3).to_string(index=False))
 
 
+def mades_wind_declared_utc(station_path):
+    start = pd.Timestamp("2024-09-01 04:00Z")
+    end = pd.Timestamp("2024-10-01 04:00Z")
+    inputs = {}
+    for name in ("wind_speed", "wind_direction"):
+        series = pd.read_parquet(station_path / f"{name}_2024.parquet")[name]
+        if series.index.tz is None:
+            raise ValueError(f"Viento sin offset declarado en {station_path}")
+        series.index = series.index.tz_convert("UTC")
+        series = series.loc[(series.index >= start) & (series.index < end)].dropna()
+        if not series.index.is_unique:
+            raise ValueError(f"Viento con marcas repetidas en septiembre: {station_path} ({name})")
+        inputs[name] = series
+    native = pd.DataFrame(inputs).dropna()
+    angle = np.deg2rad(native["wind_direction"])
+    speed = native["wind_speed"] / 3.6
+    vectors = pd.DataFrame({"u": -speed * np.sin(angle), "v": -speed * np.cos(angle)})
+    mean = vectors.resample("h").mean().dropna()
+    return pd.DataFrame({
+        "obs_wspd": np.hypot(mean.u, mean.v),
+        "obs_wdir": (np.rad2deg(np.arctan2(-mean.u, -mean.v)) + 360) % 360,
+        "obs_count": vectors.resample("h").size().reindex(mean.index),
+    })
+
+
 def run_2024_09():
     # Extraer WRF 2024-09 en Asunción (WMO 86218)
     files24 = sorted(WRF_2024_DIR.glob("wrfout_d01_2024-09-*"))
@@ -372,8 +399,11 @@ def run_2024_09():
     alpha_deg = float(np.rad2deg(np.arctan2(m["sinalpha"].iloc[0], m["cosalpha"].iloc[0])))
     print(f"Ángulo de rotación Lambert en Asunción (WMO 86218): {alpha_deg:.3f} deg | HGT={m['hgt_m'].iloc[0]:.1f} m")
 
-    # También revisar estaciones MADES 2..7 alineando marcas observadas a UTC real (-5 h sobre CSV ARGENCON)
-    # y emparejando contra WRF 2024-09 completo (rotado a coordenadas geográficas, sin pérdida en brechas).
+    # Se reconstruye el viento observado a partir de las marcas declaradas
+    # y se empareja con WRF ya en UTC y rotado a coordenadas geográficas.
+    products = OUT_ROOT / "productos" / "202409" / "viento_pares"
+    products.mkdir(parents=True, exist_ok=True)
+    raw = pathlib.Path("/home/dbaez/tesis/data/mades/raw")
     mades_coords = {
         "station_02": (-25.272770, -57.611011),
         "station_03": (-25.376899, -57.584752),
@@ -394,36 +424,28 @@ def run_2024_09():
             for st_name, (siy, six) in mades_ij.items():
                 wrf_mades[st_name].extend(wrf_derived_point(ds, siy, six))
 
-    for st_csv in sorted(VAL_MET_2024.glob("mades_wrf_wind_station_*_202409.csv")):
-        st_name = st_csv.stem.replace("mades_wrf_wind_", "").replace("_202409", "")
-        sdf = pd.read_csv(st_csv)
-        tcol_s = [c for c in sdf.columns if "time" in c.lower() or "date" in c.lower()][0]
-        wsc = [c for c in sdf.columns if "obs" in c.lower() and ("speed" in c.lower() or "wspd" in c.lower())][0]
-        wdc = [c for c in sdf.columns if "obs" in c.lower() and "dir" in c.lower()][0]
-        # Restauración determinista a UTC real: los CSV ARGENCON acumularon +5 h respecto de UTC real
-        # (+4 h en raw/ durante invierno 2024 + 1 h al re-localizar -03:00 como Etc/GMT+4).
-        obs_s = pd.DataFrame(
-            {
-                "obs_wspd": pd.to_numeric(sdf[wsc], errors="coerce").to_numpy(dtype=np.float64),
-                "obs_wdir": pd.to_numeric(sdf[wdc], errors="coerce").to_numpy(dtype=np.float64),
-            },
-            index=pd.to_datetime(sdf[tcol_s], utc=True) - pd.Timedelta(hours=5),
-        )
-        obs_s = obs_s[~obs_s.index.duplicated(keep="first")].sort_index()
-
-        w_st = pd.DataFrame(wrf_mades[st_name])
+    for st_name, model_rows in wrf_mades.items():
+        sid = int(st_name[-2:])
+        obs_s = mades_wind_declared_utc(raw / str(sid))
+        w_st = pd.DataFrame(model_rows)
         w_st["dt"] = pd.to_datetime(w_st["datetime_utc"], utc=True)
         w_st = w_st.drop_duplicates(subset=["dt"]).sort_values("dt").set_index("dt")
 
-        joined = obs_s.join(w_st[["wspd_ms", "wdir_rot_deg"]], how="inner")
+        joined = obs_s.join(w_st[["wspd_ms", "wdir_rot_deg", "u10_earth_ms", "v10_earth_ms"]], how="inner")
+        joined.index.name = "time_utc"
+        joined.rename(columns={"obs_wspd": "obs_speed_ms", "obs_wdir": "obs_direction_deg",
+                              "wspd_ms": "wrf_speed_ms", "wdir_rot_deg": "wrf_direction_deg",
+                              "u10_earth_ms": "wrf_u10_ms", "v10_earth_ms": "wrf_v10_ms"}).to_csv(
+            products / f"mades_wrf_wind_{st_name}_202409.csv"
+        )
         ms = scalar_metrics(joined["wspd_ms"].to_numpy(dtype=np.float64), joined["obs_wspd"].to_numpy(dtype=np.float64))
         na, mdir = angular_mae(
             joined["wdir_rot_deg"].to_numpy(dtype=np.float64),
             joined["obs_wdir"].to_numpy(dtype=np.float64),
             joined["obs_wspd"].to_numpy(dtype=np.float64),
         )
-        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WSPD_ms_UTC_corregido", **ms})
-        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WDIR_rotada_UTC_corregido_deg", "n": na, "bias": np.nan, "mae": mdir, "rmse": np.nan, "r": np.nan})
+        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WSPD_ms_UTC_declarado", **ms})
+        res_rows.append({"sitio": f"MADES_{st_name}", "variable": "WDIR_rotada_UTC_declarado_deg", "n": na, "bias": np.nan, "mae": mdir, "rmse": np.nan, "r": np.nan})
 
     out24 = pd.DataFrame(res_rows)
     out24.to_csv(TAB_DIR / "02_wrf_meteo_202409_correcciones.tsv", sep="\t", index=False)

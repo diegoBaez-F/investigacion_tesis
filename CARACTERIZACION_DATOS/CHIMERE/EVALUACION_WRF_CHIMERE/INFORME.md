@@ -1,10 +1,10 @@
 # Evaluación científica sistemática de las simulaciones WRF–CHIMERE (2019–2020 y septiembre de 2024)
 
-**Fecha:** 25 de diciembre de 2026 | **Host:** `cluster` (lectura directa en `cluster` y `compute-0-0`, sin nuevas adquisiciones ni modificaciones en el manuscrito de `~/tesis_maestria`)  
+**Evaluación original:** 25 de diciembre de 2026 · **Revisión MADES:** 26 de diciembre de 2026 | **Host:** `cluster` (lectura directa en `cluster` y `compute-0-0`, sin nuevas adquisiciones ni modificaciones en el manuscrito de `~/tesis_maestria`)  
 **Alcance y reservas respetadas:**
 - Separación estricta entre la campaña **`2019–2020`** (`E01`–`E15`) y el caso extremo independiente **`septiembre de 2024`**.
 - **Sello experimental FIUNA (Partición 2A) respetado íntegramente:** la evaluación química `CHIMERE` vs. `FIUNA cubre_6` se ejecutó **exclusivamente sobre `E01`–`E10` (`desarrollo_completo`, `< 2020-05-01T00:00:00Z`)**, con aserción verificada (`96.423` horas-estación, `max = 2020-04-30 23:00Z`). **`E11`–`E15` (`prueba_principal`) permanecen sellados** respecto de FIUNA `PM₂,₅`. El diagnóstico interno de procesos (`_fem`, `_out` 3D e `IBC`) incluye `E13` únicamente sobre campos simulados y bordes, sin cruzar con observaciones FIUNA.
-- **Correcciones metodológicas consolidadas:** (1) operador horario §4.5.4 (ec. 4.11) estricto, excluyendo los `99` estados terminales sin par consecutivo `t + 1 h`; (2) desfases temporales calculados por desplazamiento de tiempo UTC calendario dentro de cada episodio contiguo; (3) masa y concentración media columnar integradas mediante espesores hidrostáticos reales $\Delta z_k$ (verificados al `1,2 %` contra `hlay` de `end.*.nc`); y (4) restauración determinista a UTC real (`−5 h` sobre las marcas observadas de los CSV preliminares ARGENCON) en el emparejamiento horario con MADES `2024-09` (`01–22 sep` con fechas exactas por estación y subventana de trazabilidad `01–16 sep`).
+- **Correcciones metodológicas consolidadas:** (1) operador horario §4.5.4 (ec. 4.11) estricto, excluyendo los `99` estados terminales sin par consecutivo `t + 1 h`; (2) desfases temporales calculados por desplazamiento de tiempo UTC calendario dentro de cada episodio contiguo; (3) masa y concentración media columnar integradas mediante espesores hidrostáticos reales $\Delta z_k$ (verificados al `1,2 %` contra `hlay` de `end.*.nc`); y (4) emparejamiento horario de MADES en septiembre de 2024 según las marcas declaradas convertidas a UTC. Se retiró la reasignación de offset y la compensación de −5 h. Los valores de la versión anterior se preservan en el commit e02a1cb.
 
 ---
 
@@ -32,7 +32,7 @@ Tabla completa: [02_wrf_meteo_202409_correcciones.tsv](tablas/02_wrf_meteo_20240
 | Asunción (`WMO 86218`) | `Presión PSFC` (ARGENCON orig.) | 720 | **−11,39** | 11,39 | **11,55** | 0,945 | Diferencia artificial por comparar `PSFC` (`HGT=83,8 m`) con `MSLP` |
 | Asunción (`WMO 86218`) | **`Presión MSLP` (corregida)** | 720 | **−1,86** | 2,00 | **2,73** | 0,944 | Elimina `9,53 hPa` de error por referencia altimétrica; consistente con `2019–2020` |
 | Asunción (`WMO 86218`) | `T2` (°C) | 720 | +3,49 | 4,03 | 5,11 | 0,897 | Sesgo cálido acentuado durante el episodio seco |
-| Asunción (`WMO 86218`) | `WSPD 10 m` (m s⁻¹) | 720 | +0,99 | 1,75 | 2,19 | 0,570 | Mayor rapidez simulada (en MADES est. 2–7 en UTC real: `+0,80` a `+3,66 m s⁻¹`, `r = 0,382–0,581`, MAE dir. `37,6–81,5°`) |
+| Asunción (`WMO 86218`) | `WSPD 10 m` (m s⁻¹) | 720 | +0,99 | 1,75 | 2,19 | 0,570 | Mayor rapidez simulada (en MADES est. 2–7 con UTC declarado: +0,77 a +3,67 m s⁻¹, r = 0,275–0,548, MAE angular 36,4–87,1°) |
 | Asunción (`WMO 86218`) | `WDIR` sin rotar vs. rotada (°) | 637 | — | **37,68 vs. 37,85** | — | — | Ángulo Lambert `α = 0,378°` → impacto despreciable (`< 0,2°`) en Asunción |
 | Asunción (`WMO 86218`) | `PBLH` vs. `ERA5 BLH` (m) | 720 | **+660,7** | 720,1 | 1.210,3 | 0,612 | Diferencia positiva inter-modelo cercana al doble del bienio `2019–2020` |
 
@@ -56,18 +56,20 @@ Tablas: [03_chimere_fiuna_E01_E10_resumen.tsv](tablas/03_chimere_fiuna_E01_E10_r
 
 ## 3. Bloque B2 — Evaluación separada `septiembre de 2024` (`CHIMERE` vs. `MADES` y `TROPOMI`)
 
-Tabla completa con fechas exactas por estación y subventana de trazabilidad: [05_chimere_202409_mades_pm25.tsv](tablas/05_chimere_202409_mades_pm25.tsv).
+Los pares por estación y ambas ventanas constan en la [tabla 05](tablas/05_chimere_202409_mades_pm25.tsv). La [tabla 08](tablas/08_pm25_cobertura_utc_202409.tsv) distingue cobertura de observaciones, horas con salida de modelo recuperada y pares válidos. Se conservó el operador espacial y la marca UTC de las concentraciones modeladas archivadas. La evaluación toma su intersección con los nuevos agregados de las observaciones. Las fechas efectivas llegan al 22 de septiembre en esa intersección. El mes completo de observaciones no equivale a un mes completo de pares.
 
-| Ventana y ámbito (`2024-09`, UTC real) | Cobertura efectiva UTC | `n` | Obs. media (P90) | Mod. media (P90) | Sesgo | MAE | RMSE | `r` | `ρ` |
+En estaciones 2–7, el script 05 lee el índice tipado de los Parquet como zona explícita, convierte su representación a UTC y agrega en intervalos izquierdos. Los valores observados del CSV previo coinciden con el agregado así calculado una hora antes de la marca de ese CSV. El cotejo abarcó sus 2.230 pares de estas seis estaciones. Esa diferencia verifica la procedencia de los valores y no se aplica como corrección del nuevo producto. En la estación 1, el libro horario carece de offset. Se mantuvo la asignación civil America/Asuncion documentada para septiembre, que reproduce sus 122 pares previos, y se informa como asignación expresa. La validación del reloj físico queda abierta.
+
+| Ventana y ámbito | Cobertura UTC (mes-día) | Horas | Media obs. (P90) | Media mod. (P90) | Sesgo | MAE | RMSE | Pearson | Spearman |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| **CSV completo · Asunción/Central (est. 1–4)** | `09-01 04:00` a `09-22 02:00` | 384 | 31,98 (72,62) | 14,53 (27,03) | **−17,44** | 20,73 | 30,71 | 0,423 | **0,735** |
-| **CSV completo · CDE/Hernandarias (est. 5–7)** | `09-01 04:00` a `09-22 02:00` | 384 | 27,59 (58,55) | 9,83 (17,33) | **−17,76** | 19,57 | 27,68 | 0,444 | **0,738** |
-| Subventana ARGENCON · Asunción/Central (1–4) | `09-01 04:00` a `09-16 23:00` | 285 | 37,33 (76,27) | 16,95 (29,97) | −20,38 | 24,81 | 34,63 | 0,389 | 0,737 |
-| Subventana ARGENCON · CDE/Hernandarias (5–7) | `09-01 04:00` a `09-16 23:00` | 285 | 34,79 (63,36) | 11,35 (19,26) | −23,44 | 24,95 | 31,96 | 0,374 | 0,705 |
-| Rango por estación individual (est. 1–7, CSV) | `09-01` a `09-22` (brechas) | 99–384 | 15,61–58,09 | 7,07–15,99 | −8,53 a −42,10 | 8,83–44,73 | 13,01–55,42 | 0,285–0,480 | 0,372–0,761 |
+| Soporte completo · Asunción y Central | 09-01 04:00 a 09-22 06:00 | 407 | 32,07 (70,24) | 14,22 (26,50) | −17,85 | 21,15 | 30,74 | 0,409 | 0,658 |
+| Soporte completo · Ciudad del Este y Hernandarias | 09-01 04:00 a 09-22 06:00 | 407 | 27,14 (58,23) | 9,69 (17,15) | −17,44 | 19,01 | 26,98 | 0,465 | 0,751 |
+| 1–16 de septiembre · Asunción y Central | 09-01 04:00 a 09-16 23:00 | 299 | 37,08 (74,89) | 16,57 (29,80) | −20,51 | 24,74 | 34,35 | 0,384 | 0,709 |
+| 1–16 de septiembre · Ciudad del Este y Hernandarias | 09-01 04:00 a 09-16 23:00 | 299 | 34,19 (61,32) | 11,16 (19,12) | −23,02 | 24,42 | 31,26 | 0,402 | 0,740 |
 
-- **Lectura física prudente:** en el evento extremo de septiembre de 2024 (tras la alineación en UTC real de las marcas observadas MADES), CHIMERE reproduce la secuencia temporal relativa de las oleadas de humo con correlaciones ordinales elevadas y homogéneas entre ambos polos (`ρ = 0,735` en A/C y `0,738` en CDE/Her. en `01–22 sep`; `0,737` y `0,705` en `01–16 sep`), pero subestima la concentración media en `55–64 %`. Entre los factores físicamente plausibles que concurren en este episodio —sin que el presente diagnóstico permita separar ni cuantificar su peso causal individual sin simulaciones de sensibilidad— destacan: (a) la alta fracción de emisiones regionales externas al dominio Lambert (`56,8 %` en `2024-09`, §5.1) combinada con bordes químicos climatológicos; (b) una capa límite más profunda (`+660,7 m` vs. `ERA5`) y mayor viento en WRF; y (c) incertidumbres propias de factores de emisión, inyección vertical y representatividad local de las estaciones MADES. La evaluación multiorbital `TROPOMI NO₂/CO` (`28` días, ARGENCON 2026) complementa este diagnóstico en columna bajo las reservas del operador AK.
-- **Delimitación y cobertura MADES:** los archivos pareados disponibles tras la alineación UTC cubren `384 h` válidas entre el `1` y el `22` de septiembre (con brechas en `03–06` y `19` sep, y coberturas desiguales por estación: `est. 01` hasta `09-09`, `est. 02` desde `09-12`). La eventual extensión al mes completo (`01–30 sep`) queda condicionada al cierre de la caracterización MADES.
+Con 407 horas por polo, CHIMERE mantiene la secuencia relativa de una parte sustancial de la variabilidad. Spearman es 0,658 en Asunción y Central y 0,751 en Alto Paraná, frente a 0,735 y 0,738 en la evaluación compensada. Las medias simuladas son entre 56 y 64 % menores que las observadas. La subestimación de magnitud persiste. Las explicaciones físicas planteadas requieren evidencia adicional para atribuir la contribución de bordes, inyección, mezcla, viento y representatividad espacial. La comparación TROPOMI conserva su soporte y operador.
+
+Los [pares PM₂,₅](productos/202409/pm25_pares), el [producto observado horario](productos/202409/mades_pm25_observado_horario_202409.csv) y los [pares de viento](productos/202409/viento_pares) son los productos vigentes de esta revisión. Se incluyen la [figura diagnóstica regional](figuras/fig02_chimere_pm25_E01_E10_y_202409.pdf) y la [figura regional para la ventana ARGENCON](figuras/fig07_pm25_regional_timeseries_combined.pdf). Las exportaciones originales ARGENCON permanecen como registro histórico.
 
 ---
 
@@ -96,3 +98,10 @@ Tablas completas: [06_chimere_vertical_inyeccion_y_columna.tsv](tablas/06_chimer
 - **Tablas (7 `.tsv`):** `01_wrf_meteo_E01_E15.tsv`, `02_wrf_meteo_202409_correcciones.tsv`, `03_chimere_fiuna_E01_E10_resumen.tsv`, `04_chimere_fiuna_estaciones_intracelda_E01_E10.tsv`, `05_chimere_202409_mades_pm25.tsv`, `06_chimere_vertical_inyeccion_y_columna.tsv`, `07_chimere_bordes_quimicos_ibc.tsv`.
 - **Figuras (PDF + PNG 300 dpi):** `fig01_wrf_meteo_E01_E15_y_202409.*`, `fig02_chimere_pm25_E01_E10_y_202409.*`, `fig03_chimere_vertical_y_bordes.*`.
 - **Integridad:** `SHA256SUMS.txt`.
+
+
+## Reproducción exclusiva de septiembre de 2024
+
+Ejecutar con el entorno local env_asu el script 05, los scripts 01 y 02 con la opción `--only-202409` y el script 03 con `--only-fig02`. Esta secuencia evita acceder a FIUNA reservado y deja intactos los productos de los episodios de 2019–2020. La opción del script 03 genera también la figura para la ventana ARGENCON a partir de las series regionales de este expediente, con brechas abiertas.
+
+El nuevo viento MADES–WRF comprende 225–507 pares horarios por estación, con sesgos de rapidez entre +0,77 y +3,67 m s⁻¹ y MAE angular entre 36,43° y 87,11° en horas sin calma. En los 2.573 pares de viento comunes al cotejo de procedencia, la magnitud observada es idéntica a la archivada una hora después. UTC se obtiene del índice original, sin trasladar la columna modelada ni compensar el error con −5 h. Las horas WMO 86218 ajenas a MADES se comprobaron idénticas en la tabla.

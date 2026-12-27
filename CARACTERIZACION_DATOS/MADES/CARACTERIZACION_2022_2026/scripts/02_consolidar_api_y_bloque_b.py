@@ -16,9 +16,11 @@ import pyarrow.parquet as pq
 HIST_RAW_DIR = Path("/home/dbaez/tesis/data/mades/raw")
 HIST_PM10_DIR = Path("/home/dbaez/pm25_ml_experiment/01_data_raw/mades/pm10")
 CTRL_DIR = Path("/home/dbaez/tesis/data/mades/adquisicion_controlada/series")
-OUT_DIR = Path("/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/MADES/CARACTERIZACION_2022_2026")
+OUT_DIR = Path(__file__).resolve().parents[1]
 TAB_DIR = OUT_DIR / "tablas"
-CACHE_DIR = Path("/tmp/mades_2022_2026_cache")
+CACHE_DIR = Path(os.environ.get(
+    "MADES_PRODUCT_DIR", "/home/dbaez/tesis/data/mades/productos_temporales/utc_declarado_20261226",
+))
 
 STATIONS = {
     1: ("Parque Guasú (ref.)", "Thermo Fisher", "Asunción/Central", -25.265044, -57.546559),
@@ -56,49 +58,12 @@ VAR_CANON = {
 }
 
 
-def restore_paraguay_utc(ts_idx: pd.DatetimeIndex | pd.Series) -> pd.DatetimeIndex:
-    """Restaura marcas almacenadas como UTC + |offset_Paraguay| a UTC real.
-
-    Regla legal determinista independiente de tzdata:
-    - Invierno 2023 (2023-03-26 07:00 UTC a 2023-10-01 07:00 UTC): -4 h (UTC-4)
-    - Invierno 2024 (2024-03-24 07:00 UTC a 2024-10-06 07:00 UTC): -4 h (UTC-4)
-    - Resto (verano 2023-2024 y horario permanente UTC-3 desde oct. 2024, Ley 7354/2024): -3 h.
-    """
-    idx = pd.DatetimeIndex(ts_idx)
-    w23 = (idx >= pd.Timestamp("2023-03-26 07:00:00", tz="UTC")) & (idx < pd.Timestamp("2023-10-01 07:00:00", tz="UTC"))
-    w24 = (idx >= pd.Timestamp("2024-03-24 07:00:00", tz="UTC")) & (idx < pd.Timestamp("2024-10-06 07:00:00", tz="UTC"))
-    hrs = np.where(w23 | w24, -4, -3)
-    return idx + pd.to_timedelta(hrs, unit="h")
-
-
-ASU_OIZOM_UTC_CUTOFF = pd.Timestamp("2025-11-15 00:00:00", tz="UTC")
-KUNAK_2026_START = pd.Timestamp("2026-01-01 00:00:00", tz="UTC")
-
-
-def apply_clock_restoration(ts_idx: pd.DatetimeIndex | pd.Series, st_id: int, src: str) -> pd.DatetimeIndex:
-    """Aplica restauracion determinista a UTC real por estacion, fuente y tramo temporal."""
-    idx = pd.DatetimeIndex(ts_idx)
-    if len(idx) == 0:
-        return idx
-    if st_id in (5, 6, 7) and src in ("hist", "hist_pm10"):
-        return restore_paraguay_utc(idx)
-    if st_id in (2, 3, 4):
-        mask = idx < ASU_OIZOM_UTC_CUTOFF
-        if mask.any():
-            out = idx.to_numpy(copy=True)
-            restored = restore_paraguay_utc(idx[mask])
-            out[mask] = restored.tz_convert("UTC").tz_localize(None).to_numpy()
-            return pd.DatetimeIndex(out, tz="UTC")
-        return idx
-    if st_id in (8, 9, 10):
-        mask = idx >= KUNAK_2026_START
-        if mask.any():
-            out = idx.to_numpy(copy=True)
-            shifted = idx[mask] - pd.Timedelta(hours=3)
-            out[mask] = shifted.tz_convert("UTC").tz_localize(None).to_numpy()
-            return pd.DatetimeIndex(out, tz="UTC")
-        return idx
-    return idx
+def declared_utc(values) -> pd.DatetimeIndex:
+    """Convierte marcas con offset explícito sin cambiar el instante declarado."""
+    index = pd.DatetimeIndex(values)
+    if index.tz is None:
+        raise ValueError("El índice histórico carece de zona horaria")
+    return index.tz_convert("UTC")
 
 
 def load_hist_pair(st_id: int, raw_vars: list[str]) -> pd.DataFrame:
@@ -112,14 +77,15 @@ def load_hist_pair(st_id: int, raw_vars: list[str]) -> pd.DataFrame:
                 continue
             df = pd.read_parquet(pf)
             col = df.columns[0]
-            ts_idx = pd.to_datetime(df.index, utc=True)
-            ts_idx = apply_clock_restoration(ts_idx, st_id, "hist")
+            ts_idx = declared_utc(df.index)
             s = pd.DataFrame(
                 {
                     "ts_utc": ts_idx,
                     "val": pd.to_numeric(df[col], errors="coerce").astype("float64"),
                     "src": "hist",
                     "raw_var": col,
+                    "archivo": str(pf),
+                    "fila": np.arange(len(df)),
                 }
             )
             frames.append(s)
@@ -130,18 +96,18 @@ def load_hist_pair(st_id: int, raw_vars: list[str]) -> pd.DataFrame:
             for pf in sorted(pm10_dir.glob("*.parquet")):
                 df = pd.read_parquet(pf)
                 if "date_time" in df.columns and "parameter_value" in df.columns:
-                    ts = pd.to_datetime(df["date_time"], utc=True)
+                    ts = declared_utc(df["date_time"])
                     val = pd.to_numeric(df["parameter_value"], errors="coerce").astype("float64")
                 elif "date_time" in df.columns:
                     col = [c for c in df.columns if c != "date_time"][0]
-                    ts = pd.to_datetime(df["date_time"], utc=True)
+                    ts = declared_utc(df["date_time"])
                     val = pd.to_numeric(df[col], errors="coerce").astype("float64")
                 else:
                     col = df.columns[0]
-                    ts = pd.to_datetime(df.index, utc=True)
+                    ts = declared_utc(df.index)
                     val = pd.to_numeric(df[col], errors="coerce").astype("float64")
-                ts = apply_clock_restoration(ts, st_id, "hist_pm10")
-                frames.append(pd.DataFrame({"ts_utc": ts, "val": val, "src": "hist_pm10", "raw_var": "pm10"}))
+                frames.append(pd.DataFrame({"ts_utc": ts, "val": val, "src": "hist_pm10", "raw_var": "pm10",
+                                            "archivo": str(pf), "fila": np.arange(len(df))}))
     if not frames:
         return pd.DataFrame(columns=["ts_utc", "val", "src", "raw_var"])
     return pd.concat(frames, ignore_index=True)
@@ -158,15 +124,19 @@ def load_ctrl_pair(st_id: int, raw_vars: list[str]) -> pd.DataFrame:
             meta = pq.read_metadata(pf)
             if meta.num_rows == 0:
                 continue
-            df = pd.read_parquet(pf, columns=["date_time", "parameter_value"])
-            ts = pd.to_datetime(df["date_time"], utc=True)
-            ts = apply_clock_restoration(ts, st_id, "ctrl")
+            df = pd.read_parquet(pf, columns=["date_time_raw", "parameter_value"])
+            original = df["date_time_raw"]
+            if not original.dropna().str.contains(r"(?:Z|[+-]\d{2}:\d{2})$", regex=True).all():
+                raise ValueError(f"Marcas sin offset explícito en {pf}")
+            ts = pd.to_datetime(original, format="mixed", utc=True, errors="raise")
             s = pd.DataFrame(
                 {
                     "ts_utc": ts,
                     "val": pd.to_numeric(df["parameter_value"], errors="coerce").astype("float64"),
                     "src": "ctrl",
                     "raw_var": rv,
+                    "archivo": str(pf),
+                    "fila": np.arange(len(df)),
                 }
             )
             frames.append(s)
@@ -233,6 +203,8 @@ def main() -> None:
     annual_rows = []
     monthly_pm25_rows = []
     hourly_records = []
+    conflicts_all = []
+    relative_all = []
 
     for st_id in sorted(STATIONS):
         st_name, tech, polo, lat, lon = STATIONS[st_id]
@@ -251,25 +223,52 @@ def main() -> None:
             n_null_val = int(df["val"].isna().sum())
             df = df.dropna(subset=["ts_utc", "val"]).copy()
 
-            # Check overlap and duplicates on exact ts_utc
-            # Priority: keep ctrl over hist if exact collision, while checking value equality
+            # UTC declarado. Se registran todos los valores incompatibles y se
+            # excluye la marca en disputa del agregado. Solo se colapsan réplicas.
             df["src_prio"] = df["src"].map({"ctrl": 0, "hist": 1, "hist_pm10": 2})
             df = df.sort_values(["ts_utc", "src_prio"], kind="mergesort")
+            dup_sub = df.loc[df.duplicated("ts_utc", keep=False)]
+            extrema = dup_sub.groupby("ts_utc")["val"].agg(["min", "max"])
+            spread = extrema["max"] - extrema["min"]
+            conflict_times = spread.index[spread > 1e-6]
+            conflict_mask = df["ts_utc"].isin(conflict_times)
+            n_conflict_ts = len(conflict_times)
+            max_conflict_diff = float(spread.loc[conflict_times].max()) if n_conflict_ts else 0.0
+            if n_conflict_ts:
+                conflicts_all.append(df.loc[conflict_mask].assign(station_id=st_id, variable=cv))
+            relative_history_rows = pd.Index([], dtype="int64")
+            relative_times = pd.DatetimeIndex([], tz="UTC")
+            if cv == "pm10" and st_id in (5, 6, 7):
+                # La ventana y la diferencia identifican las 36 lecturas cotejadas
+                # por estación. La resta se usa solo en la llave de cotejo.
+                start = pd.Timestamp("2024-12-01 00:00Z")
+                end = pd.Timestamp("2024-12-01 03:00Z")
+                delta = pd.Timedelta(hours=3)
+                historic = df.loc[df.src.eq("hist_pm10") & df.ts_utc.ge(start + delta) & df.ts_utc.lt(end + delta)]
+                control = df.loc[df.src.eq("ctrl") & df.ts_utc.ge(start) & df.ts_utc.lt(end)]
+                matched = historic.assign(llave=historic.ts_utc - delta).merge(
+                    control, left_on="llave", right_on="ts_utc", suffixes=("_hist", "_ctrl"), validate="one_to_one",
+                )
+                if len(matched) != 36 or not np.allclose(matched.val_hist, matched.val_ctrl, rtol=0, atol=1e-6):
+                    raise ValueError(f"No se reproduce el cotejo histórico de PM10 en estación {st_id}")
+                relative_all.append(matched[["ts_utc_hist", "ts_utc_ctrl", "val_hist", "val_ctrl",
+                                             "archivo_hist", "fila_hist", "archivo_ctrl", "fila_ctrl"]]
+                                    .assign(station_id=st_id, diferencia_h=3,
+                                            copia_analitica="adquisicion_controlada",
+                                            estado_historico="preservado_fuera_del_agregado"))
+                relative_history_rows = historic.index
+                relative_times = pd.DatetimeIndex(matched.ts_utc_ctrl)
 
-            dup_mask = df.duplicated(subset=["ts_utc"], keep=False)
-            n_dup_rows = int(df.duplicated(subset=["ts_utc"], keep="first").sum())
-            n_conflict_ts = 0
-            max_conflict_diff = 0.0
-            if n_dup_rows > 0:
-                dup_sub = df[dup_mask]
-                g = dup_sub.groupby("ts_utc")["val"]
-                spread = g.max() - g.min()
-                conflicts = spread[spread > 1e-6]
-                n_conflict_ts = int(len(conflicts))
-                if n_conflict_ts > 0:
-                    max_conflict_diff = float(conflicts.max())
+            # Usar una sola copia analítica de cada pareja comprobada, sin
+            # desplazar ninguna marca ni omitir la auditoría de conflictos.
+            relative_mask = df.index.isin(relative_history_rows) & ~conflict_mask
+            coherent = df.loc[~conflict_mask & ~relative_mask]
+            df_u = coherent.drop_duplicates("ts_utc", keep="first").reset_index(drop=True)
+            n_dup_rows = len(coherent) - len(df_u)
+            relative_kept = df_u.loc[df_u["ts_utc"].isin(relative_times)]
+            if len(relative_kept) != len(relative_times) or relative_kept.src.ne("ctrl").any():
+                raise ValueError(f"Selección inesperada de copias de PM10 en estación {st_id}")
 
-            df_u = df.drop_duplicates(subset=["ts_utc"], keep="first").sort_values("ts_utc").reset_index(drop=True)
             n_final = len(df_u)
             if n_final == 0:
                 continue
@@ -309,6 +308,11 @@ def main() -> None:
                     "filas_hist": n_hist,
                     "filas_ctrl": n_ctrl,
                     "nulos_valor": n_null_val,
+                    "nulos_marca": n_null_ts,
+                    "filas_validas_entrada": len(df),
+                    "filas_conflictivas_en_cuarentena": int(conflict_mask.sum()),
+                    "marcas_discrepancia_relativa_pm10": len(relative_kept),
+                    "copias_historicas_pm10_excluidas": int(relative_mask.sum()),
                     "duplicados_ts_eliminados": n_dup_rows,
                     "conflictos_valor_ts": n_conflict_ts,
                     "max_diff_conflicto": round(max_conflict_diff, 6),
@@ -349,18 +353,18 @@ def main() -> None:
             if len(h_df) == 0:
                 continue
 
+            discrepantes = relative_kept.groupby(relative_kept["ts_utc"].dt.floor("h")).size()
+            h_df["n_discrepancia_relativa_pm10"] = discrepantes.reindex(h_df.index, fill_value=0)
             h_df["station_id"] = st_id
             h_df["variable"] = cv
-            hourly_records.append(h_df[["station_id", "variable", "val", "n_obs"]].reset_index())
+            hourly_records.append(h_df[["station_id", "variable", "val", "n_obs", "n_discrepancia_relativa_pm10"]].reset_index())
 
             # Annual coverage & anomalies on hourly series
             h_df["anio"] = h_df.index.year
             for yr, gy in h_df.groupby("anio"):
-                # Expected hours in calendar year (or active year span for 2023/2026)
+                # Denominador de calendario UTC completo; el soporte activo se informa aparte.
                 yr_start = pd.Timestamp(f"{yr}-01-01 00:00:00", tz="UTC")
                 yr_end = pd.Timestamp(f"{yr}-12-31 23:00:00", tz="UTC")
-                if yr == 2026:
-                    yr_end = min(yr_end, pd.Timestamp("2026-12-05 23:00:00", tz="UTC"))
                 exp_cal = int((yr_end - yr_start).total_seconds() // 3600) + 1
                 exp_act = int((gy.index[-1] - gy.index[0]).total_seconds() // 3600) + 1
                 # Reindex over active year grid to compute hourly flatlines accurately
@@ -496,6 +500,15 @@ def main() -> None:
     df_mpm25.to_csv(TAB_DIR / "07_api_cobertura_mensual_pm25.tsv", sep="\t", index=False)
     df_dist_pm25.to_csv(TAB_DIR / "08_api_distribuciones_pm25_polo_anio.tsv", sep="\t", index=False)
 
+    if df_hourly.duplicated(["station_id", "variable", "hour_utc"]).any():
+        raise ValueError("Producto horario con claves duplicadas")
+    ledger_columns = ["station_id", "variable", "ts_utc", "val", "src", "raw_var", "archivo", "fila"]
+    (pd.concat(conflicts_all)[ledger_columns] if conflicts_all else pd.DataFrame(columns=ledger_columns)).to_csv(
+        TAB_DIR / "16_api_marcas_en_conflicto.tsv", sep="\t", index=False,
+    )
+    pd.concat(relative_all, ignore_index=True).to_csv(
+        TAB_DIR / "17_api_pm10_alto_parana_discrepancia_relativa.tsv", sep="\t", index=False,
+    )
     df_hourly.to_parquet(CACHE_DIR / "api_hourly.parquet", index=False)
 
     print("=== CONSOLIDACION API COMPLETADA ===")

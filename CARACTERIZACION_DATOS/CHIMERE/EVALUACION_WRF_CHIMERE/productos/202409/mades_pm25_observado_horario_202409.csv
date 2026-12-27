@@ -1,0 +1,2976 @@
+time_utc,observed,station_code,station_name
+2024-09-01 00:00:00+00:00,50.6,1,Estación de referencia Parque Guasú
+2024-09-01 01:00:00+00:00,35.6,1,Estación de referencia Parque Guasú
+2024-09-01 02:00:00+00:00,29.3,1,Estación de referencia Parque Guasú
+2024-09-01 03:00:00+00:00,7.9,1,Estación de referencia Parque Guasú
+2024-09-01 04:00:00+00:00,21.0,1,Estación de referencia Parque Guasú
+2024-09-01 05:00:00+00:00,27.7,1,Estación de referencia Parque Guasú
+2024-09-01 06:00:00+00:00,38.7,1,Estación de referencia Parque Guasú
+2024-09-01 07:00:00+00:00,16.6,1,Estación de referencia Parque Guasú
+2024-09-01 08:00:00+00:00,43.4,1,Estación de referencia Parque Guasú
+2024-09-01 09:00:00+00:00,31.2,1,Estación de referencia Parque Guasú
+2024-09-01 10:00:00+00:00,11.8,1,Estación de referencia Parque Guasú
+2024-09-01 11:00:00+00:00,25.5,1,Estación de referencia Parque Guasú
+2024-09-01 12:00:00+00:00,6.4,1,Estación de referencia Parque Guasú
+2024-09-01 13:00:00+00:00,-0.5,1,Estación de referencia Parque Guasú
+2024-09-01 14:00:00+00:00,0.5,1,Estación de referencia Parque Guasú
+2024-09-01 15:00:00+00:00,-6.3,1,Estación de referencia Parque Guasú
+2024-09-01 16:00:00+00:00,-14.5,1,Estación de referencia Parque Guasú
+2024-09-01 17:00:00+00:00,-1.5,1,Estación de referencia Parque Guasú
+2024-09-01 18:00:00+00:00,0.3,1,Estación de referencia Parque Guasú
+2024-09-01 19:00:00+00:00,1.9,1,Estación de referencia Parque Guasú
+2024-09-01 20:00:00+00:00,4.2,1,Estación de referencia Parque Guasú
+2024-09-01 21:00:00+00:00,6.2,1,Estación de referencia Parque Guasú
+2024-09-01 22:00:00+00:00,13.1,1,Estación de referencia Parque Guasú
+2024-09-01 23:00:00+00:00,9.8,1,Estación de referencia Parque Guasú
+2024-09-02 00:00:00+00:00,9.3,1,Estación de referencia Parque Guasú
+2024-09-02 01:00:00+00:00,15.2,1,Estación de referencia Parque Guasú
+2024-09-02 02:00:00+00:00,12.5,1,Estación de referencia Parque Guasú
+2024-09-02 03:00:00+00:00,16.1,1,Estación de referencia Parque Guasú
+2024-09-02 04:00:00+00:00,16.0,1,Estación de referencia Parque Guasú
+2024-09-02 05:00:00+00:00,14.1,1,Estación de referencia Parque Guasú
+2024-09-02 06:00:00+00:00,3.4,1,Estación de referencia Parque Guasú
+2024-09-02 07:00:00+00:00,13.6,1,Estación de referencia Parque Guasú
+2024-09-02 08:00:00+00:00,18.2,1,Estación de referencia Parque Guasú
+2024-09-02 09:00:00+00:00,17.9,1,Estación de referencia Parque Guasú
+2024-09-02 10:00:00+00:00,37.1,1,Estación de referencia Parque Guasú
+2024-09-02 11:00:00+00:00,16.6,1,Estación de referencia Parque Guasú
+2024-09-02 12:00:00+00:00,8.6,1,Estación de referencia Parque Guasú
+2024-09-02 13:00:00+00:00,4.7,1,Estación de referencia Parque Guasú
+2024-09-02 14:00:00+00:00,0.0,1,Estación de referencia Parque Guasú
+2024-09-02 15:00:00+00:00,8.6,1,Estación de referencia Parque Guasú
+2024-09-02 16:00:00+00:00,33.3,1,Estación de referencia Parque Guasú
+2024-09-02 17:00:00+00:00,20.1,1,Estación de referencia Parque Guasú
+2024-09-02 18:00:00+00:00,6.8,1,Estación de referencia Parque Guasú
+2024-09-02 19:00:00+00:00,2.6,1,Estación de referencia Parque Guasú
+2024-09-02 20:00:00+00:00,5.8,1,Estación de referencia Parque Guasú
+2024-09-02 21:00:00+00:00,4.9,1,Estación de referencia Parque Guasú
+2024-09-02 22:00:00+00:00,25.8,1,Estación de referencia Parque Guasú
+2024-09-02 23:00:00+00:00,20.8,1,Estación de referencia Parque Guasú
+2024-09-03 00:00:00+00:00,20.4,1,Estación de referencia Parque Guasú
+2024-09-03 01:00:00+00:00,35.6,1,Estación de referencia Parque Guasú
+2024-09-03 02:00:00+00:00,42.0,1,Estación de referencia Parque Guasú
+2024-09-03 03:00:00+00:00,31.8,1,Estación de referencia Parque Guasú
+2024-09-03 04:00:00+00:00,4.9,1,Estación de referencia Parque Guasú
+2024-09-03 05:00:00+00:00,37.5,1,Estación de referencia Parque Guasú
+2024-09-03 06:00:00+00:00,31.1,1,Estación de referencia Parque Guasú
+2024-09-03 07:00:00+00:00,26.2,1,Estación de referencia Parque Guasú
+2024-09-03 08:00:00+00:00,37.5,1,Estación de referencia Parque Guasú
+2024-09-03 09:00:00+00:00,34.3,1,Estación de referencia Parque Guasú
+2024-09-03 10:00:00+00:00,40.1,1,Estación de referencia Parque Guasú
+2024-09-03 11:00:00+00:00,63.2,1,Estación de referencia Parque Guasú
+2024-09-03 12:00:00+00:00,54.8,1,Estación de referencia Parque Guasú
+2024-09-03 13:00:00+00:00,34.7,1,Estación de referencia Parque Guasú
+2024-09-03 14:00:00+00:00,42.0,1,Estación de referencia Parque Guasú
+2024-09-03 15:00:00+00:00,28.1,1,Estación de referencia Parque Guasú
+2024-09-03 16:00:00+00:00,46.6,1,Estación de referencia Parque Guasú
+2024-09-03 17:00:00+00:00,34.6,1,Estación de referencia Parque Guasú
+2024-09-03 18:00:00+00:00,32.9,1,Estación de referencia Parque Guasú
+2024-09-03 19:00:00+00:00,42.3,1,Estación de referencia Parque Guasú
+2024-09-03 20:00:00+00:00,35.1,1,Estación de referencia Parque Guasú
+2024-09-03 21:00:00+00:00,42.5,1,Estación de referencia Parque Guasú
+2024-09-03 22:00:00+00:00,77.7,1,Estación de referencia Parque Guasú
+2024-09-03 23:00:00+00:00,73.4,1,Estación de referencia Parque Guasú
+2024-09-04 00:00:00+00:00,51.1,1,Estación de referencia Parque Guasú
+2024-09-04 01:00:00+00:00,53.2,1,Estación de referencia Parque Guasú
+2024-09-04 02:00:00+00:00,60.3,1,Estación de referencia Parque Guasú
+2024-09-04 03:00:00+00:00,54.1,1,Estación de referencia Parque Guasú
+2024-09-04 04:00:00+00:00,57.9,1,Estación de referencia Parque Guasú
+2024-09-04 05:00:00+00:00,54.6,1,Estación de referencia Parque Guasú
+2024-09-04 06:00:00+00:00,64.6,1,Estación de referencia Parque Guasú
+2024-09-04 07:00:00+00:00,69.3,1,Estación de referencia Parque Guasú
+2024-09-04 08:00:00+00:00,79.0,1,Estación de referencia Parque Guasú
+2024-09-04 09:00:00+00:00,77.0,1,Estación de referencia Parque Guasú
+2024-09-04 10:00:00+00:00,102.0,1,Estación de referencia Parque Guasú
+2024-09-04 11:00:00+00:00,62.8,1,Estación de referencia Parque Guasú
+2024-09-04 12:00:00+00:00,86.4,1,Estación de referencia Parque Guasú
+2024-09-04 13:00:00+00:00,91.6,1,Estación de referencia Parque Guasú
+2024-09-04 14:00:00+00:00,46.7,1,Estación de referencia Parque Guasú
+2024-09-04 15:00:00+00:00,49.4,1,Estación de referencia Parque Guasú
+2024-09-04 16:00:00+00:00,26.3,1,Estación de referencia Parque Guasú
+2024-09-04 17:00:00+00:00,21.9,1,Estación de referencia Parque Guasú
+2024-09-04 18:00:00+00:00,23.3,1,Estación de referencia Parque Guasú
+2024-09-04 19:00:00+00:00,22.3,1,Estación de referencia Parque Guasú
+2024-09-04 20:00:00+00:00,12.2,1,Estación de referencia Parque Guasú
+2024-09-04 21:00:00+00:00,13.8,1,Estación de referencia Parque Guasú
+2024-09-04 22:00:00+00:00,3.6,1,Estación de referencia Parque Guasú
+2024-09-04 23:00:00+00:00,15.8,1,Estación de referencia Parque Guasú
+2024-09-05 00:00:00+00:00,30.5,1,Estación de referencia Parque Guasú
+2024-09-05 01:00:00+00:00,8.4,1,Estación de referencia Parque Guasú
+2024-09-05 02:00:00+00:00,7.1,1,Estación de referencia Parque Guasú
+2024-09-05 03:00:00+00:00,12.1,1,Estación de referencia Parque Guasú
+2024-09-05 04:00:00+00:00,1.9,1,Estación de referencia Parque Guasú
+2024-09-05 05:00:00+00:00,3.7,1,Estación de referencia Parque Guasú
+2024-09-05 06:00:00+00:00,0.9,1,Estación de referencia Parque Guasú
+2024-09-05 07:00:00+00:00,6.1,1,Estación de referencia Parque Guasú
+2024-09-05 08:00:00+00:00,25.0,1,Estación de referencia Parque Guasú
+2024-09-05 09:00:00+00:00,6.5,1,Estación de referencia Parque Guasú
+2024-09-05 10:00:00+00:00,24.8,1,Estación de referencia Parque Guasú
+2024-09-05 11:00:00+00:00,8.0,1,Estación de referencia Parque Guasú
+2024-09-05 12:00:00+00:00,0.0,1,Estación de referencia Parque Guasú
+2024-09-05 13:00:00+00:00,-3.8,1,Estación de referencia Parque Guasú
+2024-09-05 14:00:00+00:00,-0.4,1,Estación de referencia Parque Guasú
+2024-09-05 15:00:00+00:00,-4.9,1,Estación de referencia Parque Guasú
+2024-09-05 16:00:00+00:00,-6.6,1,Estación de referencia Parque Guasú
+2024-09-05 17:00:00+00:00,-1.4,1,Estación de referencia Parque Guasú
+2024-09-05 18:00:00+00:00,1.8,1,Estación de referencia Parque Guasú
+2024-09-05 19:00:00+00:00,4.1,1,Estación de referencia Parque Guasú
+2024-09-05 20:00:00+00:00,8.3,1,Estación de referencia Parque Guasú
+2024-09-05 21:00:00+00:00,8.8,1,Estación de referencia Parque Guasú
+2024-09-05 22:00:00+00:00,10.0,1,Estación de referencia Parque Guasú
+2024-09-05 23:00:00+00:00,9.8,1,Estación de referencia Parque Guasú
+2024-09-06 00:00:00+00:00,24.5,1,Estación de referencia Parque Guasú
+2024-09-06 01:00:00+00:00,25.9,1,Estación de referencia Parque Guasú
+2024-09-06 02:00:00+00:00,46.5,1,Estación de referencia Parque Guasú
+2024-09-06 03:00:00+00:00,35.6,1,Estación de referencia Parque Guasú
+2024-09-06 04:00:00+00:00,35.3,1,Estación de referencia Parque Guasú
+2024-09-06 05:00:00+00:00,33.5,1,Estación de referencia Parque Guasú
+2024-09-06 06:00:00+00:00,40.3,1,Estación de referencia Parque Guasú
+2024-09-06 07:00:00+00:00,29.5,1,Estación de referencia Parque Guasú
+2024-09-06 08:00:00+00:00,49.0,1,Estación de referencia Parque Guasú
+2024-09-06 09:00:00+00:00,34.8,1,Estación de referencia Parque Guasú
+2024-09-06 10:00:00+00:00,9.8,1,Estación de referencia Parque Guasú
+2024-09-06 11:00:00+00:00,25.8,1,Estación de referencia Parque Guasú
+2024-09-06 12:00:00+00:00,12.8,1,Estación de referencia Parque Guasú
+2024-09-06 13:00:00+00:00,-4.6,1,Estación de referencia Parque Guasú
+2024-09-06 14:00:00+00:00,-3.3,1,Estación de referencia Parque Guasú
+2024-09-06 15:00:00+00:00,0.8,1,Estación de referencia Parque Guasú
+2024-09-06 16:00:00+00:00,7.6,1,Estación de referencia Parque Guasú
+2024-09-06 17:00:00+00:00,15.7,1,Estación de referencia Parque Guasú
+2024-09-06 18:00:00+00:00,14.7,1,Estación de referencia Parque Guasú
+2024-09-06 19:00:00+00:00,11.4,1,Estación de referencia Parque Guasú
+2024-09-06 20:00:00+00:00,10.5,1,Estación de referencia Parque Guasú
+2024-09-06 21:00:00+00:00,12.4,1,Estación de referencia Parque Guasú
+2024-09-06 22:00:00+00:00,27.8,1,Estación de referencia Parque Guasú
+2024-09-06 23:00:00+00:00,47.9,1,Estación de referencia Parque Guasú
+2024-09-07 00:00:00+00:00,51.3,1,Estación de referencia Parque Guasú
+2024-09-07 01:00:00+00:00,40.7,1,Estación de referencia Parque Guasú
+2024-09-07 02:00:00+00:00,34.9,1,Estación de referencia Parque Guasú
+2024-09-07 03:00:00+00:00,19.3,1,Estación de referencia Parque Guasú
+2024-09-07 04:00:00+00:00,23.6,1,Estación de referencia Parque Guasú
+2024-09-07 05:00:00+00:00,49.2,1,Estación de referencia Parque Guasú
+2024-09-07 06:00:00+00:00,59.2,1,Estación de referencia Parque Guasú
+2024-09-07 07:00:00+00:00,53.2,1,Estación de referencia Parque Guasú
+2024-09-07 08:00:00+00:00,77.8,1,Estación de referencia Parque Guasú
+2024-09-07 09:00:00+00:00,79.8,1,Estación de referencia Parque Guasú
+2024-09-07 10:00:00+00:00,73.8,1,Estación de referencia Parque Guasú
+2024-09-07 11:00:00+00:00,81.1,1,Estación de referencia Parque Guasú
+2024-09-07 12:00:00+00:00,69.5,1,Estación de referencia Parque Guasú
+2024-09-07 13:00:00+00:00,65.6,1,Estación de referencia Parque Guasú
+2024-09-07 14:00:00+00:00,68.2,1,Estación de referencia Parque Guasú
+2024-09-07 15:00:00+00:00,58.1,1,Estación de referencia Parque Guasú
+2024-09-07 16:00:00+00:00,51.4,1,Estación de referencia Parque Guasú
+2024-09-07 17:00:00+00:00,58.3,1,Estación de referencia Parque Guasú
+2024-09-07 18:00:00+00:00,54.0,1,Estación de referencia Parque Guasú
+2024-09-07 19:00:00+00:00,65.9,1,Estación de referencia Parque Guasú
+2024-09-07 20:00:00+00:00,72.3,1,Estación de referencia Parque Guasú
+2024-09-07 21:00:00+00:00,88.9,1,Estación de referencia Parque Guasú
+2024-09-07 22:00:00+00:00,94.2,1,Estación de referencia Parque Guasú
+2024-09-07 23:00:00+00:00,106.3,1,Estación de referencia Parque Guasú
+2024-09-08 00:00:00+00:00,119.5,1,Estación de referencia Parque Guasú
+2024-09-08 01:00:00+00:00,122.6,1,Estación de referencia Parque Guasú
+2024-09-08 02:00:00+00:00,112.1,1,Estación de referencia Parque Guasú
+2024-09-08 03:00:00+00:00,118.1,1,Estación de referencia Parque Guasú
+2024-09-08 04:00:00+00:00,155.7,1,Estación de referencia Parque Guasú
+2024-09-08 05:00:00+00:00,145.2,1,Estación de referencia Parque Guasú
+2024-09-08 06:00:00+00:00,87.4,1,Estación de referencia Parque Guasú
+2024-09-08 07:00:00+00:00,77.3,1,Estación de referencia Parque Guasú
+2024-09-08 08:00:00+00:00,77.9,1,Estación de referencia Parque Guasú
+2024-09-08 09:00:00+00:00,86.6,1,Estación de referencia Parque Guasú
+2024-09-08 10:00:00+00:00,81.4,1,Estación de referencia Parque Guasú
+2024-09-08 11:00:00+00:00,79.7,1,Estación de referencia Parque Guasú
+2024-09-08 12:00:00+00:00,64.4,1,Estación de referencia Parque Guasú
+2024-09-08 13:00:00+00:00,64.3,1,Estación de referencia Parque Guasú
+2024-09-08 14:00:00+00:00,52.4,1,Estación de referencia Parque Guasú
+2024-09-08 15:00:00+00:00,43.4,1,Estación de referencia Parque Guasú
+2024-09-08 16:00:00+00:00,70.0,1,Estación de referencia Parque Guasú
+2024-09-08 17:00:00+00:00,34.9,1,Estación de referencia Parque Guasú
+2024-09-08 18:00:00+00:00,47.5,1,Estación de referencia Parque Guasú
+2024-09-08 19:00:00+00:00,47.5,1,Estación de referencia Parque Guasú
+2024-09-08 20:00:00+00:00,55.5,1,Estación de referencia Parque Guasú
+2024-09-08 21:00:00+00:00,58.1,1,Estación de referencia Parque Guasú
+2024-09-08 22:00:00+00:00,70.6,1,Estación de referencia Parque Guasú
+2024-09-08 23:00:00+00:00,78.4,1,Estación de referencia Parque Guasú
+2024-09-09 00:00:00+00:00,105.9,1,Estación de referencia Parque Guasú
+2024-09-09 01:00:00+00:00,100.8,1,Estación de referencia Parque Guasú
+2024-09-09 02:00:00+00:00,85.2,1,Estación de referencia Parque Guasú
+2024-09-09 03:00:00+00:00,99.7,1,Estación de referencia Parque Guasú
+2024-09-09 04:00:00+00:00,97.3,1,Estación de referencia Parque Guasú
+2024-09-09 05:00:00+00:00,113.8,1,Estación de referencia Parque Guasú
+2024-09-09 06:00:00+00:00,129.0,1,Estación de referencia Parque Guasú
+2024-09-09 07:00:00+00:00,104.3,1,Estación de referencia Parque Guasú
+2024-09-09 08:00:00+00:00,99.3,1,Estación de referencia Parque Guasú
+2024-09-09 09:00:00+00:00,98.3,1,Estación de referencia Parque Guasú
+2024-09-09 10:00:00+00:00,95.0,1,Estación de referencia Parque Guasú
+2024-09-09 11:00:00+00:00,116.7,1,Estación de referencia Parque Guasú
+2024-09-09 12:00:00+00:00,113.9,1,Estación de referencia Parque Guasú
+2024-09-09 13:00:00+00:00,83.4,1,Estación de referencia Parque Guasú
+2024-09-09 14:00:00+00:00,76.7,1,Estación de referencia Parque Guasú
+2024-09-09 15:00:00+00:00,81.2,1,Estación de referencia Parque Guasú
+2024-09-09 16:00:00+00:00,84.0,1,Estación de referencia Parque Guasú
+2024-09-09 17:00:00+00:00,99.9,1,Estación de referencia Parque Guasú
+2024-09-09 18:00:00+00:00,73.5,1,Estación de referencia Parque Guasú
+2024-09-12 21:00:00+00:00,10.54,2,Costanera de Asunción
+2024-09-12 22:00:00+00:00,9.778333333333334,2,Costanera de Asunción
+2024-09-12 23:00:00+00:00,11.711666666666666,2,Costanera de Asunción
+2024-09-13 00:00:00+00:00,11.465000000000002,2,Costanera de Asunción
+2024-09-13 01:00:00+00:00,11.221666666666666,2,Costanera de Asunción
+2024-09-13 02:00:00+00:00,11.075833333333334,2,Costanera de Asunción
+2024-09-13 03:00:00+00:00,12.7125,2,Costanera de Asunción
+2024-09-13 04:00:00+00:00,12.532499999999999,2,Costanera de Asunción
+2024-09-13 05:00:00+00:00,11.808333333333332,2,Costanera de Asunción
+2024-09-13 06:00:00+00:00,15.595833333333333,2,Costanera de Asunción
+2024-09-13 07:00:00+00:00,15.684166666666668,2,Costanera de Asunción
+2024-09-13 08:00:00+00:00,13.734166666666667,2,Costanera de Asunción
+2024-09-13 09:00:00+00:00,12.376666666666667,2,Costanera de Asunción
+2024-09-13 10:00:00+00:00,16.393333333333334,2,Costanera de Asunción
+2024-09-13 11:00:00+00:00,16.224999999999998,2,Costanera de Asunción
+2024-09-13 12:00:00+00:00,17.625833333333333,2,Costanera de Asunción
+2024-09-13 13:00:00+00:00,16.3675,2,Costanera de Asunción
+2024-09-13 14:00:00+00:00,16.748333333333335,2,Costanera de Asunción
+2024-09-13 15:00:00+00:00,20.651666666666667,2,Costanera de Asunción
+2024-09-13 16:00:00+00:00,18.669166666666666,2,Costanera de Asunción
+2024-09-13 17:00:00+00:00,22.839166666666667,2,Costanera de Asunción
+2024-09-13 18:00:00+00:00,25.378333333333334,2,Costanera de Asunción
+2024-09-13 19:00:00+00:00,28.293333333333333,2,Costanera de Asunción
+2024-09-13 20:00:00+00:00,27.925,2,Costanera de Asunción
+2024-09-13 21:00:00+00:00,28.570833333333336,2,Costanera de Asunción
+2024-09-13 22:00:00+00:00,29.628333333333334,2,Costanera de Asunción
+2024-09-13 23:00:00+00:00,27.798333333333332,2,Costanera de Asunción
+2024-09-14 00:00:00+00:00,24.103333333333335,2,Costanera de Asunción
+2024-09-14 01:00:00+00:00,23.939166666666665,2,Costanera de Asunción
+2024-09-14 02:00:00+00:00,20.3725,2,Costanera de Asunción
+2024-09-14 03:00:00+00:00,15.326666666666668,2,Costanera de Asunción
+2024-09-14 04:00:00+00:00,11.726666666666667,2,Costanera de Asunción
+2024-09-14 05:00:00+00:00,13.6025,2,Costanera de Asunción
+2024-09-14 06:00:00+00:00,15.780833333333334,2,Costanera de Asunción
+2024-09-14 07:00:00+00:00,16.25166666666667,2,Costanera de Asunción
+2024-09-14 08:00:00+00:00,12.3225,2,Costanera de Asunción
+2024-09-14 09:00:00+00:00,15.166666666666666,2,Costanera de Asunción
+2024-09-14 10:00:00+00:00,19.9425,2,Costanera de Asunción
+2024-09-14 11:00:00+00:00,25.52916666666667,2,Costanera de Asunción
+2024-09-14 12:00:00+00:00,25.469166666666666,2,Costanera de Asunción
+2024-09-14 13:00:00+00:00,23.435833333333335,2,Costanera de Asunción
+2024-09-14 14:00:00+00:00,21.614166666666666,2,Costanera de Asunción
+2024-09-14 15:00:00+00:00,44.2925,2,Costanera de Asunción
+2024-09-14 16:00:00+00:00,29.645833333333332,2,Costanera de Asunción
+2024-09-14 17:00:00+00:00,25.653333333333332,2,Costanera de Asunción
+2024-09-14 18:00:00+00:00,22.7675,2,Costanera de Asunción
+2024-09-14 19:00:00+00:00,19.9575,2,Costanera de Asunción
+2024-09-14 20:00:00+00:00,17.937,2,Costanera de Asunción
+2024-09-14 21:00:00+00:00,15.248181818181818,2,Costanera de Asunción
+2024-09-14 22:00:00+00:00,18.3675,2,Costanera de Asunción
+2024-09-14 23:00:00+00:00,21.580833333333334,2,Costanera de Asunción
+2024-09-15 00:00:00+00:00,17.1175,2,Costanera de Asunción
+2024-09-15 01:00:00+00:00,18.2425,2,Costanera de Asunción
+2024-09-15 02:00:00+00:00,16.3275,2,Costanera de Asunción
+2024-09-15 03:00:00+00:00,16.331666666666667,2,Costanera de Asunción
+2024-09-15 04:00:00+00:00,19.335,2,Costanera de Asunción
+2024-09-15 05:00:00+00:00,18.105,2,Costanera de Asunción
+2024-09-15 06:00:00+00:00,16.26,2,Costanera de Asunción
+2024-09-15 07:00:00+00:00,14.4075,2,Costanera de Asunción
+2024-09-15 08:00:00+00:00,10.965000000000002,2,Costanera de Asunción
+2024-09-15 09:00:00+00:00,10.315,2,Costanera de Asunción
+2024-09-15 10:00:00+00:00,10.074166666666667,2,Costanera de Asunción
+2024-09-15 11:00:00+00:00,9.3475,2,Costanera de Asunción
+2024-09-15 12:00:00+00:00,8.021666666666667,2,Costanera de Asunción
+2024-09-15 13:00:00+00:00,7.719166666666666,2,Costanera de Asunción
+2024-09-15 14:00:00+00:00,7.202500000000001,2,Costanera de Asunción
+2024-09-15 15:00:00+00:00,6.088333333333334,2,Costanera de Asunción
+2024-09-15 16:00:00+00:00,7.495,2,Costanera de Asunción
+2024-09-15 17:00:00+00:00,9.1625,2,Costanera de Asunción
+2024-09-15 18:00:00+00:00,9.925833333333333,2,Costanera de Asunción
+2024-09-15 19:00:00+00:00,11.92,2,Costanera de Asunción
+2024-09-15 20:00:00+00:00,11.984166666666667,2,Costanera de Asunción
+2024-09-15 21:00:00+00:00,13.028333333333334,2,Costanera de Asunción
+2024-09-15 22:00:00+00:00,14.295833333333334,2,Costanera de Asunción
+2024-09-15 23:00:00+00:00,13.609166666666667,2,Costanera de Asunción
+2024-09-16 00:00:00+00:00,13.644166666666665,2,Costanera de Asunción
+2024-09-16 01:00:00+00:00,13.445833333333333,2,Costanera de Asunción
+2024-09-16 02:00:00+00:00,15.936666666666667,2,Costanera de Asunción
+2024-09-16 03:00:00+00:00,17.430833333333336,2,Costanera de Asunción
+2024-09-16 04:00:00+00:00,18.3325,2,Costanera de Asunción
+2024-09-16 05:00:00+00:00,20.608333333333334,2,Costanera de Asunción
+2024-09-16 06:00:00+00:00,16.99,2,Costanera de Asunción
+2024-09-16 07:00:00+00:00,15.945833333333333,2,Costanera de Asunción
+2024-09-16 08:00:00+00:00,10.109166666666667,2,Costanera de Asunción
+2024-09-16 09:00:00+00:00,14.898333333333333,2,Costanera de Asunción
+2024-09-16 10:00:00+00:00,19.334166666666665,2,Costanera de Asunción
+2024-09-16 11:00:00+00:00,13.9275,2,Costanera de Asunción
+2024-09-16 12:00:00+00:00,11.9375,2,Costanera de Asunción
+2024-09-16 13:00:00+00:00,7.2475,2,Costanera de Asunción
+2024-09-16 14:00:00+00:00,8.9975,2,Costanera de Asunción
+2024-09-16 15:00:00+00:00,10.778333333333334,2,Costanera de Asunción
+2024-09-16 16:00:00+00:00,12.055833333333332,2,Costanera de Asunción
+2024-09-16 17:00:00+00:00,12.339999999999998,2,Costanera de Asunción
+2024-09-16 18:00:00+00:00,10.825833333333334,2,Costanera de Asunción
+2024-09-16 19:00:00+00:00,8.974166666666667,2,Costanera de Asunción
+2024-09-16 20:00:00+00:00,9.449166666666667,2,Costanera de Asunción
+2024-09-16 21:00:00+00:00,7.559166666666667,2,Costanera de Asunción
+2024-09-16 22:00:00+00:00,8.6225,2,Costanera de Asunción
+2024-09-16 23:00:00+00:00,10.0525,2,Costanera de Asunción
+2024-09-17 00:00:00+00:00,10.28,2,Costanera de Asunción
+2024-09-17 01:00:00+00:00,9.704166666666667,2,Costanera de Asunción
+2024-09-17 02:00:00+00:00,12.738333333333335,2,Costanera de Asunción
+2024-09-17 03:00:00+00:00,16.801666666666666,2,Costanera de Asunción
+2024-09-17 04:00:00+00:00,21.320833333333333,2,Costanera de Asunción
+2024-09-17 05:00:00+00:00,19.718333333333334,2,Costanera de Asunción
+2024-09-17 06:00:00+00:00,15.825000000000001,2,Costanera de Asunción
+2024-09-17 07:00:00+00:00,15.031666666666666,2,Costanera de Asunción
+2024-09-17 08:00:00+00:00,15.816666666666668,2,Costanera de Asunción
+2024-09-17 09:00:00+00:00,19.49,2,Costanera de Asunción
+2024-09-17 10:00:00+00:00,24.379166666666666,2,Costanera de Asunción
+2024-09-17 11:00:00+00:00,19.393333333333334,2,Costanera de Asunción
+2024-09-17 12:00:00+00:00,11.998333333333333,2,Costanera de Asunción
+2024-09-17 13:00:00+00:00,7.411666666666666,2,Costanera de Asunción
+2024-09-17 14:00:00+00:00,6.809166666666667,2,Costanera de Asunción
+2024-09-17 15:00:00+00:00,8.045,2,Costanera de Asunción
+2024-09-17 16:00:00+00:00,5.164166666666667,2,Costanera de Asunción
+2024-09-17 17:00:00+00:00,4.7700000000000005,2,Costanera de Asunción
+2024-09-17 18:00:00+00:00,4.166666666666667,2,Costanera de Asunción
+2024-09-17 19:00:00+00:00,3.725,2,Costanera de Asunción
+2024-09-17 20:00:00+00:00,7.404166666666666,2,Costanera de Asunción
+2024-09-17 21:00:00+00:00,5.5183333333333335,2,Costanera de Asunción
+2024-09-17 22:00:00+00:00,4.014166666666667,2,Costanera de Asunción
+2024-09-17 23:00:00+00:00,3.4441666666666664,2,Costanera de Asunción
+2024-09-18 00:00:00+00:00,3.546666666666667,2,Costanera de Asunción
+2024-09-18 01:00:00+00:00,6.728333333333333,2,Costanera de Asunción
+2024-09-18 02:00:00+00:00,7.503333333333334,2,Costanera de Asunción
+2024-09-18 03:00:00+00:00,12.593333333333334,2,Costanera de Asunción
+2024-09-18 04:00:00+00:00,15.146666666666667,2,Costanera de Asunción
+2024-09-18 05:00:00+00:00,9.171666666666667,2,Costanera de Asunción
+2024-09-18 06:00:00+00:00,5.144166666666667,2,Costanera de Asunción
+2024-09-18 07:00:00+00:00,4.808333333333334,2,Costanera de Asunción
+2024-09-18 08:00:00+00:00,4.809166666666667,2,Costanera de Asunción
+2024-09-18 09:00:00+00:00,5.111666666666667,2,Costanera de Asunción
+2024-09-18 10:00:00+00:00,5.7250000000000005,2,Costanera de Asunción
+2024-09-18 11:00:00+00:00,5.058333333333334,2,Costanera de Asunción
+2024-09-18 12:00:00+00:00,5.073333333333333,2,Costanera de Asunción
+2024-09-18 13:00:00+00:00,6.8500000000000005,2,Costanera de Asunción
+2024-09-18 14:00:00+00:00,6.797499999999999,2,Costanera de Asunción
+2024-09-18 15:00:00+00:00,6.566666666666666,2,Costanera de Asunción
+2024-09-18 16:00:00+00:00,4.489166666666667,2,Costanera de Asunción
+2024-09-18 17:00:00+00:00,4.878333333333333,2,Costanera de Asunción
+2024-09-18 18:00:00+00:00,5.576666666666667,2,Costanera de Asunción
+2024-09-18 19:00:00+00:00,7.651666666666666,2,Costanera de Asunción
+2024-09-18 20:00:00+00:00,10.383333333333333,2,Costanera de Asunción
+2024-09-18 21:00:00+00:00,11.625,2,Costanera de Asunción
+2024-09-18 22:00:00+00:00,11.128333333333332,2,Costanera de Asunción
+2024-09-18 23:00:00+00:00,11.6325,2,Costanera de Asunción
+2024-09-19 00:00:00+00:00,11.896666666666667,2,Costanera de Asunción
+2024-09-19 01:00:00+00:00,13.546666666666667,2,Costanera de Asunción
+2024-09-19 02:00:00+00:00,14.944166666666666,2,Costanera de Asunción
+2024-09-19 03:00:00+00:00,18.019166666666667,2,Costanera de Asunción
+2024-09-19 04:00:00+00:00,16.511666666666667,2,Costanera de Asunción
+2024-09-19 05:00:00+00:00,13.014166666666666,2,Costanera de Asunción
+2024-09-19 06:00:00+00:00,12.344999999999999,2,Costanera de Asunción
+2024-09-19 07:00:00+00:00,13.835833333333333,2,Costanera de Asunción
+2024-09-19 08:00:00+00:00,12.215833333333334,2,Costanera de Asunción
+2024-09-19 09:00:00+00:00,11.1825,2,Costanera de Asunción
+2024-09-19 10:00:00+00:00,11.918333333333335,2,Costanera de Asunción
+2024-09-19 11:00:00+00:00,12.963333333333333,2,Costanera de Asunción
+2024-09-19 12:00:00+00:00,14.056666666666667,2,Costanera de Asunción
+2024-09-19 13:00:00+00:00,15.32,2,Costanera de Asunción
+2024-09-19 14:00:00+00:00,15.276666666666666,2,Costanera de Asunción
+2024-09-19 15:00:00+00:00,16.868333333333332,2,Costanera de Asunción
+2024-09-19 16:00:00+00:00,19.753333333333334,2,Costanera de Asunción
+2024-09-19 17:00:00+00:00,20.754166666666666,2,Costanera de Asunción
+2024-09-19 18:00:00+00:00,22.096666666666668,2,Costanera de Asunción
+2024-09-19 19:00:00+00:00,26.576666666666668,2,Costanera de Asunción
+2024-09-19 20:00:00+00:00,31.874166666666667,2,Costanera de Asunción
+2024-09-19 21:00:00+00:00,34.425000000000004,2,Costanera de Asunción
+2024-09-19 22:00:00+00:00,37.96083333333333,2,Costanera de Asunción
+2024-09-19 23:00:00+00:00,58.40416666666667,2,Costanera de Asunción
+2024-09-20 00:00:00+00:00,63.94166666666666,2,Costanera de Asunción
+2024-09-20 01:00:00+00:00,62.635,2,Costanera de Asunción
+2024-09-20 02:00:00+00:00,60.865,2,Costanera de Asunción
+2024-09-20 03:00:00+00:00,65.62083333333334,2,Costanera de Asunción
+2024-09-20 04:00:00+00:00,54.14833333333333,2,Costanera de Asunción
+2024-09-20 05:00:00+00:00,52.91583333333333,2,Costanera de Asunción
+2024-09-20 06:00:00+00:00,60.9475,2,Costanera de Asunción
+2024-09-20 07:00:00+00:00,46.50583333333333,2,Costanera de Asunción
+2024-09-20 08:00:00+00:00,42.09583333333333,2,Costanera de Asunción
+2024-09-20 09:00:00+00:00,40.265,2,Costanera de Asunción
+2024-09-20 10:00:00+00:00,38.24166666666667,2,Costanera de Asunción
+2024-09-20 11:00:00+00:00,42.57666666666667,2,Costanera de Asunción
+2024-09-20 12:00:00+00:00,45.017500000000005,2,Costanera de Asunción
+2024-09-20 13:00:00+00:00,57.699999999999996,2,Costanera de Asunción
+2024-09-20 14:00:00+00:00,26.526666666666667,2,Costanera de Asunción
+2024-09-20 15:00:00+00:00,15.819166666666668,2,Costanera de Asunción
+2024-09-20 16:00:00+00:00,6.4725,2,Costanera de Asunción
+2024-09-20 17:00:00+00:00,6.808333333333334,2,Costanera de Asunción
+2024-09-20 18:00:00+00:00,6.2749999999999995,2,Costanera de Asunción
+2024-09-20 19:00:00+00:00,7.414999999999999,2,Costanera de Asunción
+2024-09-20 20:00:00+00:00,9.496666666666668,2,Costanera de Asunción
+2024-09-20 21:00:00+00:00,13.794166666666667,2,Costanera de Asunción
+2024-09-20 22:00:00+00:00,10.4525,2,Costanera de Asunción
+2024-09-20 23:00:00+00:00,9.500833333333334,2,Costanera de Asunción
+2024-09-21 00:00:00+00:00,13.778333333333334,2,Costanera de Asunción
+2024-09-21 01:00:00+00:00,9.926666666666668,2,Costanera de Asunción
+2024-09-21 02:00:00+00:00,9.693333333333333,2,Costanera de Asunción
+2024-09-21 03:00:00+00:00,10.481666666666667,2,Costanera de Asunción
+2024-09-21 04:00:00+00:00,10.126666666666667,2,Costanera de Asunción
+2024-09-21 05:00:00+00:00,6.985833333333333,2,Costanera de Asunción
+2024-09-21 06:00:00+00:00,6.378333333333333,2,Costanera de Asunción
+2024-09-21 07:00:00+00:00,6.558333333333334,2,Costanera de Asunción
+2024-09-21 08:00:00+00:00,6.8975,2,Costanera de Asunción
+2024-09-21 09:00:00+00:00,7.59,2,Costanera de Asunción
+2024-09-21 10:00:00+00:00,8.1625,2,Costanera de Asunción
+2024-09-21 11:00:00+00:00,8.438333333333334,2,Costanera de Asunción
+2024-09-21 12:00:00+00:00,8.480833333333333,2,Costanera de Asunción
+2024-09-21 13:00:00+00:00,8.570833333333335,2,Costanera de Asunción
+2024-09-21 14:00:00+00:00,9.240833333333333,2,Costanera de Asunción
+2024-09-21 15:00:00+00:00,10.22,2,Costanera de Asunción
+2024-09-21 16:00:00+00:00,10.788333333333334,2,Costanera de Asunción
+2024-09-21 17:00:00+00:00,12.4125,2,Costanera de Asunción
+2024-09-21 18:00:00+00:00,13.780000000000001,2,Costanera de Asunción
+2024-09-21 19:00:00+00:00,15.119166666666667,2,Costanera de Asunción
+2024-09-21 20:00:00+00:00,18.19666666666667,2,Costanera de Asunción
+2024-09-21 21:00:00+00:00,21.425,2,Costanera de Asunción
+2024-09-21 22:00:00+00:00,23.706666666666667,2,Costanera de Asunción
+2024-09-21 23:00:00+00:00,23.043333333333333,2,Costanera de Asunción
+2024-09-22 00:00:00+00:00,20.2225,2,Costanera de Asunción
+2024-09-22 01:00:00+00:00,22.1075,2,Costanera de Asunción
+2024-09-22 02:00:00+00:00,22.48,2,Costanera de Asunción
+2024-09-22 03:00:00+00:00,27.921666666666667,2,Costanera de Asunción
+2024-09-22 04:00:00+00:00,29.795833333333334,2,Costanera de Asunción
+2024-09-22 05:00:00+00:00,28.65857142857143,2,Costanera de Asunción
+2024-09-01 00:00:00+00:00,12.4675,3,Villa Elisa
+2024-09-01 01:00:00+00:00,18.88083333333333,3,Villa Elisa
+2024-09-01 02:00:00+00:00,37.19166666666667,3,Villa Elisa
+2024-09-01 03:00:00+00:00,40.288333333333334,3,Villa Elisa
+2024-09-01 04:00:00+00:00,39.70916666666667,3,Villa Elisa
+2024-09-01 05:00:00+00:00,33.64083333333333,3,Villa Elisa
+2024-09-01 06:00:00+00:00,29.768333333333334,3,Villa Elisa
+2024-09-01 07:00:00+00:00,21.828333333333333,3,Villa Elisa
+2024-09-01 08:00:00+00:00,12.9,3,Villa Elisa
+2024-09-01 09:00:00+00:00,22.215,3,Villa Elisa
+2024-09-01 10:00:00+00:00,26.55666666666667,3,Villa Elisa
+2024-09-01 11:00:00+00:00,23.1825,3,Villa Elisa
+2024-09-01 12:00:00+00:00,21.4475,3,Villa Elisa
+2024-09-01 13:00:00+00:00,10.234166666666667,3,Villa Elisa
+2024-09-01 14:00:00+00:00,5.0925,3,Villa Elisa
+2024-09-01 15:00:00+00:00,5.073333333333333,3,Villa Elisa
+2024-09-01 16:00:00+00:00,5.134166666666666,3,Villa Elisa
+2024-09-01 17:00:00+00:00,4.488333333333333,3,Villa Elisa
+2024-09-01 18:00:00+00:00,3.385,3,Villa Elisa
+2024-09-01 19:00:00+00:00,3.5083333333333333,3,Villa Elisa
+2024-09-01 20:00:00+00:00,2.5783333333333336,3,Villa Elisa
+2024-09-01 21:00:00+00:00,2.3183333333333334,3,Villa Elisa
+2024-09-01 22:00:00+00:00,2.2708333333333335,3,Villa Elisa
+2024-09-01 23:00:00+00:00,2.5791666666666666,3,Villa Elisa
+2024-09-02 00:00:00+00:00,6.175833333333333,3,Villa Elisa
+2024-09-02 01:00:00+00:00,6.001666666666666,3,Villa Elisa
+2024-09-02 02:00:00+00:00,9.359166666666667,3,Villa Elisa
+2024-09-02 03:00:00+00:00,18.017500000000002,3,Villa Elisa
+2024-09-02 04:00:00+00:00,16.545,3,Villa Elisa
+2024-09-02 05:00:00+00:00,13.918333333333331,3,Villa Elisa
+2024-09-02 06:00:00+00:00,16.768333333333334,3,Villa Elisa
+2024-09-02 07:00:00+00:00,11.746666666666668,3,Villa Elisa
+2024-09-02 08:00:00+00:00,11.8975,3,Villa Elisa
+2024-09-02 09:00:00+00:00,7.736666666666667,3,Villa Elisa
+2024-09-02 10:00:00+00:00,7.574166666666667,3,Villa Elisa
+2024-09-02 11:00:00+00:00,6.435833333333334,3,Villa Elisa
+2024-09-02 12:00:00+00:00,7.513333333333333,3,Villa Elisa
+2024-09-02 13:00:00+00:00,8.561666666666666,3,Villa Elisa
+2024-09-02 14:00:00+00:00,11.650833333333333,3,Villa Elisa
+2024-09-02 15:00:00+00:00,11.935833333333333,3,Villa Elisa
+2024-09-02 16:00:00+00:00,11.637500000000001,3,Villa Elisa
+2024-09-02 17:00:00+00:00,15.839999999999998,3,Villa Elisa
+2024-09-02 18:00:00+00:00,14.170833333333334,3,Villa Elisa
+2024-09-02 19:00:00+00:00,17.325,3,Villa Elisa
+2024-09-02 20:00:00+00:00,13.644166666666665,3,Villa Elisa
+2024-09-02 21:00:00+00:00,18.9525,3,Villa Elisa
+2024-09-02 22:00:00+00:00,14.539166666666667,3,Villa Elisa
+2024-09-02 23:00:00+00:00,28.877499999999998,3,Villa Elisa
+2024-09-03 00:00:00+00:00,32.43666666666667,3,Villa Elisa
+2024-09-03 01:00:00+00:00,12.2325,3,Villa Elisa
+2024-09-03 02:00:00+00:00,54.35916666666666,3,Villa Elisa
+2024-09-03 03:00:00+00:00,47.65416666666667,3,Villa Elisa
+2024-09-03 04:00:00+00:00,20.162499999999998,3,Villa Elisa
+2024-09-03 05:00:00+00:00,22.485,3,Villa Elisa
+2024-09-03 06:00:00+00:00,20.60833333333333,3,Villa Elisa
+2024-09-03 07:00:00+00:00,21.078333333333333,3,Villa Elisa
+2024-09-03 08:00:00+00:00,22.246666666666666,3,Villa Elisa
+2024-09-03 09:00:00+00:00,25.895,3,Villa Elisa
+2024-09-03 10:00:00+00:00,24.242499999999996,3,Villa Elisa
+2024-09-03 11:00:00+00:00,24.162499999999998,3,Villa Elisa
+2024-09-03 12:00:00+00:00,26.581666666666667,3,Villa Elisa
+2024-09-03 13:00:00+00:00,28.514166666666668,3,Villa Elisa
+2024-09-03 14:00:00+00:00,30.9575,3,Villa Elisa
+2024-09-03 15:00:00+00:00,44.465833333333336,3,Villa Elisa
+2024-09-03 16:00:00+00:00,45.23416666666666,3,Villa Elisa
+2024-09-03 17:00:00+00:00,43.005833333333335,3,Villa Elisa
+2024-09-03 18:00:00+00:00,44.3225,3,Villa Elisa
+2024-09-03 19:00:00+00:00,38.7075,3,Villa Elisa
+2024-09-03 20:00:00+00:00,34.2675,3,Villa Elisa
+2024-09-03 21:00:00+00:00,36.4225,3,Villa Elisa
+2024-09-03 22:00:00+00:00,35.276666666666664,3,Villa Elisa
+2024-09-03 23:00:00+00:00,36.946666666666665,3,Villa Elisa
+2024-09-04 00:00:00+00:00,47.939166666666665,3,Villa Elisa
+2024-09-04 01:00:00+00:00,51.48,3,Villa Elisa
+2024-09-04 02:00:00+00:00,49.47833333333333,3,Villa Elisa
+2024-09-04 03:00:00+00:00,44.27,3,Villa Elisa
+2024-09-04 04:00:00+00:00,37.6875,3,Villa Elisa
+2024-09-04 05:00:00+00:00,39.865833333333335,3,Villa Elisa
+2024-09-04 06:00:00+00:00,46.20083333333333,3,Villa Elisa
+2024-09-04 07:00:00+00:00,49.50666666666667,3,Villa Elisa
+2024-09-04 08:00:00+00:00,42.9,3,Villa Elisa
+2024-09-04 09:00:00+00:00,29.639166666666668,3,Villa Elisa
+2024-09-04 10:00:00+00:00,30.734166666666667,3,Villa Elisa
+2024-09-04 11:00:00+00:00,33.93833333333333,3,Villa Elisa
+2024-09-04 12:00:00+00:00,29.84166666666667,3,Villa Elisa
+2024-09-04 13:00:00+00:00,26.36916666666667,3,Villa Elisa
+2024-09-04 14:00:00+00:00,26.05333333333333,3,Villa Elisa
+2024-09-04 15:00:00+00:00,29.776666666666667,3,Villa Elisa
+2024-09-04 16:00:00+00:00,22.0825,3,Villa Elisa
+2024-09-04 17:00:00+00:00,17.478333333333335,3,Villa Elisa
+2024-09-04 18:00:00+00:00,15.233333333333334,3,Villa Elisa
+2024-09-04 19:00:00+00:00,12.418333333333335,3,Villa Elisa
+2024-09-04 20:00:00+00:00,9.281666666666666,3,Villa Elisa
+2024-09-04 21:00:00+00:00,8.858333333333333,3,Villa Elisa
+2024-09-04 22:00:00+00:00,7.79,3,Villa Elisa
+2024-09-04 23:00:00+00:00,6.944166666666667,3,Villa Elisa
+2024-09-05 00:00:00+00:00,5.168333333333334,3,Villa Elisa
+2024-09-05 01:00:00+00:00,5.234166666666667,3,Villa Elisa
+2024-09-05 02:00:00+00:00,6.583333333333333,3,Villa Elisa
+2024-09-05 03:00:00+00:00,5.2975,3,Villa Elisa
+2024-09-05 04:00:00+00:00,4.8116666666666665,3,Villa Elisa
+2024-09-05 05:00:00+00:00,4.574166666666667,3,Villa Elisa
+2024-09-05 06:00:00+00:00,3.8349999999999995,3,Villa Elisa
+2024-09-05 07:00:00+00:00,3.33,3,Villa Elisa
+2024-09-05 08:00:00+00:00,2.8433333333333337,3,Villa Elisa
+2024-09-05 09:00:00+00:00,2.7933333333333334,3,Villa Elisa
+2024-09-05 10:00:00+00:00,1.8433333333333335,3,Villa Elisa
+2024-09-05 11:00:00+00:00,1.4283333333333335,3,Villa Elisa
+2024-09-05 12:00:00+00:00,1.4858333333333331,3,Villa Elisa
+2024-09-05 13:00:00+00:00,2.1075,3,Villa Elisa
+2024-09-05 14:00:00+00:00,2.5524999999999998,3,Villa Elisa
+2024-09-05 15:00:00+00:00,2.6308333333333334,3,Villa Elisa
+2024-09-05 16:00:00+00:00,3.1108333333333333,3,Villa Elisa
+2024-09-05 17:00:00+00:00,3.8408333333333338,3,Villa Elisa
+2024-09-05 18:00:00+00:00,3.3241666666666667,3,Villa Elisa
+2024-09-05 19:00:00+00:00,3.4725,3,Villa Elisa
+2024-09-05 20:00:00+00:00,3.595833333333333,3,Villa Elisa
+2024-09-05 21:00:00+00:00,3.4566666666666666,3,Villa Elisa
+2024-09-05 22:00:00+00:00,3.9058333333333333,3,Villa Elisa
+2024-09-05 23:00:00+00:00,5.229166666666667,3,Villa Elisa
+2024-09-06 00:00:00+00:00,5.341666666666666,3,Villa Elisa
+2024-09-06 01:00:00+00:00,9.534166666666666,3,Villa Elisa
+2024-09-06 02:00:00+00:00,24.499166666666667,3,Villa Elisa
+2024-09-06 03:00:00+00:00,50.44333333333333,3,Villa Elisa
+2024-09-06 04:00:00+00:00,46.82416666666666,3,Villa Elisa
+2024-09-06 05:00:00+00:00,32.699999999999996,3,Villa Elisa
+2024-09-06 06:00:00+00:00,24.91,3,Villa Elisa
+2024-09-06 07:00:00+00:00,33.458333333333336,3,Villa Elisa
+2024-09-06 08:00:00+00:00,23.395833333333332,3,Villa Elisa
+2024-09-06 09:00:00+00:00,19.575833333333332,3,Villa Elisa
+2024-09-06 10:00:00+00:00,13.479999999999999,3,Villa Elisa
+2024-09-06 11:00:00+00:00,12.938333333333333,3,Villa Elisa
+2024-09-06 12:00:00+00:00,10.409166666666666,3,Villa Elisa
+2024-09-06 13:00:00+00:00,9.5875,3,Villa Elisa
+2024-09-06 14:00:00+00:00,11.689166666666667,3,Villa Elisa
+2024-09-06 15:00:00+00:00,12.735,3,Villa Elisa
+2024-09-06 16:00:00+00:00,12.980833333333335,3,Villa Elisa
+2024-09-06 17:00:00+00:00,8.400833333333333,3,Villa Elisa
+2024-09-06 18:00:00+00:00,7.816666666666666,3,Villa Elisa
+2024-09-06 19:00:00+00:00,10.2425,3,Villa Elisa
+2024-09-06 20:00:00+00:00,8.231666666666667,3,Villa Elisa
+2024-09-06 21:00:00+00:00,9.999166666666666,3,Villa Elisa
+2024-09-06 22:00:00+00:00,14.306666666666667,3,Villa Elisa
+2024-09-06 23:00:00+00:00,21.14166666666667,3,Villa Elisa
+2024-09-07 00:00:00+00:00,13.36,3,Villa Elisa
+2024-09-07 01:00:00+00:00,15.373333333333335,3,Villa Elisa
+2024-09-07 02:00:00+00:00,23.839166666666667,3,Villa Elisa
+2024-09-07 03:00:00+00:00,28.333333333333332,3,Villa Elisa
+2024-09-07 04:00:00+00:00,24.320833333333336,3,Villa Elisa
+2024-09-07 05:00:00+00:00,25.22,3,Villa Elisa
+2024-09-07 06:00:00+00:00,31.469166666666666,3,Villa Elisa
+2024-09-07 07:00:00+00:00,40.214999999999996,3,Villa Elisa
+2024-09-07 08:00:00+00:00,41.92,3,Villa Elisa
+2024-09-07 09:00:00+00:00,44.100833333333334,3,Villa Elisa
+2024-09-07 10:00:00+00:00,44.63333333333333,3,Villa Elisa
+2024-09-07 11:00:00+00:00,45.248333333333335,3,Villa Elisa
+2024-09-07 12:00:00+00:00,47.14333333333334,3,Villa Elisa
+2024-09-07 13:00:00+00:00,49.041666666666664,3,Villa Elisa
+2024-09-07 14:00:00+00:00,50.626666666666665,3,Villa Elisa
+2024-09-07 15:00:00+00:00,58.01833333333334,3,Villa Elisa
+2024-09-07 16:00:00+00:00,71.05083333333333,3,Villa Elisa
+2024-09-07 17:00:00+00:00,75.5025,3,Villa Elisa
+2024-09-07 18:00:00+00:00,82.60666666666667,3,Villa Elisa
+2024-09-07 19:00:00+00:00,78.72416666666668,3,Villa Elisa
+2024-09-07 20:00:00+00:00,75.3625,3,Villa Elisa
+2024-09-07 21:00:00+00:00,75.95,3,Villa Elisa
+2024-09-07 22:00:00+00:00,85.43333333333334,3,Villa Elisa
+2024-09-07 23:00:00+00:00,84.01333333333334,3,Villa Elisa
+2024-09-08 00:00:00+00:00,82.36666666666666,3,Villa Elisa
+2024-09-08 01:00:00+00:00,87.74583333333334,3,Villa Elisa
+2024-09-08 02:00:00+00:00,84.56833333333334,3,Villa Elisa
+2024-09-08 03:00:00+00:00,78.74916666666667,3,Villa Elisa
+2024-09-08 04:00:00+00:00,73.56083333333333,3,Villa Elisa
+2024-09-08 05:00:00+00:00,70.15333333333332,3,Villa Elisa
+2024-09-08 06:00:00+00:00,70.73916666666666,3,Villa Elisa
+2024-09-08 07:00:00+00:00,67.7625,3,Villa Elisa
+2024-09-08 08:00:00+00:00,65.58083333333333,3,Villa Elisa
+2024-09-08 09:00:00+00:00,62.244166666666665,3,Villa Elisa
+2024-09-08 10:00:00+00:00,60.9575,3,Villa Elisa
+2024-09-08 11:00:00+00:00,57.63333333333333,3,Villa Elisa
+2024-09-08 12:00:00+00:00,55.16416666666667,3,Villa Elisa
+2024-09-08 13:00:00+00:00,54.11166666666667,3,Villa Elisa
+2024-09-08 14:00:00+00:00,51.99333333333333,3,Villa Elisa
+2024-09-08 15:00:00+00:00,50.26916666666667,3,Villa Elisa
+2024-09-08 16:00:00+00:00,51.050000000000004,3,Villa Elisa
+2024-09-08 17:00:00+00:00,58.15416666666667,3,Villa Elisa
+2024-09-08 18:00:00+00:00,55.36833333333333,3,Villa Elisa
+2024-09-08 19:00:00+00:00,60.42250000000001,3,Villa Elisa
+2024-09-08 20:00:00+00:00,64.18583333333333,3,Villa Elisa
+2024-09-08 21:00:00+00:00,76.54583333333333,3,Villa Elisa
+2024-09-08 22:00:00+00:00,85.7725,3,Villa Elisa
+2024-09-08 23:00:00+00:00,77.47333333333333,3,Villa Elisa
+2024-09-09 00:00:00+00:00,75.47916666666667,3,Villa Elisa
+2024-09-09 01:00:00+00:00,81.0525,3,Villa Elisa
+2024-09-09 02:00:00+00:00,81.71,3,Villa Elisa
+2024-09-09 03:00:00+00:00,79.22166666666666,3,Villa Elisa
+2024-09-09 04:00:00+00:00,74.25083333333333,3,Villa Elisa
+2024-09-09 05:00:00+00:00,83.34083333333332,3,Villa Elisa
+2024-09-09 06:00:00+00:00,131.7175,3,Villa Elisa
+2024-09-09 07:00:00+00:00,170.49166666666667,3,Villa Elisa
+2024-09-09 08:00:00+00:00,147.15416666666667,3,Villa Elisa
+2024-09-09 09:00:00+00:00,97.96833333333335,3,Villa Elisa
+2024-09-09 10:00:00+00:00,62.59,3,Villa Elisa
+2024-09-09 11:00:00+00:00,63.30500000000001,3,Villa Elisa
+2024-09-09 12:00:00+00:00,67.92666666666666,3,Villa Elisa
+2024-09-09 13:00:00+00:00,81.00166666666667,3,Villa Elisa
+2024-09-09 14:00:00+00:00,67.3225,3,Villa Elisa
+2024-09-09 15:00:00+00:00,63.25,3,Villa Elisa
+2024-09-09 16:00:00+00:00,71.255,3,Villa Elisa
+2024-09-09 17:00:00+00:00,77.14083333333333,3,Villa Elisa
+2024-09-09 18:00:00+00:00,75.05333333333333,3,Villa Elisa
+2024-09-09 19:00:00+00:00,70.3,3,Villa Elisa
+2024-09-09 20:00:00+00:00,70.8975,3,Villa Elisa
+2024-09-09 21:00:00+00:00,76.40083333333332,3,Villa Elisa
+2024-09-09 22:00:00+00:00,75.60583333333334,3,Villa Elisa
+2024-09-09 23:00:00+00:00,70.8175,3,Villa Elisa
+2024-09-10 00:00:00+00:00,79.68916666666667,3,Villa Elisa
+2024-09-10 01:00:00+00:00,81.03916666666667,3,Villa Elisa
+2024-09-10 02:00:00+00:00,86.5025,3,Villa Elisa
+2024-09-10 03:00:00+00:00,81.69083333333333,3,Villa Elisa
+2024-09-10 04:00:00+00:00,83.92666666666666,3,Villa Elisa
+2024-09-10 05:00:00+00:00,85.65416666666665,3,Villa Elisa
+2024-09-10 06:00:00+00:00,87.72500000000001,3,Villa Elisa
+2024-09-10 07:00:00+00:00,75.04916666666666,3,Villa Elisa
+2024-09-10 08:00:00+00:00,72.78333333333333,3,Villa Elisa
+2024-09-10 09:00:00+00:00,71.8775,3,Villa Elisa
+2024-09-10 10:00:00+00:00,73.83166666666666,3,Villa Elisa
+2024-09-10 11:00:00+00:00,73.8525,3,Villa Elisa
+2024-09-10 12:00:00+00:00,70.43333333333332,3,Villa Elisa
+2024-09-10 13:00:00+00:00,76.96083333333333,3,Villa Elisa
+2024-09-10 14:00:00+00:00,93.51333333333334,3,Villa Elisa
+2024-09-10 15:00:00+00:00,116.1825,3,Villa Elisa
+2024-09-10 16:00:00+00:00,116.98666666666666,3,Villa Elisa
+2024-09-10 17:00:00+00:00,109.16000000000001,3,Villa Elisa
+2024-09-10 18:00:00+00:00,104.565,3,Villa Elisa
+2024-09-10 19:00:00+00:00,100.67833333333333,3,Villa Elisa
+2024-09-10 20:00:00+00:00,95.27083333333333,3,Villa Elisa
+2024-09-10 21:00:00+00:00,94.01666666666667,3,Villa Elisa
+2024-09-10 22:00:00+00:00,88.54666666666667,3,Villa Elisa
+2024-09-10 23:00:00+00:00,98.65333333333332,3,Villa Elisa
+2024-09-11 00:00:00+00:00,95.91916666666667,3,Villa Elisa
+2024-09-11 01:00:00+00:00,100.80916666666667,3,Villa Elisa
+2024-09-11 02:00:00+00:00,101.49,3,Villa Elisa
+2024-09-11 03:00:00+00:00,93.46,3,Villa Elisa
+2024-09-11 04:00:00+00:00,85.64833333333333,3,Villa Elisa
+2024-09-11 05:00:00+00:00,83.34750000000001,3,Villa Elisa
+2024-09-11 06:00:00+00:00,74.38333333333334,3,Villa Elisa
+2024-09-11 07:00:00+00:00,63.98916666666667,3,Villa Elisa
+2024-09-11 08:00:00+00:00,62.56583333333333,3,Villa Elisa
+2024-09-11 09:00:00+00:00,62.98333333333333,3,Villa Elisa
+2024-09-11 10:00:00+00:00,60.43083333333333,3,Villa Elisa
+2024-09-11 11:00:00+00:00,56.935833333333335,3,Villa Elisa
+2024-09-11 12:00:00+00:00,55.125,3,Villa Elisa
+2024-09-11 13:00:00+00:00,52.65083333333333,3,Villa Elisa
+2024-09-11 14:00:00+00:00,54.58833333333333,3,Villa Elisa
+2024-09-11 15:00:00+00:00,58.59916666666667,3,Villa Elisa
+2024-09-11 16:00:00+00:00,60.05416666666667,3,Villa Elisa
+2024-09-11 17:00:00+00:00,57.196666666666665,3,Villa Elisa
+2024-09-11 18:00:00+00:00,55.9925,3,Villa Elisa
+2024-09-11 19:00:00+00:00,61.10916666666666,3,Villa Elisa
+2024-09-11 20:00:00+00:00,65.68916666666667,3,Villa Elisa
+2024-09-11 21:00:00+00:00,63.245,3,Villa Elisa
+2024-09-11 22:00:00+00:00,61.0375,3,Villa Elisa
+2024-09-11 23:00:00+00:00,64.98666666666666,3,Villa Elisa
+2024-09-12 00:00:00+00:00,70.7925,3,Villa Elisa
+2024-09-12 01:00:00+00:00,69.95166666666667,3,Villa Elisa
+2024-09-12 02:00:00+00:00,71.7925,3,Villa Elisa
+2024-09-12 03:00:00+00:00,72.87666666666667,3,Villa Elisa
+2024-09-12 04:00:00+00:00,75.82166666666667,3,Villa Elisa
+2024-09-12 05:00:00+00:00,61.77166666666667,3,Villa Elisa
+2024-09-12 06:00:00+00:00,47.571666666666665,3,Villa Elisa
+2024-09-12 07:00:00+00:00,39.315000000000005,3,Villa Elisa
+2024-09-12 08:00:00+00:00,36.600833333333334,3,Villa Elisa
+2024-09-12 09:00:00+00:00,35.931666666666665,3,Villa Elisa
+2024-09-12 10:00:00+00:00,37.3375,3,Villa Elisa
+2024-09-12 11:00:00+00:00,35.83166666666667,3,Villa Elisa
+2024-09-12 12:00:00+00:00,30.519166666666667,3,Villa Elisa
+2024-09-12 13:00:00+00:00,24.944166666666664,3,Villa Elisa
+2024-09-12 14:00:00+00:00,21.965833333333332,3,Villa Elisa
+2024-09-12 15:00:00+00:00,24.169166666666666,3,Villa Elisa
+2024-09-12 16:00:00+00:00,19.8125,3,Villa Elisa
+2024-09-12 17:00:00+00:00,17.044166666666666,3,Villa Elisa
+2024-09-12 18:00:00+00:00,17.3825,3,Villa Elisa
+2024-09-12 19:00:00+00:00,18.54583333333333,3,Villa Elisa
+2024-09-12 20:00:00+00:00,19.2,3,Villa Elisa
+2024-09-12 21:00:00+00:00,14.987499999999999,3,Villa Elisa
+2024-09-12 22:00:00+00:00,11.364166666666668,3,Villa Elisa
+2024-09-12 23:00:00+00:00,11.598333333333334,3,Villa Elisa
+2024-09-13 00:00:00+00:00,12.515833333333333,3,Villa Elisa
+2024-09-13 01:00:00+00:00,13.479166666666666,3,Villa Elisa
+2024-09-13 02:00:00+00:00,15.568333333333333,3,Villa Elisa
+2024-09-13 03:00:00+00:00,12.010833333333332,3,Villa Elisa
+2024-09-13 04:00:00+00:00,11.090000000000002,3,Villa Elisa
+2024-09-13 05:00:00+00:00,12.530000000000001,3,Villa Elisa
+2024-09-13 06:00:00+00:00,14.995833333333332,3,Villa Elisa
+2024-09-13 07:00:00+00:00,13.887500000000001,3,Villa Elisa
+2024-09-13 08:00:00+00:00,14.685,3,Villa Elisa
+2024-09-13 09:00:00+00:00,17.063333333333333,3,Villa Elisa
+2024-09-13 10:00:00+00:00,13.7325,3,Villa Elisa
+2024-09-13 11:00:00+00:00,14.571666666666667,3,Villa Elisa
+2024-09-13 12:00:00+00:00,17.903333333333332,3,Villa Elisa
+2024-09-13 13:00:00+00:00,21.623333333333335,3,Villa Elisa
+2024-09-13 14:00:00+00:00,24.139166666666668,3,Villa Elisa
+2024-09-13 15:00:00+00:00,26.6525,3,Villa Elisa
+2024-09-13 16:00:00+00:00,24.136666666666667,3,Villa Elisa
+2024-09-13 17:00:00+00:00,24.155833333333334,3,Villa Elisa
+2024-09-13 18:00:00+00:00,28.97083333333333,3,Villa Elisa
+2024-09-13 19:00:00+00:00,30.096666666666664,3,Villa Elisa
+2024-09-13 20:00:00+00:00,33.104166666666664,3,Villa Elisa
+2024-09-13 21:00:00+00:00,37.2025,3,Villa Elisa
+2024-09-13 22:00:00+00:00,27.901666666666667,3,Villa Elisa
+2024-09-13 23:00:00+00:00,27.949166666666667,3,Villa Elisa
+2024-09-14 00:00:00+00:00,27.036666666666665,3,Villa Elisa
+2024-09-14 01:00:00+00:00,23.05,3,Villa Elisa
+2024-09-14 02:00:00+00:00,19.84,3,Villa Elisa
+2024-09-14 03:00:00+00:00,13.298333333333332,3,Villa Elisa
+2024-09-14 04:00:00+00:00,11.5,3,Villa Elisa
+2024-09-14 05:00:00+00:00,13.946666666666667,3,Villa Elisa
+2024-09-14 06:00:00+00:00,17.455000000000002,3,Villa Elisa
+2024-09-14 07:00:00+00:00,15.298333333333334,3,Villa Elisa
+2024-09-14 08:00:00+00:00,12.205,3,Villa Elisa
+2024-09-14 09:00:00+00:00,14.698333333333332,3,Villa Elisa
+2024-09-14 10:00:00+00:00,17.9975,3,Villa Elisa
+2024-09-14 11:00:00+00:00,26.918333333333333,3,Villa Elisa
+2024-09-14 12:00:00+00:00,24.61583333333333,3,Villa Elisa
+2024-09-14 13:00:00+00:00,25.900000000000002,3,Villa Elisa
+2024-09-14 14:00:00+00:00,23.96166666666667,3,Villa Elisa
+2024-09-14 15:00:00+00:00,26.02416666666667,3,Villa Elisa
+2024-09-14 16:00:00+00:00,25.128333333333334,3,Villa Elisa
+2024-09-14 17:00:00+00:00,23.616666666666664,3,Villa Elisa
+2024-09-14 18:00:00+00:00,22.3125,3,Villa Elisa
+2024-09-14 19:00:00+00:00,21.633333333333336,3,Villa Elisa
+2024-09-14 20:00:00+00:00,20.169166666666666,3,Villa Elisa
+2024-09-14 21:00:00+00:00,17.530833333333334,3,Villa Elisa
+2024-09-14 22:00:00+00:00,22.741666666666664,3,Villa Elisa
+2024-09-14 23:00:00+00:00,20.9975,3,Villa Elisa
+2024-09-15 00:00:00+00:00,18.0075,3,Villa Elisa
+2024-09-15 01:00:00+00:00,16.1725,3,Villa Elisa
+2024-09-15 02:00:00+00:00,17.8,3,Villa Elisa
+2024-09-15 03:00:00+00:00,15.750833333333333,3,Villa Elisa
+2024-09-15 04:00:00+00:00,16.965,3,Villa Elisa
+2024-09-15 05:00:00+00:00,19.150833333333335,3,Villa Elisa
+2024-09-15 06:00:00+00:00,18.131666666666668,3,Villa Elisa
+2024-09-15 07:00:00+00:00,13.969166666666666,3,Villa Elisa
+2024-09-15 08:00:00+00:00,11.353333333333333,3,Villa Elisa
+2024-09-15 09:00:00+00:00,11.335,3,Villa Elisa
+2024-09-15 10:00:00+00:00,10.728333333333333,3,Villa Elisa
+2024-09-15 11:00:00+00:00,9.103333333333333,3,Villa Elisa
+2024-09-15 12:00:00+00:00,7.7749999999999995,3,Villa Elisa
+2024-09-15 13:00:00+00:00,7.229166666666667,3,Villa Elisa
+2024-09-15 14:00:00+00:00,7.394166666666667,3,Villa Elisa
+2024-09-15 15:00:00+00:00,7.614999999999999,3,Villa Elisa
+2024-09-15 16:00:00+00:00,8.3425,3,Villa Elisa
+2024-09-15 17:00:00+00:00,7.085,3,Villa Elisa
+2024-09-15 18:00:00+00:00,9.2175,3,Villa Elisa
+2024-09-15 19:00:00+00:00,11.135833333333332,3,Villa Elisa
+2024-09-15 20:00:00+00:00,11.530833333333334,3,Villa Elisa
+2024-09-15 21:00:00+00:00,14.306666666666667,3,Villa Elisa
+2024-09-15 22:00:00+00:00,16.898333333333333,3,Villa Elisa
+2024-09-15 23:00:00+00:00,17.899166666666666,3,Villa Elisa
+2024-09-16 00:00:00+00:00,16.226666666666667,3,Villa Elisa
+2024-09-16 01:00:00+00:00,19.221666666666668,3,Villa Elisa
+2024-09-16 02:00:00+00:00,24.6675,3,Villa Elisa
+2024-09-16 03:00:00+00:00,25.310833333333335,3,Villa Elisa
+2024-09-16 04:00:00+00:00,26.2225,3,Villa Elisa
+2024-09-16 05:00:00+00:00,17.525833333333335,3,Villa Elisa
+2024-09-16 06:00:00+00:00,22.1725,3,Villa Elisa
+2024-09-16 07:00:00+00:00,18.721666666666668,3,Villa Elisa
+2024-09-16 08:00:00+00:00,15.019166666666665,3,Villa Elisa
+2024-09-16 09:00:00+00:00,16.8875,3,Villa Elisa
+2024-09-16 10:00:00+00:00,14.1625,3,Villa Elisa
+2024-09-16 11:00:00+00:00,7.7441666666666675,3,Villa Elisa
+2024-09-16 12:00:00+00:00,6.168333333333333,3,Villa Elisa
+2024-09-16 13:00:00+00:00,10.5475,3,Villa Elisa
+2024-09-16 14:00:00+00:00,15.3675,3,Villa Elisa
+2024-09-16 15:00:00+00:00,15.624166666666667,3,Villa Elisa
+2024-09-16 16:00:00+00:00,18.643333333333334,3,Villa Elisa
+2024-09-16 17:00:00+00:00,17.9725,3,Villa Elisa
+2024-09-16 18:00:00+00:00,13.726666666666667,3,Villa Elisa
+2024-09-16 19:00:00+00:00,12.878333333333332,3,Villa Elisa
+2024-09-16 20:00:00+00:00,12.378333333333332,3,Villa Elisa
+2024-09-16 21:00:00+00:00,12.496666666666668,3,Villa Elisa
+2024-09-16 22:00:00+00:00,13.7425,3,Villa Elisa
+2024-09-16 23:00:00+00:00,16.115,3,Villa Elisa
+2024-09-17 00:00:00+00:00,16.464166666666667,3,Villa Elisa
+2024-09-17 01:00:00+00:00,17.956666666666667,3,Villa Elisa
+2024-09-17 02:00:00+00:00,28.97,3,Villa Elisa
+2024-09-17 03:00:00+00:00,48.86666666666667,3,Villa Elisa
+2024-09-17 04:00:00+00:00,54.685833333333335,3,Villa Elisa
+2024-09-17 05:00:00+00:00,33.901666666666664,3,Villa Elisa
+2024-09-17 06:00:00+00:00,28.7825,3,Villa Elisa
+2024-09-17 07:00:00+00:00,29.4025,3,Villa Elisa
+2024-09-17 08:00:00+00:00,31.80333333333333,3,Villa Elisa
+2024-09-17 09:00:00+00:00,18.88083333333333,3,Villa Elisa
+2024-09-17 10:00:00+00:00,16.43916666666667,3,Villa Elisa
+2024-09-17 11:00:00+00:00,13.2975,3,Villa Elisa
+2024-09-17 12:00:00+00:00,20.508333333333333,3,Villa Elisa
+2024-09-17 13:00:00+00:00,15.054166666666667,3,Villa Elisa
+2024-09-17 14:00:00+00:00,10.565,3,Villa Elisa
+2024-09-17 15:00:00+00:00,10.218333333333334,3,Villa Elisa
+2024-09-17 16:00:00+00:00,7.849166666666666,3,Villa Elisa
+2024-09-17 17:00:00+00:00,8.1875,3,Villa Elisa
+2024-09-17 18:00:00+00:00,8.119166666666667,3,Villa Elisa
+2024-09-17 19:00:00+00:00,7.198333333333333,3,Villa Elisa
+2024-09-17 20:00:00+00:00,6.2575,3,Villa Elisa
+2024-09-17 21:00:00+00:00,10.67,3,Villa Elisa
+2024-09-17 22:00:00+00:00,7.410833333333333,3,Villa Elisa
+2024-09-17 23:00:00+00:00,7.072500000000001,3,Villa Elisa
+2024-09-18 00:00:00+00:00,8.869166666666667,3,Villa Elisa
+2024-09-18 01:00:00+00:00,10.784166666666666,3,Villa Elisa
+2024-09-18 02:00:00+00:00,23.58,3,Villa Elisa
+2024-09-18 03:00:00+00:00,36.1925,3,Villa Elisa
+2024-09-18 04:00:00+00:00,38.41833333333333,3,Villa Elisa
+2024-09-18 05:00:00+00:00,12.395833333333334,3,Villa Elisa
+2024-09-18 06:00:00+00:00,10.765833333333333,3,Villa Elisa
+2024-09-18 07:00:00+00:00,8.279166666666667,3,Villa Elisa
+2024-09-18 08:00:00+00:00,8.604166666666666,3,Villa Elisa
+2024-09-18 09:00:00+00:00,9.245833333333334,3,Villa Elisa
+2024-09-18 10:00:00+00:00,7.659166666666667,3,Villa Elisa
+2024-09-18 11:00:00+00:00,5.794999999999999,3,Villa Elisa
+2024-09-18 12:00:00+00:00,6.089166666666666,3,Villa Elisa
+2024-09-18 13:00:00+00:00,6.663333333333333,3,Villa Elisa
+2024-09-18 14:00:00+00:00,6.608333333333333,3,Villa Elisa
+2024-09-18 15:00:00+00:00,6.446666666666666,3,Villa Elisa
+2024-09-18 16:00:00+00:00,6.620833333333334,3,Villa Elisa
+2024-09-18 17:00:00+00:00,8.524166666666666,3,Villa Elisa
+2024-09-18 18:00:00+00:00,11.284166666666666,3,Villa Elisa
+2024-09-18 19:00:00+00:00,12.37,3,Villa Elisa
+2024-09-18 20:00:00+00:00,14.055833333333334,3,Villa Elisa
+2024-09-18 21:00:00+00:00,17.0525,3,Villa Elisa
+2024-09-18 22:00:00+00:00,17.7,3,Villa Elisa
+2024-09-18 23:00:00+00:00,20.3675,3,Villa Elisa
+2024-09-19 00:00:00+00:00,18.379166666666666,3,Villa Elisa
+2024-09-19 01:00:00+00:00,21.421666666666667,3,Villa Elisa
+2024-09-19 02:00:00+00:00,24.041666666666668,3,Villa Elisa
+2024-09-19 03:00:00+00:00,27.40833333333333,3,Villa Elisa
+2024-09-19 04:00:00+00:00,24.86916666666667,3,Villa Elisa
+2024-09-19 05:00:00+00:00,19.56,3,Villa Elisa
+2024-09-19 06:00:00+00:00,18.143333333333334,3,Villa Elisa
+2024-09-19 07:00:00+00:00,17.865,3,Villa Elisa
+2024-09-19 08:00:00+00:00,16.523333333333333,3,Villa Elisa
+2024-09-19 09:00:00+00:00,15.649166666666666,3,Villa Elisa
+2024-09-19 10:00:00+00:00,16.420833333333334,3,Villa Elisa
+2024-09-19 11:00:00+00:00,17.151666666666667,3,Villa Elisa
+2024-09-19 12:00:00+00:00,18.874166666666667,3,Villa Elisa
+2024-09-19 13:00:00+00:00,20.020833333333332,3,Villa Elisa
+2024-09-19 14:00:00+00:00,20.005,3,Villa Elisa
+2024-09-19 15:00:00+00:00,24.400000000000002,3,Villa Elisa
+2024-09-19 16:00:00+00:00,29.048333333333332,3,Villa Elisa
+2024-09-19 17:00:00+00:00,33.35583333333333,3,Villa Elisa
+2024-09-19 18:00:00+00:00,34.78666666666667,3,Villa Elisa
+2024-09-19 19:00:00+00:00,38.89833333333333,3,Villa Elisa
+2024-09-19 20:00:00+00:00,42.15916666666667,3,Villa Elisa
+2024-09-19 21:00:00+00:00,45.0425,3,Villa Elisa
+2024-09-19 22:00:00+00:00,46.18083333333333,3,Villa Elisa
+2024-09-19 23:00:00+00:00,56.54666666666666,3,Villa Elisa
+2024-09-20 00:00:00+00:00,77.51916666666666,3,Villa Elisa
+2024-09-20 01:00:00+00:00,71.38250000000001,3,Villa Elisa
+2024-09-20 02:00:00+00:00,65.46083333333333,3,Villa Elisa
+2024-09-20 03:00:00+00:00,59.29,3,Villa Elisa
+2024-09-20 04:00:00+00:00,56.36416666666667,3,Villa Elisa
+2024-09-20 05:00:00+00:00,53.54666666666666,3,Villa Elisa
+2024-09-20 06:00:00+00:00,46.52916666666667,3,Villa Elisa
+2024-09-20 07:00:00+00:00,44.25083333333333,3,Villa Elisa
+2024-09-20 08:00:00+00:00,45.538333333333334,3,Villa Elisa
+2024-09-20 09:00:00+00:00,53.276666666666664,3,Villa Elisa
+2024-09-20 10:00:00+00:00,54.48583333333334,3,Villa Elisa
+2024-09-20 11:00:00+00:00,59.6175,3,Villa Elisa
+2024-09-20 12:00:00+00:00,61.4475,3,Villa Elisa
+2024-09-20 13:00:00+00:00,63.525,3,Villa Elisa
+2024-09-20 14:00:00+00:00,24.441666666666666,3,Villa Elisa
+2024-09-20 15:00:00+00:00,19.170833333333334,3,Villa Elisa
+2024-09-20 16:00:00+00:00,18.2025,3,Villa Elisa
+2024-09-20 17:00:00+00:00,20.837500000000002,3,Villa Elisa
+2024-09-20 18:00:00+00:00,19.970833333333335,3,Villa Elisa
+2024-09-20 19:00:00+00:00,20.786666666666665,3,Villa Elisa
+2024-09-20 20:00:00+00:00,20.92833333333333,3,Villa Elisa
+2024-09-20 21:00:00+00:00,22.9725,3,Villa Elisa
+2024-09-20 22:00:00+00:00,26.263333333333335,3,Villa Elisa
+2024-09-20 23:00:00+00:00,18.029166666666665,3,Villa Elisa
+2024-09-21 00:00:00+00:00,13.634166666666667,3,Villa Elisa
+2024-09-21 01:00:00+00:00,10.8375,3,Villa Elisa
+2024-09-21 02:00:00+00:00,10.395833333333334,3,Villa Elisa
+2024-09-21 03:00:00+00:00,12.5575,3,Villa Elisa
+2024-09-21 04:00:00+00:00,13.515,3,Villa Elisa
+2024-09-21 05:00:00+00:00,9.615833333333333,3,Villa Elisa
+2024-09-21 06:00:00+00:00,9.980833333333333,3,Villa Elisa
+2024-09-21 07:00:00+00:00,11.258333333333333,3,Villa Elisa
+2024-09-21 08:00:00+00:00,9.963333333333333,3,Villa Elisa
+2024-09-21 09:00:00+00:00,10.9775,3,Villa Elisa
+2024-09-21 10:00:00+00:00,11.630833333333333,3,Villa Elisa
+2024-09-21 11:00:00+00:00,10.179166666666667,3,Villa Elisa
+2024-09-21 12:00:00+00:00,10.778333333333334,3,Villa Elisa
+2024-09-21 13:00:00+00:00,10.548333333333334,3,Villa Elisa
+2024-09-21 14:00:00+00:00,9.964166666666666,3,Villa Elisa
+2024-09-01 00:00:00+00:00,17.266666666666666,4,Campus UNA
+2024-09-01 01:00:00+00:00,26.551666666666666,4,Campus UNA
+2024-09-01 02:00:00+00:00,31.986666666666665,4,Campus UNA
+2024-09-01 03:00:00+00:00,33.9875,4,Campus UNA
+2024-09-01 04:00:00+00:00,28.939999999999998,4,Campus UNA
+2024-09-01 05:00:00+00:00,27.625833333333333,4,Campus UNA
+2024-09-01 06:00:00+00:00,22.814999999999998,4,Campus UNA
+2024-09-01 07:00:00+00:00,21.71166666666667,4,Campus UNA
+2024-09-01 08:00:00+00:00,23.423333333333332,4,Campus UNA
+2024-09-01 09:00:00+00:00,20.535833333333333,4,Campus UNA
+2024-09-01 10:00:00+00:00,23.270833333333332,4,Campus UNA
+2024-09-01 11:00:00+00:00,21.01,4,Campus UNA
+2024-09-01 12:00:00+00:00,17.476666666666667,4,Campus UNA
+2024-09-01 13:00:00+00:00,12.604166666666666,4,Campus UNA
+2024-09-01 14:00:00+00:00,6.267499999999999,4,Campus UNA
+2024-09-01 15:00:00+00:00,3.091666666666667,4,Campus UNA
+2024-09-01 16:00:00+00:00,3.0541666666666667,4,Campus UNA
+2024-09-01 17:00:00+00:00,4.141666666666667,4,Campus UNA
+2024-09-01 18:00:00+00:00,4.2075000000000005,4,Campus UNA
+2024-09-01 19:00:00+00:00,2.7183333333333337,4,Campus UNA
+2024-09-01 20:00:00+00:00,2.8716666666666666,4,Campus UNA
+2024-09-01 21:00:00+00:00,2.4925,4,Campus UNA
+2024-09-01 22:00:00+00:00,2.155,4,Campus UNA
+2024-09-01 23:00:00+00:00,2.9125,4,Campus UNA
+2024-09-02 00:00:00+00:00,4.9366666666666665,4,Campus UNA
+2024-09-02 01:00:00+00:00,4.1425,4,Campus UNA
+2024-09-02 02:00:00+00:00,5.890833333333333,4,Campus UNA
+2024-09-02 03:00:00+00:00,10.9,4,Campus UNA
+2024-09-02 04:00:00+00:00,12.0225,4,Campus UNA
+2024-09-02 05:00:00+00:00,10.170833333333333,4,Campus UNA
+2024-09-02 06:00:00+00:00,15.110833333333334,4,Campus UNA
+2024-09-02 07:00:00+00:00,11.7825,4,Campus UNA
+2024-09-02 08:00:00+00:00,7.519166666666667,4,Campus UNA
+2024-09-02 09:00:00+00:00,5.744166666666666,4,Campus UNA
+2024-09-02 10:00:00+00:00,5.019166666666666,4,Campus UNA
+2024-09-02 11:00:00+00:00,5.422499999999999,4,Campus UNA
+2024-09-02 12:00:00+00:00,7.243333333333333,4,Campus UNA
+2024-09-02 13:00:00+00:00,8.511666666666667,4,Campus UNA
+2024-09-02 14:00:00+00:00,14.08,4,Campus UNA
+2024-09-02 15:00:00+00:00,9.903333333333334,4,Campus UNA
+2024-09-02 16:00:00+00:00,9.776666666666666,4,Campus UNA
+2024-09-02 17:00:00+00:00,10.994166666666667,4,Campus UNA
+2024-09-02 18:00:00+00:00,7.593333333333334,4,Campus UNA
+2024-09-02 19:00:00+00:00,7.914166666666667,4,Campus UNA
+2024-09-02 20:00:00+00:00,8.050833333333333,4,Campus UNA
+2024-09-02 21:00:00+00:00,8.074166666666667,4,Campus UNA
+2024-09-02 22:00:00+00:00,8.53,4,Campus UNA
+2024-09-02 23:00:00+00:00,8.238333333333333,4,Campus UNA
+2024-09-03 00:00:00+00:00,7.649166666666667,4,Campus UNA
+2024-09-03 01:00:00+00:00,14.749166666666667,4,Campus UNA
+2024-09-03 02:00:00+00:00,30.939166666666665,4,Campus UNA
+2024-09-03 03:00:00+00:00,48.28333333333333,4,Campus UNA
+2024-09-03 04:00:00+00:00,50.182500000000005,4,Campus UNA
+2024-09-03 05:00:00+00:00,47.60666666666666,4,Campus UNA
+2024-09-03 06:00:00+00:00,57.0525,4,Campus UNA
+2024-09-03 07:00:00+00:00,46.20166666666666,4,Campus UNA
+2024-09-03 08:00:00+00:00,34.1275,4,Campus UNA
+2024-09-03 09:00:00+00:00,23.132499999999997,4,Campus UNA
+2024-09-03 10:00:00+00:00,19.640833333333333,4,Campus UNA
+2024-09-03 11:00:00+00:00,19.725833333333334,4,Campus UNA
+2024-09-03 12:00:00+00:00,17.19333333333333,4,Campus UNA
+2024-09-03 13:00:00+00:00,16.419166666666666,4,Campus UNA
+2024-09-03 14:00:00+00:00,18.219166666666666,4,Campus UNA
+2024-09-03 15:00:00+00:00,26.454166666666666,4,Campus UNA
+2024-09-03 16:00:00+00:00,34.93416666666666,4,Campus UNA
+2024-09-03 17:00:00+00:00,38.961666666666666,4,Campus UNA
+2024-09-03 18:00:00+00:00,35.526666666666664,4,Campus UNA
+2024-09-03 19:00:00+00:00,34.98166666666667,4,Campus UNA
+2024-09-03 20:00:00+00:00,33.48583333333333,4,Campus UNA
+2024-09-03 21:00:00+00:00,33.1075,4,Campus UNA
+2024-09-03 22:00:00+00:00,30.800833333333333,4,Campus UNA
+2024-09-03 23:00:00+00:00,29.920833333333334,4,Campus UNA
+2024-09-04 00:00:00+00:00,35.75666666666667,4,Campus UNA
+2024-09-04 01:00:00+00:00,50.76499999999999,4,Campus UNA
+2024-09-04 02:00:00+00:00,51.23500000000001,4,Campus UNA
+2024-09-04 03:00:00+00:00,38.90083333333333,4,Campus UNA
+2024-09-04 04:00:00+00:00,35.524166666666666,4,Campus UNA
+2024-09-04 05:00:00+00:00,33.79416666666667,4,Campus UNA
+2024-09-04 06:00:00+00:00,29.713333333333335,4,Campus UNA
+2024-09-04 07:00:00+00:00,29.824166666666667,4,Campus UNA
+2024-09-04 08:00:00+00:00,28.38,4,Campus UNA
+2024-09-04 09:00:00+00:00,35.333333333333336,4,Campus UNA
+2024-09-04 10:00:00+00:00,36.25333333333334,4,Campus UNA
+2024-09-04 11:00:00+00:00,33.21083333333333,4,Campus UNA
+2024-09-04 12:00:00+00:00,31.793333333333333,4,Campus UNA
+2024-09-04 13:00:00+00:00,31.719166666666666,4,Campus UNA
+2024-09-04 14:00:00+00:00,28.508333333333336,4,Campus UNA
+2024-09-04 15:00:00+00:00,29.208333333333332,4,Campus UNA
+2024-09-04 16:00:00+00:00,39.391666666666666,4,Campus UNA
+2024-09-04 17:00:00+00:00,24.463333333333335,4,Campus UNA
+2024-09-04 18:00:00+00:00,14.505,4,Campus UNA
+2024-09-04 19:00:00+00:00,11.311666666666667,4,Campus UNA
+2024-09-04 20:00:00+00:00,8.952727272727273,4,Campus UNA
+2024-09-04 21:00:00+00:00,8.9475,4,Campus UNA
+2024-09-04 22:00:00+00:00,9.300833333333333,4,Campus UNA
+2024-09-04 23:00:00+00:00,7.211666666666667,4,Campus UNA
+2024-09-05 00:00:00+00:00,4.944166666666667,4,Campus UNA
+2024-09-05 01:00:00+00:00,4.1275,4,Campus UNA
+2024-09-05 02:00:00+00:00,5.572500000000001,4,Campus UNA
+2024-09-05 03:00:00+00:00,6.476666666666667,4,Campus UNA
+2024-09-05 04:00:00+00:00,4.256666666666667,4,Campus UNA
+2024-09-05 05:00:00+00:00,4.070833333333334,4,Campus UNA
+2024-09-05 06:00:00+00:00,3.466666666666667,4,Campus UNA
+2024-09-05 07:00:00+00:00,3.1616666666666666,4,Campus UNA
+2024-09-05 08:00:00+00:00,2.505,4,Campus UNA
+2024-09-05 09:00:00+00:00,2.174166666666667,4,Campus UNA
+2024-09-05 10:00:00+00:00,2.1008333333333336,4,Campus UNA
+2024-09-05 11:00:00+00:00,1.345,4,Campus UNA
+2024-09-05 12:00:00+00:00,1.2841666666666667,4,Campus UNA
+2024-09-05 13:00:00+00:00,1.4908333333333335,4,Campus UNA
+2024-09-05 14:00:00+00:00,1.9974999999999998,4,Campus UNA
+2024-09-05 15:00:00+00:00,2.205833333333333,4,Campus UNA
+2024-09-05 16:00:00+00:00,2.3275,4,Campus UNA
+2024-09-05 17:00:00+00:00,2.1733333333333333,4,Campus UNA
+2024-09-05 18:00:00+00:00,3.0066666666666664,4,Campus UNA
+2024-09-05 19:00:00+00:00,3.1625,4,Campus UNA
+2024-09-05 20:00:00+00:00,3.4183333333333334,4,Campus UNA
+2024-09-05 21:00:00+00:00,3.56,4,Campus UNA
+2024-09-05 22:00:00+00:00,3.4066666666666667,4,Campus UNA
+2024-09-05 23:00:00+00:00,3.455833333333333,4,Campus UNA
+2024-09-06 00:00:00+00:00,4.726666666666667,4,Campus UNA
+2024-09-06 01:00:00+00:00,5.3933333333333335,4,Campus UNA
+2024-09-06 02:00:00+00:00,11.714999999999998,4,Campus UNA
+2024-09-06 03:00:00+00:00,23.68166666666667,4,Campus UNA
+2024-09-06 04:00:00+00:00,27.115,4,Campus UNA
+2024-09-06 05:00:00+00:00,22.236666666666665,4,Campus UNA
+2024-09-06 06:00:00+00:00,19.751666666666665,4,Campus UNA
+2024-09-06 07:00:00+00:00,21.601666666666663,4,Campus UNA
+2024-09-06 08:00:00+00:00,20.933333333333334,4,Campus UNA
+2024-09-06 09:00:00+00:00,16.171666666666667,4,Campus UNA
+2024-09-06 10:00:00+00:00,19.889166666666664,4,Campus UNA
+2024-09-06 11:00:00+00:00,20.963333333333335,4,Campus UNA
+2024-09-06 12:00:00+00:00,16.13,4,Campus UNA
+2024-09-06 13:00:00+00:00,13.313333333333333,4,Campus UNA
+2024-09-06 14:00:00+00:00,18.94666666666667,4,Campus UNA
+2024-09-06 15:00:00+00:00,19.815,4,Campus UNA
+2024-09-06 16:00:00+00:00,13.210833333333333,4,Campus UNA
+2024-09-06 17:00:00+00:00,5.18,4,Campus UNA
+2024-09-06 18:00:00+00:00,5.105,4,Campus UNA
+2024-09-06 19:00:00+00:00,5.575,4,Campus UNA
+2024-09-06 20:00:00+00:00,5.733333333333333,4,Campus UNA
+2024-09-06 21:00:00+00:00,6.296666666666667,4,Campus UNA
+2024-09-06 22:00:00+00:00,6.339166666666666,4,Campus UNA
+2024-09-06 23:00:00+00:00,7.528333333333333,4,Campus UNA
+2024-09-07 00:00:00+00:00,9.174166666666666,4,Campus UNA
+2024-09-07 01:00:00+00:00,21.2025,4,Campus UNA
+2024-09-07 02:00:00+00:00,42.52,4,Campus UNA
+2024-09-07 03:00:00+00:00,58.9725,4,Campus UNA
+2024-09-07 04:00:00+00:00,54.96083333333333,4,Campus UNA
+2024-09-07 05:00:00+00:00,44.528333333333336,4,Campus UNA
+2024-09-07 06:00:00+00:00,31.41333333333333,4,Campus UNA
+2024-09-07 07:00:00+00:00,36.9225,4,Campus UNA
+2024-09-07 08:00:00+00:00,35.8525,4,Campus UNA
+2024-09-07 09:00:00+00:00,37.23083333333333,4,Campus UNA
+2024-09-07 10:00:00+00:00,34.57416666666666,4,Campus UNA
+2024-09-07 11:00:00+00:00,31.349166666666665,4,Campus UNA
+2024-09-07 12:00:00+00:00,28.05,4,Campus UNA
+2024-09-07 13:00:00+00:00,27.521666666666665,4,Campus UNA
+2024-09-07 14:00:00+00:00,28.64916666666667,4,Campus UNA
+2024-09-07 15:00:00+00:00,34.821666666666665,4,Campus UNA
+2024-09-07 16:00:00+00:00,52.03333333333333,4,Campus UNA
+2024-09-07 17:00:00+00:00,58.267500000000005,4,Campus UNA
+2024-09-07 18:00:00+00:00,57.19416666666667,4,Campus UNA
+2024-09-07 19:00:00+00:00,56.44833333333333,4,Campus UNA
+2024-09-07 20:00:00+00:00,55.810833333333335,4,Campus UNA
+2024-09-07 21:00:00+00:00,55.73083333333333,4,Campus UNA
+2024-09-07 22:00:00+00:00,59.88333333333333,4,Campus UNA
+2024-09-07 23:00:00+00:00,60.69416666666667,4,Campus UNA
+2024-09-08 00:00:00+00:00,62.392500000000005,4,Campus UNA
+2024-09-08 01:00:00+00:00,59.83083333333334,4,Campus UNA
+2024-09-08 02:00:00+00:00,58.23583333333334,4,Campus UNA
+2024-09-08 03:00:00+00:00,55.85166666666667,4,Campus UNA
+2024-09-08 04:00:00+00:00,52.77916666666667,4,Campus UNA
+2024-09-08 05:00:00+00:00,49.794999999999995,4,Campus UNA
+2024-09-08 06:00:00+00:00,49.346666666666664,4,Campus UNA
+2024-09-08 07:00:00+00:00,49.406666666666666,4,Campus UNA
+2024-09-08 08:00:00+00:00,44.846666666666664,4,Campus UNA
+2024-09-08 09:00:00+00:00,41.670833333333334,4,Campus UNA
+2024-09-08 10:00:00+00:00,39.655833333333334,4,Campus UNA
+2024-09-08 11:00:00+00:00,37.72,4,Campus UNA
+2024-09-08 12:00:00+00:00,34.20916666666667,4,Campus UNA
+2024-09-08 13:00:00+00:00,34.42166666666667,4,Campus UNA
+2024-09-08 14:00:00+00:00,34.6875,4,Campus UNA
+2024-09-08 15:00:00+00:00,38.495,4,Campus UNA
+2024-09-08 16:00:00+00:00,44.565,4,Campus UNA
+2024-09-08 17:00:00+00:00,51.5925,4,Campus UNA
+2024-09-08 18:00:00+00:00,41.44416666666667,4,Campus UNA
+2024-09-08 19:00:00+00:00,45.69416666666667,4,Campus UNA
+2024-09-08 20:00:00+00:00,48.259166666666665,4,Campus UNA
+2024-09-08 21:00:00+00:00,51.153333333333336,4,Campus UNA
+2024-09-08 22:00:00+00:00,54.531666666666666,4,Campus UNA
+2024-09-08 23:00:00+00:00,51.54,4,Campus UNA
+2024-09-09 00:00:00+00:00,48.01416666666666,4,Campus UNA
+2024-09-09 01:00:00+00:00,42.770833333333336,4,Campus UNA
+2024-09-09 02:00:00+00:00,42.79333333333333,4,Campus UNA
+2024-09-09 03:00:00+00:00,43.086666666666666,4,Campus UNA
+2024-09-09 04:00:00+00:00,45.607499999999995,4,Campus UNA
+2024-09-09 05:00:00+00:00,43.94083333333333,4,Campus UNA
+2024-09-09 06:00:00+00:00,41.50833333333333,4,Campus UNA
+2024-09-09 07:00:00+00:00,42.535,4,Campus UNA
+2024-09-09 08:00:00+00:00,39.795833333333334,4,Campus UNA
+2024-09-09 09:00:00+00:00,37.814166666666665,4,Campus UNA
+2024-09-09 10:00:00+00:00,40.56,4,Campus UNA
+2024-09-09 11:00:00+00:00,44.29666666666666,4,Campus UNA
+2024-09-09 12:00:00+00:00,42.968333333333334,4,Campus UNA
+2024-09-09 13:00:00+00:00,40.42666666666667,4,Campus UNA
+2024-09-09 14:00:00+00:00,42.98583333333334,4,Campus UNA
+2024-09-09 15:00:00+00:00,51.5425,4,Campus UNA
+2024-09-09 16:00:00+00:00,65.45166666666667,4,Campus UNA
+2024-09-09 17:00:00+00:00,62.73,4,Campus UNA
+2024-09-09 18:00:00+00:00,57.5875,4,Campus UNA
+2024-09-09 19:00:00+00:00,54.663333333333334,4,Campus UNA
+2024-09-09 20:00:00+00:00,55.08916666666667,4,Campus UNA
+2024-09-09 21:00:00+00:00,56.57583333333333,4,Campus UNA
+2024-09-09 22:00:00+00:00,54.68083333333333,4,Campus UNA
+2024-09-09 23:00:00+00:00,54.54416666666666,4,Campus UNA
+2024-09-10 00:00:00+00:00,57.406666666666666,4,Campus UNA
+2024-09-10 01:00:00+00:00,57.465833333333336,4,Campus UNA
+2024-09-10 02:00:00+00:00,56.95166666666666,4,Campus UNA
+2024-09-10 03:00:00+00:00,53.1875,4,Campus UNA
+2024-09-10 04:00:00+00:00,52.98500000000001,4,Campus UNA
+2024-09-10 05:00:00+00:00,58.303333333333335,4,Campus UNA
+2024-09-10 06:00:00+00:00,58.80083333333334,4,Campus UNA
+2024-09-10 07:00:00+00:00,55.305,4,Campus UNA
+2024-09-10 08:00:00+00:00,53.95416666666667,4,Campus UNA
+2024-09-10 09:00:00+00:00,53.630833333333335,4,Campus UNA
+2024-09-10 10:00:00+00:00,51.107499999999995,4,Campus UNA
+2024-09-10 11:00:00+00:00,46.1525,4,Campus UNA
+2024-09-10 12:00:00+00:00,42.310833333333335,4,Campus UNA
+2024-09-10 13:00:00+00:00,42.8525,4,Campus UNA
+2024-09-10 14:00:00+00:00,46.8825,4,Campus UNA
+2024-09-10 15:00:00+00:00,56.770833333333336,4,Campus UNA
+2024-09-10 16:00:00+00:00,79.43583333333333,4,Campus UNA
+2024-09-10 17:00:00+00:00,81.94166666666668,4,Campus UNA
+2024-09-10 18:00:00+00:00,74.26583333333333,4,Campus UNA
+2024-09-10 19:00:00+00:00,72.52333333333333,4,Campus UNA
+2024-09-10 20:00:00+00:00,70.90666666666667,4,Campus UNA
+2024-09-10 21:00:00+00:00,69.38166666666666,4,Campus UNA
+2024-09-10 22:00:00+00:00,69.32916666666667,4,Campus UNA
+2024-09-10 23:00:00+00:00,70.05166666666666,4,Campus UNA
+2024-09-11 00:00:00+00:00,70.78083333333333,4,Campus UNA
+2024-09-11 01:00:00+00:00,73.27,4,Campus UNA
+2024-09-11 02:00:00+00:00,72.64583333333333,4,Campus UNA
+2024-09-11 03:00:00+00:00,77.49833333333333,4,Campus UNA
+2024-09-11 04:00:00+00:00,75.76916666666666,4,Campus UNA
+2024-09-11 05:00:00+00:00,63.19833333333333,4,Campus UNA
+2024-09-11 06:00:00+00:00,50.8675,4,Campus UNA
+2024-09-11 07:00:00+00:00,45.96333333333333,4,Campus UNA
+2024-09-11 08:00:00+00:00,46.60583333333333,4,Campus UNA
+2024-09-11 09:00:00+00:00,48.038333333333334,4,Campus UNA
+2024-09-11 10:00:00+00:00,45.8375,4,Campus UNA
+2024-09-11 11:00:00+00:00,45.53583333333333,4,Campus UNA
+2024-09-11 12:00:00+00:00,44.4025,4,Campus UNA
+2024-09-11 13:00:00+00:00,44.517500000000005,4,Campus UNA
+2024-09-11 14:00:00+00:00,47.663333333333334,4,Campus UNA
+2024-09-11 15:00:00+00:00,50.79833333333334,4,Campus UNA
+2024-09-11 16:00:00+00:00,51.291666666666664,4,Campus UNA
+2024-09-11 17:00:00+00:00,45.43,4,Campus UNA
+2024-09-11 18:00:00+00:00,41.35916666666667,4,Campus UNA
+2024-09-11 19:00:00+00:00,43.88916666666666,4,Campus UNA
+2024-09-11 20:00:00+00:00,46.73166666666666,4,Campus UNA
+2024-09-11 21:00:00+00:00,47.13833333333333,4,Campus UNA
+2024-09-11 22:00:00+00:00,46.004999999999995,4,Campus UNA
+2024-09-11 23:00:00+00:00,50.096666666666664,4,Campus UNA
+2024-09-12 00:00:00+00:00,49.42166666666666,4,Campus UNA
+2024-09-12 01:00:00+00:00,51.01499999999999,4,Campus UNA
+2024-09-12 02:00:00+00:00,50.09833333333333,4,Campus UNA
+2024-09-12 03:00:00+00:00,51.0825,4,Campus UNA
+2024-09-12 04:00:00+00:00,53.689166666666665,4,Campus UNA
+2024-09-12 05:00:00+00:00,51.08416666666667,4,Campus UNA
+2024-09-12 06:00:00+00:00,41.86333333333334,4,Campus UNA
+2024-09-12 07:00:00+00:00,32.85583333333333,4,Campus UNA
+2024-09-12 08:00:00+00:00,28.526666666666667,4,Campus UNA
+2024-09-12 09:00:00+00:00,26.275000000000002,4,Campus UNA
+2024-09-12 10:00:00+00:00,26.1525,4,Campus UNA
+2024-09-12 11:00:00+00:00,26.895,4,Campus UNA
+2024-09-12 12:00:00+00:00,24.099166666666665,4,Campus UNA
+2024-09-12 13:00:00+00:00,18.293333333333333,4,Campus UNA
+2024-09-12 14:00:00+00:00,16.135,4,Campus UNA
+2024-09-12 15:00:00+00:00,16.54,4,Campus UNA
+2024-09-12 16:00:00+00:00,16.5775,4,Campus UNA
+2024-09-12 17:00:00+00:00,11.683333333333332,4,Campus UNA
+2024-09-12 18:00:00+00:00,11.806666666666667,4,Campus UNA
+2024-09-12 19:00:00+00:00,11.491666666666667,4,Campus UNA
+2024-09-12 20:00:00+00:00,13.053333333333333,4,Campus UNA
+2024-09-12 21:00:00+00:00,11.300833333333332,4,Campus UNA
+2024-09-12 22:00:00+00:00,8.120833333333334,4,Campus UNA
+2024-09-12 23:00:00+00:00,6.927499999999999,4,Campus UNA
+2024-09-13 00:00:00+00:00,7.405,4,Campus UNA
+2024-09-13 01:00:00+00:00,8.439166666666667,4,Campus UNA
+2024-09-13 02:00:00+00:00,9.4,4,Campus UNA
+2024-09-13 03:00:00+00:00,10.226666666666667,4,Campus UNA
+2024-09-13 04:00:00+00:00,7.941666666666666,4,Campus UNA
+2024-09-13 05:00:00+00:00,10.069166666666666,4,Campus UNA
+2024-09-13 06:00:00+00:00,9.441666666666666,4,Campus UNA
+2024-09-13 07:00:00+00:00,9.959999999999999,4,Campus UNA
+2024-09-13 08:00:00+00:00,12.7475,4,Campus UNA
+2024-09-13 09:00:00+00:00,13.0575,4,Campus UNA
+2024-09-13 10:00:00+00:00,13.3975,4,Campus UNA
+2024-09-13 11:00:00+00:00,12.466666666666667,4,Campus UNA
+2024-09-13 12:00:00+00:00,13.863333333333332,4,Campus UNA
+2024-09-13 13:00:00+00:00,15.424166666666666,4,Campus UNA
+2024-09-13 14:00:00+00:00,14.074166666666665,4,Campus UNA
+2024-09-13 15:00:00+00:00,14.188333333333333,4,Campus UNA
+2024-09-13 16:00:00+00:00,17.670833333333334,4,Campus UNA
+2024-09-13 17:00:00+00:00,18.515,4,Campus UNA
+2024-09-13 18:00:00+00:00,17.18,4,Campus UNA
+2024-09-13 19:00:00+00:00,23.679166666666664,4,Campus UNA
+2024-09-13 20:00:00+00:00,26.550833333333333,4,Campus UNA
+2024-09-13 21:00:00+00:00,28.770833333333332,4,Campus UNA
+2024-09-13 22:00:00+00:00,32.36,4,Campus UNA
+2024-09-13 23:00:00+00:00,26.046666666666667,4,Campus UNA
+2024-09-14 00:00:00+00:00,21.795833333333334,4,Campus UNA
+2024-09-14 01:00:00+00:00,17.695,4,Campus UNA
+2024-09-14 02:00:00+00:00,14.8375,4,Campus UNA
+2024-09-14 03:00:00+00:00,11.313333333333333,4,Campus UNA
+2024-09-14 04:00:00+00:00,9.53,4,Campus UNA
+2024-09-14 05:00:00+00:00,10.196666666666667,4,Campus UNA
+2024-09-14 06:00:00+00:00,12.274166666666666,4,Campus UNA
+2024-09-14 07:00:00+00:00,11.805,4,Campus UNA
+2024-09-14 08:00:00+00:00,8.760833333333332,4,Campus UNA
+2024-09-14 09:00:00+00:00,9.829166666666666,4,Campus UNA
+2024-09-14 10:00:00+00:00,11.7575,4,Campus UNA
+2024-09-14 11:00:00+00:00,17.828333333333333,4,Campus UNA
+2024-09-14 12:00:00+00:00,16.595833333333335,4,Campus UNA
+2024-09-14 13:00:00+00:00,16.64,4,Campus UNA
+2024-09-14 14:00:00+00:00,16.794999999999998,4,Campus UNA
+2024-09-14 15:00:00+00:00,17.403333333333332,4,Campus UNA
+2024-09-14 16:00:00+00:00,19.051666666666666,4,Campus UNA
+2024-09-14 17:00:00+00:00,19.729166666666668,4,Campus UNA
+2024-09-14 18:00:00+00:00,17.315833333333334,4,Campus UNA
+2024-09-14 19:00:00+00:00,15.5725,4,Campus UNA
+2024-09-14 20:00:00+00:00,14.269166666666665,4,Campus UNA
+2024-09-14 21:00:00+00:00,12.435,4,Campus UNA
+2024-09-14 22:00:00+00:00,13.245,4,Campus UNA
+2024-09-14 23:00:00+00:00,14.051666666666668,4,Campus UNA
+2024-09-15 00:00:00+00:00,12.479166666666666,4,Campus UNA
+2024-09-15 01:00:00+00:00,11.2975,4,Campus UNA
+2024-09-15 02:00:00+00:00,14.011666666666665,4,Campus UNA
+2024-09-15 03:00:00+00:00,16.159166666666668,4,Campus UNA
+2024-09-15 04:00:00+00:00,15.3975,4,Campus UNA
+2024-09-15 05:00:00+00:00,12.276666666666666,4,Campus UNA
+2024-09-15 06:00:00+00:00,9.840833333333334,4,Campus UNA
+2024-09-15 07:00:00+00:00,9.735,4,Campus UNA
+2024-09-15 08:00:00+00:00,7.348333333333333,4,Campus UNA
+2024-09-15 09:00:00+00:00,7.2525,4,Campus UNA
+2024-09-15 10:00:00+00:00,8.81,4,Campus UNA
+2024-09-15 11:00:00+00:00,9.151666666666666,4,Campus UNA
+2024-09-15 12:00:00+00:00,6.085,4,Campus UNA
+2024-09-15 13:00:00+00:00,4.493333333333333,4,Campus UNA
+2024-09-15 14:00:00+00:00,4.3116666666666665,4,Campus UNA
+2024-09-15 15:00:00+00:00,4.793333333333333,4,Campus UNA
+2024-09-15 16:00:00+00:00,5.011666666666667,4,Campus UNA
+2024-09-15 17:00:00+00:00,5.655,4,Campus UNA
+2024-09-15 18:00:00+00:00,6.783333333333334,4,Campus UNA
+2024-09-15 19:00:00+00:00,10.116666666666667,4,Campus UNA
+2024-09-15 20:00:00+00:00,11.951666666666668,4,Campus UNA
+2024-09-15 21:00:00+00:00,11.924166666666666,4,Campus UNA
+2024-09-15 22:00:00+00:00,11.718333333333334,4,Campus UNA
+2024-09-15 23:00:00+00:00,11.576666666666666,4,Campus UNA
+2024-09-16 00:00:00+00:00,10.43,4,Campus UNA
+2024-09-16 01:00:00+00:00,11.15,4,Campus UNA
+2024-09-16 02:00:00+00:00,13.0775,4,Campus UNA
+2024-09-16 03:00:00+00:00,18.339166666666667,4,Campus UNA
+2024-09-16 04:00:00+00:00,27.319166666666664,4,Campus UNA
+2024-09-16 05:00:00+00:00,22.825833333333335,4,Campus UNA
+2024-09-16 06:00:00+00:00,20.368333333333336,4,Campus UNA
+2024-09-16 07:00:00+00:00,11.776666666666666,4,Campus UNA
+2024-09-16 08:00:00+00:00,7.6875,4,Campus UNA
+2024-09-16 09:00:00+00:00,9.465,4,Campus UNA
+2024-09-16 10:00:00+00:00,15.774166666666666,4,Campus UNA
+2024-09-16 11:00:00+00:00,14.373333333333333,4,Campus UNA
+2024-09-16 12:00:00+00:00,11.249166666666667,4,Campus UNA
+2024-09-16 13:00:00+00:00,10.633333333333333,4,Campus UNA
+2024-09-16 14:00:00+00:00,12.510833333333332,4,Campus UNA
+2024-09-16 15:00:00+00:00,14.350833333333334,4,Campus UNA
+2024-09-16 16:00:00+00:00,18.2775,4,Campus UNA
+2024-09-16 17:00:00+00:00,11.270000000000001,4,Campus UNA
+2024-09-16 18:00:00+00:00,8.334166666666667,4,Campus UNA
+2024-09-16 19:00:00+00:00,7.641666666666667,4,Campus UNA
+2024-09-16 20:00:00+00:00,7.559166666666666,4,Campus UNA
+2024-09-16 21:00:00+00:00,8.004166666666666,4,Campus UNA
+2024-09-16 22:00:00+00:00,9.871666666666668,4,Campus UNA
+2024-09-16 23:00:00+00:00,8.705833333333333,4,Campus UNA
+2024-09-17 00:00:00+00:00,8.775833333333333,4,Campus UNA
+2024-09-17 01:00:00+00:00,9.7775,4,Campus UNA
+2024-09-17 02:00:00+00:00,15.223333333333334,4,Campus UNA
+2024-09-17 03:00:00+00:00,23.746666666666666,4,Campus UNA
+2024-09-17 04:00:00+00:00,25.270833333333332,4,Campus UNA
+2024-09-17 05:00:00+00:00,22.128333333333334,4,Campus UNA
+2024-09-17 06:00:00+00:00,18.611666666666668,4,Campus UNA
+2024-09-17 07:00:00+00:00,17.198333333333334,4,Campus UNA
+2024-09-17 08:00:00+00:00,15.542499999999999,4,Campus UNA
+2024-09-17 09:00:00+00:00,13.249166666666667,4,Campus UNA
+2024-09-17 10:00:00+00:00,13.006666666666668,4,Campus UNA
+2024-09-17 11:00:00+00:00,13.114166666666668,4,Campus UNA
+2024-09-17 12:00:00+00:00,11.586666666666666,4,Campus UNA
+2024-09-17 13:00:00+00:00,12.808333333333332,4,Campus UNA
+2024-09-17 14:00:00+00:00,13.100833333333334,4,Campus UNA
+2024-09-17 15:00:00+00:00,6.5775,4,Campus UNA
+2024-09-17 16:00:00+00:00,5.634166666666666,4,Campus UNA
+2024-09-17 17:00:00+00:00,4.4425,4,Campus UNA
+2024-09-17 18:00:00+00:00,4.3341666666666665,4,Campus UNA
+2024-09-17 19:00:00+00:00,3.8058333333333336,4,Campus UNA
+2024-09-17 20:00:00+00:00,3.6733333333333333,4,Campus UNA
+2024-09-17 21:00:00+00:00,3.590833333333333,4,Campus UNA
+2024-09-17 22:00:00+00:00,4.088333333333334,4,Campus UNA
+2024-09-17 23:00:00+00:00,4.463333333333334,4,Campus UNA
+2024-09-18 00:00:00+00:00,5.011666666666667,4,Campus UNA
+2024-09-18 01:00:00+00:00,5.515000000000001,4,Campus UNA
+2024-09-18 02:00:00+00:00,17.2075,4,Campus UNA
+2024-09-18 03:00:00+00:00,17.575833333333332,4,Campus UNA
+2024-09-18 04:00:00+00:00,26.046666666666667,4,Campus UNA
+2024-09-18 05:00:00+00:00,12.3375,4,Campus UNA
+2024-09-18 06:00:00+00:00,6.184166666666666,4,Campus UNA
+2024-09-18 07:00:00+00:00,6.215833333333333,4,Campus UNA
+2024-09-18 08:00:00+00:00,5.4075,4,Campus UNA
+2024-09-18 09:00:00+00:00,6.214166666666666,4,Campus UNA
+2024-09-18 10:00:00+00:00,4.8625,4,Campus UNA
+2024-09-18 11:00:00+00:00,4.266666666666667,4,Campus UNA
+2024-09-18 12:00:00+00:00,5.130833333333333,4,Campus UNA
+2024-09-18 13:00:00+00:00,8.17,4,Campus UNA
+2024-09-18 14:00:00+00:00,4.736666666666667,4,Campus UNA
+2024-09-18 15:00:00+00:00,4.074166666666667,4,Campus UNA
+2024-09-18 16:00:00+00:00,3.9441666666666664,4,Campus UNA
+2024-09-18 17:00:00+00:00,4.211666666666667,4,Campus UNA
+2024-09-18 18:00:00+00:00,4.695833333333334,4,Campus UNA
+2024-09-18 19:00:00+00:00,5.3691666666666675,4,Campus UNA
+2024-09-18 20:00:00+00:00,6.965833333333333,4,Campus UNA
+2024-09-18 21:00:00+00:00,7.791666666666667,4,Campus UNA
+2024-09-18 22:00:00+00:00,11.3825,4,Campus UNA
+2024-09-18 23:00:00+00:00,10.188333333333334,4,Campus UNA
+2024-09-19 00:00:00+00:00,10.28,4,Campus UNA
+2024-09-19 01:00:00+00:00,12.3225,4,Campus UNA
+2024-09-19 02:00:00+00:00,17.858333333333334,4,Campus UNA
+2024-09-19 03:00:00+00:00,27.763333333333332,4,Campus UNA
+2024-09-19 04:00:00+00:00,14.479166666666666,4,Campus UNA
+2024-09-19 05:00:00+00:00,12.349166666666667,4,Campus UNA
+2024-09-19 06:00:00+00:00,11.321666666666667,4,Campus UNA
+2024-09-19 07:00:00+00:00,11.674166666666666,4,Campus UNA
+2024-09-19 08:00:00+00:00,10.535,4,Campus UNA
+2024-09-19 09:00:00+00:00,9.733333333333333,4,Campus UNA
+2024-09-19 10:00:00+00:00,10.511666666666667,4,Campus UNA
+2024-09-19 11:00:00+00:00,10.905000000000001,4,Campus UNA
+2024-09-19 12:00:00+00:00,11.6875,4,Campus UNA
+2024-09-19 13:00:00+00:00,12.9975,4,Campus UNA
+2024-09-19 14:00:00+00:00,13.110833333333332,4,Campus UNA
+2024-09-19 15:00:00+00:00,14.508333333333333,4,Campus UNA
+2024-09-19 16:00:00+00:00,15.68,4,Campus UNA
+2024-09-19 17:00:00+00:00,17.973333333333333,4,Campus UNA
+2024-09-19 18:00:00+00:00,18.645833333333332,4,Campus UNA
+2024-09-19 19:00:00+00:00,21.616666666666664,4,Campus UNA
+2024-09-19 20:00:00+00:00,25.16416666666667,4,Campus UNA
+2024-09-19 21:00:00+00:00,26.254166666666666,4,Campus UNA
+2024-09-19 22:00:00+00:00,27.974999999999998,4,Campus UNA
+2024-09-19 23:00:00+00:00,37.611666666666665,4,Campus UNA
+2024-09-20 00:00:00+00:00,46.54083333333333,4,Campus UNA
+2024-09-20 01:00:00+00:00,43.435833333333335,4,Campus UNA
+2024-09-20 02:00:00+00:00,41.92166666666667,4,Campus UNA
+2024-09-20 03:00:00+00:00,41.36333333333334,4,Campus UNA
+2024-09-20 04:00:00+00:00,39.016666666666666,4,Campus UNA
+2024-09-20 05:00:00+00:00,39.222500000000004,4,Campus UNA
+2024-09-20 06:00:00+00:00,33.402499999999996,4,Campus UNA
+2024-09-20 07:00:00+00:00,28.785833333333333,4,Campus UNA
+2024-09-20 08:00:00+00:00,28.264166666666668,4,Campus UNA
+2024-09-20 09:00:00+00:00,31.4725,4,Campus UNA
+2024-09-20 10:00:00+00:00,30.291666666666668,4,Campus UNA
+2024-09-20 11:00:00+00:00,31.25,4,Campus UNA
+2024-09-20 12:00:00+00:00,34.42666666666667,4,Campus UNA
+2024-09-20 13:00:00+00:00,42.54416666666666,4,Campus UNA
+2024-09-20 14:00:00+00:00,18.522499999999997,4,Campus UNA
+2024-09-20 15:00:00+00:00,12.041666666666666,4,Campus UNA
+2024-09-20 16:00:00+00:00,13.435833333333333,4,Campus UNA
+2024-09-20 17:00:00+00:00,14.835833333333333,4,Campus UNA
+2024-09-20 18:00:00+00:00,14.402499999999998,4,Campus UNA
+2024-09-20 19:00:00+00:00,12.65,4,Campus UNA
+2024-09-20 20:00:00+00:00,37.37166666666667,4,Campus UNA
+2024-09-20 21:00:00+00:00,56.02666666666667,4,Campus UNA
+2024-09-20 22:00:00+00:00,15.883333333333333,4,Campus UNA
+2024-09-20 23:00:00+00:00,14.834166666666667,4,Campus UNA
+2024-09-21 00:00:00+00:00,10.0675,4,Campus UNA
+2024-09-21 01:00:00+00:00,7.205000000000001,4,Campus UNA
+2024-09-21 02:00:00+00:00,7.036666666666666,4,Campus UNA
+2024-09-21 03:00:00+00:00,8.485833333333334,4,Campus UNA
+2024-09-21 04:00:00+00:00,7.823333333333333,4,Campus UNA
+2024-09-21 05:00:00+00:00,5.2250000000000005,4,Campus UNA
+2024-09-21 06:00:00+00:00,5.074166666666667,4,Campus UNA
+2024-09-21 07:00:00+00:00,6.02,4,Campus UNA
+2024-09-21 08:00:00+00:00,5.1066666666666665,4,Campus UNA
+2024-09-21 09:00:00+00:00,5.6866666666666665,4,Campus UNA
+2024-09-21 10:00:00+00:00,5.825,4,Campus UNA
+2024-09-21 11:00:00+00:00,5.444166666666667,4,Campus UNA
+2024-09-21 12:00:00+00:00,6.197500000000001,4,Campus UNA
+2024-09-21 13:00:00+00:00,6.855833333333333,4,Campus UNA
+2024-09-21 14:00:00+00:00,7.128333333333334,4,Campus UNA
+2024-09-21 15:00:00+00:00,8.266666666666667,4,Campus UNA
+2024-09-21 16:00:00+00:00,9.379166666666666,4,Campus UNA
+2024-09-21 17:00:00+00:00,11.126666666666667,4,Campus UNA
+2024-09-21 18:00:00+00:00,13.325000000000001,4,Campus UNA
+2024-09-21 19:00:00+00:00,13.076666666666668,4,Campus UNA
+2024-09-21 20:00:00+00:00,14.325000000000001,4,Campus UNA
+2024-09-21 21:00:00+00:00,17.166666666666668,4,Campus UNA
+2024-09-21 22:00:00+00:00,19.11916666666667,4,Campus UNA
+2024-09-21 23:00:00+00:00,20.320833333333333,4,Campus UNA
+2024-09-22 00:00:00+00:00,19.410833333333333,4,Campus UNA
+2024-09-22 01:00:00+00:00,21.088333333333335,4,Campus UNA
+2024-09-22 02:00:00+00:00,24.113333333333333,4,Campus UNA
+2024-09-22 03:00:00+00:00,32.63916666666667,4,Campus UNA
+2024-09-22 04:00:00+00:00,34.56666666666667,4,Campus UNA
+2024-09-22 05:00:00+00:00,26.477500000000003,4,Campus UNA
+2024-09-22 06:00:00+00:00,21.268,4,Campus UNA
+2024-09-01 00:00:00+00:00,26.895833333333332,5,Itaipú Km 3.5
+2024-09-01 01:00:00+00:00,26.973333333333333,5,Itaipú Km 3.5
+2024-09-01 02:00:00+00:00,25.833333333333332,5,Itaipú Km 3.5
+2024-09-01 03:00:00+00:00,25.3275,5,Itaipú Km 3.5
+2024-09-01 04:00:00+00:00,22.2375,5,Itaipú Km 3.5
+2024-09-01 05:00:00+00:00,16.846666666666668,5,Itaipú Km 3.5
+2024-09-01 06:00:00+00:00,15.826666666666668,5,Itaipú Km 3.5
+2024-09-01 07:00:00+00:00,13.284166666666666,5,Itaipú Km 3.5
+2024-09-01 08:00:00+00:00,8.6275,5,Itaipú Km 3.5
+2024-09-01 09:00:00+00:00,5.026666666666666,5,Itaipú Km 3.5
+2024-09-01 10:00:00+00:00,3.9441666666666664,5,Itaipú Km 3.5
+2024-09-01 11:00:00+00:00,3.49,5,Itaipú Km 3.5
+2024-09-01 12:00:00+00:00,3.9066666666666667,5,Itaipú Km 3.5
+2024-09-01 13:00:00+00:00,5.7075,5,Itaipú Km 3.5
+2024-09-01 14:00:00+00:00,5.05,5,Itaipú Km 3.5
+2024-09-01 15:00:00+00:00,5.745,5,Itaipú Km 3.5
+2024-09-01 16:00:00+00:00,6.439166666666666,5,Itaipú Km 3.5
+2024-09-01 17:00:00+00:00,5.480833333333333,5,Itaipú Km 3.5
+2024-09-01 18:00:00+00:00,5.929166666666667,5,Itaipú Km 3.5
+2024-09-01 19:00:00+00:00,7.739166666666667,5,Itaipú Km 3.5
+2024-09-01 20:00:00+00:00,3.715,5,Itaipú Km 3.5
+2024-09-01 21:00:00+00:00,2.6133333333333333,5,Itaipú Km 3.5
+2024-09-01 22:00:00+00:00,2.4391666666666665,5,Itaipú Km 3.5
+2024-09-01 23:00:00+00:00,2.1108333333333333,5,Itaipú Km 3.5
+2024-09-02 00:00:00+00:00,2.6,5,Itaipú Km 3.5
+2024-09-02 01:00:00+00:00,5.513333333333333,5,Itaipú Km 3.5
+2024-09-02 02:00:00+00:00,12.130833333333333,5,Itaipú Km 3.5
+2024-09-02 03:00:00+00:00,11.034166666666666,5,Itaipú Km 3.5
+2024-09-02 04:00:00+00:00,8.0725,5,Itaipú Km 3.5
+2024-09-02 05:00:00+00:00,6.565,5,Itaipú Km 3.5
+2024-09-02 06:00:00+00:00,9.824166666666667,5,Itaipú Km 3.5
+2024-09-02 07:00:00+00:00,7.636666666666667,5,Itaipú Km 3.5
+2024-09-02 08:00:00+00:00,4.809166666666667,5,Itaipú Km 3.5
+2024-09-02 09:00:00+00:00,3.385833333333333,5,Itaipú Km 3.5
+2024-09-02 10:00:00+00:00,2.535833333333333,5,Itaipú Km 3.5
+2024-09-02 11:00:00+00:00,2.2466666666666666,5,Itaipú Km 3.5
+2024-09-02 12:00:00+00:00,2.6750000000000003,5,Itaipú Km 3.5
+2024-09-02 13:00:00+00:00,3.2975,5,Itaipú Km 3.5
+2024-09-02 14:00:00+00:00,5.123333333333334,5,Itaipú Km 3.5
+2024-09-02 15:00:00+00:00,7.501666666666666,5,Itaipú Km 3.5
+2024-09-02 16:00:00+00:00,9.1975,5,Itaipú Km 3.5
+2024-09-02 17:00:00+00:00,7.857500000000001,5,Itaipú Km 3.5
+2024-09-02 18:00:00+00:00,7.764166666666667,5,Itaipú Km 3.5
+2024-09-02 19:00:00+00:00,6.780833333333334,5,Itaipú Km 3.5
+2024-09-02 20:00:00+00:00,5.783333333333334,5,Itaipú Km 3.5
+2024-09-02 21:00:00+00:00,5.8675,5,Itaipú Km 3.5
+2024-09-02 22:00:00+00:00,5.543333333333333,5,Itaipú Km 3.5
+2024-09-02 23:00:00+00:00,6.855833333333333,5,Itaipú Km 3.5
+2024-09-03 00:00:00+00:00,9.941666666666666,5,Itaipú Km 3.5
+2024-09-03 01:00:00+00:00,10.620833333333334,5,Itaipú Km 3.5
+2024-09-03 02:00:00+00:00,21.904166666666665,5,Itaipú Km 3.5
+2024-09-03 03:00:00+00:00,28.14,5,Itaipú Km 3.5
+2024-09-03 04:00:00+00:00,18.889166666666668,5,Itaipú Km 3.5
+2024-09-03 05:00:00+00:00,17.755,5,Itaipú Km 3.5
+2024-09-03 06:00:00+00:00,28.144166666666667,5,Itaipú Km 3.5
+2024-09-03 07:00:00+00:00,39.181666666666665,5,Itaipú Km 3.5
+2024-09-03 08:00:00+00:00,30.370833333333334,5,Itaipú Km 3.5
+2024-09-03 09:00:00+00:00,14.504166666666668,5,Itaipú Km 3.5
+2024-09-03 10:00:00+00:00,11.159166666666666,5,Itaipú Km 3.5
+2024-09-03 11:00:00+00:00,8.168333333333333,5,Itaipú Km 3.5
+2024-09-03 12:00:00+00:00,8.398333333333333,5,Itaipú Km 3.5
+2024-09-03 13:00:00+00:00,9.890833333333333,5,Itaipú Km 3.5
+2024-09-03 14:00:00+00:00,12.036666666666667,5,Itaipú Km 3.5
+2024-09-03 15:00:00+00:00,15.196666666666665,5,Itaipú Km 3.5
+2024-09-03 16:00:00+00:00,25.59166666666667,5,Itaipú Km 3.5
+2024-09-03 17:00:00+00:00,28.515,5,Itaipú Km 3.5
+2024-09-03 18:00:00+00:00,32.1425,5,Itaipú Km 3.5
+2024-09-03 19:00:00+00:00,33.83416666666667,5,Itaipú Km 3.5
+2024-09-03 20:00:00+00:00,35.674166666666665,5,Itaipú Km 3.5
+2024-09-03 21:00:00+00:00,35.229166666666664,5,Itaipú Km 3.5
+2024-09-03 22:00:00+00:00,33.12416666666667,5,Itaipú Km 3.5
+2024-09-03 23:00:00+00:00,31.425833333333333,5,Itaipú Km 3.5
+2024-09-04 00:00:00+00:00,31.14,5,Itaipú Km 3.5
+2024-09-04 01:00:00+00:00,32.33583333333333,5,Itaipú Km 3.5
+2024-09-04 02:00:00+00:00,31.574166666666667,5,Itaipú Km 3.5
+2024-09-04 03:00:00+00:00,28.726666666666663,5,Itaipú Km 3.5
+2024-09-04 04:00:00+00:00,30.968333333333334,5,Itaipú Km 3.5
+2024-09-04 05:00:00+00:00,32.068333333333335,5,Itaipú Km 3.5
+2024-09-04 06:00:00+00:00,30.150833333333335,5,Itaipú Km 3.5
+2024-09-04 07:00:00+00:00,31.331666666666667,5,Itaipú Km 3.5
+2024-09-04 08:00:00+00:00,29.145,5,Itaipú Km 3.5
+2024-09-04 09:00:00+00:00,23.396666666666665,5,Itaipú Km 3.5
+2024-09-04 10:00:00+00:00,20.758333333333333,5,Itaipú Km 3.5
+2024-09-04 11:00:00+00:00,16.865,5,Itaipú Km 3.5
+2024-09-04 12:00:00+00:00,15.946666666666667,5,Itaipú Km 3.5
+2024-09-04 13:00:00+00:00,16.4875,5,Itaipú Km 3.5
+2024-09-04 14:00:00+00:00,18.164166666666667,5,Itaipú Km 3.5
+2024-09-04 15:00:00+00:00,28.829166666666666,5,Itaipú Km 3.5
+2024-09-04 16:00:00+00:00,23.34166666666667,5,Itaipú Km 3.5
+2024-09-04 17:00:00+00:00,20.4775,5,Itaipú Km 3.5
+2024-09-04 18:00:00+00:00,18.963333333333335,5,Itaipú Km 3.5
+2024-09-04 19:00:00+00:00,20.38,5,Itaipú Km 3.5
+2024-09-04 20:00:00+00:00,22.061666666666667,5,Itaipú Km 3.5
+2024-09-04 21:00:00+00:00,24.135,5,Itaipú Km 3.5
+2024-09-04 22:00:00+00:00,27.900000000000002,5,Itaipú Km 3.5
+2024-09-04 23:00:00+00:00,38.99166666666667,5,Itaipú Km 3.5
+2024-09-05 00:00:00+00:00,31.219166666666666,5,Itaipú Km 3.5
+2024-09-05 01:00:00+00:00,25.99083333333333,5,Itaipú Km 3.5
+2024-09-05 02:00:00+00:00,20.46,5,Itaipú Km 3.5
+2024-09-05 03:00:00+00:00,15.4,5,Itaipú Km 3.5
+2024-09-05 04:00:00+00:00,15.540833333333333,5,Itaipú Km 3.5
+2024-09-05 05:00:00+00:00,12.890833333333333,5,Itaipú Km 3.5
+2024-09-05 06:00:00+00:00,8.220833333333333,5,Itaipú Km 3.5
+2024-09-05 07:00:00+00:00,5.3225,5,Itaipú Km 3.5
+2024-09-05 08:00:00+00:00,4.0925,5,Itaipú Km 3.5
+2024-09-05 09:00:00+00:00,4.026666666666666,5,Itaipú Km 3.5
+2024-09-05 10:00:00+00:00,4.653333333333333,5,Itaipú Km 3.5
+2024-09-05 11:00:00+00:00,4.788333333333333,5,Itaipú Km 3.5
+2024-09-05 12:00:00+00:00,3.9408333333333334,5,Itaipú Km 3.5
+2024-09-05 13:00:00+00:00,2.9166666666666665,5,Itaipú Km 3.5
+2024-09-05 14:00:00+00:00,2.185,5,Itaipú Km 3.5
+2024-09-05 15:00:00+00:00,2.1958333333333333,5,Itaipú Km 3.5
+2024-09-05 16:00:00+00:00,2.3408333333333333,5,Itaipú Km 3.5
+2024-09-05 17:00:00+00:00,1.6358333333333333,5,Itaipú Km 3.5
+2024-09-05 18:00:00+00:00,1.5358333333333334,5,Itaipú Km 3.5
+2024-09-05 19:00:00+00:00,1.1849999999999998,5,Itaipú Km 3.5
+2024-09-05 20:00:00+00:00,1.1708333333333332,5,Itaipú Km 3.5
+2024-09-05 21:00:00+00:00,1.1283333333333332,5,Itaipú Km 3.5
+2024-09-05 22:00:00+00:00,1.2,5,Itaipú Km 3.5
+2024-09-05 23:00:00+00:00,1.2175,5,Itaipú Km 3.5
+2024-09-06 00:00:00+00:00,1.6066666666666667,5,Itaipú Km 3.5
+2024-09-06 01:00:00+00:00,3.535833333333333,5,Itaipú Km 3.5
+2024-09-06 02:00:00+00:00,7.0008333333333335,5,Itaipú Km 3.5
+2024-09-06 03:00:00+00:00,4.528333333333333,5,Itaipú Km 3.5
+2024-09-06 04:00:00+00:00,5.9025,5,Itaipú Km 3.5
+2024-09-06 05:00:00+00:00,3.5691666666666664,5,Itaipú Km 3.5
+2024-09-06 06:00:00+00:00,3.5591666666666666,5,Itaipú Km 3.5
+2024-09-06 07:00:00+00:00,4.319166666666667,5,Itaipú Km 3.5
+2024-09-06 08:00:00+00:00,2.3141666666666665,5,Itaipú Km 3.5
+2024-09-06 09:00:00+00:00,2.1225,5,Itaipú Km 3.5
+2024-09-06 10:00:00+00:00,2.125,5,Itaipú Km 3.5
+2024-09-06 11:00:00+00:00,1.9616666666666667,5,Itaipú Km 3.5
+2024-09-06 12:00:00+00:00,2.295,5,Itaipú Km 3.5
+2024-09-06 13:00:00+00:00,3.5175,5,Itaipú Km 3.5
+2024-09-06 14:00:00+00:00,5.240833333333334,5,Itaipú Km 3.5
+2024-09-06 15:00:00+00:00,8.170833333333333,5,Itaipú Km 3.5
+2024-09-06 16:00:00+00:00,12.895833333333334,5,Itaipú Km 3.5
+2024-09-06 17:00:00+00:00,19.936666666666667,5,Itaipú Km 3.5
+2024-09-06 18:00:00+00:00,25.9375,5,Itaipú Km 3.5
+2024-09-06 19:00:00+00:00,28.41,5,Itaipú Km 3.5
+2024-09-06 20:00:00+00:00,27.91333333333333,5,Itaipú Km 3.5
+2024-09-06 21:00:00+00:00,29.548333333333332,5,Itaipú Km 3.5
+2024-09-06 22:00:00+00:00,29.563333333333333,5,Itaipú Km 3.5
+2024-09-06 23:00:00+00:00,28.10083333333333,5,Itaipú Km 3.5
+2024-09-07 00:00:00+00:00,29.121666666666666,5,Itaipú Km 3.5
+2024-09-07 01:00:00+00:00,31.49416666666667,5,Itaipú Km 3.5
+2024-09-07 02:00:00+00:00,36.46666666666667,5,Itaipú Km 3.5
+2024-09-07 03:00:00+00:00,37.259166666666665,5,Itaipú Km 3.5
+2024-09-07 04:00:00+00:00,36.64666666666667,5,Itaipú Km 3.5
+2024-09-07 05:00:00+00:00,40.54666666666667,5,Itaipú Km 3.5
+2024-09-07 06:00:00+00:00,51.528333333333336,5,Itaipú Km 3.5
+2024-09-07 07:00:00+00:00,51.528333333333336,5,Itaipú Km 3.5
+2024-09-07 08:00:00+00:00,42.08583333333333,5,Itaipú Km 3.5
+2024-09-07 09:00:00+00:00,37.362500000000004,5,Itaipú Km 3.5
+2024-09-07 10:00:00+00:00,31.394166666666667,5,Itaipú Km 3.5
+2024-09-07 11:00:00+00:00,32.51083333333333,5,Itaipú Km 3.5
+2024-09-07 12:00:00+00:00,33.09666666666667,5,Itaipú Km 3.5
+2024-09-07 13:00:00+00:00,33.78916666666667,5,Itaipú Km 3.5
+2024-09-07 14:00:00+00:00,31.655833333333334,5,Itaipú Km 3.5
+2024-09-07 15:00:00+00:00,35.949999999999996,5,Itaipú Km 3.5
+2024-09-07 16:00:00+00:00,36.15916666666667,5,Itaipú Km 3.5
+2024-09-07 17:00:00+00:00,37.27166666666667,5,Itaipú Km 3.5
+2024-09-07 18:00:00+00:00,37.95166666666667,5,Itaipú Km 3.5
+2024-09-07 19:00:00+00:00,39.7325,5,Itaipú Km 3.5
+2024-09-07 20:00:00+00:00,41.196666666666665,5,Itaipú Km 3.5
+2024-09-07 21:00:00+00:00,41.645,5,Itaipú Km 3.5
+2024-09-07 22:00:00+00:00,42.80416666666667,5,Itaipú Km 3.5
+2024-09-07 23:00:00+00:00,48.475833333333334,5,Itaipú Km 3.5
+2024-09-08 00:00:00+00:00,49.800000000000004,5,Itaipú Km 3.5
+2024-09-08 01:00:00+00:00,47.9125,5,Itaipú Km 3.5
+2024-09-08 02:00:00+00:00,48.67166666666666,5,Itaipú Km 3.5
+2024-09-08 03:00:00+00:00,48.16583333333333,5,Itaipú Km 3.5
+2024-09-08 04:00:00+00:00,48.44583333333333,5,Itaipú Km 3.5
+2024-09-08 05:00:00+00:00,47.05583333333333,5,Itaipú Km 3.5
+2024-09-08 06:00:00+00:00,44.79,5,Itaipú Km 3.5
+2024-09-08 07:00:00+00:00,44.29416666666666,5,Itaipú Km 3.5
+2024-09-08 08:00:00+00:00,39.759166666666665,5,Itaipú Km 3.5
+2024-09-08 09:00:00+00:00,37.055,5,Itaipú Km 3.5
+2024-09-08 10:00:00+00:00,38.2325,5,Itaipú Km 3.5
+2024-09-08 11:00:00+00:00,34.983333333333334,5,Itaipú Km 3.5
+2024-09-08 12:00:00+00:00,33.888333333333335,5,Itaipú Km 3.5
+2024-09-08 13:00:00+00:00,34.04,5,Itaipú Km 3.5
+2024-09-08 14:00:00+00:00,39.30916666666666,5,Itaipú Km 3.5
+2024-09-08 15:00:00+00:00,42.354166666666664,5,Itaipú Km 3.5
+2024-09-08 16:00:00+00:00,42.77916666666667,5,Itaipú Km 3.5
+2024-09-08 17:00:00+00:00,39.729166666666664,5,Itaipú Km 3.5
+2024-09-08 18:00:00+00:00,37.884166666666665,5,Itaipú Km 3.5
+2024-09-08 19:00:00+00:00,37.721666666666664,5,Itaipú Km 3.5
+2024-09-08 20:00:00+00:00,38.23166666666667,5,Itaipú Km 3.5
+2024-09-08 21:00:00+00:00,38.69916666666666,5,Itaipú Km 3.5
+2024-09-08 22:00:00+00:00,43.08916666666667,5,Itaipú Km 3.5
+2024-09-08 23:00:00+00:00,47.675000000000004,5,Itaipú Km 3.5
+2024-09-09 00:00:00+00:00,52.78583333333333,5,Itaipú Km 3.5
+2024-09-09 01:00:00+00:00,50.406666666666666,5,Itaipú Km 3.5
+2024-09-09 02:00:00+00:00,47.81916666666667,5,Itaipú Km 3.5
+2024-09-09 03:00:00+00:00,47.75666666666667,5,Itaipú Km 3.5
+2024-09-09 04:00:00+00:00,46.73833333333334,5,Itaipú Km 3.5
+2024-09-09 05:00:00+00:00,45.82,5,Itaipú Km 3.5
+2024-09-09 06:00:00+00:00,44.3225,5,Itaipú Km 3.5
+2024-09-09 07:00:00+00:00,43.2225,5,Itaipú Km 3.5
+2024-09-09 08:00:00+00:00,43.517500000000005,5,Itaipú Km 3.5
+2024-09-09 09:00:00+00:00,40.899166666666666,5,Itaipú Km 3.5
+2024-09-09 10:00:00+00:00,38.23833333333334,5,Itaipú Km 3.5
+2024-09-09 11:00:00+00:00,37.21666666666667,5,Itaipú Km 3.5
+2024-09-09 12:00:00+00:00,39.085,5,Itaipú Km 3.5
+2024-09-09 13:00:00+00:00,37.88916666666667,5,Itaipú Km 3.5
+2024-09-09 14:00:00+00:00,34.160833333333336,5,Itaipú Km 3.5
+2024-09-09 15:00:00+00:00,39.251666666666665,5,Itaipú Km 3.5
+2024-09-09 16:00:00+00:00,44.08916666666667,5,Itaipú Km 3.5
+2024-09-09 17:00:00+00:00,42.339999999999996,5,Itaipú Km 3.5
+2024-09-09 18:00:00+00:00,45.215,5,Itaipú Km 3.5
+2024-09-09 19:00:00+00:00,54.8025,5,Itaipú Km 3.5
+2024-09-09 20:00:00+00:00,68.32083333333334,5,Itaipú Km 3.5
+2024-09-09 21:00:00+00:00,62.24666666666667,5,Itaipú Km 3.5
+2024-09-09 22:00:00+00:00,65.72916666666667,5,Itaipú Km 3.5
+2024-09-09 23:00:00+00:00,73.25166666666667,5,Itaipú Km 3.5
+2024-09-10 00:00:00+00:00,75.59416666666667,5,Itaipú Km 3.5
+2024-09-10 01:00:00+00:00,70.03833333333334,5,Itaipú Km 3.5
+2024-09-10 02:00:00+00:00,68.465,5,Itaipú Km 3.5
+2024-09-10 03:00:00+00:00,62.76916666666667,5,Itaipú Km 3.5
+2024-09-10 04:00:00+00:00,61.78916666666667,5,Itaipú Km 3.5
+2024-09-10 05:00:00+00:00,58.03666666666666,5,Itaipú Km 3.5
+2024-09-10 06:00:00+00:00,59.3025,5,Itaipú Km 3.5
+2024-09-10 07:00:00+00:00,63.29666666666666,5,Itaipú Km 3.5
+2024-09-10 08:00:00+00:00,60.2825,5,Itaipú Km 3.5
+2024-09-10 09:00:00+00:00,63.267500000000005,5,Itaipú Km 3.5
+2024-09-10 10:00:00+00:00,65.93083333333333,5,Itaipú Km 3.5
+2024-09-10 11:00:00+00:00,69.00750000000001,5,Itaipú Km 3.5
+2024-09-10 12:00:00+00:00,71.5475,5,Itaipú Km 3.5
+2024-09-10 13:00:00+00:00,66.37833333333333,5,Itaipú Km 3.5
+2024-09-10 14:00:00+00:00,66.27333333333333,5,Itaipú Km 3.5
+2024-09-10 15:00:00+00:00,71.1775,5,Itaipú Km 3.5
+2024-09-10 16:00:00+00:00,77.5125,5,Itaipú Km 3.5
+2024-09-10 17:00:00+00:00,91.4775,5,Itaipú Km 3.5
+2024-09-10 18:00:00+00:00,103.17,5,Itaipú Km 3.5
+2024-09-10 19:00:00+00:00,117.40666666666668,5,Itaipú Km 3.5
+2024-09-10 20:00:00+00:00,112.1375,5,Itaipú Km 3.5
+2024-09-10 21:00:00+00:00,115.33416666666666,5,Itaipú Km 3.5
+2024-09-10 22:00:00+00:00,109.17333333333333,5,Itaipú Km 3.5
+2024-09-10 23:00:00+00:00,97.72583333333334,5,Itaipú Km 3.5
+2024-09-11 00:00:00+00:00,82.35416666666667,5,Itaipú Km 3.5
+2024-09-11 01:00:00+00:00,66.34,5,Itaipú Km 3.5
+2024-09-11 02:00:00+00:00,60.965,5,Itaipú Km 3.5
+2024-09-11 03:00:00+00:00,57.3825,5,Itaipú Km 3.5
+2024-09-11 04:00:00+00:00,56.7425,5,Itaipú Km 3.5
+2024-09-11 05:00:00+00:00,63.15416666666667,5,Itaipú Km 3.5
+2024-09-11 06:00:00+00:00,67.53166666666667,5,Itaipú Km 3.5
+2024-09-11 07:00:00+00:00,65.2,5,Itaipú Km 3.5
+2024-09-11 08:00:00+00:00,61.248333333333335,5,Itaipú Km 3.5
+2024-09-11 09:00:00+00:00,56.56333333333333,5,Itaipú Km 3.5
+2024-09-11 10:00:00+00:00,57.36000000000001,5,Itaipú Km 3.5
+2024-09-11 11:00:00+00:00,58.057500000000005,5,Itaipú Km 3.5
+2024-09-11 12:00:00+00:00,59.583333333333336,5,Itaipú Km 3.5
+2024-09-11 13:00:00+00:00,56.71083333333333,5,Itaipú Km 3.5
+2024-09-11 14:00:00+00:00,54.99916666666667,5,Itaipú Km 3.5
+2024-09-11 15:00:00+00:00,58.73833333333334,5,Itaipú Km 3.5
+2024-09-11 16:00:00+00:00,62.93333333333334,5,Itaipú Km 3.5
+2024-09-11 17:00:00+00:00,63.095,5,Itaipú Km 3.5
+2024-09-11 18:00:00+00:00,60.8525,5,Itaipú Km 3.5
+2024-09-11 19:00:00+00:00,55.221666666666664,5,Itaipú Km 3.5
+2024-09-11 20:00:00+00:00,43.65083333333333,5,Itaipú Km 3.5
+2024-09-11 21:00:00+00:00,41.04833333333333,5,Itaipú Km 3.5
+2024-09-11 22:00:00+00:00,42.91416666666667,5,Itaipú Km 3.5
+2024-09-11 23:00:00+00:00,52.39666666666667,5,Itaipú Km 3.5
+2024-09-12 00:00:00+00:00,56.9475,5,Itaipú Km 3.5
+2024-09-12 01:00:00+00:00,54.88166666666667,5,Itaipú Km 3.5
+2024-09-12 02:00:00+00:00,55.38166666666667,5,Itaipú Km 3.5
+2024-09-12 03:00:00+00:00,56.553333333333335,5,Itaipú Km 3.5
+2024-09-12 04:00:00+00:00,58.73333333333333,5,Itaipú Km 3.5
+2024-09-12 05:00:00+00:00,58.32666666666666,5,Itaipú Km 3.5
+2024-09-12 06:00:00+00:00,58.89833333333333,5,Itaipú Km 3.5
+2024-09-12 07:00:00+00:00,55.445,5,Itaipú Km 3.5
+2024-09-12 08:00:00+00:00,52.344166666666666,5,Itaipú Km 3.5
+2024-09-12 09:00:00+00:00,49.58416666666667,5,Itaipú Km 3.5
+2024-09-12 10:00:00+00:00,45.37083333333334,5,Itaipú Km 3.5
+2024-09-12 11:00:00+00:00,39.017500000000005,5,Itaipú Km 3.5
+2024-09-12 12:00:00+00:00,35.77,5,Itaipú Km 3.5
+2024-09-12 13:00:00+00:00,34.958333333333336,5,Itaipú Km 3.5
+2024-09-12 14:00:00+00:00,33.600833333333334,5,Itaipú Km 3.5
+2024-09-12 15:00:00+00:00,36.174166666666665,5,Itaipú Km 3.5
+2024-09-12 16:00:00+00:00,70.98666666666666,5,Itaipú Km 3.5
+2024-09-12 17:00:00+00:00,69.69250000000001,5,Itaipú Km 3.5
+2024-09-12 18:00:00+00:00,54.67666666666667,5,Itaipú Km 3.5
+2024-09-12 19:00:00+00:00,44.86416666666667,5,Itaipú Km 3.5
+2024-09-12 20:00:00+00:00,38.913333333333334,5,Itaipú Km 3.5
+2024-09-12 21:00:00+00:00,38.22083333333333,5,Itaipú Km 3.5
+2024-09-12 22:00:00+00:00,47.232499999999995,5,Itaipú Km 3.5
+2024-09-12 23:00:00+00:00,42.855,5,Itaipú Km 3.5
+2024-09-13 00:00:00+00:00,39.49,5,Itaipú Km 3.5
+2024-09-13 01:00:00+00:00,31.875,5,Itaipú Km 3.5
+2024-09-13 02:00:00+00:00,30.875,5,Itaipú Km 3.5
+2024-09-13 03:00:00+00:00,35.48166666666667,5,Itaipú Km 3.5
+2024-09-13 04:00:00+00:00,38.35333333333333,5,Itaipú Km 3.5
+2024-09-13 05:00:00+00:00,41.589999999999996,5,Itaipú Km 3.5
+2024-09-13 06:00:00+00:00,39.905833333333334,5,Itaipú Km 3.5
+2024-09-13 07:00:00+00:00,34.91416666666667,5,Itaipú Km 3.5
+2024-09-13 08:00:00+00:00,31.579166666666666,5,Itaipú Km 3.5
+2024-09-13 09:00:00+00:00,29.09,5,Itaipú Km 3.5
+2024-09-13 10:00:00+00:00,28.389166666666668,5,Itaipú Km 3.5
+2024-09-13 11:00:00+00:00,28.6675,5,Itaipú Km 3.5
+2024-09-13 12:00:00+00:00,26.1075,5,Itaipú Km 3.5
+2024-09-13 13:00:00+00:00,25.985,5,Itaipú Km 3.5
+2024-09-13 14:00:00+00:00,26.563333333333333,5,Itaipú Km 3.5
+2024-09-13 15:00:00+00:00,30.945000000000004,5,Itaipú Km 3.5
+2024-09-13 16:00:00+00:00,35.045833333333334,5,Itaipú Km 3.5
+2024-09-13 17:00:00+00:00,36.395,5,Itaipú Km 3.5
+2024-09-13 18:00:00+00:00,39.8125,5,Itaipú Km 3.5
+2024-09-13 19:00:00+00:00,51.843333333333334,5,Itaipú Km 3.5
+2024-09-13 20:00:00+00:00,61.6,5,Itaipú Km 3.5
+2024-09-13 21:00:00+00:00,54.04333333333333,5,Itaipú Km 3.5
+2024-09-13 22:00:00+00:00,45.63833333333333,5,Itaipú Km 3.5
+2024-09-13 23:00:00+00:00,42.38666666666666,5,Itaipú Km 3.5
+2024-09-14 00:00:00+00:00,37.595,5,Itaipú Km 3.5
+2024-09-14 01:00:00+00:00,32.62166666666666,5,Itaipú Km 3.5
+2024-09-14 02:00:00+00:00,30.544166666666666,5,Itaipú Km 3.5
+2024-09-14 03:00:00+00:00,28.143333333333334,5,Itaipú Km 3.5
+2024-09-14 04:00:00+00:00,25.903333333333336,5,Itaipú Km 3.5
+2024-09-14 05:00:00+00:00,19.86916666666667,5,Itaipú Km 3.5
+2024-09-14 06:00:00+00:00,15.994166666666667,5,Itaipú Km 3.5
+2024-09-14 07:00:00+00:00,15.515,5,Itaipú Km 3.5
+2024-09-14 08:00:00+00:00,16.231666666666666,5,Itaipú Km 3.5
+2024-09-14 09:00:00+00:00,18.125833333333333,5,Itaipú Km 3.5
+2024-09-14 10:00:00+00:00,17.669166666666666,5,Itaipú Km 3.5
+2024-09-14 11:00:00+00:00,19.531666666666666,5,Itaipú Km 3.5
+2024-09-14 12:00:00+00:00,20.9175,5,Itaipú Km 3.5
+2024-09-14 13:00:00+00:00,18.993333333333336,5,Itaipú Km 3.5
+2024-09-14 14:00:00+00:00,18.1825,5,Itaipú Km 3.5
+2024-09-14 15:00:00+00:00,16.978333333333335,5,Itaipú Km 3.5
+2024-09-14 16:00:00+00:00,17.425,5,Itaipú Km 3.5
+2024-09-14 17:00:00+00:00,20.601666666666667,5,Itaipú Km 3.5
+2024-09-14 18:00:00+00:00,22.491666666666664,5,Itaipú Km 3.5
+2024-09-14 19:00:00+00:00,24.772499999999997,5,Itaipú Km 3.5
+2024-09-14 20:00:00+00:00,24.575,5,Itaipú Km 3.5
+2024-09-14 21:00:00+00:00,25.5425,5,Itaipú Km 3.5
+2024-09-14 22:00:00+00:00,25.823333333333334,5,Itaipú Km 3.5
+2024-09-14 23:00:00+00:00,25.239166666666666,5,Itaipú Km 3.5
+2024-09-15 00:00:00+00:00,24.666666666666668,5,Itaipú Km 3.5
+2024-09-15 01:00:00+00:00,22.201666666666668,5,Itaipú Km 3.5
+2024-09-15 02:00:00+00:00,21.515,5,Itaipú Km 3.5
+2024-09-15 03:00:00+00:00,22.96666666666667,5,Itaipú Km 3.5
+2024-09-15 04:00:00+00:00,23.98,5,Itaipú Km 3.5
+2024-09-15 05:00:00+00:00,22.444166666666664,5,Itaipú Km 3.5
+2024-09-15 06:00:00+00:00,18.593333333333334,5,Itaipú Km 3.5
+2024-09-15 07:00:00+00:00,17.343333333333334,5,Itaipú Km 3.5
+2024-09-15 08:00:00+00:00,16.075833333333332,5,Itaipú Km 3.5
+2024-09-15 09:00:00+00:00,16.330833333333334,5,Itaipú Km 3.5
+2024-09-15 10:00:00+00:00,14.99,5,Itaipú Km 3.5
+2024-09-15 11:00:00+00:00,14.596666666666666,5,Itaipú Km 3.5
+2024-09-15 12:00:00+00:00,13.571666666666667,5,Itaipú Km 3.5
+2024-09-15 13:00:00+00:00,12.868333333333332,5,Itaipú Km 3.5
+2024-09-15 14:00:00+00:00,12.35,5,Itaipú Km 3.5
+2024-09-15 15:00:00+00:00,12.345833333333333,5,Itaipú Km 3.5
+2024-09-15 16:00:00+00:00,12.534166666666666,5,Itaipú Km 3.5
+2024-09-15 17:00:00+00:00,12.065833333333332,5,Itaipú Km 3.5
+2024-09-15 18:00:00+00:00,12.414166666666667,5,Itaipú Km 3.5
+2024-09-15 19:00:00+00:00,13.163333333333334,5,Itaipú Km 3.5
+2024-09-15 20:00:00+00:00,13.799999999999999,5,Itaipú Km 3.5
+2024-09-15 21:00:00+00:00,12.1825,5,Itaipú Km 3.5
+2024-09-15 22:00:00+00:00,10.297500000000001,5,Itaipú Km 3.5
+2024-09-15 23:00:00+00:00,10.140833333333333,5,Itaipú Km 3.5
+2024-09-16 00:00:00+00:00,11.228333333333333,5,Itaipú Km 3.5
+2024-09-16 01:00:00+00:00,11.56,5,Itaipú Km 3.5
+2024-09-16 02:00:00+00:00,11.073333333333332,5,Itaipú Km 3.5
+2024-09-16 03:00:00+00:00,11.026666666666666,5,Itaipú Km 3.5
+2024-09-16 04:00:00+00:00,10.7975,5,Itaipú Km 3.5
+2024-09-16 05:00:00+00:00,9.666666666666666,5,Itaipú Km 3.5
+2024-09-16 06:00:00+00:00,8.612499999999999,5,Itaipú Km 3.5
+2024-09-16 07:00:00+00:00,7.3374999999999995,5,Itaipú Km 3.5
+2024-09-16 08:00:00+00:00,4.7250000000000005,5,Itaipú Km 3.5
+2024-09-16 09:00:00+00:00,3.8491666666666666,5,Itaipú Km 3.5
+2024-09-16 10:00:00+00:00,4.200833333333333,5,Itaipú Km 3.5
+2024-09-16 11:00:00+00:00,3.875,5,Itaipú Km 3.5
+2024-09-16 12:00:00+00:00,3.0558333333333336,5,Itaipú Km 3.5
+2024-09-16 13:00:00+00:00,3.535,5,Itaipú Km 3.5
+2024-09-16 14:00:00+00:00,3.9575,5,Itaipú Km 3.5
+2024-09-16 15:00:00+00:00,4.795833333333333,5,Itaipú Km 3.5
+2024-09-16 16:00:00+00:00,4.400833333333334,5,Itaipú Km 3.5
+2024-09-16 17:00:00+00:00,4.274166666666667,5,Itaipú Km 3.5
+2024-09-16 18:00:00+00:00,4.8116666666666665,5,Itaipú Km 3.5
+2024-09-16 19:00:00+00:00,5.7058333333333335,5,Itaipú Km 3.5
+2024-09-16 20:00:00+00:00,6.334166666666667,5,Itaipú Km 3.5
+2024-09-16 21:00:00+00:00,5.836666666666666,5,Itaipú Km 3.5
+2024-09-16 22:00:00+00:00,5.3825,5,Itaipú Km 3.5
+2024-09-16 23:00:00+00:00,4.940833333333333,5,Itaipú Km 3.5
+2024-09-17 00:00:00+00:00,5.834166666666667,5,Itaipú Km 3.5
+2024-09-17 01:00:00+00:00,5.405,5,Itaipú Km 3.5
+2024-09-17 02:00:00+00:00,9.5475,5,Itaipú Km 3.5
+2024-09-17 03:00:00+00:00,12.959166666666667,5,Itaipú Km 3.5
+2024-09-17 04:00:00+00:00,10.551666666666668,5,Itaipú Km 3.5
+2024-09-17 05:00:00+00:00,8.1275,5,Itaipú Km 3.5
+2024-09-17 06:00:00+00:00,5.3808333333333325,5,Itaipú Km 3.5
+2024-09-17 07:00:00+00:00,4.835,5,Itaipú Km 3.5
+2024-09-17 08:00:00+00:00,4.116666666666666,5,Itaipú Km 3.5
+2024-09-17 09:00:00+00:00,2.813333333333333,5,Itaipú Km 3.5
+2024-09-17 10:00:00+00:00,2.2733333333333334,5,Itaipú Km 3.5
+2024-09-17 11:00:00+00:00,2.3958333333333335,5,Itaipú Km 3.5
+2024-09-17 12:00:00+00:00,2.0316666666666667,5,Itaipú Km 3.5
+2024-09-17 13:00:00+00:00,2.013333333333333,5,Itaipú Km 3.5
+2024-09-17 14:00:00+00:00,2.651666666666667,5,Itaipú Km 3.5
+2024-09-17 15:00:00+00:00,2.689166666666667,5,Itaipú Km 3.5
+2024-09-17 16:00:00+00:00,2.6008333333333336,5,Itaipú Km 3.5
+2024-09-17 17:00:00+00:00,2.4716666666666667,5,Itaipú Km 3.5
+2024-09-17 18:00:00+00:00,2.4975,5,Itaipú Km 3.5
+2024-09-17 19:00:00+00:00,2.0616666666666665,5,Itaipú Km 3.5
+2024-09-17 20:00:00+00:00,2.3216666666666668,5,Itaipú Km 3.5
+2024-09-17 21:00:00+00:00,2.268333333333333,5,Itaipú Km 3.5
+2024-09-17 22:00:00+00:00,2.4775,5,Itaipú Km 3.5
+2024-09-17 23:00:00+00:00,2.1625,5,Itaipú Km 3.5
+2024-09-18 00:00:00+00:00,2.9283333333333332,5,Itaipú Km 3.5
+2024-09-18 01:00:00+00:00,3.1525,5,Itaipú Km 3.5
+2024-09-18 02:00:00+00:00,3.8825000000000003,5,Itaipú Km 3.5
+2024-09-18 03:00:00+00:00,3.4591666666666665,5,Itaipú Km 3.5
+2024-09-18 04:00:00+00:00,3.231666666666667,5,Itaipú Km 3.5
+2024-09-18 05:00:00+00:00,3.0308333333333333,5,Itaipú Km 3.5
+2024-09-18 06:00:00+00:00,3.4758333333333336,5,Itaipú Km 3.5
+2024-09-18 07:00:00+00:00,3.0675000000000003,5,Itaipú Km 3.5
+2024-09-18 08:00:00+00:00,2.2241666666666666,5,Itaipú Km 3.5
+2024-09-18 09:00:00+00:00,2.2266666666666666,5,Itaipú Km 3.5
+2024-09-18 10:00:00+00:00,2.4116666666666666,5,Itaipú Km 3.5
+2024-09-18 11:00:00+00:00,2.4425,5,Itaipú Km 3.5
+2024-09-18 12:00:00+00:00,2.9741666666666666,5,Itaipú Km 3.5
+2024-09-18 13:00:00+00:00,3.0416666666666665,5,Itaipú Km 3.5
+2024-09-18 14:00:00+00:00,2.725,5,Itaipú Km 3.5
+2024-09-18 15:00:00+00:00,2.9358333333333335,5,Itaipú Km 3.5
+2024-09-18 16:00:00+00:00,3.035,5,Itaipú Km 3.5
+2024-09-18 17:00:00+00:00,3.4025,5,Itaipú Km 3.5
+2024-09-18 18:00:00+00:00,3.98,5,Itaipú Km 3.5
+2024-09-18 19:00:00+00:00,4.586666666666667,5,Itaipú Km 3.5
+2024-09-18 20:00:00+00:00,6.174166666666667,5,Itaipú Km 3.5
+2024-09-18 21:00:00+00:00,7.505,5,Itaipú Km 3.5
+2024-09-18 22:00:00+00:00,8.328333333333333,5,Itaipú Km 3.5
+2024-09-18 23:00:00+00:00,8.411666666666667,5,Itaipú Km 3.5
+2024-09-19 00:00:00+00:00,9.514166666666666,5,Itaipú Km 3.5
+2024-09-19 01:00:00+00:00,12.7475,5,Itaipú Km 3.5
+2024-09-19 02:00:00+00:00,12.4975,5,Itaipú Km 3.5
+2024-09-19 03:00:00+00:00,19.090833333333332,5,Itaipú Km 3.5
+2024-09-19 04:00:00+00:00,21.083333333333332,5,Itaipú Km 3.5
+2024-09-19 05:00:00+00:00,18.268333333333334,5,Itaipú Km 3.5
+2024-09-19 06:00:00+00:00,13.058333333333332,5,Itaipú Km 3.5
+2024-09-19 07:00:00+00:00,11.179166666666667,5,Itaipú Km 3.5
+2024-09-19 08:00:00+00:00,11.503333333333332,5,Itaipú Km 3.5
+2024-09-19 09:00:00+00:00,11.585833333333333,5,Itaipú Km 3.5
+2024-09-19 10:00:00+00:00,11.961666666666666,5,Itaipú Km 3.5
+2024-09-19 11:00:00+00:00,11.8425,5,Itaipú Km 3.5
+2024-09-19 12:00:00+00:00,10.410833333333334,5,Itaipú Km 3.5
+2024-09-19 13:00:00+00:00,11.32,5,Itaipú Km 3.5
+2024-09-19 14:00:00+00:00,10.973333333333334,5,Itaipú Km 3.5
+2024-09-19 15:00:00+00:00,11.891666666666666,5,Itaipú Km 3.5
+2024-09-19 16:00:00+00:00,13.154166666666667,5,Itaipú Km 3.5
+2024-09-19 17:00:00+00:00,14.514166666666666,5,Itaipú Km 3.5
+2024-09-19 18:00:00+00:00,15.900833333333333,5,Itaipú Km 3.5
+2024-09-19 19:00:00+00:00,18.661666666666665,5,Itaipú Km 3.5
+2024-09-19 20:00:00+00:00,20.896666666666665,5,Itaipú Km 3.5
+2024-09-19 21:00:00+00:00,20.845833333333335,5,Itaipú Km 3.5
+2024-09-19 22:00:00+00:00,22.254166666666666,5,Itaipú Km 3.5
+2024-09-19 23:00:00+00:00,23.221666666666668,5,Itaipú Km 3.5
+2024-09-20 00:00:00+00:00,25.715,5,Itaipú Km 3.5
+2024-09-20 01:00:00+00:00,27.8625,5,Itaipú Km 3.5
+2024-09-20 02:00:00+00:00,25.64,5,Itaipú Km 3.5
+2024-09-20 03:00:00+00:00,26.68416666666667,5,Itaipú Km 3.5
+2024-09-20 04:00:00+00:00,32.04,5,Itaipú Km 3.5
+2024-09-20 05:00:00+00:00,28.435833333333335,5,Itaipú Km 3.5
+2024-09-20 06:00:00+00:00,28.825,5,Itaipú Km 3.5
+2024-09-20 07:00:00+00:00,21.3275,5,Itaipú Km 3.5
+2024-09-20 08:00:00+00:00,17.356666666666666,5,Itaipú Km 3.5
+2024-09-20 09:00:00+00:00,16.569166666666664,5,Itaipú Km 3.5
+2024-09-20 10:00:00+00:00,14.18,5,Itaipú Km 3.5
+2024-09-20 11:00:00+00:00,12.558333333333332,5,Itaipú Km 3.5
+2024-09-20 12:00:00+00:00,13.305833333333332,5,Itaipú Km 3.5
+2024-09-20 13:00:00+00:00,13.521666666666667,5,Itaipú Km 3.5
+2024-09-20 14:00:00+00:00,15.833333333333334,5,Itaipú Km 3.5
+2024-09-20 15:00:00+00:00,20.12,5,Itaipú Km 3.5
+2024-09-20 16:00:00+00:00,16.2425,5,Itaipú Km 3.5
+2024-09-20 17:00:00+00:00,2.3575,5,Itaipú Km 3.5
+2024-09-20 18:00:00+00:00,1.2575,5,Itaipú Km 3.5
+2024-09-20 19:00:00+00:00,1.3858333333333333,5,Itaipú Km 3.5
+2024-09-20 20:00:00+00:00,2.68,5,Itaipú Km 3.5
+2024-09-20 21:00:00+00:00,2.665833333333333,5,Itaipú Km 3.5
+2024-09-20 22:00:00+00:00,2.4274999999999998,5,Itaipú Km 3.5
+2024-09-20 23:00:00+00:00,2.2341666666666664,5,Itaipú Km 3.5
+2024-09-21 00:00:00+00:00,2.5616666666666665,5,Itaipú Km 3.5
+2024-09-21 01:00:00+00:00,2.7475,5,Itaipú Km 3.5
+2024-09-21 02:00:00+00:00,3.4433333333333334,5,Itaipú Km 3.5
+2024-09-21 03:00:00+00:00,3.9158333333333335,5,Itaipú Km 3.5
+2024-09-21 04:00:00+00:00,5.08,5,Itaipú Km 3.5
+2024-09-21 05:00:00+00:00,4.506666666666667,5,Itaipú Km 3.5
+2024-09-21 06:00:00+00:00,6.52,5,Itaipú Km 3.5
+2024-09-21 07:00:00+00:00,6.718333333333334,5,Itaipú Km 3.5
+2024-09-21 08:00:00+00:00,6.130833333333334,5,Itaipú Km 3.5
+2024-09-21 09:00:00+00:00,3.8708333333333336,5,Itaipú Km 3.5
+2024-09-21 10:00:00+00:00,3.3033333333333332,5,Itaipú Km 3.5
+2024-09-21 11:00:00+00:00,3.311666666666667,5,Itaipú Km 3.5
+2024-09-21 12:00:00+00:00,3.53,5,Itaipú Km 3.5
+2024-09-21 13:00:00+00:00,3.580833333333333,5,Itaipú Km 3.5
+2024-09-21 14:00:00+00:00,4.093333333333334,5,Itaipú Km 3.5
+2024-09-21 15:00:00+00:00,6.704166666666667,5,Itaipú Km 3.5
+2024-09-21 16:00:00+00:00,8.709999999999999,5,Itaipú Km 3.5
+2024-09-21 17:00:00+00:00,9.535,5,Itaipú Km 3.5
+2024-09-21 18:00:00+00:00,10.536666666666667,5,Itaipú Km 3.5
+2024-09-21 19:00:00+00:00,10.570833333333333,5,Itaipú Km 3.5
+2024-09-21 20:00:00+00:00,10.704166666666666,5,Itaipú Km 3.5
+2024-09-21 21:00:00+00:00,11.149166666666666,5,Itaipú Km 3.5
+2024-09-21 22:00:00+00:00,11.1475,5,Itaipú Km 3.5
+2024-09-21 23:00:00+00:00,11.576666666666666,5,Itaipú Km 3.5
+2024-09-22 00:00:00+00:00,13.199166666666665,5,Itaipú Km 3.5
+2024-09-22 01:00:00+00:00,12.940833333333332,5,Itaipú Km 3.5
+2024-09-22 02:00:00+00:00,13.179166666666667,5,Itaipú Km 3.5
+2024-09-22 03:00:00+00:00,15.046666666666667,5,Itaipú Km 3.5
+2024-09-22 04:00:00+00:00,13.2525,5,Itaipú Km 3.5
+2024-09-22 05:00:00+00:00,12.049999999999999,5,Itaipú Km 3.5
+2024-09-22 06:00:00+00:00,10.674000000000001,5,Itaipú Km 3.5
+2024-09-01 00:00:00+00:00,30.766666666666666,6,Itaipú Piscicultura
+2024-09-01 01:00:00+00:00,34.21666666666667,6,Itaipú Piscicultura
+2024-09-01 02:00:00+00:00,33.7825,6,Itaipú Piscicultura
+2024-09-01 03:00:00+00:00,34.5375,6,Itaipú Piscicultura
+2024-09-01 04:00:00+00:00,27.918333333333333,6,Itaipú Piscicultura
+2024-09-01 05:00:00+00:00,21.615,6,Itaipú Piscicultura
+2024-09-01 06:00:00+00:00,19.68916666666667,6,Itaipú Piscicultura
+2024-09-01 07:00:00+00:00,18.191666666666666,6,Itaipú Piscicultura
+2024-09-01 08:00:00+00:00,13.7875,6,Itaipú Piscicultura
+2024-09-01 09:00:00+00:00,8.278333333333334,6,Itaipú Piscicultura
+2024-09-01 10:00:00+00:00,5.7575,6,Itaipú Piscicultura
+2024-09-01 11:00:00+00:00,5.552499999999999,6,Itaipú Piscicultura
+2024-09-01 12:00:00+00:00,5.566666666666666,6,Itaipú Piscicultura
+2024-09-01 13:00:00+00:00,6.38,6,Itaipú Piscicultura
+2024-09-01 14:00:00+00:00,7.299166666666667,6,Itaipú Piscicultura
+2024-09-01 15:00:00+00:00,8.5,6,Itaipú Piscicultura
+2024-09-01 16:00:00+00:00,8.969166666666666,6,Itaipú Piscicultura
+2024-09-01 17:00:00+00:00,8.094166666666666,6,Itaipú Piscicultura
+2024-09-01 18:00:00+00:00,8.063333333333334,6,Itaipú Piscicultura
+2024-09-01 19:00:00+00:00,7.9624999999999995,6,Itaipú Piscicultura
+2024-09-01 20:00:00+00:00,6.058333333333334,6,Itaipú Piscicultura
+2024-09-01 21:00:00+00:00,3.97,6,Itaipú Piscicultura
+2024-09-01 22:00:00+00:00,3.8049999999999997,6,Itaipú Piscicultura
+2024-09-01 23:00:00+00:00,3.4483333333333337,6,Itaipú Piscicultura
+2024-09-02 00:00:00+00:00,3.7083333333333335,6,Itaipú Piscicultura
+2024-09-02 01:00:00+00:00,5.1433333333333335,6,Itaipú Piscicultura
+2024-09-02 02:00:00+00:00,10.8225,6,Itaipú Piscicultura
+2024-09-02 03:00:00+00:00,10.32,6,Itaipú Piscicultura
+2024-09-02 04:00:00+00:00,10.93,6,Itaipú Piscicultura
+2024-09-02 05:00:00+00:00,9.5975,6,Itaipú Piscicultura
+2024-09-02 06:00:00+00:00,7.775833333333334,6,Itaipú Piscicultura
+2024-09-02 07:00:00+00:00,6.9675,6,Itaipú Piscicultura
+2024-09-02 08:00:00+00:00,6.784166666666667,6,Itaipú Piscicultura
+2024-09-02 09:00:00+00:00,4.1674999999999995,6,Itaipú Piscicultura
+2024-09-02 10:00:00+00:00,3.715,6,Itaipú Piscicultura
+2024-09-02 11:00:00+00:00,3.8649999999999998,6,Itaipú Piscicultura
+2024-09-02 12:00:00+00:00,5.075,6,Itaipú Piscicultura
+2024-09-02 13:00:00+00:00,6.797499999999999,6,Itaipú Piscicultura
+2024-09-02 14:00:00+00:00,8.063333333333334,6,Itaipú Piscicultura
+2024-09-02 15:00:00+00:00,7.795000000000001,6,Itaipú Piscicultura
+2024-09-02 16:00:00+00:00,11.054166666666667,6,Itaipú Piscicultura
+2024-09-02 17:00:00+00:00,10.299166666666666,6,Itaipú Piscicultura
+2024-09-02 18:00:00+00:00,8.6725,6,Itaipú Piscicultura
+2024-09-02 19:00:00+00:00,5.7441666666666675,6,Itaipú Piscicultura
+2024-09-02 20:00:00+00:00,5.427499999999999,6,Itaipú Piscicultura
+2024-09-02 21:00:00+00:00,6.140000000000001,6,Itaipú Piscicultura
+2024-09-02 22:00:00+00:00,6.6125,6,Itaipú Piscicultura
+2024-09-02 23:00:00+00:00,5.521666666666667,6,Itaipú Piscicultura
+2024-09-03 00:00:00+00:00,5.0675,6,Itaipú Piscicultura
+2024-09-03 01:00:00+00:00,4.733333333333333,6,Itaipú Piscicultura
+2024-09-03 02:00:00+00:00,4.425833333333333,6,Itaipú Piscicultura
+2024-09-03 03:00:00+00:00,3.97,6,Itaipú Piscicultura
+2024-09-03 04:00:00+00:00,3.7516666666666665,6,Itaipú Piscicultura
+2024-09-03 05:00:00+00:00,4.933333333333334,6,Itaipú Piscicultura
+2024-09-03 06:00:00+00:00,7.0675,6,Itaipú Piscicultura
+2024-09-03 07:00:00+00:00,5.168333333333333,6,Itaipú Piscicultura
+2024-09-03 08:00:00+00:00,6.665833333333333,6,Itaipú Piscicultura
+2024-09-03 09:00:00+00:00,12.294166666666667,6,Itaipú Piscicultura
+2024-09-03 10:00:00+00:00,10.181666666666667,6,Itaipú Piscicultura
+2024-09-03 11:00:00+00:00,10.8225,6,Itaipú Piscicultura
+2024-09-03 12:00:00+00:00,9.6,6,Itaipú Piscicultura
+2024-09-03 13:00:00+00:00,10.509166666666667,6,Itaipú Piscicultura
+2024-09-03 14:00:00+00:00,11.54,6,Itaipú Piscicultura
+2024-09-03 15:00:00+00:00,15.053333333333333,6,Itaipú Piscicultura
+2024-09-03 16:00:00+00:00,21.148333333333333,6,Itaipú Piscicultura
+2024-09-03 17:00:00+00:00,30.27,6,Itaipú Piscicultura
+2024-09-03 18:00:00+00:00,35.01,6,Itaipú Piscicultura
+2024-09-03 19:00:00+00:00,40.00666666666667,6,Itaipú Piscicultura
+2024-09-03 20:00:00+00:00,44.05416666666667,6,Itaipú Piscicultura
+2024-09-03 21:00:00+00:00,43.15083333333333,6,Itaipú Piscicultura
+2024-09-03 22:00:00+00:00,40.08166666666667,6,Itaipú Piscicultura
+2024-09-03 23:00:00+00:00,37.99916666666667,6,Itaipú Piscicultura
+2024-09-04 00:00:00+00:00,35.6625,6,Itaipú Piscicultura
+2024-09-04 01:00:00+00:00,39.59916666666667,6,Itaipú Piscicultura
+2024-09-04 02:00:00+00:00,38.1975,6,Itaipú Piscicultura
+2024-09-04 03:00:00+00:00,37.593333333333334,6,Itaipú Piscicultura
+2024-09-04 04:00:00+00:00,37.935,6,Itaipú Piscicultura
+2024-09-04 05:00:00+00:00,41.61,6,Itaipú Piscicultura
+2024-09-04 06:00:00+00:00,33.873333333333335,6,Itaipú Piscicultura
+2024-09-04 07:00:00+00:00,32.848333333333336,6,Itaipú Piscicultura
+2024-09-04 08:00:00+00:00,32.97833333333333,6,Itaipú Piscicultura
+2024-09-04 09:00:00+00:00,27.058333333333334,6,Itaipú Piscicultura
+2024-09-04 10:00:00+00:00,25.400000000000002,6,Itaipú Piscicultura
+2024-09-04 11:00:00+00:00,20.454166666666666,6,Itaipú Piscicultura
+2024-09-04 12:00:00+00:00,19.1325,6,Itaipú Piscicultura
+2024-09-04 13:00:00+00:00,16.793333333333333,6,Itaipú Piscicultura
+2024-09-04 14:00:00+00:00,17.165,6,Itaipú Piscicultura
+2024-09-04 15:00:00+00:00,19.878333333333334,6,Itaipú Piscicultura
+2024-09-04 16:00:00+00:00,20.971666666666668,6,Itaipú Piscicultura
+2024-09-04 17:00:00+00:00,23.040833333333335,6,Itaipú Piscicultura
+2024-09-04 18:00:00+00:00,19.143333333333334,6,Itaipú Piscicultura
+2024-09-04 19:00:00+00:00,18.99,6,Itaipú Piscicultura
+2024-09-04 20:00:00+00:00,22.518333333333334,6,Itaipú Piscicultura
+2024-09-04 21:00:00+00:00,22.834999999999997,6,Itaipú Piscicultura
+2024-09-04 22:00:00+00:00,30.075000000000003,6,Itaipú Piscicultura
+2024-09-04 23:00:00+00:00,54.14833333333333,6,Itaipú Piscicultura
+2024-09-05 00:00:00+00:00,46.1675,6,Itaipú Piscicultura
+2024-09-05 01:00:00+00:00,37.895,6,Itaipú Piscicultura
+2024-09-05 02:00:00+00:00,27.47,6,Itaipú Piscicultura
+2024-09-05 03:00:00+00:00,23.36583333333333,6,Itaipú Piscicultura
+2024-09-05 04:00:00+00:00,24.953333333333333,6,Itaipú Piscicultura
+2024-09-05 05:00:00+00:00,21.9225,6,Itaipú Piscicultura
+2024-09-05 06:00:00+00:00,15.390833333333333,6,Itaipú Piscicultura
+2024-09-05 07:00:00+00:00,10.434166666666666,6,Itaipú Piscicultura
+2024-09-05 08:00:00+00:00,7.3,6,Itaipú Piscicultura
+2024-09-05 09:00:00+00:00,6.869166666666666,6,Itaipú Piscicultura
+2024-09-05 10:00:00+00:00,8.201666666666666,6,Itaipú Piscicultura
+2024-09-05 11:00:00+00:00,7.760000000000001,6,Itaipú Piscicultura
+2024-09-05 12:00:00+00:00,7.0808333333333335,6,Itaipú Piscicultura
+2024-09-05 13:00:00+00:00,4.6175,6,Itaipú Piscicultura
+2024-09-05 14:00:00+00:00,3.526666666666667,6,Itaipú Piscicultura
+2024-09-05 15:00:00+00:00,3.1558333333333333,6,Itaipú Piscicultura
+2024-09-05 16:00:00+00:00,3.7283333333333335,6,Itaipú Piscicultura
+2024-09-05 17:00:00+00:00,2.6158333333333332,6,Itaipú Piscicultura
+2024-09-05 18:00:00+00:00,2.25,6,Itaipú Piscicultura
+2024-09-05 19:00:00+00:00,1.8266666666666664,6,Itaipú Piscicultura
+2024-09-05 20:00:00+00:00,1.9441666666666666,6,Itaipú Piscicultura
+2024-09-05 21:00:00+00:00,1.8175,6,Itaipú Piscicultura
+2024-09-05 22:00:00+00:00,1.8216666666666665,6,Itaipú Piscicultura
+2024-09-05 23:00:00+00:00,1.7874999999999999,6,Itaipú Piscicultura
+2024-09-06 00:00:00+00:00,2.200833333333333,6,Itaipú Piscicultura
+2024-09-06 01:00:00+00:00,3.3041666666666667,6,Itaipú Piscicultura
+2024-09-06 02:00:00+00:00,7.648333333333333,6,Itaipú Piscicultura
+2024-09-06 03:00:00+00:00,8.066666666666666,6,Itaipú Piscicultura
+2024-09-06 04:00:00+00:00,6.0275,6,Itaipú Piscicultura
+2024-09-06 05:00:00+00:00,4.425,6,Itaipú Piscicultura
+2024-09-06 06:00:00+00:00,3.644166666666667,6,Itaipú Piscicultura
+2024-09-06 07:00:00+00:00,2.7158333333333338,6,Itaipú Piscicultura
+2024-09-06 08:00:00+00:00,3.2475,6,Itaipú Piscicultura
+2024-09-06 09:00:00+00:00,3.776666666666667,6,Itaipú Piscicultura
+2024-09-06 10:00:00+00:00,13.392499999999998,6,Itaipú Piscicultura
+2024-09-06 11:00:00+00:00,8.616666666666667,6,Itaipú Piscicultura
+2024-09-06 12:00:00+00:00,4.716666666666667,6,Itaipú Piscicultura
+2024-09-06 13:00:00+00:00,5.435,6,Itaipú Piscicultura
+2024-09-06 14:00:00+00:00,5.628333333333333,6,Itaipú Piscicultura
+2024-09-06 15:00:00+00:00,8.275,6,Itaipú Piscicultura
+2024-09-06 16:00:00+00:00,13.134166666666667,6,Itaipú Piscicultura
+2024-09-06 17:00:00+00:00,22.73,6,Itaipú Piscicultura
+2024-09-06 18:00:00+00:00,31.5525,6,Itaipú Piscicultura
+2024-09-06 19:00:00+00:00,31.61,6,Itaipú Piscicultura
+2024-09-06 20:00:00+00:00,34.152499999999996,6,Itaipú Piscicultura
+2024-09-06 21:00:00+00:00,36.595,6,Itaipú Piscicultura
+2024-09-06 22:00:00+00:00,35.64416666666667,6,Itaipú Piscicultura
+2024-09-06 23:00:00+00:00,32.65333333333333,6,Itaipú Piscicultura
+2024-09-07 00:00:00+00:00,32.9775,6,Itaipú Piscicultura
+2024-09-07 01:00:00+00:00,31.085833333333337,6,Itaipú Piscicultura
+2024-09-07 02:00:00+00:00,27.874166666666667,6,Itaipú Piscicultura
+2024-09-07 03:00:00+00:00,27.0925,6,Itaipú Piscicultura
+2024-09-07 04:00:00+00:00,28.223333333333333,6,Itaipú Piscicultura
+2024-09-07 05:00:00+00:00,41.305,6,Itaipú Piscicultura
+2024-09-07 06:00:00+00:00,61.63166666666667,6,Itaipú Piscicultura
+2024-09-07 07:00:00+00:00,56.32,6,Itaipú Piscicultura
+2024-09-07 08:00:00+00:00,45.090833333333336,6,Itaipú Piscicultura
+2024-09-07 09:00:00+00:00,36.916666666666664,6,Itaipú Piscicultura
+2024-09-07 10:00:00+00:00,33.71333333333333,6,Itaipú Piscicultura
+2024-09-07 11:00:00+00:00,32.63916666666667,6,Itaipú Piscicultura
+2024-09-07 12:00:00+00:00,31.901666666666667,6,Itaipú Piscicultura
+2024-09-07 13:00:00+00:00,31.59583333333333,6,Itaipú Piscicultura
+2024-09-07 14:00:00+00:00,31.585833333333337,6,Itaipú Piscicultura
+2024-09-07 15:00:00+00:00,34.005,6,Itaipú Piscicultura
+2024-09-07 16:00:00+00:00,37.410000000000004,6,Itaipú Piscicultura
+2024-09-07 17:00:00+00:00,42.5575,6,Itaipú Piscicultura
+2024-09-07 18:00:00+00:00,44.275,6,Itaipú Piscicultura
+2024-09-07 19:00:00+00:00,46.1,6,Itaipú Piscicultura
+2024-09-07 20:00:00+00:00,48.01916666666667,6,Itaipú Piscicultura
+2024-09-07 21:00:00+00:00,49.63666666666666,6,Itaipú Piscicultura
+2024-09-07 22:00:00+00:00,51.2125,6,Itaipú Piscicultura
+2024-09-07 23:00:00+00:00,57.669999999999995,6,Itaipú Piscicultura
+2024-09-08 00:00:00+00:00,56.78583333333333,6,Itaipú Piscicultura
+2024-09-08 01:00:00+00:00,53.531666666666666,6,Itaipú Piscicultura
+2024-09-08 02:00:00+00:00,52.973333333333336,6,Itaipú Piscicultura
+2024-09-08 03:00:00+00:00,54.1975,6,Itaipú Piscicultura
+2024-09-08 04:00:00+00:00,52.525,6,Itaipú Piscicultura
+2024-09-08 05:00:00+00:00,47.45083333333333,6,Itaipú Piscicultura
+2024-09-08 06:00:00+00:00,45.862500000000004,6,Itaipú Piscicultura
+2024-09-08 07:00:00+00:00,44.26499999999999,6,Itaipú Piscicultura
+2024-09-08 08:00:00+00:00,43.50083333333333,6,Itaipú Piscicultura
+2024-09-08 09:00:00+00:00,41.829166666666666,6,Itaipú Piscicultura
+2024-09-08 10:00:00+00:00,38.7025,6,Itaipú Piscicultura
+2024-09-08 11:00:00+00:00,36.245,6,Itaipú Piscicultura
+2024-09-08 12:00:00+00:00,33.65416666666667,6,Itaipú Piscicultura
+2024-09-08 13:00:00+00:00,32.14833333333333,6,Itaipú Piscicultura
+2024-09-08 14:00:00+00:00,32.30916666666666,6,Itaipú Piscicultura
+2024-09-08 15:00:00+00:00,34.45333333333333,6,Itaipú Piscicultura
+2024-09-08 16:00:00+00:00,40.079166666666666,6,Itaipú Piscicultura
+2024-09-08 17:00:00+00:00,45.75833333333333,6,Itaipú Piscicultura
+2024-09-08 18:00:00+00:00,45.199999999999996,6,Itaipú Piscicultura
+2024-09-08 19:00:00+00:00,45.76416666666666,6,Itaipú Piscicultura
+2024-09-08 20:00:00+00:00,46.0875,6,Itaipú Piscicultura
+2024-09-08 21:00:00+00:00,47.31666666666666,6,Itaipú Piscicultura
+2024-09-08 22:00:00+00:00,52.406666666666666,6,Itaipú Piscicultura
+2024-09-08 23:00:00+00:00,58.192499999999995,6,Itaipú Piscicultura
+2024-09-09 00:00:00+00:00,61.3825,6,Itaipú Piscicultura
+2024-09-09 01:00:00+00:00,59.695,6,Itaipú Piscicultura
+2024-09-09 02:00:00+00:00,59.1525,6,Itaipú Piscicultura
+2024-09-09 03:00:00+00:00,56.28666666666667,6,Itaipú Piscicultura
+2024-09-09 04:00:00+00:00,53.345,6,Itaipú Piscicultura
+2024-09-09 05:00:00+00:00,51.89166666666667,6,Itaipú Piscicultura
+2024-09-09 06:00:00+00:00,49.66833333333333,6,Itaipú Piscicultura
+2024-09-09 07:00:00+00:00,48.11000000000001,6,Itaipú Piscicultura
+2024-09-09 08:00:00+00:00,45.355,6,Itaipú Piscicultura
+2024-09-09 09:00:00+00:00,44.354166666666664,6,Itaipú Piscicultura
+2024-09-09 10:00:00+00:00,41.445,6,Itaipú Piscicultura
+2024-09-09 11:00:00+00:00,40.985,6,Itaipú Piscicultura
+2024-09-09 12:00:00+00:00,39.44416666666667,6,Itaipú Piscicultura
+2024-09-09 13:00:00+00:00,39.90333333333333,6,Itaipú Piscicultura
+2024-09-09 14:00:00+00:00,38.553333333333335,6,Itaipú Piscicultura
+2024-09-09 15:00:00+00:00,41.76833333333334,6,Itaipú Piscicultura
+2024-09-09 16:00:00+00:00,44.82833333333334,6,Itaipú Piscicultura
+2024-09-09 17:00:00+00:00,46.82833333333334,6,Itaipú Piscicultura
+2024-09-09 18:00:00+00:00,50.38583333333333,6,Itaipú Piscicultura
+2024-09-09 19:00:00+00:00,71.4275,6,Itaipú Piscicultura
+2024-09-09 20:00:00+00:00,80.1375,6,Itaipú Piscicultura
+2024-09-09 21:00:00+00:00,64.54166666666667,6,Itaipú Piscicultura
+2024-09-09 22:00:00+00:00,79.51083333333334,6,Itaipú Piscicultura
+2024-09-09 23:00:00+00:00,86.48666666666666,6,Itaipú Piscicultura
+2024-09-10 00:00:00+00:00,83.69333333333333,6,Itaipú Piscicultura
+2024-09-10 01:00:00+00:00,72.13666666666667,6,Itaipú Piscicultura
+2024-09-10 02:00:00+00:00,67.4875,6,Itaipú Piscicultura
+2024-09-10 03:00:00+00:00,65.93666666666667,6,Itaipú Piscicultura
+2024-09-10 04:00:00+00:00,67.80833333333334,6,Itaipú Piscicultura
+2024-09-10 05:00:00+00:00,68.69,6,Itaipú Piscicultura
+2024-09-10 06:00:00+00:00,72.44083333333333,6,Itaipú Piscicultura
+2024-09-10 07:00:00+00:00,79.25083333333333,6,Itaipú Piscicultura
+2024-09-10 08:00:00+00:00,81.4475,6,Itaipú Piscicultura
+2024-09-10 09:00:00+00:00,82.94,6,Itaipú Piscicultura
+2024-09-10 10:00:00+00:00,83.7,6,Itaipú Piscicultura
+2024-09-10 11:00:00+00:00,81.98083333333334,6,Itaipú Piscicultura
+2024-09-10 12:00:00+00:00,77.92833333333333,6,Itaipú Piscicultura
+2024-09-10 13:00:00+00:00,77.81416666666667,6,Itaipú Piscicultura
+2024-09-10 14:00:00+00:00,77.1075,6,Itaipú Piscicultura
+2024-09-10 15:00:00+00:00,77.825,6,Itaipú Piscicultura
+2024-09-10 16:00:00+00:00,94.72416666666668,6,Itaipú Piscicultura
+2024-09-10 17:00:00+00:00,111.01583333333333,6,Itaipú Piscicultura
+2024-09-10 18:00:00+00:00,117.32083333333333,6,Itaipú Piscicultura
+2024-09-10 19:00:00+00:00,134.29083333333332,6,Itaipú Piscicultura
+2024-09-10 20:00:00+00:00,136.08916666666667,6,Itaipú Piscicultura
+2024-09-10 21:00:00+00:00,138.975,6,Itaipú Piscicultura
+2024-09-10 22:00:00+00:00,130.66416666666666,6,Itaipú Piscicultura
+2024-09-10 23:00:00+00:00,113.49083333333334,6,Itaipú Piscicultura
+2024-09-11 00:00:00+00:00,92.95916666666666,6,Itaipú Piscicultura
+2024-09-11 01:00:00+00:00,78.95166666666667,6,Itaipú Piscicultura
+2024-09-11 02:00:00+00:00,64.52083333333333,6,Itaipú Piscicultura
+2024-09-11 03:00:00+00:00,60.1675,6,Itaipú Piscicultura
+2024-09-11 04:00:00+00:00,64.53583333333334,6,Itaipú Piscicultura
+2024-09-11 05:00:00+00:00,73.8425,6,Itaipú Piscicultura
+2024-09-11 06:00:00+00:00,72.78416666666666,6,Itaipú Piscicultura
+2024-09-11 07:00:00+00:00,68.74666666666667,6,Itaipú Piscicultura
+2024-09-11 08:00:00+00:00,64.81916666666667,6,Itaipú Piscicultura
+2024-09-11 09:00:00+00:00,68.40166666666667,6,Itaipú Piscicultura
+2024-09-11 10:00:00+00:00,70.1825,6,Itaipú Piscicultura
+2024-09-11 11:00:00+00:00,70.27333333333333,6,Itaipú Piscicultura
+2024-09-11 12:00:00+00:00,69.70916666666666,6,Itaipú Piscicultura
+2024-09-11 13:00:00+00:00,59.541666666666664,6,Itaipú Piscicultura
+2024-09-11 14:00:00+00:00,58.5275,6,Itaipú Piscicultura
+2024-09-11 15:00:00+00:00,59.640833333333326,6,Itaipú Piscicultura
+2024-09-11 16:00:00+00:00,65.46583333333334,6,Itaipú Piscicultura
+2024-09-11 17:00:00+00:00,69.64083333333333,6,Itaipú Piscicultura
+2024-09-11 18:00:00+00:00,69.68916666666667,6,Itaipú Piscicultura
+2024-09-11 19:00:00+00:00,55.76916666666667,6,Itaipú Piscicultura
+2024-09-11 20:00:00+00:00,45.17583333333334,6,Itaipú Piscicultura
+2024-09-11 21:00:00+00:00,43.6275,6,Itaipú Piscicultura
+2024-09-11 22:00:00+00:00,54.465833333333336,6,Itaipú Piscicultura
+2024-09-11 23:00:00+00:00,66.27583333333332,6,Itaipú Piscicultura
+2024-09-12 00:00:00+00:00,66.0175,6,Itaipú Piscicultura
+2024-09-12 01:00:00+00:00,65.11333333333333,6,Itaipú Piscicultura
+2024-09-12 02:00:00+00:00,61.44583333333333,6,Itaipú Piscicultura
+2024-09-12 03:00:00+00:00,61.26916666666667,6,Itaipú Piscicultura
+2024-09-12 04:00:00+00:00,65.21249999999999,6,Itaipú Piscicultura
+2024-09-12 05:00:00+00:00,66.80499999999999,6,Itaipú Piscicultura
+2024-09-12 06:00:00+00:00,64.68333333333334,6,Itaipú Piscicultura
+2024-09-12 07:00:00+00:00,60.77,6,Itaipú Piscicultura
+2024-09-12 08:00:00+00:00,56.17666666666667,6,Itaipú Piscicultura
+2024-09-12 09:00:00+00:00,51.01,6,Itaipú Piscicultura
+2024-09-12 10:00:00+00:00,48.126666666666665,6,Itaipú Piscicultura
+2024-09-12 11:00:00+00:00,42.759166666666665,6,Itaipú Piscicultura
+2024-09-12 12:00:00+00:00,39.568333333333335,6,Itaipú Piscicultura
+2024-09-12 13:00:00+00:00,42.01083333333333,6,Itaipú Piscicultura
+2024-09-12 14:00:00+00:00,35.74,6,Itaipú Piscicultura
+2024-09-12 15:00:00+00:00,39.8225,6,Itaipú Piscicultura
+2024-09-12 16:00:00+00:00,77.4175,6,Itaipú Piscicultura
+2024-09-12 17:00:00+00:00,78.82333333333334,6,Itaipú Piscicultura
+2024-09-12 18:00:00+00:00,61.595,6,Itaipú Piscicultura
+2024-09-12 19:00:00+00:00,49.26083333333333,6,Itaipú Piscicultura
+2024-09-12 20:00:00+00:00,39.67583333333334,6,Itaipú Piscicultura
+2024-09-12 21:00:00+00:00,50.62583333333333,6,Itaipú Piscicultura
+2024-09-12 22:00:00+00:00,85.94166666666666,6,Itaipú Piscicultura
+2024-09-12 23:00:00+00:00,84.6025,6,Itaipú Piscicultura
+2024-09-13 00:00:00+00:00,66.59416666666667,6,Itaipú Piscicultura
+2024-09-13 01:00:00+00:00,57.61666666666667,6,Itaipú Piscicultura
+2024-09-13 02:00:00+00:00,55.0,6,Itaipú Piscicultura
+2024-09-13 03:00:00+00:00,60.288333333333334,6,Itaipú Piscicultura
+2024-09-13 04:00:00+00:00,69.13666666666667,6,Itaipú Piscicultura
+2024-09-13 05:00:00+00:00,62.8725,6,Itaipú Piscicultura
+2024-09-13 06:00:00+00:00,80.56583333333333,6,Itaipú Piscicultura
+2024-09-13 07:00:00+00:00,69.95333333333333,6,Itaipú Piscicultura
+2024-09-13 08:00:00+00:00,58.44583333333333,6,Itaipú Piscicultura
+2024-09-13 09:00:00+00:00,44.086666666666666,6,Itaipú Piscicultura
+2024-09-13 10:00:00+00:00,41.425000000000004,6,Itaipú Piscicultura
+2024-09-13 11:00:00+00:00,81.72916666666667,6,Itaipú Piscicultura
+2024-09-13 12:00:00+00:00,65.60333333333334,6,Itaipú Piscicultura
+2024-09-13 13:00:00+00:00,64.065,6,Itaipú Piscicultura
+2024-09-13 14:00:00+00:00,51.73916666666667,6,Itaipú Piscicultura
+2024-09-13 15:00:00+00:00,42.6275,6,Itaipú Piscicultura
+2024-09-13 16:00:00+00:00,44.916666666666664,6,Itaipú Piscicultura
+2024-09-13 17:00:00+00:00,44.08583333333333,6,Itaipú Piscicultura
+2024-09-13 18:00:00+00:00,47.630833333333335,6,Itaipú Piscicultura
+2024-09-13 19:00:00+00:00,61.78333333333334,6,Itaipú Piscicultura
+2024-09-13 20:00:00+00:00,67.045,6,Itaipú Piscicultura
+2024-09-13 21:00:00+00:00,65.74333333333334,6,Itaipú Piscicultura
+2024-09-13 22:00:00+00:00,60.0875,6,Itaipú Piscicultura
+2024-09-13 23:00:00+00:00,57.884166666666665,6,Itaipú Piscicultura
+2024-09-14 00:00:00+00:00,51.34166666666667,6,Itaipú Piscicultura
+2024-09-14 01:00:00+00:00,46.0625,6,Itaipú Piscicultura
+2024-09-14 02:00:00+00:00,41.45083333333333,6,Itaipú Piscicultura
+2024-09-14 03:00:00+00:00,44.435,6,Itaipú Piscicultura
+2024-09-14 04:00:00+00:00,45.79333333333333,6,Itaipú Piscicultura
+2024-09-14 05:00:00+00:00,29.88,6,Itaipú Piscicultura
+2024-09-14 06:00:00+00:00,26.253333333333334,6,Itaipú Piscicultura
+2024-09-14 07:00:00+00:00,25.194166666666664,6,Itaipú Piscicultura
+2024-09-14 08:00:00+00:00,24.703333333333333,6,Itaipú Piscicultura
+2024-09-14 09:00:00+00:00,28.6425,6,Itaipú Piscicultura
+2024-09-14 10:00:00+00:00,30.260833333333334,6,Itaipú Piscicultura
+2024-09-14 11:00:00+00:00,28.939166666666665,6,Itaipú Piscicultura
+2024-09-14 12:00:00+00:00,30.39916666666667,6,Itaipú Piscicultura
+2024-09-14 13:00:00+00:00,29.025000000000002,6,Itaipú Piscicultura
+2024-09-14 14:00:00+00:00,29.513333333333335,6,Itaipú Piscicultura
+2024-09-14 15:00:00+00:00,25.040000000000003,6,Itaipú Piscicultura
+2024-09-14 16:00:00+00:00,24.3025,6,Itaipú Piscicultura
+2024-09-14 17:00:00+00:00,26.1575,6,Itaipú Piscicultura
+2024-09-14 18:00:00+00:00,27.683333333333334,6,Itaipú Piscicultura
+2024-09-14 19:00:00+00:00,30.912499999999998,6,Itaipú Piscicultura
+2024-09-14 20:00:00+00:00,32.9925,6,Itaipú Piscicultura
+2024-09-14 21:00:00+00:00,34.055,6,Itaipú Piscicultura
+2024-09-14 22:00:00+00:00,33.575833333333335,6,Itaipú Piscicultura
+2024-09-14 23:00:00+00:00,33.405833333333334,6,Itaipú Piscicultura
+2024-09-15 00:00:00+00:00,32.35666666666666,6,Itaipú Piscicultura
+2024-09-15 01:00:00+00:00,28.588333333333335,6,Itaipú Piscicultura
+2024-09-15 02:00:00+00:00,27.60083333333333,6,Itaipú Piscicultura
+2024-09-15 03:00:00+00:00,27.7175,6,Itaipú Piscicultura
+2024-09-15 04:00:00+00:00,26.504166666666666,6,Itaipú Piscicultura
+2024-09-15 05:00:00+00:00,25.2625,6,Itaipú Piscicultura
+2024-09-15 06:00:00+00:00,25.174166666666665,6,Itaipú Piscicultura
+2024-09-15 07:00:00+00:00,21.38416666666667,6,Itaipú Piscicultura
+2024-09-15 08:00:00+00:00,20.249166666666667,6,Itaipú Piscicultura
+2024-09-15 09:00:00+00:00,19.9275,6,Itaipú Piscicultura
+2024-09-15 10:00:00+00:00,20.133333333333333,6,Itaipú Piscicultura
+2024-09-15 11:00:00+00:00,19.271666666666665,6,Itaipú Piscicultura
+2024-09-15 12:00:00+00:00,22.666666666666668,6,Itaipú Piscicultura
+2024-09-15 13:00:00+00:00,22.985833333333332,6,Itaipú Piscicultura
+2024-09-15 14:00:00+00:00,24.008333333333336,6,Itaipú Piscicultura
+2024-09-15 15:00:00+00:00,25.258333333333336,6,Itaipú Piscicultura
+2024-09-15 16:00:00+00:00,20.535,6,Itaipú Piscicultura
+2024-09-15 17:00:00+00:00,20.9425,6,Itaipú Piscicultura
+2024-09-15 18:00:00+00:00,20.5425,6,Itaipú Piscicultura
+2024-09-15 19:00:00+00:00,19.660833333333333,6,Itaipú Piscicultura
+2024-09-15 20:00:00+00:00,22.179999999999996,6,Itaipú Piscicultura
+2024-09-15 21:00:00+00:00,22.78333333333333,6,Itaipú Piscicultura
+2024-09-15 22:00:00+00:00,19.093333333333334,6,Itaipú Piscicultura
+2024-09-15 23:00:00+00:00,17.829166666666666,6,Itaipú Piscicultura
+2024-09-16 00:00:00+00:00,19.58666666666667,6,Itaipú Piscicultura
+2024-09-16 01:00:00+00:00,19.760833333333334,6,Itaipú Piscicultura
+2024-09-16 02:00:00+00:00,24.793333333333333,6,Itaipú Piscicultura
+2024-09-16 03:00:00+00:00,31.608333333333334,6,Itaipú Piscicultura
+2024-09-16 04:00:00+00:00,38.35166666666667,6,Itaipú Piscicultura
+2024-09-16 05:00:00+00:00,34.994166666666665,6,Itaipú Piscicultura
+2024-09-16 06:00:00+00:00,22.296666666666667,6,Itaipú Piscicultura
+2024-09-16 07:00:00+00:00,62.47,6,Itaipú Piscicultura
+2024-09-16 08:00:00+00:00,57.27166666666667,6,Itaipú Piscicultura
+2024-09-16 09:00:00+00:00,60.3775,6,Itaipú Piscicultura
+2024-09-16 10:00:00+00:00,60.79416666666666,6,Itaipú Piscicultura
+2024-09-16 11:00:00+00:00,24.639166666666668,6,Itaipú Piscicultura
+2024-09-16 12:00:00+00:00,20.953333333333333,6,Itaipú Piscicultura
+2024-09-16 13:00:00+00:00,13.5475,6,Itaipú Piscicultura
+2024-09-16 14:00:00+00:00,8.124166666666666,6,Itaipú Piscicultura
+2024-09-16 15:00:00+00:00,7.576666666666667,6,Itaipú Piscicultura
+2024-09-16 16:00:00+00:00,7.5275,6,Itaipú Piscicultura
+2024-09-16 17:00:00+00:00,8.635833333333332,6,Itaipú Piscicultura
+2024-09-16 18:00:00+00:00,6.760000000000001,6,Itaipú Piscicultura
+2024-09-16 19:00:00+00:00,9.366666666666667,6,Itaipú Piscicultura
+2024-09-16 20:00:00+00:00,9.022499999999999,6,Itaipú Piscicultura
+2024-09-16 21:00:00+00:00,9.4325,6,Itaipú Piscicultura
+2024-09-16 22:00:00+00:00,8.029166666666667,6,Itaipú Piscicultura
+2024-09-16 23:00:00+00:00,6.961666666666667,6,Itaipú Piscicultura
+2024-09-17 00:00:00+00:00,7.855833333333333,6,Itaipú Piscicultura
+2024-09-17 01:00:00+00:00,8.974166666666667,6,Itaipú Piscicultura
+2024-09-17 02:00:00+00:00,13.12,6,Itaipú Piscicultura
+2024-09-17 03:00:00+00:00,15.866666666666667,6,Itaipú Piscicultura
+2024-09-17 04:00:00+00:00,13.7475,6,Itaipú Piscicultura
+2024-09-17 05:00:00+00:00,9.930833333333334,6,Itaipú Piscicultura
+2024-09-17 06:00:00+00:00,5.769166666666667,6,Itaipú Piscicultura
+2024-09-17 07:00:00+00:00,4.613333333333333,6,Itaipú Piscicultura
+2024-09-17 08:00:00+00:00,4.690833333333333,6,Itaipú Piscicultura
+2024-09-17 09:00:00+00:00,3.0208333333333335,6,Itaipú Piscicultura
+2024-09-17 10:00:00+00:00,2.685833333333333,6,Itaipú Piscicultura
+2024-09-17 11:00:00+00:00,2.4458333333333333,6,Itaipú Piscicultura
+2024-09-17 12:00:00+00:00,2.5325,6,Itaipú Piscicultura
+2024-09-17 13:00:00+00:00,2.8266666666666667,6,Itaipú Piscicultura
+2024-09-17 14:00:00+00:00,2.7216666666666662,6,Itaipú Piscicultura
+2024-09-17 15:00:00+00:00,2.645,6,Itaipú Piscicultura
+2024-09-17 16:00:00+00:00,2.5541666666666667,6,Itaipú Piscicultura
+2024-09-17 17:00:00+00:00,2.6458333333333335,6,Itaipú Piscicultura
+2024-09-17 18:00:00+00:00,2.7733333333333334,6,Itaipú Piscicultura
+2024-09-17 19:00:00+00:00,2.685833333333333,6,Itaipú Piscicultura
+2024-09-17 20:00:00+00:00,1.9991666666666665,6,Itaipú Piscicultura
+2024-09-17 21:00:00+00:00,2.1266666666666665,6,Itaipú Piscicultura
+2024-09-17 22:00:00+00:00,2.0366666666666666,6,Itaipú Piscicultura
+2024-09-17 23:00:00+00:00,2.4033333333333333,6,Itaipú Piscicultura
+2024-09-18 00:00:00+00:00,3.1991666666666667,6,Itaipú Piscicultura
+2024-09-18 01:00:00+00:00,3.59,6,Itaipú Piscicultura
+2024-09-18 02:00:00+00:00,3.5208333333333335,6,Itaipú Piscicultura
+2024-09-18 03:00:00+00:00,3.3958333333333335,6,Itaipú Piscicultura
+2024-09-18 04:00:00+00:00,3.3366666666666664,6,Itaipú Piscicultura
+2024-09-18 05:00:00+00:00,3.4391666666666665,6,Itaipú Piscicultura
+2024-09-18 06:00:00+00:00,3.9975,6,Itaipú Piscicultura
+2024-09-18 07:00:00+00:00,3.0483333333333333,6,Itaipú Piscicultura
+2024-09-18 08:00:00+00:00,2.8533333333333335,6,Itaipú Piscicultura
+2024-09-18 09:00:00+00:00,2.611666666666667,6,Itaipú Piscicultura
+2024-09-18 10:00:00+00:00,2.6125000000000003,6,Itaipú Piscicultura
+2024-09-18 11:00:00+00:00,2.5966666666666667,6,Itaipú Piscicultura
+2024-09-18 12:00:00+00:00,2.6350000000000002,6,Itaipú Piscicultura
+2024-09-18 13:00:00+00:00,2.6149999999999998,6,Itaipú Piscicultura
+2024-09-18 14:00:00+00:00,2.8183333333333334,6,Itaipú Piscicultura
+2024-09-18 15:00:00+00:00,2.725,6,Itaipú Piscicultura
+2024-09-18 16:00:00+00:00,3.2866666666666666,6,Itaipú Piscicultura
+2024-09-18 17:00:00+00:00,3.8358333333333334,6,Itaipú Piscicultura
+2024-09-18 18:00:00+00:00,4.9174999999999995,6,Itaipú Piscicultura
+2024-09-18 19:00:00+00:00,6.054166666666667,6,Itaipú Piscicultura
+2024-09-18 20:00:00+00:00,7.3475,6,Itaipú Piscicultura
+2024-09-18 21:00:00+00:00,8.735833333333334,6,Itaipú Piscicultura
+2024-09-18 22:00:00+00:00,9.165000000000001,6,Itaipú Piscicultura
+2024-09-18 23:00:00+00:00,9.490833333333333,6,Itaipú Piscicultura
+2024-09-19 00:00:00+00:00,9.34,6,Itaipú Piscicultura
+2024-09-19 01:00:00+00:00,8.818333333333333,6,Itaipú Piscicultura
+2024-09-19 02:00:00+00:00,9.3025,6,Itaipú Piscicultura
+2024-09-19 03:00:00+00:00,10.254166666666666,6,Itaipú Piscicultura
+2024-09-19 04:00:00+00:00,9.436666666666666,6,Itaipú Piscicultura
+2024-09-19 05:00:00+00:00,9.6,6,Itaipú Piscicultura
+2024-09-19 06:00:00+00:00,9.023333333333333,6,Itaipú Piscicultura
+2024-09-19 07:00:00+00:00,9.816666666666666,6,Itaipú Piscicultura
+2024-09-19 08:00:00+00:00,12.251666666666667,6,Itaipú Piscicultura
+2024-09-19 09:00:00+00:00,13.400833333333333,6,Itaipú Piscicultura
+2024-09-19 10:00:00+00:00,13.204166666666666,6,Itaipú Piscicultura
+2024-09-19 11:00:00+00:00,13.014166666666666,6,Itaipú Piscicultura
+2024-09-19 12:00:00+00:00,13.5475,6,Itaipú Piscicultura
+2024-09-19 13:00:00+00:00,12.320833333333333,6,Itaipú Piscicultura
+2024-09-19 14:00:00+00:00,11.782499999999999,6,Itaipú Piscicultura
+2024-09-19 15:00:00+00:00,12.919166666666667,6,Itaipú Piscicultura
+2024-09-19 16:00:00+00:00,14.6425,6,Itaipú Piscicultura
+2024-09-19 17:00:00+00:00,16.0975,6,Itaipú Piscicultura
+2024-09-19 18:00:00+00:00,18.921666666666667,6,Itaipú Piscicultura
+2024-09-19 19:00:00+00:00,23.436666666666667,6,Itaipú Piscicultura
+2024-09-19 20:00:00+00:00,22.477500000000003,6,Itaipú Piscicultura
+2024-09-19 21:00:00+00:00,23.674166666666665,6,Itaipú Piscicultura
+2024-09-19 22:00:00+00:00,25.227500000000003,6,Itaipú Piscicultura
+2024-09-19 23:00:00+00:00,28.2325,6,Itaipú Piscicultura
+2024-09-20 00:00:00+00:00,30.360833333333332,6,Itaipú Piscicultura
+2024-09-20 01:00:00+00:00,30.75916666666667,6,Itaipú Piscicultura
+2024-09-20 02:00:00+00:00,29.019166666666667,6,Itaipú Piscicultura
+2024-09-20 03:00:00+00:00,26.035833333333333,6,Itaipú Piscicultura
+2024-09-20 04:00:00+00:00,25.8925,6,Itaipú Piscicultura
+2024-09-20 05:00:00+00:00,26.81833333333333,6,Itaipú Piscicultura
+2024-09-20 06:00:00+00:00,25.853333333333335,6,Itaipú Piscicultura
+2024-09-20 07:00:00+00:00,21.367500000000003,6,Itaipú Piscicultura
+2024-09-20 08:00:00+00:00,19.7625,6,Itaipú Piscicultura
+2024-09-20 09:00:00+00:00,17.220000000000002,6,Itaipú Piscicultura
+2024-09-20 10:00:00+00:00,13.92,6,Itaipú Piscicultura
+2024-09-20 11:00:00+00:00,13.907499999999999,6,Itaipú Piscicultura
+2024-09-20 12:00:00+00:00,14.167499999999999,6,Itaipú Piscicultura
+2024-09-20 13:00:00+00:00,11.984166666666667,6,Itaipú Piscicultura
+2024-09-20 14:00:00+00:00,16.698333333333334,6,Itaipú Piscicultura
+2024-09-20 15:00:00+00:00,22.000833333333333,6,Itaipú Piscicultura
+2024-09-20 16:00:00+00:00,24.000833333333333,6,Itaipú Piscicultura
+2024-09-20 17:00:00+00:00,4.145833333333333,6,Itaipú Piscicultura
+2024-09-20 18:00:00+00:00,2.186666666666667,6,Itaipú Piscicultura
+2024-09-20 19:00:00+00:00,1.9158333333333335,6,Itaipú Piscicultura
+2024-09-20 20:00:00+00:00,3.2933333333333334,6,Itaipú Piscicultura
+2024-09-20 21:00:00+00:00,3.0175,6,Itaipú Piscicultura
+2024-09-20 22:00:00+00:00,2.625,6,Itaipú Piscicultura
+2024-09-20 23:00:00+00:00,2.5175,6,Itaipú Piscicultura
+2024-09-21 00:00:00+00:00,2.6374999999999997,6,Itaipú Piscicultura
+2024-09-21 01:00:00+00:00,3.1841666666666666,6,Itaipú Piscicultura
+2024-09-21 02:00:00+00:00,4.013333333333333,6,Itaipú Piscicultura
+2024-09-21 03:00:00+00:00,4.9675,6,Itaipú Piscicultura
+2024-09-21 04:00:00+00:00,5.376666666666666,6,Itaipú Piscicultura
+2024-09-21 05:00:00+00:00,2.4183333333333334,6,Itaipú Piscicultura
+2024-09-21 06:00:00+00:00,7.69,6,Itaipú Piscicultura
+2024-09-21 07:00:00+00:00,9.8175,6,Itaipú Piscicultura
+2024-09-21 08:00:00+00:00,9.891666666666667,6,Itaipú Piscicultura
+2024-09-21 09:00:00+00:00,9.519166666666667,6,Itaipú Piscicultura
+2024-09-21 10:00:00+00:00,7.5008333333333335,6,Itaipú Piscicultura
+2024-09-21 11:00:00+00:00,8.6425,6,Itaipú Piscicultura
+2024-09-21 12:00:00+00:00,10.963333333333333,6,Itaipú Piscicultura
+2024-09-21 13:00:00+00:00,20.136666666666667,6,Itaipú Piscicultura
+2024-09-21 14:00:00+00:00,7.270833333333333,6,Itaipú Piscicultura
+2024-09-21 15:00:00+00:00,9.255,6,Itaipú Piscicultura
+2024-09-21 16:00:00+00:00,10.691666666666668,6,Itaipú Piscicultura
+2024-09-21 17:00:00+00:00,11.151666666666666,6,Itaipú Piscicultura
+2024-09-21 18:00:00+00:00,12.71,6,Itaipú Piscicultura
+2024-09-21 19:00:00+00:00,12.6575,6,Itaipú Piscicultura
+2024-09-21 20:00:00+00:00,13.1075,6,Itaipú Piscicultura
+2024-09-21 21:00:00+00:00,13.644166666666665,6,Itaipú Piscicultura
+2024-09-21 22:00:00+00:00,14.141666666666666,6,Itaipú Piscicultura
+2024-09-21 23:00:00+00:00,14.690833333333332,6,Itaipú Piscicultura
+2024-09-22 00:00:00+00:00,15.250833333333333,6,Itaipú Piscicultura
+2024-09-22 01:00:00+00:00,14.316666666666668,6,Itaipú Piscicultura
+2024-09-22 02:00:00+00:00,13.245,6,Itaipú Piscicultura
+2024-09-22 03:00:00+00:00,11.956666666666665,6,Itaipú Piscicultura
+2024-09-22 04:00:00+00:00,13.667499999999999,6,Itaipú Piscicultura
+2024-09-22 05:00:00+00:00,13.487499999999999,6,Itaipú Piscicultura
+2024-09-22 06:00:00+00:00,13.278,6,Itaipú Piscicultura
+2024-09-01 00:00:00+00:00,19.9675,7,Itaipú Tati Yupi
+2024-09-01 01:00:00+00:00,23.2775,7,Itaipú Tati Yupi
+2024-09-01 02:00:00+00:00,24.47083333333333,7,Itaipú Tati Yupi
+2024-09-01 03:00:00+00:00,23.86,7,Itaipú Tati Yupi
+2024-09-01 04:00:00+00:00,23.11,7,Itaipú Tati Yupi
+2024-09-01 05:00:00+00:00,16.115833333333335,7,Itaipú Tati Yupi
+2024-09-01 06:00:00+00:00,14.686666666666667,7,Itaipú Tati Yupi
+2024-09-01 07:00:00+00:00,12.385,7,Itaipú Tati Yupi
+2024-09-01 08:00:00+00:00,10.3125,7,Itaipú Tati Yupi
+2024-09-01 09:00:00+00:00,7.0625,7,Itaipú Tati Yupi
+2024-09-01 10:00:00+00:00,4.081666666666666,7,Itaipú Tati Yupi
+2024-09-01 11:00:00+00:00,3.8991666666666664,7,Itaipú Tati Yupi
+2024-09-01 12:00:00+00:00,3.685833333333333,7,Itaipú Tati Yupi
+2024-09-01 13:00:00+00:00,4.673333333333333,7,Itaipú Tati Yupi
+2024-09-01 14:00:00+00:00,5.433333333333334,7,Itaipú Tati Yupi
+2024-09-01 15:00:00+00:00,5.45,7,Itaipú Tati Yupi
+2024-09-01 16:00:00+00:00,5.760833333333333,7,Itaipú Tati Yupi
+2024-09-01 17:00:00+00:00,5.8741666666666665,7,Itaipú Tati Yupi
+2024-09-01 18:00:00+00:00,5.642499999999999,7,Itaipú Tati Yupi
+2024-09-01 19:00:00+00:00,9.284166666666666,7,Itaipú Tati Yupi
+2024-09-01 20:00:00+00:00,17.800833333333333,7,Itaipú Tati Yupi
+2024-09-01 21:00:00+00:00,7.305833333333333,7,Itaipú Tati Yupi
+2024-09-01 22:00:00+00:00,3.1508333333333334,7,Itaipú Tati Yupi
+2024-09-01 23:00:00+00:00,2.77,7,Itaipú Tati Yupi
+2024-09-02 00:00:00+00:00,2.4583333333333335,7,Itaipú Tati Yupi
+2024-09-02 01:00:00+00:00,2.16,7,Itaipú Tati Yupi
+2024-09-02 02:00:00+00:00,2.85,7,Itaipú Tati Yupi
+2024-09-02 03:00:00+00:00,4.240833333333334,7,Itaipú Tati Yupi
+2024-09-02 04:00:00+00:00,4.986666666666666,7,Itaipú Tati Yupi
+2024-09-02 05:00:00+00:00,5.206666666666666,7,Itaipú Tati Yupi
+2024-09-02 06:00:00+00:00,4.554166666666666,7,Itaipú Tati Yupi
+2024-09-02 07:00:00+00:00,4.3725,7,Itaipú Tati Yupi
+2024-09-02 08:00:00+00:00,3.793333333333333,7,Itaipú Tati Yupi
+2024-09-02 09:00:00+00:00,3.263333333333333,7,Itaipú Tati Yupi
+2024-09-02 10:00:00+00:00,2.875833333333333,7,Itaipú Tati Yupi
+2024-09-02 11:00:00+00:00,2.733333333333333,7,Itaipú Tati Yupi
+2024-09-02 12:00:00+00:00,2.885,7,Itaipú Tati Yupi
+2024-09-02 13:00:00+00:00,3.2525,7,Itaipú Tati Yupi
+2024-09-02 14:00:00+00:00,3.795,7,Itaipú Tati Yupi
+2024-09-02 15:00:00+00:00,4.845833333333333,7,Itaipú Tati Yupi
+2024-09-02 16:00:00+00:00,5.7025,7,Itaipú Tati Yupi
+2024-09-02 17:00:00+00:00,4.6775,7,Itaipú Tati Yupi
+2024-09-02 18:00:00+00:00,3.9975,7,Itaipú Tati Yupi
+2024-09-02 19:00:00+00:00,3.5416666666666665,7,Itaipú Tati Yupi
+2024-09-02 20:00:00+00:00,2.325833333333333,7,Itaipú Tati Yupi
+2024-09-02 21:00:00+00:00,3.1575,7,Itaipú Tati Yupi
+2024-09-02 22:00:00+00:00,3.6025000000000005,7,Itaipú Tati Yupi
+2024-09-02 23:00:00+00:00,3.5841666666666665,7,Itaipú Tati Yupi
+2024-09-03 00:00:00+00:00,3.3433333333333333,7,Itaipú Tati Yupi
+2024-09-03 01:00:00+00:00,2.9616666666666664,7,Itaipú Tati Yupi
+2024-09-03 02:00:00+00:00,2.7866666666666666,7,Itaipú Tati Yupi
+2024-09-03 03:00:00+00:00,2.598333333333333,7,Itaipú Tati Yupi
+2024-09-03 04:00:00+00:00,2.2975,7,Itaipú Tati Yupi
+2024-09-03 05:00:00+00:00,2.1616666666666666,7,Itaipú Tati Yupi
+2024-09-03 06:00:00+00:00,2.1508333333333334,7,Itaipú Tati Yupi
+2024-09-03 07:00:00+00:00,2.3249999999999997,7,Itaipú Tati Yupi
+2024-09-03 08:00:00+00:00,2.716666666666667,7,Itaipú Tati Yupi
+2024-09-03 09:00:00+00:00,3.3958333333333335,7,Itaipú Tati Yupi
+2024-09-03 10:00:00+00:00,3.955,7,Itaipú Tati Yupi
+2024-09-03 11:00:00+00:00,4.899166666666667,7,Itaipú Tati Yupi
+2024-09-03 12:00:00+00:00,5.519166666666667,7,Itaipú Tati Yupi
+2024-09-03 13:00:00+00:00,5.429166666666666,7,Itaipú Tati Yupi
+2024-09-03 14:00:00+00:00,7.880833333333334,7,Itaipú Tati Yupi
+2024-09-03 15:00:00+00:00,9.949166666666667,7,Itaipú Tati Yupi
+2024-09-03 16:00:00+00:00,17.381666666666664,7,Itaipú Tati Yupi
+2024-09-03 17:00:00+00:00,16.136666666666667,7,Itaipú Tati Yupi
+2024-09-03 18:00:00+00:00,15.407499999999999,7,Itaipú Tati Yupi
+2024-09-03 19:00:00+00:00,25.242500000000003,7,Itaipú Tati Yupi
+2024-09-03 20:00:00+00:00,30.276666666666667,7,Itaipú Tati Yupi
+2024-09-03 21:00:00+00:00,26.255,7,Itaipú Tati Yupi
+2024-09-03 22:00:00+00:00,25.122500000000002,7,Itaipú Tati Yupi
+2024-09-03 23:00:00+00:00,24.227500000000003,7,Itaipú Tati Yupi
+2024-09-04 00:00:00+00:00,22.108333333333334,7,Itaipú Tati Yupi
+2024-09-04 01:00:00+00:00,22.486666666666668,7,Itaipú Tati Yupi
+2024-09-04 02:00:00+00:00,24.270833333333332,7,Itaipú Tati Yupi
+2024-09-04 03:00:00+00:00,23.894166666666667,7,Itaipú Tati Yupi
+2024-09-04 04:00:00+00:00,23.127499999999998,7,Itaipú Tati Yupi
+2024-09-04 05:00:00+00:00,25.8325,7,Itaipú Tati Yupi
+2024-09-04 06:00:00+00:00,23.813333333333333,7,Itaipú Tati Yupi
+2024-09-04 07:00:00+00:00,20.691666666666666,7,Itaipú Tati Yupi
+2024-09-04 08:00:00+00:00,19.735,7,Itaipú Tati Yupi
+2024-09-04 09:00:00+00:00,16.263333333333332,7,Itaipú Tati Yupi
+2024-09-04 10:00:00+00:00,10.841666666666667,7,Itaipú Tati Yupi
+2024-09-04 11:00:00+00:00,10.208333333333334,7,Itaipú Tati Yupi
+2024-09-04 12:00:00+00:00,10.695833333333333,7,Itaipú Tati Yupi
+2024-09-04 13:00:00+00:00,11.333333333333334,7,Itaipú Tati Yupi
+2024-09-04 14:00:00+00:00,11.759166666666667,7,Itaipú Tati Yupi
+2024-09-04 15:00:00+00:00,12.389166666666666,7,Itaipú Tati Yupi
+2024-09-04 16:00:00+00:00,14.410833333333334,7,Itaipú Tati Yupi
+2024-09-04 17:00:00+00:00,15.805,7,Itaipú Tati Yupi
+2024-09-04 18:00:00+00:00,14.137500000000001,7,Itaipú Tati Yupi
+2024-09-04 19:00:00+00:00,13.689166666666667,7,Itaipú Tati Yupi
+2024-09-04 20:00:00+00:00,13.865,7,Itaipú Tati Yupi
+2024-09-04 21:00:00+00:00,14.042499999999999,7,Itaipú Tati Yupi
+2024-09-04 22:00:00+00:00,18.905,7,Itaipú Tati Yupi
+2024-09-04 23:00:00+00:00,21.19666666666667,7,Itaipú Tati Yupi
+2024-09-05 00:00:00+00:00,32.63583333333333,7,Itaipú Tati Yupi
+2024-09-05 01:00:00+00:00,28.124166666666667,7,Itaipú Tati Yupi
+2024-09-05 02:00:00+00:00,22.815833333333334,7,Itaipú Tati Yupi
+2024-09-05 03:00:00+00:00,29.486666666666665,7,Itaipú Tati Yupi
+2024-09-05 04:00:00+00:00,32.8975,7,Itaipú Tati Yupi
+2024-09-05 05:00:00+00:00,21.330833333333334,7,Itaipú Tati Yupi
+2024-09-05 06:00:00+00:00,11.903333333333334,7,Itaipú Tati Yupi
+2024-09-05 07:00:00+00:00,7.303333333333334,7,Itaipú Tati Yupi
+2024-09-05 08:00:00+00:00,5.641666666666667,7,Itaipú Tati Yupi
+2024-09-05 09:00:00+00:00,4.6075,7,Itaipú Tati Yupi
+2024-09-05 10:00:00+00:00,4.6825,7,Itaipú Tati Yupi
+2024-09-05 11:00:00+00:00,4.7508333333333335,7,Itaipú Tati Yupi
+2024-09-05 12:00:00+00:00,4.800833333333333,7,Itaipú Tati Yupi
+2024-09-05 13:00:00+00:00,3.275,7,Itaipú Tati Yupi
+2024-09-05 14:00:00+00:00,2.705,7,Itaipú Tati Yupi
+2024-09-05 15:00:00+00:00,2.29,7,Itaipú Tati Yupi
+2024-09-05 16:00:00+00:00,2.595,7,Itaipú Tati Yupi
+2024-09-05 17:00:00+00:00,1.985,7,Itaipú Tati Yupi
+2024-09-05 18:00:00+00:00,1.4358333333333333,7,Itaipú Tati Yupi
+2024-09-05 19:00:00+00:00,1.3808333333333334,7,Itaipú Tati Yupi
+2024-09-05 20:00:00+00:00,1.2041666666666666,7,Itaipú Tati Yupi
+2024-09-05 21:00:00+00:00,1.2533333333333332,7,Itaipú Tati Yupi
+2024-09-05 22:00:00+00:00,1.1833333333333333,7,Itaipú Tati Yupi
+2024-09-05 23:00:00+00:00,1.155,7,Itaipú Tati Yupi
+2024-09-06 00:00:00+00:00,1.18,7,Itaipú Tati Yupi
+2024-09-06 01:00:00+00:00,1.2266666666666666,7,Itaipú Tati Yupi
+2024-09-06 02:00:00+00:00,1.6708333333333334,7,Itaipú Tati Yupi
+2024-09-06 03:00:00+00:00,2.924166666666667,7,Itaipú Tati Yupi
+2024-09-06 04:00:00+00:00,1.3991666666666667,7,Itaipú Tati Yupi
+2024-09-06 05:00:00+00:00,1.2058333333333333,7,Itaipú Tati Yupi
+2024-09-06 06:00:00+00:00,1.7699999999999998,7,Itaipú Tati Yupi
+2024-09-06 07:00:00+00:00,1.9016666666666666,7,Itaipú Tati Yupi
+2024-09-06 08:00:00+00:00,1.8958333333333333,7,Itaipú Tati Yupi
+2024-09-06 09:00:00+00:00,1.8891666666666669,7,Itaipú Tati Yupi
+2024-09-06 10:00:00+00:00,2.1525,7,Itaipú Tati Yupi
+2024-09-06 11:00:00+00:00,2.7216666666666662,7,Itaipú Tati Yupi
+2024-09-06 12:00:00+00:00,3.36,7,Itaipú Tati Yupi
+2024-09-06 13:00:00+00:00,3.97,7,Itaipú Tati Yupi
+2024-09-06 14:00:00+00:00,4.516666666666667,7,Itaipú Tati Yupi
+2024-09-06 15:00:00+00:00,5.7275,7,Itaipú Tati Yupi
+2024-09-06 16:00:00+00:00,8.549166666666666,7,Itaipú Tati Yupi
+2024-09-06 17:00:00+00:00,12.06,7,Itaipú Tati Yupi
+2024-09-06 18:00:00+00:00,16.71,7,Itaipú Tati Yupi
+2024-09-06 19:00:00+00:00,21.480833333333333,7,Itaipú Tati Yupi
+2024-09-06 20:00:00+00:00,22.525833333333335,7,Itaipú Tati Yupi
+2024-09-06 21:00:00+00:00,23.531666666666666,7,Itaipú Tati Yupi
+2024-09-06 22:00:00+00:00,23.131666666666664,7,Itaipú Tati Yupi
+2024-09-06 23:00:00+00:00,22.1925,7,Itaipú Tati Yupi
+2024-09-07 00:00:00+00:00,19.978333333333335,7,Itaipú Tati Yupi
+2024-09-07 01:00:00+00:00,18.5,7,Itaipú Tati Yupi
+2024-09-07 02:00:00+00:00,18.1225,7,Itaipú Tati Yupi
+2024-09-07 03:00:00+00:00,17.873333333333335,7,Itaipú Tati Yupi
+2024-09-07 04:00:00+00:00,33.66916666666666,7,Itaipú Tati Yupi
+2024-09-07 05:00:00+00:00,57.83166666666667,7,Itaipú Tati Yupi
+2024-09-07 06:00:00+00:00,54.22666666666667,7,Itaipú Tati Yupi
+2024-09-07 07:00:00+00:00,43.24916666666667,7,Itaipú Tati Yupi
+2024-09-07 08:00:00+00:00,30.5825,7,Itaipú Tati Yupi
+2024-09-07 09:00:00+00:00,25.126666666666665,7,Itaipú Tati Yupi
+2024-09-07 10:00:00+00:00,21.3575,7,Itaipú Tati Yupi
+2024-09-07 11:00:00+00:00,21.813333333333333,7,Itaipú Tati Yupi
+2024-09-07 12:00:00+00:00,21.883333333333336,7,Itaipú Tati Yupi
+2024-09-07 13:00:00+00:00,21.5675,7,Itaipú Tati Yupi
+2024-09-07 14:00:00+00:00,21.764166666666668,7,Itaipú Tati Yupi
+2024-09-07 15:00:00+00:00,22.5675,7,Itaipú Tati Yupi
+2024-09-07 16:00:00+00:00,23.8325,7,Itaipú Tati Yupi
+2024-09-07 17:00:00+00:00,27.7175,7,Itaipú Tati Yupi
+2024-09-07 18:00:00+00:00,31.363333333333333,7,Itaipú Tati Yupi
+2024-09-07 19:00:00+00:00,33.1325,7,Itaipú Tati Yupi
+2024-09-07 20:00:00+00:00,34.373333333333335,7,Itaipú Tati Yupi
+2024-09-07 21:00:00+00:00,33.479166666666664,7,Itaipú Tati Yupi
+2024-09-07 22:00:00+00:00,36.53333333333333,7,Itaipú Tati Yupi
+2024-09-07 23:00:00+00:00,41.61083333333333,7,Itaipú Tati Yupi
+2024-09-08 00:00:00+00:00,40.7025,7,Itaipú Tati Yupi
+2024-09-08 01:00:00+00:00,39.181666666666665,7,Itaipú Tati Yupi
+2024-09-08 02:00:00+00:00,35.530833333333334,7,Itaipú Tati Yupi
+2024-09-08 03:00:00+00:00,32.810833333333335,7,Itaipú Tati Yupi
+2024-09-08 04:00:00+00:00,32.36333333333334,7,Itaipú Tati Yupi
+2024-09-08 05:00:00+00:00,30.15833333333333,7,Itaipú Tati Yupi
+2024-09-08 06:00:00+00:00,28.6425,7,Itaipú Tati Yupi
+2024-09-08 07:00:00+00:00,27.626666666666665,7,Itaipú Tati Yupi
+2024-09-08 08:00:00+00:00,26.67833333333333,7,Itaipú Tati Yupi
+2024-09-08 09:00:00+00:00,26.030833333333334,7,Itaipú Tati Yupi
+2024-09-08 10:00:00+00:00,25.984166666666667,7,Itaipú Tati Yupi
+2024-09-08 11:00:00+00:00,25.418333333333333,7,Itaipú Tati Yupi
+2024-09-08 12:00:00+00:00,23.728333333333335,7,Itaipú Tati Yupi
+2024-09-08 13:00:00+00:00,22.944166666666664,7,Itaipú Tati Yupi
+2024-09-08 14:00:00+00:00,22.439999999999998,7,Itaipú Tati Yupi
+2024-09-08 15:00:00+00:00,23.0,7,Itaipú Tati Yupi
+2024-09-08 16:00:00+00:00,25.0,7,Itaipú Tati Yupi
+2024-09-08 17:00:00+00:00,27.90833333333333,7,Itaipú Tati Yupi
+2024-09-08 18:00:00+00:00,29.546666666666667,7,Itaipú Tati Yupi
+2024-09-08 19:00:00+00:00,30.5925,7,Itaipú Tati Yupi
+2024-09-08 20:00:00+00:00,31.965833333333336,7,Itaipú Tati Yupi
+2024-09-08 21:00:00+00:00,35.020833333333336,7,Itaipú Tati Yupi
+2024-09-08 22:00:00+00:00,38.9825,7,Itaipú Tati Yupi
+2024-09-08 23:00:00+00:00,45.54416666666666,7,Itaipú Tati Yupi
+2024-09-09 00:00:00+00:00,44.48583333333334,7,Itaipú Tati Yupi
+2024-09-09 01:00:00+00:00,44.74,7,Itaipú Tati Yupi
+2024-09-09 02:00:00+00:00,41.6325,7,Itaipú Tati Yupi
+2024-09-09 03:00:00+00:00,38.22,7,Itaipú Tati Yupi
+2024-09-09 04:00:00+00:00,33.86833333333333,7,Itaipú Tati Yupi
+2024-09-09 05:00:00+00:00,32.48583333333333,7,Itaipú Tati Yupi
+2024-09-09 06:00:00+00:00,31.525000000000002,7,Itaipú Tati Yupi
+2024-09-09 07:00:00+00:00,31.278333333333336,7,Itaipú Tati Yupi
+2024-09-09 08:00:00+00:00,30.4375,7,Itaipú Tati Yupi
+2024-09-09 09:00:00+00:00,29.86,7,Itaipú Tati Yupi
+2024-09-09 10:00:00+00:00,28.323333333333334,7,Itaipú Tati Yupi
+2024-09-09 11:00:00+00:00,24.034166666666668,7,Itaipú Tati Yupi
+2024-09-09 12:00:00+00:00,24.014166666666668,7,Itaipú Tati Yupi
+2024-09-09 13:00:00+00:00,23.984166666666667,7,Itaipú Tati Yupi
+2024-09-09 14:00:00+00:00,22.856666666666666,7,Itaipú Tati Yupi
+2024-09-09 15:00:00+00:00,22.701666666666668,7,Itaipú Tati Yupi
+2024-09-09 16:00:00+00:00,24.575,7,Itaipú Tati Yupi
+2024-09-09 17:00:00+00:00,29.30916666666667,7,Itaipú Tati Yupi
+2024-09-09 18:00:00+00:00,48.10333333333333,7,Itaipú Tati Yupi
+2024-09-09 19:00:00+00:00,60.96333333333334,7,Itaipú Tati Yupi
+2024-09-09 20:00:00+00:00,53.70249999999999,7,Itaipú Tati Yupi
+2024-09-09 21:00:00+00:00,55.19833333333333,7,Itaipú Tati Yupi
+2024-09-09 22:00:00+00:00,64.75833333333334,7,Itaipú Tati Yupi
+2024-09-09 23:00:00+00:00,65.71166666666666,7,Itaipú Tati Yupi
+2024-09-10 00:00:00+00:00,62.61166666666667,7,Itaipú Tati Yupi
+2024-09-10 01:00:00+00:00,53.1,7,Itaipú Tati Yupi
+2024-09-10 02:00:00+00:00,46.490833333333335,7,Itaipú Tati Yupi
+2024-09-10 03:00:00+00:00,44.182500000000005,7,Itaipú Tati Yupi
+2024-09-10 04:00:00+00:00,46.95250000000001,7,Itaipú Tati Yupi
+2024-09-10 05:00:00+00:00,47.84583333333333,7,Itaipú Tati Yupi
+2024-09-10 06:00:00+00:00,49.72083333333333,7,Itaipú Tati Yupi
+2024-09-10 07:00:00+00:00,54.455000000000005,7,Itaipú Tati Yupi
+2024-09-10 08:00:00+00:00,63.68333333333334,7,Itaipú Tati Yupi
+2024-09-10 09:00:00+00:00,64.18166666666667,7,Itaipú Tati Yupi
+2024-09-10 10:00:00+00:00,60.2175,7,Itaipú Tati Yupi
+2024-09-10 11:00:00+00:00,62.68,7,Itaipú Tati Yupi
+2024-09-10 12:00:00+00:00,58.814166666666665,7,Itaipú Tati Yupi
+2024-09-10 13:00:00+00:00,50.36166666666667,7,Itaipú Tati Yupi
+2024-09-10 14:00:00+00:00,49.07666666666666,7,Itaipú Tati Yupi
+2024-09-10 15:00:00+00:00,50.405833333333334,7,Itaipú Tati Yupi
+2024-09-10 16:00:00+00:00,70.06083333333333,7,Itaipú Tati Yupi
+2024-09-10 17:00:00+00:00,89.68083333333334,7,Itaipú Tati Yupi
+2024-09-10 18:00:00+00:00,98.22666666666667,7,Itaipú Tati Yupi
+2024-09-10 19:00:00+00:00,106.26416666666667,7,Itaipú Tati Yupi
+2024-09-10 20:00:00+00:00,103.82666666666667,7,Itaipú Tati Yupi
+2024-09-10 21:00:00+00:00,107.56583333333333,7,Itaipú Tati Yupi
+2024-09-10 22:00:00+00:00,92.005,7,Itaipú Tati Yupi
+2024-09-10 23:00:00+00:00,77.04083333333334,7,Itaipú Tati Yupi
+2024-09-11 00:00:00+00:00,61.6025,7,Itaipú Tati Yupi
+2024-09-11 01:00:00+00:00,49.00083333333333,7,Itaipú Tati Yupi
+2024-09-11 02:00:00+00:00,42.9675,7,Itaipú Tati Yupi
+2024-09-11 03:00:00+00:00,41.321666666666665,7,Itaipú Tati Yupi
+2024-09-11 04:00:00+00:00,50.52,7,Itaipú Tati Yupi
+2024-09-11 05:00:00+00:00,55.00666666666667,7,Itaipú Tati Yupi
+2024-09-11 06:00:00+00:00,53.23499999999999,7,Itaipú Tati Yupi
+2024-09-11 07:00:00+00:00,49.08416666666667,7,Itaipú Tati Yupi
+2024-09-11 08:00:00+00:00,46.120000000000005,7,Itaipú Tati Yupi
+2024-09-11 09:00:00+00:00,48.355,7,Itaipú Tati Yupi
+2024-09-11 10:00:00+00:00,46.2775,7,Itaipú Tati Yupi
+2024-09-11 11:00:00+00:00,48.4475,7,Itaipú Tati Yupi
+2024-09-11 12:00:00+00:00,46.307500000000005,7,Itaipú Tati Yupi
+2024-09-11 13:00:00+00:00,39.597500000000004,7,Itaipú Tati Yupi
+2024-09-11 14:00:00+00:00,35.0425,7,Itaipú Tati Yupi
+2024-09-11 15:00:00+00:00,39.5825,7,Itaipú Tati Yupi
+2024-09-11 16:00:00+00:00,46.4775,7,Itaipú Tati Yupi
+2024-09-11 17:00:00+00:00,43.3775,7,Itaipú Tati Yupi
+2024-09-11 18:00:00+00:00,45.115,7,Itaipú Tati Yupi
+2024-09-11 19:00:00+00:00,40.95916666666667,7,Itaipú Tati Yupi
+2024-09-11 20:00:00+00:00,34.362500000000004,7,Itaipú Tati Yupi
+2024-09-11 21:00:00+00:00,34.615,7,Itaipú Tati Yupi
+2024-09-11 22:00:00+00:00,43.134166666666665,7,Itaipú Tati Yupi
+2024-09-11 23:00:00+00:00,47.0725,7,Itaipú Tati Yupi
+2024-09-12 00:00:00+00:00,48.583333333333336,7,Itaipú Tati Yupi
+2024-09-12 01:00:00+00:00,44.92416666666667,7,Itaipú Tati Yupi
+2024-09-12 02:00:00+00:00,40.83583333333333,7,Itaipú Tati Yupi
+2024-09-12 03:00:00+00:00,36.5,7,Itaipú Tati Yupi
+2024-09-12 04:00:00+00:00,36.844166666666666,7,Itaipú Tati Yupi
+2024-09-12 05:00:00+00:00,41.104166666666664,7,Itaipú Tati Yupi
+2024-09-12 06:00:00+00:00,41.68333333333333,7,Itaipú Tati Yupi
+2024-09-12 07:00:00+00:00,43.98166666666666,7,Itaipú Tati Yupi
+2024-09-12 08:00:00+00:00,41.902499999999996,7,Itaipú Tati Yupi
+2024-09-12 09:00:00+00:00,38.85666666666666,7,Itaipú Tati Yupi
+2024-09-12 10:00:00+00:00,35.16583333333333,7,Itaipú Tati Yupi
+2024-09-12 11:00:00+00:00,30.405,7,Itaipú Tati Yupi
+2024-09-12 12:00:00+00:00,28.276666666666667,7,Itaipú Tati Yupi
+2024-09-12 13:00:00+00:00,29.054999999999996,7,Itaipú Tati Yupi
+2024-09-12 14:00:00+00:00,26.828333333333333,7,Itaipú Tati Yupi
+2024-09-12 15:00:00+00:00,25.36916666666667,7,Itaipú Tati Yupi
+2024-09-12 16:00:00+00:00,34.75333333333334,7,Itaipú Tati Yupi
+2024-09-12 17:00:00+00:00,47.41083333333333,7,Itaipú Tati Yupi
+2024-09-12 18:00:00+00:00,38.42,7,Itaipú Tati Yupi
+2024-09-12 19:00:00+00:00,34.607499999999995,7,Itaipú Tati Yupi
+2024-09-12 20:00:00+00:00,27.2375,7,Itaipú Tati Yupi
+2024-09-12 21:00:00+00:00,26.1975,7,Itaipú Tati Yupi
+2024-09-12 22:00:00+00:00,62.535833333333336,7,Itaipú Tati Yupi
+2024-09-12 23:00:00+00:00,68.00583333333334,7,Itaipú Tati Yupi
+2024-09-13 00:00:00+00:00,65.8725,7,Itaipú Tati Yupi
+2024-09-13 01:00:00+00:00,38.68833333333333,7,Itaipú Tati Yupi
+2024-09-13 02:00:00+00:00,36.333333333333336,7,Itaipú Tati Yupi
+2024-09-13 03:00:00+00:00,45.32333333333333,7,Itaipú Tati Yupi
+2024-09-13 04:00:00+00:00,46.7275,7,Itaipú Tati Yupi
+2024-09-13 05:00:00+00:00,46.14000000000001,7,Itaipú Tati Yupi
+2024-09-13 06:00:00+00:00,44.619166666666665,7,Itaipú Tati Yupi
+2024-09-13 07:00:00+00:00,40.527499999999996,7,Itaipú Tati Yupi
+2024-09-13 08:00:00+00:00,32.196666666666665,7,Itaipú Tati Yupi
+2024-09-13 09:00:00+00:00,30.736666666666668,7,Itaipú Tati Yupi
+2024-09-13 10:00:00+00:00,28.871666666666666,7,Itaipú Tati Yupi
+2024-09-13 11:00:00+00:00,28.495,7,Itaipú Tati Yupi
+2024-09-13 12:00:00+00:00,27.160833333333333,7,Itaipú Tati Yupi
+2024-09-13 13:00:00+00:00,28.24416666666667,7,Itaipú Tati Yupi
+2024-09-13 14:00:00+00:00,29.495833333333334,7,Itaipú Tati Yupi
+2024-09-13 15:00:00+00:00,27.098333333333333,7,Itaipú Tati Yupi
+2024-09-13 16:00:00+00:00,27.66333333333333,7,Itaipú Tati Yupi
+2024-09-13 17:00:00+00:00,29.199166666666667,7,Itaipú Tati Yupi
+2024-09-13 18:00:00+00:00,30.3275,7,Itaipú Tati Yupi
+2024-09-13 19:00:00+00:00,32.30166666666667,7,Itaipú Tati Yupi
+2024-09-13 20:00:00+00:00,36.92666666666667,7,Itaipú Tati Yupi
+2024-09-13 21:00:00+00:00,43.05166666666667,7,Itaipú Tati Yupi
+2024-09-13 22:00:00+00:00,42.9925,7,Itaipú Tati Yupi
+2024-09-13 23:00:00+00:00,38.7675,7,Itaipú Tati Yupi
+2024-09-14 00:00:00+00:00,34.88583333333333,7,Itaipú Tati Yupi
+2024-09-14 01:00:00+00:00,32.18833333333333,7,Itaipú Tati Yupi
+2024-09-14 02:00:00+00:00,29.34166666666667,7,Itaipú Tati Yupi
+2024-09-14 03:00:00+00:00,27.8625,7,Itaipú Tati Yupi
+2024-09-14 04:00:00+00:00,28.71666666666667,7,Itaipú Tati Yupi
+2024-09-14 05:00:00+00:00,22.785,7,Itaipú Tati Yupi
+2024-09-14 06:00:00+00:00,17.23,7,Itaipú Tati Yupi
+2024-09-14 07:00:00+00:00,15.586666666666666,7,Itaipú Tati Yupi
+2024-09-14 08:00:00+00:00,15.990833333333333,7,Itaipú Tati Yupi
+2024-09-14 09:00:00+00:00,17.103333333333335,7,Itaipú Tati Yupi
+2024-09-14 10:00:00+00:00,20.801666666666666,7,Itaipú Tati Yupi
+2024-09-14 11:00:00+00:00,20.88083333333333,7,Itaipú Tati Yupi
+2024-09-14 12:00:00+00:00,21.409166666666668,7,Itaipú Tati Yupi
+2024-09-14 13:00:00+00:00,21.635833333333334,7,Itaipú Tati Yupi
+2024-09-14 14:00:00+00:00,20.393333333333334,7,Itaipú Tati Yupi
+2024-09-14 15:00:00+00:00,18.9975,7,Itaipú Tati Yupi
+2024-09-14 16:00:00+00:00,15.2275,7,Itaipú Tati Yupi
+2024-09-14 17:00:00+00:00,16.035,7,Itaipú Tati Yupi
+2024-09-14 18:00:00+00:00,17.065833333333334,7,Itaipú Tati Yupi
+2024-09-14 19:00:00+00:00,18.333333333333332,7,Itaipú Tati Yupi
+2024-09-14 20:00:00+00:00,18.540833333333335,7,Itaipú Tati Yupi
+2024-09-14 21:00:00+00:00,19.165000000000003,7,Itaipú Tati Yupi
+2024-09-14 22:00:00+00:00,19.246666666666666,7,Itaipú Tati Yupi
+2024-09-14 23:00:00+00:00,19.239166666666666,7,Itaipú Tati Yupi
+2024-09-15 00:00:00+00:00,18.336666666666666,7,Itaipú Tati Yupi
+2024-09-15 01:00:00+00:00,17.873333333333335,7,Itaipú Tati Yupi
+2024-09-15 02:00:00+00:00,17.213333333333335,7,Itaipú Tati Yupi
+2024-09-15 03:00:00+00:00,17.115,7,Itaipú Tati Yupi
+2024-09-15 04:00:00+00:00,16.789166666666667,7,Itaipú Tati Yupi
+2024-09-15 05:00:00+00:00,16.573333333333334,7,Itaipú Tati Yupi
+2024-09-15 06:00:00+00:00,16.290000000000003,7,Itaipú Tati Yupi
+2024-09-15 07:00:00+00:00,15.885833333333332,7,Itaipú Tati Yupi
+2024-09-15 08:00:00+00:00,15.514166666666668,7,Itaipú Tati Yupi
+2024-09-15 09:00:00+00:00,13.7875,7,Itaipú Tati Yupi
+2024-09-15 10:00:00+00:00,13.593333333333334,7,Itaipú Tati Yupi
+2024-09-15 11:00:00+00:00,13.339999999999998,7,Itaipú Tati Yupi
+2024-09-15 12:00:00+00:00,12.96,7,Itaipú Tati Yupi
+2024-09-15 13:00:00+00:00,12.9375,7,Itaipú Tati Yupi
+2024-09-15 14:00:00+00:00,13.865833333333333,7,Itaipú Tati Yupi
+2024-09-15 15:00:00+00:00,14.126666666666667,7,Itaipú Tati Yupi
+2024-09-15 16:00:00+00:00,12.729999999999999,7,Itaipú Tati Yupi
+2024-09-15 17:00:00+00:00,12.828333333333333,7,Itaipú Tati Yupi
+2024-09-15 18:00:00+00:00,12.305,7,Itaipú Tati Yupi
+2024-09-15 19:00:00+00:00,13.689166666666667,7,Itaipú Tati Yupi
+2024-09-15 20:00:00+00:00,14.3975,7,Itaipú Tati Yupi
+2024-09-15 21:00:00+00:00,15.3675,7,Itaipú Tati Yupi
+2024-09-15 22:00:00+00:00,12.924999999999999,7,Itaipú Tati Yupi
+2024-09-15 23:00:00+00:00,11.664166666666667,7,Itaipú Tati Yupi
+2024-09-16 00:00:00+00:00,11.629166666666668,7,Itaipú Tati Yupi
+2024-09-16 01:00:00+00:00,11.725,7,Itaipú Tati Yupi
+2024-09-16 02:00:00+00:00,11.193333333333333,7,Itaipú Tati Yupi
+2024-09-16 03:00:00+00:00,18.983333333333334,7,Itaipú Tati Yupi
+2024-09-16 04:00:00+00:00,30.2225,7,Itaipú Tati Yupi
+2024-09-16 05:00:00+00:00,14.972499999999998,7,Itaipú Tati Yupi
+2024-09-16 06:00:00+00:00,11.189166666666667,7,Itaipú Tati Yupi
+2024-09-16 07:00:00+00:00,11.148333333333333,7,Itaipú Tati Yupi
+2024-09-16 08:00:00+00:00,9.16,7,Itaipú Tati Yupi
+2024-09-16 09:00:00+00:00,6.639166666666667,7,Itaipú Tati Yupi
+2024-09-16 10:00:00+00:00,6.234166666666667,7,Itaipú Tati Yupi
+2024-09-16 11:00:00+00:00,4.675,7,Itaipú Tati Yupi
+2024-09-16 12:00:00+00:00,4.276666666666666,7,Itaipú Tati Yupi
+2024-09-16 13:00:00+00:00,4.019166666666667,7,Itaipú Tati Yupi
+2024-09-16 14:00:00+00:00,4.2875000000000005,7,Itaipú Tati Yupi
+2024-09-16 15:00:00+00:00,4.575,7,Itaipú Tati Yupi
+2024-09-16 16:00:00+00:00,5.125,7,Itaipú Tati Yupi
+2024-09-16 17:00:00+00:00,4.4816666666666665,7,Itaipú Tati Yupi
+2024-09-16 18:00:00+00:00,1.7683333333333333,7,Itaipú Tati Yupi
+2024-09-16 19:00:00+00:00,2.8200000000000003,7,Itaipú Tati Yupi
+2024-09-16 20:00:00+00:00,4.8625,7,Itaipú Tati Yupi
+2024-09-16 21:00:00+00:00,5.654166666666666,7,Itaipú Tati Yupi
+2024-09-16 22:00:00+00:00,5.1025,7,Itaipú Tati Yupi
+2024-09-16 23:00:00+00:00,4.098333333333334,7,Itaipú Tati Yupi
+2024-09-17 00:00:00+00:00,3.5666666666666664,7,Itaipú Tati Yupi
+2024-09-17 01:00:00+00:00,3.8850000000000002,7,Itaipú Tati Yupi
+2024-09-17 02:00:00+00:00,4.150833333333334,7,Itaipú Tati Yupi
+2024-09-17 03:00:00+00:00,4.036666666666666,7,Itaipú Tati Yupi
+2024-09-17 04:00:00+00:00,4.0441666666666665,7,Itaipú Tati Yupi
+2024-09-17 05:00:00+00:00,4.425,7,Itaipú Tati Yupi
+2024-09-17 06:00:00+00:00,3.375833333333333,7,Itaipú Tati Yupi
+2024-09-17 07:00:00+00:00,2.2866666666666666,7,Itaipú Tati Yupi
+2024-09-17 08:00:00+00:00,1.8708333333333333,7,Itaipú Tati Yupi
+2024-09-17 09:00:00+00:00,2.0241666666666664,7,Itaipú Tati Yupi
+2024-09-17 10:00:00+00:00,1.8783333333333332,7,Itaipú Tati Yupi
+2024-09-17 11:00:00+00:00,1.7991666666666666,7,Itaipú Tati Yupi
+2024-09-17 12:00:00+00:00,1.9349999999999998,7,Itaipú Tati Yupi
+2024-09-17 13:00:00+00:00,1.8158333333333332,7,Itaipú Tati Yupi
+2024-09-17 14:00:00+00:00,1.6808333333333334,7,Itaipú Tati Yupi
+2024-09-17 15:00:00+00:00,1.7091666666666667,7,Itaipú Tati Yupi
+2024-09-17 16:00:00+00:00,2.013333333333333,7,Itaipú Tati Yupi
+2024-09-17 17:00:00+00:00,1.9749999999999999,7,Itaipú Tati Yupi
+2024-09-17 18:00:00+00:00,1.9183333333333332,7,Itaipú Tati Yupi
+2024-09-17 19:00:00+00:00,1.6450000000000002,7,Itaipú Tati Yupi
+2024-09-17 20:00:00+00:00,1.3475,7,Itaipú Tati Yupi
+2024-09-17 21:00:00+00:00,1.8391666666666666,7,Itaipú Tati Yupi
+2024-09-17 22:00:00+00:00,1.29,7,Itaipú Tati Yupi
+2024-09-17 23:00:00+00:00,1.345,7,Itaipú Tati Yupi
+2024-09-18 00:00:00+00:00,1.33,7,Itaipú Tati Yupi
+2024-09-18 01:00:00+00:00,1.5025000000000002,7,Itaipú Tati Yupi
+2024-09-18 02:00:00+00:00,1.86,7,Itaipú Tati Yupi
+2024-09-18 03:00:00+00:00,1.9783333333333333,7,Itaipú Tati Yupi
+2024-09-18 04:00:00+00:00,2.0933333333333333,7,Itaipú Tati Yupi
+2024-09-18 05:00:00+00:00,2.0166666666666666,7,Itaipú Tati Yupi
+2024-09-18 06:00:00+00:00,2.0425,7,Itaipú Tati Yupi
+2024-09-18 07:00:00+00:00,1.9475,7,Itaipú Tati Yupi
+2024-09-18 08:00:00+00:00,2.0116666666666667,7,Itaipú Tati Yupi
+2024-09-18 09:00:00+00:00,2.0124999999999997,7,Itaipú Tati Yupi
+2024-09-18 10:00:00+00:00,1.7774999999999999,7,Itaipú Tati Yupi
+2024-09-18 11:00:00+00:00,1.7941666666666667,7,Itaipú Tati Yupi
+2024-09-18 12:00:00+00:00,1.79,7,Itaipú Tati Yupi
+2024-09-18 13:00:00+00:00,1.7741666666666667,7,Itaipú Tati Yupi
+2024-09-18 14:00:00+00:00,1.8416666666666668,7,Itaipú Tati Yupi
+2024-09-18 15:00:00+00:00,1.8941666666666668,7,Itaipú Tati Yupi
+2024-09-18 16:00:00+00:00,2.025,7,Itaipú Tati Yupi
+2024-09-18 17:00:00+00:00,2.5658333333333334,7,Itaipú Tati Yupi
+2024-09-18 18:00:00+00:00,3.111666666666667,7,Itaipú Tati Yupi
+2024-09-18 19:00:00+00:00,3.6208333333333336,7,Itaipú Tati Yupi
+2024-09-18 20:00:00+00:00,4.1883333333333335,7,Itaipú Tati Yupi
+2024-09-18 21:00:00+00:00,4.838333333333334,7,Itaipú Tati Yupi
+2024-09-18 22:00:00+00:00,5.850833333333334,7,Itaipú Tati Yupi
+2024-09-18 23:00:00+00:00,5.444166666666667,7,Itaipú Tati Yupi
+2024-09-19 00:00:00+00:00,5.335,7,Itaipú Tati Yupi
+2024-09-19 01:00:00+00:00,6.844166666666666,7,Itaipú Tati Yupi
+2024-09-19 02:00:00+00:00,5.871666666666666,7,Itaipú Tati Yupi
+2024-09-19 03:00:00+00:00,6.075,7,Itaipú Tati Yupi
+2024-09-19 04:00:00+00:00,8.9825,7,Itaipú Tati Yupi
+2024-09-19 05:00:00+00:00,5.427499999999999,7,Itaipú Tati Yupi
+2024-09-19 06:00:00+00:00,6.148333333333333,7,Itaipú Tati Yupi
+2024-09-19 07:00:00+00:00,7.1875,7,Itaipú Tati Yupi
+2024-09-19 08:00:00+00:00,8.285833333333334,7,Itaipú Tati Yupi
+2024-09-19 09:00:00+00:00,8.4075,7,Itaipú Tati Yupi
+2024-09-19 10:00:00+00:00,7.785,7,Itaipú Tati Yupi
+2024-09-19 11:00:00+00:00,7.460833333333333,7,Itaipú Tati Yupi
+2024-09-19 12:00:00+00:00,7.6675,7,Itaipú Tati Yupi
+2024-09-19 13:00:00+00:00,7.716666666666666,7,Itaipú Tati Yupi
+2024-09-19 14:00:00+00:00,7.7250000000000005,7,Itaipú Tati Yupi
+2024-09-19 15:00:00+00:00,9.130833333333333,7,Itaipú Tati Yupi
+2024-09-19 16:00:00+00:00,10.125,7,Itaipú Tati Yupi
+2024-09-19 17:00:00+00:00,11.815,7,Itaipú Tati Yupi
+2024-09-19 18:00:00+00:00,13.445833333333333,7,Itaipú Tati Yupi
+2024-09-19 19:00:00+00:00,15.674166666666666,7,Itaipú Tati Yupi
+2024-09-19 20:00:00+00:00,16.390833333333333,7,Itaipú Tati Yupi
+2024-09-19 21:00:00+00:00,16.760833333333334,7,Itaipú Tati Yupi
+2024-09-19 22:00:00+00:00,16.8425,7,Itaipú Tati Yupi
+2024-09-19 23:00:00+00:00,18.756666666666664,7,Itaipú Tati Yupi
+2024-09-20 00:00:00+00:00,20.048333333333336,7,Itaipú Tati Yupi
+2024-09-20 01:00:00+00:00,19.540833333333335,7,Itaipú Tati Yupi
+2024-09-20 02:00:00+00:00,17.486666666666668,7,Itaipú Tati Yupi
+2024-09-20 03:00:00+00:00,16.604166666666668,7,Itaipú Tati Yupi
+2024-09-20 04:00:00+00:00,17.163333333333334,7,Itaipú Tati Yupi
+2024-09-20 05:00:00+00:00,17.520833333333332,7,Itaipú Tati Yupi
+2024-09-20 06:00:00+00:00,15.161666666666667,7,Itaipú Tati Yupi
+2024-09-20 07:00:00+00:00,13.469166666666666,7,Itaipú Tati Yupi
+2024-09-20 08:00:00+00:00,12.811666666666667,7,Itaipú Tati Yupi
+2024-09-20 09:00:00+00:00,11.24,7,Itaipú Tati Yupi
+2024-09-20 10:00:00+00:00,10.543333333333333,7,Itaipú Tati Yupi
+2024-09-20 11:00:00+00:00,10.0275,7,Itaipú Tati Yupi
+2024-09-20 12:00:00+00:00,9.769166666666667,7,Itaipú Tati Yupi
+2024-09-20 13:00:00+00:00,9.83,7,Itaipú Tati Yupi
+2024-09-20 14:00:00+00:00,11.041666666666666,7,Itaipú Tati Yupi
+2024-09-20 15:00:00+00:00,12.9825,7,Itaipú Tati Yupi
+2024-09-20 16:00:00+00:00,18.29,7,Itaipú Tati Yupi
+2024-09-20 17:00:00+00:00,3.1775,7,Itaipú Tati Yupi
+2024-09-20 18:00:00+00:00,1.5941666666666665,7,Itaipú Tati Yupi
+2024-09-20 19:00:00+00:00,1.82,7,Itaipú Tati Yupi
+2024-09-20 20:00:00+00:00,2.015,7,Itaipú Tati Yupi
+2024-09-20 21:00:00+00:00,1.6016666666666666,7,Itaipú Tati Yupi
+2024-09-20 22:00:00+00:00,1.4725,7,Itaipú Tati Yupi
+2024-09-20 23:00:00+00:00,1.7425,7,Itaipú Tati Yupi
+2024-09-21 00:00:00+00:00,2.018333333333333,7,Itaipú Tati Yupi
+2024-09-21 01:00:00+00:00,2.5091666666666668,7,Itaipú Tati Yupi
+2024-09-21 02:00:00+00:00,2.9058333333333333,7,Itaipú Tati Yupi
+2024-09-21 03:00:00+00:00,3.4116666666666666,7,Itaipú Tati Yupi
+2024-09-21 04:00:00+00:00,3.5325,7,Itaipú Tati Yupi
+2024-09-21 05:00:00+00:00,4.089166666666666,7,Itaipú Tati Yupi
+2024-09-21 06:00:00+00:00,6.383333333333333,7,Itaipú Tati Yupi
+2024-09-21 07:00:00+00:00,6.421666666666667,7,Itaipú Tati Yupi
+2024-09-21 08:00:00+00:00,5.428333333333334,7,Itaipú Tati Yupi
+2024-09-21 09:00:00+00:00,5.1025,7,Itaipú Tati Yupi
+2024-09-21 10:00:00+00:00,4.400833333333334,7,Itaipú Tati Yupi
+2024-09-21 11:00:00+00:00,4.1241666666666665,7,Itaipú Tati Yupi
+2024-09-21 12:00:00+00:00,4.12,7,Itaipú Tati Yupi
+2024-09-21 13:00:00+00:00,4.61,7,Itaipú Tati Yupi
+2024-09-21 14:00:00+00:00,5.2025,7,Itaipú Tati Yupi
+2024-09-21 15:00:00+00:00,5.7,7,Itaipú Tati Yupi
+2024-09-21 16:00:00+00:00,6.136666666666667,7,Itaipú Tati Yupi
+2024-09-21 17:00:00+00:00,6.918333333333333,7,Itaipú Tati Yupi
+2024-09-21 18:00:00+00:00,7.2425,7,Itaipú Tati Yupi
+2024-09-21 19:00:00+00:00,7.78,7,Itaipú Tati Yupi
+2024-09-21 20:00:00+00:00,7.9558333333333335,7,Itaipú Tati Yupi
+2024-09-21 21:00:00+00:00,8.275,7,Itaipú Tati Yupi
+2024-09-21 22:00:00+00:00,8.535833333333334,7,Itaipú Tati Yupi
+2024-09-21 23:00:00+00:00,8.839166666666667,7,Itaipú Tati Yupi
+2024-09-22 00:00:00+00:00,9.074166666666667,7,Itaipú Tati Yupi
+2024-09-22 01:00:00+00:00,8.501666666666667,7,Itaipú Tati Yupi
+2024-09-22 02:00:00+00:00,7.826666666666667,7,Itaipú Tati Yupi
+2024-09-22 03:00:00+00:00,8.835833333333333,7,Itaipú Tati Yupi
+2024-09-22 04:00:00+00:00,8.72,7,Itaipú Tati Yupi
+2024-09-22 05:00:00+00:00,8.703333333333333,7,Itaipú Tati Yupi
+2024-09-22 06:00:00+00:00,8.468,7,Itaipú Tati Yupi

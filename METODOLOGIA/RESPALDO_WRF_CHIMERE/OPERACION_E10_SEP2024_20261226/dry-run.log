@@ -1,0 +1,717 @@
+2026/12/26 16:30:36 NOTICE: 09_chimere_config/chimere.par.paraguay_fnl_cams_gfas_E10_2020: Skipped copy as --dry-run is set (size 9.067Ki)
+2026/12/26 16:30:36 NOTICE: wrf_chimere_pm25_paraguay_20261125/wrf_chimere_pm25_paraguay.zip: Skipped copy as --dry-run is set (size 5.199Mi)
+2026/12/26 16:30:36 NOTICE: insumos_colaboracion_hibrida_ml_20261125/INFORME_TECNICO_INSUMOS_COLABORACION_HIBRIDA_ML.md: Skipped copy as --dry-run is set (size 17.749Ki)
+2026/12/26 16:30:36 NOTICE: 10_scripts/chimere/run_chimere_E10_2020.sh: Skipped copy as --dry-run is set (size 1.486Ki)
+2026/12/26 16:30:36 NOTICE: 10_scripts/chimere/handoff_E08_to_E10.sh: Skipped copy as --dry-run is set (size 438)
+2026/12/26 16:30:36 NOTICE: insumos_colaboracion_hibrida_ml_20261125/scripts/build_tables_and_figures.py: Skipped copy as --dry-run is set (size 38.338Ki)
+2026/12/26 16:30:36 NOTICE: insumos_colaboracion_hibrida_ml_20261125/scripts/extract_parquet_data.py: Skipped copy as --dry-run is set (size 7.598Ki)
+2026/12/26 16:30:36 NOTICE: insumos_colaboracion_hibrida_ml_20261125/figures/fig02_muestra_E10_series_horarias_pm25.pdf: Skipped copy as --dry-run is set (size 47.188Ki)
+2026/12/26 16:30:36 NOTICE: insumos_colaboracion_hibrida_ml_20261125/tables/02_observaciones_lme_fiuna_estaciones.csv: Skipped copy as --dry-run is set (size 7.810Ki)
+2026/12/26 16:30:36 NOTICE: 00_docs/notebooks/lab_ungrib_2020030200/namelist.wps: Skipped copy as --dry-run is set (size 193)
+2026/12/26 16:30:36 NOTICE: insumos_colaboracion_hibrida_ml_20261125/tables/03_muestra_episodio_E10_pm25_horario_por_estacion.csv: Skipped copy as --dry-run is set (size 2.181Mi)
+2026/12/26 16:30:36 NOTICE: insumos_colaboracion_hibrida_ml_20261125/tables/03_muestra_episodio_E10_resumen_estaciones.csv: Skipped copy as --dry-run is set (size 1.694Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030200_24h.log: Skipped copy as --dry-run is set (size 25.928Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030101_24h.log: Skipped copy as --dry-run is set (size 1.270Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030300_24h.log: Skipped copy as --dry-run is set (size 26.202Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030500_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030600_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030400_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030700_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030800_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020030900_24h.log: Skipped copy as --dry-run is set (size 26.202Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031000_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031100_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031200_24h.log: Skipped copy as --dry-run is set (size 26.202Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031300_24h.log: Skipped copy as --dry-run is set (size 26.203Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031400_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031600_24h.log: Skipped copy as --dry-run is set (size 26.239Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031500_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031800_24h.log: Skipped copy as --dry-run is set (size 26.204Ki)
+2026/12/26 16:30:36 NOTICE: 02_logs/chimere/E10_2020/chimere_E10_2020031700_24h.log: Skipped copy as --dry-run is set (size 26.203Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/chimere.par.paraguay_fnl_cams_gfas_E10_2020_1.sh: Skipped copy as --dry-run is set (size 2.883Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/WPS/namelist.wps: Skipped copy as --dry-run is set (size 1.083Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030200_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030300_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030400_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030500_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030600_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030700_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030800_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020030900_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031100_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031200_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031000_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031300_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031400_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031500_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031600_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031700_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030101_24_paraguay_fnl_cams_gfas_PARAGUAY.list.old: Skipped copy as --dry-run is set (size 0)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/BOUN_CONCS.2020031800_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 423)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030200_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 418)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030300_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030400_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030500_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030600_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030700_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030800_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020030900_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031000_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031100_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031200_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031400_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031500_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031300_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031600_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031700_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/IBC/INI_CONCS.2020031800_24_paraguay_fnl_cams_gfas_PARAGUAY.list: Skipped copy as --dry-run is set (size 116)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/ACTIVE_SPECIES: Skipped copy as --dry-run is set (size 2.758Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/AEROSOL: Skipped copy as --dry-run is set (size 1018)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/FAMILIES: Skipped copy as --dry-run is set (size 4.666Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/context_chimere.xml: Skipped copy as --dry-run is set (size 4.573Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/field_def_chimere.xml: Skipped copy as --dry-run is set (size 138.051Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/field_def_tracer.xml: Skipped copy as --dry-run is set (size 812)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/file_def_chimere.xml: Skipped copy as --dry-run is set (size 16.523Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/file_def_examples.xml: Skipped copy as --dry-run is set (size 5.737Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/file_def_reduit.xml: Skipped copy as --dry-run is set (size 11.149Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/iodef.xml: Skipped copy as --dry-run is set (size 1.372Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/param_def_chimere.xml: Skipped copy as --dry-run is set (size 21.210Ki)
+2026/12/26 16:30:36 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30/param_def_tracer.xml: Skipped copy as --dry-run is set (size 492)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/config/namelist.input: Skipped copy as --dry-run is set (size 1.822Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0000: Skipped copy as --dry-run is set (size 2.786Mi)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0001: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0003: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0002: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0004: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0005: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0007: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0006: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0008: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0009: Skipped copy as --dry-run is set (size 7.857Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0010: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0011: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0012: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0013: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0014: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0015: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0016: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0017: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0018: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.error.0019: Skipped copy as --dry-run is set (size 7.858Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0000: Skipped copy as --dry-run is set (size 2.784Mi)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0001: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0002: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0003: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0004: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0005: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0006: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0007: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0008: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0009: Skipped copy as --dry-run is set (size 5.646Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0010: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0011: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0012: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0013: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0014: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0015: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0016: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0017: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0018: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run/rsl.out.0019: Skipped copy as --dry-run is set (size 5.647Ki)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/run: Skipped set directory modification time as --dry-run is set (size 0)
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319/config: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020/E10_20200302_20200319: Skipped set directory modification time as --dry-run is set (size 0)
+2026/12/26 16:30:37 NOTICE: 00_docs/notebooks/lab_ungrib_2020030200: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 02_logs/chimere/E10_2020: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: insumos_colaboracion_hibrida_ml_20261125/figures: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 02_logs/chimere: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 10_scripts/chimere: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: insumos_colaboracion_hibrida_ml_20261125/scripts: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: insumos_colaboracion_hibrida_ml_20261125/tables: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 00_docs/notebooks: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/WPS: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/IBC: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260909_22-54: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_18-48: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_00-48: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_06-52: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_13-03: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260910_13-22: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_03-13: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_10-01: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_16-46: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260911_20-07: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260912_22-51: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_04-29: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_23-47: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_10-01: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260913_17-06: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_14-30: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 06_wrf/WRF_EPISODIC_2019_2020: Skipped set directory modification time as --dry-run is set (size 0)
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020/tmp-paraguay_fnl_cams_gfas_f_20260914_07-54: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 08_chimere_runs_2019_2020: Skipped set directory modification time as --dry-run is set (size 0)
+2026/12/26 16:30:37 NOTICE: 02_logs: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 09_chimere_config: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 00_docs: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 06_wrf: Skipped set directory modification time as --dry-run is set (size 0)
+2026/12/26 16:30:37 NOTICE: 10_scripts: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: insumos_colaboracion_hibrida_ml_20261125: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: wrf_chimere_pm25_paraguay_20261125: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:37 NOTICE: 
+Transferred:   	   17.237 MiB / 17.237 MiB, 100%, 0 B/s, ETA -
+Checks:                 0 / 0, -, Listed 576
+Transferred:          312 / 312, 100%
+Elapsed time:         1.7s
+
+2026/12/26 16:30:39 NOTICE: 09_chimere_config/chimere.par.paraguay_fnl_cams_gfas.safe_wrf_2024092419: Skipped copy as --dry-run is set (size 9.048Ki)
+2026/12/26 16:30:39 NOTICE: 09_chimere_config/chimere.par.paraguay_fnl_cams_gfas: Skipped copy as --dry-run is set (size 9.023Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/emifireCAMS_PARAGUAY_20240916.log: Skipped copy as --dry-run is set (size 3.366Ki)
+2026/12/26 16:30:39 NOTICE: 05_work/climategraph/mades_202409_hourly_mean_utc_stations_1_7.csv: Skipped copy as --dry-run is set (size 218.531Ki)
+2026/12/26 16:30:39 NOTICE: 05_work/climategraph/mades_chimere_202409.yaml: Skipped copy as --dry-run is set (size 1.617Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/emifireCAMS_PARAGUAY_20240917_20241001.log: Skipped copy as --dry-run is set (size 10.990Ki)
+2026/12/26 16:30:39 NOTICE: 05_work/climategraph/mades_stations_1_7.csv: Skipped copy as --dry-run is set (size 508)
+2026/12/26 16:30:39 NOTICE: insumos_colaboracion_hibrida_ml_20261125/tables/05_material_complementario_cde_her_y_wrf_202409.csv: Skipped copy as --dry-run is set (size 4.028Ki)
+2026/12/26 16:30:39 NOTICE: insumos_colaboracion_hibrida_ml_20261125/tables/04_metodologia_mades_chimere_202409_estaciones.csv: Skipped copy as --dry-run is set (size 3.584Ki)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/launch_restart_2024090200_when_ready.sh: Skipped copy as --dry-run is set (size 1.233Ki)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/run_chain_after_2024090320_recovery.sh: Skipped copy as --dry-run is set (size 4.120Ki)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/run_restart_chain_from_2024090300.sh: Skipped copy as --dry-run is set (size 3.751Ki)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/run_rolling_restart_from_2024090400.sh: Skipped copy as --dry-run is set (size 4.817Ki)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/run_rolling_restart_from_2024090500.sh: Skipped copy as --dry-run is set (size 4.817Ki)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/run_rolling_restart_from_2024090500_safe.sh: Skipped copy as --dry-run is set (size 5.211Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/metgrid_fnl_full_20240830_20240916.log: Skipped copy as --dry-run is set (size 2.920Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/real_fnl_full.log: Skipped copy as --dry-run is set (size 903)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/real_fnl_full_no_oasis.log: Skipped copy as --dry-run is set (size 909)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/real_fnl_full_no_oasis_dx9000_e220_s200.log: Skipped copy as --dry-run is set (size 324)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/ungrib_fnl_full_20240830_20240916.log: Skipped copy as --dry-run is set (size 1.688Mi)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/wps_fnl_ext_2024091618_2024100118.nohup.log: Skipped copy as --dry-run is set (size 1.433Mi)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/wrf_fnl_test_20240830_20240831.log: Skipped copy as --dry-run is set (size 1.079Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/wps/wrf_fnl_test_20240830_20240831_dt45.log: Skipped copy as --dry-run is set (size 520)
+2026/12/26 16:30:39 NOTICE: 02_logs/wrf/real_fnl_restart_ext_2024091618_2024100118.nohup.log: Skipped copy as --dry-run is set (size 684)
+2026/12/26 16:30:39 NOTICE: 02_logs/wrf/real_fnl_restart_ext_2024091618_2024100118_mpi20.nohup.log: Skipped copy as --dry-run is set (size 1.989Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/wrf/wrf_fnl_full_dt50_np20_nx5ny4.log: Skipped copy as --dry-run is set (size 1.082Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/wrf/wrf_fnl_full_dt50_np16.log: Skipped copy as --dry-run is set (size 1.656Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/wrf/wrf_fnl_restart_ext_2024091618_2024100118_mpi20.nohup.log: Skipped copy as --dry-run is set (size 1.995Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/INVENTARIO.csv: Skipped copy as --dry-run is set (size 38.217Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/README.md: Skipped copy as --dry-run is set (size 6.855Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/SHA256SUMS: Skipped copy as --dry-run is set (size 11.998Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/VERIFICACIONES.json: Skipped copy as --dry-run is set (size 5.596Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_1h_2024090100.log: Skipped copy as --dry-run is set (size 22.558Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090100_24h_hourly.log: Skipped copy as --dry-run is set (size 17.264Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090200_24h_hourly_restart.log: Skipped copy as --dry-run is set (size 18.310Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090320_4h_recovery.log: Skipped copy as --dry-run is set (size 16.705Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090320_4h_recovery_probe.log: Skipped copy as --dry-run is set (size 1.271Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090400_24h_rolling_restart.log: Skipped copy as --dry-run is set (size 16.386Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090404_20h_rolling_restart.log: Skipped copy as --dry-run is set (size 18.300Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090500_24h_manual_restart.log: Skipped copy as --dry-run is set (size 21.557Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090500_24h_rolling_restart.log: Skipped copy as --dry-run is set (size 22.625Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090500_24h_safe_rolling_restart.log: Skipped copy as --dry-run is set (size 22.625Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090502_22h_manual_restart.log: Skipped copy as --dry-run is set (size 24.407Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090600_24h_nsconcs6.log: Skipped copy as --dry-run is set (size 22.817Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090612_12h_nsconcs6_restart.log: Skipped copy as --dry-run is set (size 23.148Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090700_24h_nsconcs6_restart.log: Skipped copy as --dry-run is set (size 24.530Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090800_24h_nsconcs6_supervisor_20260608_065733.log: Skipped copy as --dry-run is set (size 24.490Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024090900_24h_nsconcs6_supervisor_20260608_123117.log: Skipped copy as --dry-run is set (size 24.491Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091000_24h_nsconcs6_supervisor_20260608_201614.log: Skipped copy as --dry-run is set (size 24.492Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091100_24h_nsconcs6_supervisor_20260609_061510.log: Skipped copy as --dry-run is set (size 24.492Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091200_24h_nsconcs6_supervisor_20260609_162024.log: Skipped copy as --dry-run is set (size 24.492Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091300_24h_nsconcs6_supervisor_20260610_022318.log: Skipped copy as --dry-run is set (size 24.488Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091400_24h_nsconcs6_supervisor_20260610_095807.log: Skipped copy as --dry-run is set (size 24.490Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091500_24h_nsconcs6_supervisor_20260610_155336.log: Skipped copy as --dry-run is set (size 7.586Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091500_24h_nsconcs6_supervisor_20260610_155847.log: Skipped copy as --dry-run is set (size 7.586Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091500_24h_nsconcs6_supervisor_20260610_160358.log: Skipped copy as --dry-run is set (size 7.586Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091600_19h_nsconcs6_supervisor_20260610_225601.log: Skipped copy as --dry-run is set (size 1.343Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091500_24h_nsconcs6_supervisor_20260610_164852.log: Skipped copy as --dry-run is set (size 24.527Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091600_24h_nsconcs6_supervisor_20260611_135740.log: Skipped copy as --dry-run is set (size 8.179Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091600_24h_nsconcs6_supervisor_20260611_140431.log: Skipped copy as --dry-run is set (size 8.179Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091600_24h_nsconcs6_supervisor_20260611_140851.log: Skipped copy as --dry-run is set (size 24.716Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091700_24h_nsconcs6_supervisor_20260611_211833.log: Skipped copy as --dry-run is set (size 24.642Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091900_24h_nsconcs6_supervisor_20260612_110839.log: Skipped copy as --dry-run is set (size 22.060Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091906_18h_ch24_xios4_20260612_132613.log: Skipped copy as --dry-run is set (size 1.355Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091906_18h_ch24_xios4_20260612_132815.log: Skipped copy as --dry-run is set (size 25.235Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024091800_24h_nsconcs6_supervisor_20260612_042149.log: Skipped copy as --dry-run is set (size 24.566Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092000_24h_nsconcs6_supervisor_20260612_185246.log: Skipped copy as --dry-run is set (size 25.424Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092000_24h_nsconcs6_supervisor_20260612_190021.log: Skipped copy as --dry-run is set (size 25.894Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092100_24h_nsconcs6_supervisor_20260613_002417.log: Skipped copy as --dry-run is set (size 25.970Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092300_24h_nsconcs6_supervisor_20260613_150844.log: Skipped copy as --dry-run is set (size 25.970Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092200_24h_nsconcs6_supervisor_20260613_075034.log: Skipped copy as --dry-run is set (size 26.045Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092400_24h_nsconcs6_supervisor_20260613_222940.log: Skipped copy as --dry-run is set (size 25.821Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092500_24h_nsconcs6_supervisor_20260614_060837.log: Skipped copy as --dry-run is set (size 25.478Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092518_24h_nsconcs6_supervisor_20260614_113612.log: Skipped copy as --dry-run is set (size 1.271Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092518_24h_nsconcs6_supervisor_20260614_114125.log: Skipped copy as --dry-run is set (size 1.271Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092518_6h_ch24_xios4_20260614_115651.log: Skipped copy as --dry-run is set (size 23.892Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092518_24h_nsconcs6_supervisor_20260614_114638.log: Skipped copy as --dry-run is set (size 1.271Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092600_24h_nsconcs6_supervisor_20260614_133308.log: Skipped copy as --dry-run is set (size 22.831Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092600_24h_nsconcs6_supervisor_20260614_135206.log: Skipped copy as --dry-run is set (size 25.932Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092700_18h_ch24_xios4_20260614_191713.log: Skipped copy as --dry-run is set (size 25.066Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_metrics_202409.csv: Skipped copy as --dry-run is set (size 1.171Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092700_24h_nsconcs6_supervisor_20260614_184230.log: Skipped copy as --dry-run is set (size 8.220Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_network_mean_202409.csv: Skipped copy as --dry-run is set (size 67.806Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092700_24h_nsconcs6_supervisor_20260614_183544.log: Skipped copy as --dry-run is set (size 8.220Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092700_24h_nsconcs6_supervisor_20260614_184923.log: Skipped copy as --dry-run is set (size 8.220Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_station_02_202409.csv: Skipped copy as --dry-run is set (size 30.812Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092718_6h_ch24_xios4_20260614_223514.log: Skipped copy as --dry-run is set (size 23.707Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_station_03_202409.csv: Skipped copy as --dry-run is set (size 51.978Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092800_24h_nsconcs6_supervisor_20260614_234437.log: Skipped copy as --dry-run is set (size 25.970Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024092900_24h_nsconcs6_supervisor_20260615_033224.log: Skipped copy as --dry-run is set (size 25.968Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_station_04_202409.csv: Skipped copy as --dry-run is set (size 66.698Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_station_05_202409.csv: Skipped copy as --dry-run is set (size 63.210Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_station_06_202409.csv: Skipped copy as --dry-run is set (size 63.777Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024093000_23h_ch24_xios4_20260615_114028.log: Skipped copy as --dry-run is set (size 25.649Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024093000_24h_nsconcs6_supervisor_20260615_073333.log: Skipped copy as --dry-run is set (size 7.072Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/mades_wrf_wind_station_07_202409.csv: Skipped copy as --dry-run is set (size 69.313Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024093000_24h_nsconcs6_supervisor_20260615_073848.log: Skipped copy as --dry-run is set (size 7.072Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024093000_24h_nsconcs6_supervisor_20260615_074402.log: Skipped copy as --dry-run is set (size 7.072Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_2024093021_2h_ch24_xios4_20260615_200049.log: Skipped copy as --dry-run is set (size 23.122Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_336h_2024090100.log: Skipped copy as --dry-run is set (size 15.500Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/chimere_paraguay_360h_2024090100.log: Skipped copy as --dry-run is set (size 7.276Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/run_chimere_chain_resume_until_2024091600.master.log: Skipped copy as --dry-run is set (size 1.579Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/meteostat_asu_wrf_202409.csv: Skipped copy as --dry-run is set (size 152.836Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology/meteostat_asu_wrf_metrics_202409.csv: Skipped copy as --dry-run is set (size 464)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/validation/plot_mades_chimere_timeseries.py: Skipped copy as --dry-run is set (size 14.994Ki)
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/validation/validate_wind_mades_wrf.py: Skipped copy as --dry-run is set (size 27.790Ki)
+2026/12/26 16:30:39 NOTICE: 05_domain/WPS_FNL_FULL/namelist.wps.before_restart_ext_20260610_230834: Skipped copy as --dry-run is set (size 709)
+2026/12/26 16:30:39 NOTICE: 05_domain/WPS_FNL_FULL/namelist.wps: Skipped copy as --dry-run is set (size 709)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/attempt_full_output_slow/chimere_paraguay_336h_2024090100.log: Skipped copy as --dry-run is set (size 15.500Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/05_work/climategraph/mades_202409_hourly_mean_utc_stations_1_7.csv: Skipped copy as --dry-run is set (size 218.531Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/05_work/climategraph/mades_chimere_202409.yaml: Skipped copy as --dry-run is set (size 1.617Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/05_work/climategraph/mades_stations.csv: Skipped copy as --dry-run is set (size 342)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/05_work/climategraph/mades_stations_1_7.csv: Skipped copy as --dry-run is set (size 508)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/launchers/launch_restart_2024090200_when_ready.log: Skipped copy as --dry-run is set (size 20.123Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/launchers/run_chain_after_2024090320_recovery.log: Skipped copy as --dry-run is set (size 18.452Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/launchers/run_rolling_restart_from_2024090400.log: Skipped copy as --dry-run is set (size 59.206Ki)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/launchers/run_rolling_restart_from_2024090500.log: Skipped copy as --dry-run is set (size 520)
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/launchers/run_rolling_restart_from_2024090500_safe.log: Skipped copy as --dry-run is set (size 23.353Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/paper/main.tex: Skipped copy as --dry-run is set (size 23.030Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades/measurements/mades_pm25_costanera_villaelisa_20240901_20240916.csv: Skipped copy as --dry-run is set (size 460.391Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades/measurements/mades_pm25_costanera_villaelisa_20240901_20240916_daily.csv: Skipped copy as --dry-run is set (size 1.361Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades/measurements/mades_pm25_costanera_villaelisa_20240901_20240916_daily_filtered.csv: Skipped copy as --dry-run is set (size 1.249Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades/measurements/mades_pm25_costanera_villaelisa_20240901_20240916_filtered.csv: Skipped copy as --dry-run is set (size 452.540Ki)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades/measurements/mades_pm25_local_parquet_20240901_20240916.csv: Skipped copy as --dry-run is set (size 2.681Mi)
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades/measurements/mades_pm25_local_parquet_20240901_20240916_daily.csv: Skipped copy as --dry-run is set (size 7.052Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/scripts/04_plot_pm25_region_mean_argencon.py: Skipped copy as --dry-run is set (size 4.842Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/scripts/plot_style_argencon.py: Skipped copy as --dry-run is set (size 1.764Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/scripts/08_plot_pm25_regional_timeseries_combined.py: Skipped copy as --dry-run is set (size 2.179Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/scripts/pm25_regional_series_common.py: Skipped copy as --dry-run is set (size 4.777Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/10_scripts/chimere/validation/plot_mades_chimere_timeseries.py: Skipped copy as --dry-run is set (size 14.994Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/10_scripts/chimere/validation/validate_meteostat_asu_wrf.py: Skipped copy as --dry-run is set (size 22.212Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/10_scripts/chimere/validation/validate_wind_mades_wrf.py: Skipped copy as --dry-run is set (size 27.790Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/tables/fig06_pm25_asuncion_central_mean_20240901_20240916_metrics.csv: Skipped copy as --dry-run is set (size 424)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/tables/fig06_pm25_asuncion_central_mean_20240901_20240916_timeseries.csv: Skipped copy as --dry-run is set (size 15.992Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/tables/fig06_pm25_itaipu_mean_20240901_20240916_metrics.csv: Skipped copy as --dry-run is set (size 419)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/tables/fig06_pm25_itaipu_mean_20240901_20240916_timeseries.csv: Skipped copy as --dry-run is set (size 16.457Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/tables/table01_pm25_regional_metrics_20240901_20240916.csv: Skipped copy as --dry-run is set (size 152)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/tables/table03_wrf_meteorology_metrics_202409.csv: Skipped copy as --dry-run is set (size 277)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/figures/05_insitu/fig06_pm25_asuncion_central_mean_20240901_20240916_metadata.txt: Skipped copy as --dry-run is set (size 736)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/figures/05_insitu/fig06_pm25_itaipu_mean_20240901_20240916_metadata.txt: Skipped copy as --dry-run is set (size 722)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/figures/05_insitu/fig07_pm25_regional_timeseries_combined.pdf: Skipped copy as --dry-run is set (size 30.562Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/figures/05_insitu/fig07_pm25_regional_timeseries_combined.png: Skipped copy as --dry-run is set (size 134.207Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/insitu/mades/README_MADES_PM25_202409.txt: Skipped copy as --dry-run is set (size 1.271Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/insitu/mades/mades_stations_inventory.csv: Skipped copy as --dry-run is set (size 703)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_metrics_202409.csv: Skipped copy as --dry-run is set (size 1.171Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25/mades_chimere_pm25_station_01_202409.csv: Skipped copy as --dry-run is set (size 9.547Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25/mades_chimere_pm25_station_02_202409.csv: Skipped copy as --dry-run is set (size 15.104Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25/mades_chimere_pm25_station_03_202409.csv: Skipped copy as --dry-run is set (size 24.475Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25/mades_chimere_pm25_station_04_202409.csv: Skipped copy as --dry-run is set (size 25.184Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25/mades_chimere_pm25_station_05_202409.csv: Skipped copy as --dry-run is set (size 26.539Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25/mades_chimere_pm25_station_06_202409.csv: Skipped copy as --dry-run is set (size 28.796Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25/mades_chimere_pm25_station_07_202409.csv: Skipped copy as --dry-run is set (size 27.635Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_network_mean_202409.csv: Skipped copy as --dry-run is set (size 67.806Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_station_02_202409.csv: Skipped copy as --dry-run is set (size 30.812Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_station_03_202409.csv: Skipped copy as --dry-run is set (size 51.978Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_station_04_202409.csv: Skipped copy as --dry-run is set (size 66.698Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_station_05_202409.csv: Skipped copy as --dry-run is set (size 63.210Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_station_06_202409.csv: Skipped copy as --dry-run is set (size 63.777Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/mades_wrf_wind_station_07_202409.csv: Skipped copy as --dry-run is set (size 69.313Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/meteostat_asu_wrf_202409.csv: Skipped copy as --dry-run is set (size 152.836Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/pressure/pressure_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 577)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/pressure/pressure_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 190.488Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology/meteostat_asu_wrf_metrics_202409.csv: Skipped copy as --dry-run is set (size 464)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/relative_humidity/relative_humidity_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 622)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/temperature/temperature_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 592)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/temperature/temperature_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 197.509Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/relative_humidity/relative_humidity_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 224.545Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/pressure/pressure_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 577)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/pressure/pressure_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 189.972Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/pressure/pressure_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 577)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/pressure/pressure_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 51.291Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/relative_humidity/relative_humidity_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 622)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/relative_humidity/relative_humidity_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 224.627Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/pressure/pressure_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 577)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/pressure/pressure_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 577)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/temperature/temperature_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 592)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/temperature/temperature_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 197.575Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/pressure/pressure_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 188.598Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/pressure/pressure_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 188.559Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/pressure/pressure_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 577)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/pressure/pressure_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 188.587Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/relative_humidity/relative_humidity_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 622)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/relative_humidity/relative_humidity_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 224.587Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/relative_humidity/relative_humidity_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 622)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/relative_humidity/relative_humidity_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 59.638Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/relative_humidity/relative_humidity_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 622)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/relative_humidity/relative_humidity_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 224.595Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/relative_humidity/relative_humidity_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 622)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/relative_humidity/relative_humidity_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 224.595Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/temperature/temperature_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 592)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/temperature/temperature_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 52.488Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/temperature/temperature_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 592)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/temperature/temperature_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 592)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/temperature/temperature_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 197.571Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/temperature/temperature_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 197.622Ki)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/temperature/temperature_20240901_20240916_metadata.json: Skipped copy as --dry-run is set (size 592)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/temperature/temperature_20240901_20240916_raw.csv: Skipped copy as --dry-run is set (size 197.596Ki)
+2026/12/26 16:30:39 NOTICE: 06_wrf/WRF_FNL_FULL/namelist.input.before_restart_ext_20260610_230834: Skipped copy as --dry-run is set (size 3.464Ki)
+2026/12/26 16:30:39 NOTICE: 06_wrf/WRF_FNL_FULL/namelist.input: Skipped copy as --dry-run is set (size 3.462Ki)
+2026/12/26 16:30:39 NOTICE: 06_wrf/WRF_FNL_FULL/rsl.error.0000: Skipped copy as --dry-run is set (size 2.128Mi)
+2026/12/26 16:30:39 NOTICE: 06_wrf/WRF_FNL_FULL/rsl.out.0000: Skipped copy as --dry-run is set (size 2.126Mi)
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/relative_humidity: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/pressure: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2/temperature: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/relative_humidity: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/pressure: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4/temperature: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/pressure: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/pressure: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/temperature: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/temperature: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3/relative_humidity: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5/relative_humidity: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/pressure: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/relative_humidity: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7/temperature: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/pressure: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/relative_humidity: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6/temperature: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_5: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_3: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_4: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_6: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_7: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar/station_2: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades/api_multivar: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/insitu/mades: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu/mades: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry/pm25: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/insitu: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades/measurements: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation/insitu: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/meteorology: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/10_scripts/chimere/validation: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation/chemistry: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/figures/05_insitu: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw/validation: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed/validation: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/05_work/climategraph: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/figures: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu/mades: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/10_scripts/chimere: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/paper: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/scripts: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon/tables: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/03_data_raw: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/insitu: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation/meteorology: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere/validation: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/04_data_processed: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/05_work: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/10_scripts: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119/argencon: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/attempt_full_output_slow: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere/launchers: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 10_scripts/chimere: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 05_work/climategraph: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 04_data_processed/validation: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: insumos_colaboracion_hibrida_ml_20261125/tables: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 05_domain/WPS_FNL_FULL: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 02_logs/chimere: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 02_logs/wps: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon/export_debian_pm25_20240901_20240916_20261119: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 02_logs/wrf: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 06_wrf/WRF_FNL_FULL: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 05_work: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 04_data_processed: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 05_domain: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 06_wrf: Skipped set directory modification time as --dry-run is set (size 0)
+2026/12/26 16:30:39 NOTICE: 02_logs: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 09_chimere_config: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: argencon: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: insumos_colaboracion_hibrida_ml_20261125: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 10_scripts: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:39 NOTICE: 
+Transferred:   	   17.506 MiB / 17.506 MiB, 100%, 0 B/s, ETA -
+Checks:                 0 / 0, -, Listed 393
+Transferred:          201 / 201, 100%
+Elapsed time:         0.6s
+
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/MADES/CARACTERIZACION_2022_2026/AUDITORIA_TEMPORAL_API.md: Skipped copy as --dry-run is set (size 45.423Ki)
+2026/12/26 16:30:42 NOTICE: METODOLOGIA/CONSOLIDACION_4_5_3.md: Skipped copy as --dry-run is set (size 17.297Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/MADES/CARACTERIZACION_2022_2026/VERIFICACION_UTC_DECLARADO.md: Skipped copy as --dry-run is set (size 2.473Ki)
+2026/12/26 16:30:42 NOTICE: METODOLOGIA/PROPUESTA_4_5_4.md: Skipped copy as --dry-run is set (size 37.542Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/scripts/01_evaluar_wrf_meteorologia.py: Skipped copy as --dry-run is set (size 22.770Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/scripts/02_evaluar_chimere_E01_E10_y_202409.py: Skipped copy as --dry-run is set (size 25.268Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/scripts/05_regenerar_pm25_mades_202409.py: Skipped copy as --dry-run is set (size 3.645Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/scripts/03_generar_figuras_evaluacion.py: Skipped copy as --dry-run is set (size 18.576Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/tablas/02_wrf_meteo_202409_correcciones.tsv: Skipped copy as --dry-run is set (size 1.195Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/tablas/05_chimere_202409_mades_pm25.tsv: Skipped copy as --dry-run is set (size 1.658Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/tablas/08_pm25_cobertura_utc_202409.tsv: Skipped copy as --dry-run is set (size 613)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/figuras/fig07_pm25_regional_timeseries_combined.pdf: Skipped copy as --dry-run is set (size 32.388Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/mades_pm25_observado_horario_202409.csv: Skipped copy as --dry-run is set (size 175.293Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_Region_CDE_Hernandarias_5_7.parquet: Skipped copy as --dry-run is set (size 13.208Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_Region_Asuncion_Central_1_4.parquet: Skipped copy as --dry-run is set (size 13.236Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_asuncion_central_mean_20240901_20240916_timeseries.csv: Skipped copy as --dry-run is set (size 17.764Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_itaipu_mean_20240901_20240916_timeseries.csv: Skipped copy as --dry-run is set (size 18.205Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/viento_pares/mades_wrf_wind_station_02_202409.csv: Skipped copy as --dry-run is set (size 31.120Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/viento_pares/mades_wrf_wind_station_04_202409.csv: Skipped copy as --dry-run is set (size 68.457Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/viento_pares/mades_wrf_wind_station_03_202409.csv: Skipped copy as --dry-run is set (size 56.155Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/viento_pares/mades_wrf_wind_station_05_202409.csv: Skipped copy as --dry-run is set (size 64.602Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/viento_pares/mades_wrf_wind_station_07_202409.csv: Skipped copy as --dry-run is set (size 70.220Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/viento_pares/mades_wrf_wind_station_06_202409.csv: Skipped copy as --dry-run is set (size 65.212Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares/mades_chimere_pm25_station_01_202409.csv: Skipped copy as --dry-run is set (size 10.262Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares/mades_chimere_pm25_station_02_202409.csv: Skipped copy as --dry-run is set (size 16.313Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares/mades_chimere_pm25_station_03_202409.csv: Skipped copy as --dry-run is set (size 26.851Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares/mades_chimere_pm25_station_04_202409.csv: Skipped copy as --dry-run is set (size 27.709Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares/mades_chimere_pm25_station_05_202409.csv: Skipped copy as --dry-run is set (size 29.056Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares/mades_chimere_pm25_station_06_202409.csv: Skipped copy as --dry-run is set (size 31.405Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares/mades_chimere_pm25_station_07_202409.csv: Skipped copy as --dry-run is set (size 30.137Ki)
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/viento_pares: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409/pm25_pares: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos/202409: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/tablas: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/figuras: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/scripts: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE/productos: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/MADES/CARACTERIZACION_2022_2026: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/CHIMERE: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS/MADES: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: METODOLOGIA: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: CARACTERIZACION_DATOS: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:42 NOTICE: 
+Transferred:   	  974.036 KiB / 974.036 KiB, 100%, 0 B/s, ETA -
+Checks:                 0 / 0, -, Listed 72
+Transferred:           30 / 30, 100%
+Elapsed time:         0.2s
+
+2026/12/26 16:30:45 NOTICE: PArque guasu 2024 (2).xlsx: Skipped copy as --dry-run is set (size 337.613Ki)
+2026/12/26 16:30:45 NOTICE: 5/pm25_2024.parquet: Skipped copy as --dry-run is set (size 1013.564Ki)
+2026/12/26 16:30:45 NOTICE: 5/wind_direction_2024.parquet: Skipped copy as --dry-run is set (size 902.644Ki)
+2026/12/26 16:30:45 NOTICE: 5/wind_speed_2024.parquet: Skipped copy as --dry-run is set (size 937.134Ki)
+2026/12/26 16:30:45 NOTICE: 2/pm25_2024.parquet: Skipped copy as --dry-run is set (size 876.345Ki)
+2026/12/26 16:30:45 NOTICE: 2/wind_speed_2024.parquet: Skipped copy as --dry-run is set (size 845.767Ki)
+2026/12/26 16:30:45 NOTICE: 2/wind_direction_2024.parquet: Skipped copy as --dry-run is set (size 803.623Ki)
+2026/12/26 16:30:45 NOTICE: 6/pm25_2024.parquet: Skipped copy as --dry-run is set (size 987.562Ki)
+2026/12/26 16:30:45 NOTICE: 6/wind_speed_2024.parquet: Skipped copy as --dry-run is set (size 882.252Ki)
+2026/12/26 16:30:45 NOTICE: 6/wind_direction_2024.parquet: Skipped copy as --dry-run is set (size 854.680Ki)
+2026/12/26 16:30:45 NOTICE: 3/pm25_2024.parquet: Skipped copy as --dry-run is set (size 1010.060Ki)
+2026/12/26 16:30:45 NOTICE: 3/wind_direction_2024.parquet: Skipped copy as --dry-run is set (size 770.978Ki)
+2026/12/26 16:30:45 NOTICE: 3/wind_speed_2024.parquet: Skipped copy as --dry-run is set (size 799.699Ki)
+2026/12/26 16:30:45 NOTICE: 7/pm25_2024.parquet: Skipped copy as --dry-run is set (size 975.614Ki)
+2026/12/26 16:30:45 NOTICE: 7/wind_direction_2024.parquet: Skipped copy as --dry-run is set (size 814.932Ki)
+2026/12/26 16:30:45 NOTICE: 4/pm25_2024.parquet: Skipped copy as --dry-run is set (size 1005.929Ki)
+2026/12/26 16:30:45 NOTICE: 7/wind_speed_2024.parquet: Skipped copy as --dry-run is set (size 839.645Ki)
+2026/12/26 16:30:45 NOTICE: 4/wind_direction_2024.parquet: Skipped copy as --dry-run is set (size 913.720Ki)
+2026/12/26 16:30:45 NOTICE: 4/wind_speed_2024.parquet: Skipped copy as --dry-run is set (size 948.904Ki)
+2026/12/26 16:30:45 NOTICE: 5: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:45 NOTICE: 2: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:45 NOTICE: 4: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:45 NOTICE: 3: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:45 NOTICE: 6: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:45 NOTICE: 7: Skipped set directory modification time as --dry-run is set
+2026/12/26 16:30:45 NOTICE: 
+Transferred:   	   16.133 MiB / 16.133 MiB, 100%, 0 B/s, ETA -
+Checks:                 0 / 0, -, Listed 32
+Transferred:           19 / 19, 100%
+Elapsed time:         0.2s
+

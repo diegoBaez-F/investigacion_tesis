@@ -28,9 +28,7 @@ import pandas as pd
 import netCDF4 as nc
 from scipy.stats import pearsonr, spearmanr
 
-OUT_ROOT = pathlib.Path(
-    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE"
-)
+OUT_ROOT = pathlib.Path(__file__).resolve().parents[1]
 TAB_DIR = OUT_ROOT / "tablas"
 TAB_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -46,9 +44,8 @@ FIUNA_INT_DIR = pathlib.Path(
 CHIM_1920_DIR = pathlib.Path(
     "/opt/apps/chimere/projects/paraguay_fire_2024/08_chimere_runs_2019_2020"
 )
-MADES_2024_DIR = pathlib.Path(
-    "/opt/apps/chimere/projects/paraguay_fire_2024/04_data_processed/validation/chemistry/pm25"
-)
+PRODUCTS_2024 = OUT_ROOT / "productos" / "202409"
+MADES_2024_DIR = PRODUCTS_2024 / "pm25_pares"
 
 # Sello estricto 2A: solo E01-E10 (< 2020-05-01 UTC)
 DEV_CUTOFF = pd.Timestamp("2020-05-01 00:00:00", tz="UTC")
@@ -476,33 +473,19 @@ def run_b1_e01_e10():
 
 
 def run_b2_2024_09():
-    """
-    Consolida evaluación sep. 2024 frente a MADES en UTC real, aplicando la
-    restauración determinista de -5 h a las marcas observadas de los CSV ARGENCON
-    (verificada con max|diff|=0,000000 frente a raw/ - 4 h en Est. 2-7 y alineación
-    completa de los 122 registros en Est. 1) y emparejando con CHIMERE (ya en UTC):
-    - ventana completa pareada en UTC real (2024-09-01..22, con fechas exactas);
-    - subventana de referencia ARGENCON (2024-09-01..16, <= 2024-09-16 23:59Z).
-    """
+    """Evalúa pares regenerados sobre el UTC declarado y el soporte modelado archivado."""
     st_dfs = {}
     rows_t5 = []
     cutoff_16 = pd.Timestamp("2024-09-17 00:00:00", tz="UTC")
 
     for sid in range(1, 8):
         fp = MADES_2024_DIR / f"mades_chimere_pm25_station_{sid:02d}_202409.csv"
-        if not fp.exists():
-            continue
-        df = pd.read_csv(fp)
-        tcol = [c for c in df.columns if "time" in c.lower() or "date" in c.lower()][0]
-        ocol = [c for c in df.columns if "obs" in c.lower() or "mades" in c.lower()][0]
-        mcol = [c for c in df.columns if "chim" in c.lower() or "mod" in c.lower()][0]
-        dt_csv = pd.to_datetime(df[tcol], utc=True)
-        # Observado desplazado -5 h a UTC real; modelado permanece en su marca UTC real
-        obs_s = pd.Series(pd.to_numeric(df[ocol], errors="coerce").to_numpy(), index=dt_csv - pd.Timedelta(hours=5), name="obs")
-        mod_s = pd.Series(pd.to_numeric(df[mcol], errors="coerce").to_numpy(), index=dt_csv, name="mod")
-        obs_s = obs_s[~obs_s.index.duplicated(keep="first")]
-        mod_s = mod_s[~mod_s.index.duplicated(keep="first")]
-        df_al = pd.concat([obs_s, mod_s], axis=1, sort=True).dropna().sort_index().rename_axis("dt").reset_index()
+        df_al = pd.read_csv(fp, usecols=["time_utc", "observed", "modelled"]).rename(
+            columns={"time_utc": "dt", "observed": "obs", "modelled": "mod"},
+        )
+        df_al["dt"] = pd.to_datetime(df_al["dt"], utc=True)
+        if not df_al["dt"].is_unique or df_al[["obs", "mod"]].isna().any().any():
+            raise ValueError(f"Pares PM2,5 inválidos en {fp}")
         st_dfs[sid] = df_al
         ms = eval_metrics(df_al["mod"].to_numpy(), df_al["obs"].to_numpy())
         rows_t5.append({
@@ -536,12 +519,19 @@ def run_b2_2024_09():
                     "fin_utc": g["dt"].max().strftime("%Y-%m-%d %H:%M"),
                     **ms,
                 })
-                if not filt_16:
-                    g.to_parquet(f"/tmp/cache_chimere_202409_{rname}.parquet", index=False)
+                regional = g.assign(n_estaciones=cat.groupby("dt").size().reindex(g["dt"]).to_numpy())
+                if filt_16:
+                    region = "asuncion_central" if sids[0] == 1 else "itaipu"
+                    regional.rename(columns={"dt": "time_utc", "obs": "observed_mean",
+                                             "mod": "modelled_mean", "n_estaciones": "n_stations"}).to_csv(
+                        PRODUCTS_2024 / f"pm25_{region}_mean_20240901_20240916_timeseries.csv", index=False,
+                    )
+                else:
+                    regional.to_parquet(PRODUCTS_2024 / f"pm25_{rname}.parquet", index=False)
 
     t5 = pd.DataFrame(rows_t5)
     t5.to_csv(TAB_DIR / "05_chimere_202409_mades_pm25.tsv", sep="\t", index=False)
-    print("Guardada tabla 05 (MADES 2024-09, UTC corregido):", len(t5), "filas")
+    print("Guardada tabla 05 (MADES 2024-09, UTC declarado):", len(t5), "filas")
     print(t5.to_string(index=False))
 
 

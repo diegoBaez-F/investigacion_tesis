@@ -17,9 +17,7 @@ import matplotlib.dates as mdates
 from matplotlib.gridspec import GridSpec
 from matplotlib.ticker import FuncFormatter
 
-OUT_ROOT = pathlib.Path(
-    "/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/CHIMERE/EVALUACION_WRF_CHIMERE"
-)
+OUT_ROOT = pathlib.Path(__file__).resolve().parents[1]
 TAB_DIR = OUT_ROOT / "tablas"
 FIG_DIR = OUT_ROOT / "figuras"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
@@ -157,8 +155,8 @@ def make_fig01():
 def make_fig02():
     t3 = pd.read_csv(TAB_DIR / "03_chimere_fiuna_E01_E10_resumen.tsv", sep="\t")
     t4 = pd.read_csv(TAB_DIR / "04_chimere_fiuna_estaciones_intracelda_E01_E10.tsv", sep="\t")
-    s_ac = reindex_hourly_with_gaps(pd.read_parquet("/tmp/cache_chimere_202409_Region_Asuncion_Central_1_4.parquet"))
-    s_ce = reindex_hourly_with_gaps(pd.read_parquet("/tmp/cache_chimere_202409_Region_CDE_Hernandarias_5_7.parquet"))
+    s_ac = reindex_hourly_with_gaps(pd.read_parquet(OUT_ROOT / "productos" / "202409" / "pm25_Region_Asuncion_Central_1_4.parquet"))
+    s_ce = reindex_hourly_with_gaps(pd.read_parquet(OUT_ROOT / "productos" / "202409" / "pm25_Region_CDE_Hernandarias_5_7.parquet"))
 
     fig = plt.figure(figsize=(13.0, 7.1), constrained_layout=True)
     gs = GridSpec(2, 2, figure=fig, height_ratios=[1.05, 1.05])
@@ -342,11 +340,39 @@ def make_fig03():
     print("Generada fig03")
 
 
+def make_fig_argencon():
+    """Contraste regional para la ventana 1–16, con brechas abiertas."""
+    fig, axes = plt.subplots(2, 1, figsize=(6.4, 5.8), sharex=True, layout="constrained")
+    regions = [("asuncion_central", "Asunción y Central"), ("itaipu", "Ciudad del Este y Hernandarias")]
+    for ax, (key, name) in zip(axes, regions):
+        path = OUT_ROOT / "productos" / "202409" / f"pm25_{key}_mean_20240901_20240916_timeseries.csv"
+        data = pd.read_csv(path).rename(
+            columns={"time_utc": "dt", "observed_mean": "obs", "modelled_mean": "mod"},
+        )
+        data = reindex_hourly_with_gaps(data)
+        ax.plot(data["dt"], data["obs"], color="#222222", lw=1.15, label="MADES")
+        ax.plot(data["dt"], data["mod"], color="#d95f02", lw=1.1, label="CHIMERE")
+        ax.set_title(name, loc="left", fontweight="bold")
+        ax.set_ylabel("PM₂,₅ (µg m⁻³)")
+        ax.grid(True, ls=":", alpha=0.4)
+        ax.legend(frameon=False)
+    axes[-1].xaxis.set_major_locator(mdates.DayLocator(interval=3))
+    axes[-1].xaxis.set_major_formatter(FuncFormatter(fecha_es_fmt))
+    axes[-1].set_xlabel("Fecha (UTC)")
+    for ext in ("pdf", "png"):
+        fig.savefig(FIG_DIR / f"fig07_pm25_regional_timeseries_combined.{ext}", dpi=300)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     import sys
-    if "--only-fig02" in sys.argv:
+    if "--only-fig01" in sys.argv:
+        make_fig01()
+    elif "--only-fig02" in sys.argv:
         make_fig02()
+        make_fig_argencon()
     else:
         make_fig01()
         make_fig02()
         make_fig03()
+        make_fig_argencon()

@@ -6,6 +6,7 @@ coma decimal en ejes y anotaciones, cero identificadores internos de codigo o co
 """
 from __future__ import annotations
 
+import os
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -30,10 +31,12 @@ mpl.rcParams.update(
     }
 )
 
-OUT_DIR = Path("/home/dbaez/investigacion_tesis/CARACTERIZACION_DATOS/MADES/CARACTERIZACION_2022_2026")
+OUT_DIR = Path(__file__).resolve().parents[1]
 TAB_DIR = OUT_DIR / "tablas"
 FIG_DIR = OUT_DIR / "figuras"
-CACHE_DIR = Path("/tmp/mades_2022_2026_cache")
+CACHE_DIR = Path(os.environ.get(
+    "MADES_PRODUCT_DIR", "/home/dbaez/tesis/data/mades/productos_temporales/utc_declarado_20261226",
+))
 
 ST_LABELS = {
     1: "1 · Parque Guasú (ref.)",
@@ -56,6 +59,19 @@ TECH_COLORS = {
     "Oizom (Asunción/Central)": "#d35400",
     "Oizom (Alto Paraná)": "#1e8449",
 }
+
+
+MESES_ES = {1: "Ene", 2: "Feb", 3: "Mar", 4: "Abr", 5: "May", 6: "Jun", 7: "Jul", 8: "Ago", 9: "Sep", 10: "Oct", 11: "Nov", 12: "Dic"}
+
+
+def fmt_mes_anio_es(x, pos=None) -> str:
+    dt = mdates.num2date(x)
+    return f"{MESES_ES[dt.month]}\n{dt.year}"
+
+
+def fmt_dia_mes_es(x, pos=None) -> str:
+    dt = mdates.num2date(x)
+    return f"{dt.day:02d} {MESES_ES[dt.month].lower()}"
 
 
 def fmt_es(dec: int = 1):
@@ -255,16 +271,16 @@ def make_fig02(h: pd.DataFrame) -> None:
     ax_a.set_title("(a) Evolución estacional mensual de $\\mathrm{PM}_{2{,}5}$ por polo y tecnología (2024–2026)", fontweight="bold", pad=11)
     ax_a.yaxis.set_major_formatter(fmt_es(0))
     ax_a.xaxis.set_major_locator(mdates.MonthLocator(bymonth=[1, 4, 7, 10]))
-    ax_a.xaxis.set_major_formatter(mdates.DateFormatter("%b\n%Y"))
+    ax_a.xaxis.set_major_formatter(FuncFormatter(fmt_mes_anio_es))
     ax_a.grid(axis="y", ls=":", alpha=0.5)
     ax_a.legend(loc="upper center", ncol=2, frameon=True, facecolor="white", framealpha=0.95, edgecolor="#cccccc")
 
-    # Panel (b): Multifraction regime shift (Fondo vs Extremo vs Sep 2024)
+    # Panel (b): Multifraction ratios by regime (consistent with Table 12; Alto Parana flagged for cross-export inversions)
     mf = pd.read_csv(TAB_DIR / "12_api_multifraccion_fondo_vs_extremos.tsv", sep="\t")
     cats = [
-        ("Asunción/Central\n(Oizom)", [2, 3]),
-        ("Alto Paraná\n(Oizom)", [5, 6, 7]),
-        ("Asunción\n(Kunak 2026)", [8, 9, 10]),
+        ("Asunción/Central\n(Oizom, est. 2–3)", [2, 3], False),
+        ("Alto Paraná*\n(Oizom, est. 5–7)", [5, 6, 7], True),
+        ("Asunción\n(Kunak 2026, est. 8–10)", [8, 9, 10], False),
     ]
     x = np.arange(len(cats))
     w = 0.24
@@ -276,12 +292,17 @@ def make_fig02(h: pd.DataFrame) -> None:
     for reg_key, reg_lbl, col, dx in reg_specs:
         vals_25_10 = []
         vals_1_25 = []
-        for _, sts in cats:
+        flags = []
+        for _, sts, is_flagged in cats:
             sub = mf[(mf["station_id"].isin(sts)) & (mf["regimen"] == reg_key)]
             vals_25_10.append(sub["coc_pm25_pm10_p50"].median() if len(sub) else np.nan)
             vals_1_25.append(sub["coc_pm1_pm25_p50"].median() if len(sub) else np.nan)
+            flags.append(is_flagged)
         bars = ax_b.bar(x + dx, vals_25_10, width=w * 0.92, color=col, edgecolor="#333333", lw=0.5, label=f"$\\mathrm{{PM}}_{{2{{,}}5}}/\\mathrm{{PM}}_{{10}}$ · {reg_lbl}")
-        # Overlay PM1/PM2.5 as diamond markers on top
+        for bar, flg in zip(bars, flags):
+            if flg:
+                bar.set_hatch("///")
+                bar.set_alpha(0.72)
         ax_b.scatter(x + dx, vals_1_25, marker="D", s=26, facecolor="white", edgecolor=col, lw=1.3, zorder=5)
         for xi, v1, v2 in zip(x + dx, vals_25_10, vals_1_25):
             if not np.isnan(v1):
@@ -292,31 +313,48 @@ def make_fig02(h: pd.DataFrame) -> None:
 
     ax_b.scatter([], [], marker="D", s=26, facecolor="white", edgecolor="#333333", lw=1.2, label="Rombos: $\\mathrm{PM}_1/\\mathrm{PM}_{2{,}5}$")
     ax_b.set_xticks(x)
-    ax_b.set_xticklabels([c[0] for c in cats], fontsize=7.8)
-    ax_b.set_ylim(0, 1.28)
+    ax_b.set_xticklabels([c[0] for c in cats], fontsize=7.6)
+    ax_b.set_ylim(0, 1.32)
     ax_b.set_yticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     ax_b.yaxis.set_major_formatter(fmt_es(1))
     ax_b.set_ylabel("Cociente granulométrico mediano")
-    ax_b.set_title("(b) Enriquecimiento en fracción fina según régimen", fontweight="bold", pad=9)
+    ax_b.set_title("(b) Cocientes granulométricos registrados según régimen", fontweight="bold", pad=9)
     ax_b.grid(axis="y", ls=":", alpha=0.5)
-    ax_b.legend(loc="upper center", ncol=2, fontsize=6.6, frameon=True, facecolor="white", framealpha=0.96, edgecolor="#cccccc")
+    ax_b.legend(loc="upper center", ncol=2, fontsize=6.5, frameon=True, facecolor="white", framealpha=0.96, edgecolor="#cccccc")
+    ax_b.text(
+        0.50,
+        0.03,
+        "*Alto Paraná (barras rayadas): 18–25 % inversiones $\\mathrm{PM}_1>\\mathrm{PM}_{2{,}5}$ por discrepancia entre exportaciones",
+        transform=ax_b.transAxes,
+        ha="center",
+        va="bottom",
+        fontsize=6.2,
+        color="#444444",
+        bbox=dict(boxstyle="round,pad=0.20", fc="white", ec="#cccccc", alpha=0.94),
+    )
 
-    # Panel (c): 2026 co-located daily scatter Est. 1 (ref.) vs Est. 10 (Kunak, 70 m), distinguishing feb-may vs jun-nov
-    w26 = pm25[(pm25["hour_utc"] >= "2026-01-01") & (pm25["station_id"].isin([1, 10]))].pivot(
+    # Panel (c): 2026 co-located daily scatter Est. 1 (ref.) vs Est. 10 (Kunak, 70 m)
+    # Built directly from unfiltered h with the exact same filter as Table 10 (negatives + zero-flatlines >= 12 h).
+    w26_raw = h[(h["variable"] == "pm25") & (h["hour_utc"] >= "2026-01-01") & (h["station_id"].isin([1, 10]))].pivot(
         index="hour_utc", columns="station_id", values="val"
-    ).dropna()
+    ).sort_index()
+    w26_pair = w26_raw[[1, 10]].dropna()
+    z1_26 = flag_zero_flatlines(w26_raw[1].dropna(), 12).reindex(w26_pair.index, fill_value=False).astype(bool)
+    z10_26 = flag_zero_flatlines(w26_raw[10].dropna(), 12).reindex(w26_pair.index, fill_value=False).astype(bool)
+    excluded = (w26_pair[1] < 0) | (w26_pair[10] < 0) | z1_26 | z10_26
+    w26 = w26_pair.loc[~excluded]
     d1 = w26[1].groupby(w26.index.normalize()).agg(["count", "mean"])
     d10 = w26[10].groupby(w26.index.normalize()).agg(["count", "mean"])
     dp = pd.concat([d1[d1["count"] >= 18]["mean"].rename("ref"), d10[d10["count"] >= 18]["mean"].rename("kunak")], axis=1).dropna()
     dp_pre = dp[dp.index < pd.Timestamp("2026-06-01", tz="UTC")]
     dp_post = dp[dp.index >= pd.Timestamp("2026-06-01", tz="UTC")]
 
-    ax_c.scatter(dp_pre["ref"], dp_pre["kunak"], s=24, marker="^", alpha=0.85, facecolor="#e67e22", edgecolor="#873600", lw=0.5, label=f"Feb.–may. ($n={len(dp_pre)}$ d)", zorder=4)
-    ax_c.scatter(dp_post["ref"], dp_post["kunak"], s=20, marker="o", alpha=0.76, facecolor=TECH_COLORS["Kunak AirPro"], edgecolor="#1b4f72", lw=0.4, label=f"Jun.–nov. ($n={len(dp_post)}$ d)", zorder=3)
+    ax_c.scatter(dp_pre["ref"], dp_pre["kunak"], s=24, marker="^", alpha=0.85, facecolor="#e67e22", edgecolor="#873600", lw=0.5, label=f"Antes de junio ($n={len(dp_pre)}$ d)", zorder=4)
+    ax_c.scatter(dp_post["ref"], dp_post["kunak"], s=20, marker="o", alpha=0.76, facecolor=TECH_COLORS["Kunak AirPro"], edgecolor="#1b4f72", lw=0.4, label=f"Desde junio ($n={len(dp_post)}$ d)", zorder=3)
     lim = max(dp["ref"].max(), dp["kunak"].max()) * 1.06
     ax_c.plot([0, lim], [0, lim], ls="--", color="#888888", lw=1.0, label="Identidad 1:1")
     ratio_post = float((dp_post["kunak"] / dp_post["ref"]).median())
-    ax_c.plot([0, lim], [0, ratio_post * lim], ls="-", color="#c0392b", lw=1.2, label=f"Cociente jun.–nov. ({fmt_num(ratio_post, 2)})")
+    ax_c.plot([0, lim], [0, ratio_post * lim], ls="-", color="#c0392b", lw=1.2, label=f"Cociente diario desde junio ({fmt_num(ratio_post, 2)})")
     rho_all = float(dp["ref"].corr(dp["kunak"], method="spearman"))
     rho_pre = float(dp_pre["ref"].corr(dp_pre["kunak"], method="spearman"))
     rho_post = float(dp_post["ref"].corr(dp_post["kunak"], method="spearman"))
@@ -326,8 +364,8 @@ def make_fig02(h: pd.DataFrame) -> None:
         0.96,
         f"Parque Guasú (70 m; $n = {len(dp)}$ días $\\geq 18$ h)\n"
         f"Total: $\\rho_d = {fmt_num(rho_all, 3)}$\n"
-        f"Feb.–may.: $\\rho_d = {fmt_num(rho_pre, 3)}$, K/R $= {fmt_num(ratio_pre, 2)}$\n"
-        f"Jun.–nov.: $\\rho_d = {fmt_num(rho_post, 3)}$, K/R $= {fmt_num(ratio_post, 2)}$",
+        f"Antes de junio: $\\rho_d = {fmt_num(rho_pre, 3)}$, $\\mathrm{{K/R}}_d = {fmt_num(ratio_pre, 2)}$\n"
+        f"Desde junio: $\\rho_d = {fmt_num(rho_post, 3)}$, $\\mathrm{{K/R}}_d = {fmt_num(ratio_post, 2)}$",
         transform=ax_c.transAxes,
         va="top",
         ha="left",
@@ -445,13 +483,18 @@ def make_fig03(h: pd.DataFrame) -> None:
 
     ax_c.plot(grid_sep.tz_localize(None), asu_sep.values, color=TECH_COLORS["Oizom (Asunción/Central)"], lw=1.25, label="Asunción y Central (mediana est. 2–4)")
     ax_c.plot(grid_sep.tz_localize(None), ap_sep.values, color=TECH_COLORS["Oizom (Alto Paraná)"], lw=1.25, alpha=0.9, label="Alto Paraná (mediana est. 5–7)")
-    ax_c.axhline(8.71, color=TECH_COLORS["Oizom (Asunción/Central)"], ls=":", lw=0.9, alpha=0.8, label="Mediana anual 2024 Asunción/Central (8,7 $\\mu\\mathrm{g}\\,\\mathrm{m}^{-3}$)")
-    ax_c.axhline(4.46, color=TECH_COLORS["Oizom (Alto Paraná)"], ls=":", lw=0.9, alpha=0.8, label="Mediana anual 2024 Alto Paraná (4,5 $\\mu\\mathrm{g}\\,\\mathrm{m}^{-3}$)")
+    dist = pd.read_csv(TAB_DIR / "08_api_distribuciones_pm25_polo_anio.tsv", sep="\t")
+    dist = dist[(dist["nivel"] == "polo_tecnologia_anio") & (dist["tecnologia"] == "Oizom")
+                & (dist["periodo"].astype(str) == "2024")].set_index("polo")
+    asu_2024 = dist.loc["Asunción/Central", "p50"]
+    ap_2024 = dist.loc["Alto Paraná", "p50"]
+    ax_c.axhline(float(asu_2024), color=TECH_COLORS["Oizom (Asunción/Central)"], ls=":", lw=0.9, alpha=0.8, label="Mediana anual 2024 Asunción/Central (" + fmt_num(asu_2024, 1) + " $\\mu\\mathrm{g}\\,\\mathrm{m}^{-3}$)")
+    ax_c.axhline(float(ap_2024), color=TECH_COLORS["Oizom (Alto Paraná)"], ls=":", lw=0.9, alpha=0.8, label="Mediana anual 2024 Alto Paraná (" + fmt_num(ap_2024, 1) + " $\\mu\\mathrm{g}\\,\\mathrm{m}^{-3}$)")
     ax_c.set_ylabel("$\\mathrm{PM}_{2{,}5}$ horaria ($\\mu\\mathrm{g}\\,\\mathrm{m}^{-3}$)")
     ax_c.set_title("(c) Evolución horaria sincronizada en ambos polos durante septiembre de 2024", fontweight="bold", pad=6)
     ax_c.yaxis.set_major_formatter(fmt_es(0))
     ax_c.xaxis.set_major_locator(mdates.DayLocator(bymonthday=[1, 5, 10, 15, 20, 25, 30]))
-    ax_c.xaxis.set_major_formatter(mdates.DateFormatter("%d %b"))
+    ax_c.xaxis.set_major_formatter(FuncFormatter(fmt_dia_mes_es))
     ax_c.grid(ls=":", alpha=0.5)
     ax_c.legend(loc="upper right", ncol=2, fontsize=7.2, frameon=True, facecolor="white", framealpha=0.95, edgecolor="#cccccc")
 
@@ -526,8 +569,7 @@ def main() -> None:
     make_fig01(h)
     make_fig02(h)
     make_fig03(h)
-    make_fig04()
-    print("=== 4 FIGURAS PDF GENERADAS EN", FIG_DIR, "===")
+    print("=== 3 FIGURAS DEL PANEL API GENERADAS EN", FIG_DIR, "===")
 
 
 if __name__ == "__main__":
