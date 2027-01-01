@@ -1,0 +1,15 @@
+tipo	inicio_local	fin_local	horas	detalle
+calma	27/07 17:00	27/07 21:00	5	viento mínimo 1,2 m/s
+calma	30/07 09:00	30/07 17:00	9	viento mínimo 0,1 m/s
+calma	30/07 19:00	30/07 19:00	1	viento mínimo 1,2 m/s
+calma	31/07 17:00	31/07 18:00	2	viento mínimo 1,3 m/s
+inversión	26/07 20:00	27/07 12:00	17	máxima a las 08:00: base 78 m, espesor 361 m, intensidad 6,0 °C
+inversión	27/07 17:00	28/07 08:00	16	máxima a las 04:00: base 345 m, espesor 812 m, intensidad 7,0 °C
+inversión	29/07 02:00	29/07 09:00	8	máxima a las 08:00: base 192 m, espesor 1261 m, intensidad 4,9 °C
+inversión	29/07 21:00	30/07 11:00	15	máxima a las 07:00: base 75 m, espesor 910 m, intensidad 9,8 °C
+inversión	30/07 19:00	31/07 12:00	18	máxima a las 07:00: base 78 m, espesor 455 m, intensidad 5,7 °C
+inversión	31/07 17:00	01/08 11:00	19	máxima a las 06:00: base 26 m, espesor 419 m, intensidad 5,4 °C
+inversión	01/08 18:00	02/08 10:00	17	máxima a las 06:00: base 26 m, espesor 331 m, intensidad 5,0 °C
+inversión	02/08 18:00	02/08 19:00	2	máxima a las 19:00: base 2 m, espesor 140 m, intensidad 1,5 °C
+cambio N-S sin cumplir	27/07 19:00	30/07 10:00	64	no evaluable en las 6 h (sin día anterior completo; 5/6 h con −24 h: dP24 -5,3 a -2,5 hPa, dT24 5,2 a 9,5 °C; cambio interno 6 h: ΔP 1,9 hPa, ΔT -7,4 °C)
+cambio N-S sin cumplir	30/07 13:00	31/07 01:00	13	no cumple; horas que cumplen presión y temperatura 0/6; dP -4,2 a -3,8 hPa; dT 2,9 a 5,8 °C

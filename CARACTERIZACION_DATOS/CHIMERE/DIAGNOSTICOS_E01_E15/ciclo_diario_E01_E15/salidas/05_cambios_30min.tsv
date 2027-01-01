@@ -1,0 +1,258 @@
+fila	columna	publicada	con_30_min	cambia
+Núcleo urbano E01-E10	n	1776	1775	True
+Núcleo urbano E01-E10	Obs. media	9.22	9.22	False
+Núcleo urbano E01-E10	Obs. P90	18.75	18.76	True
+Núcleo urbano E01-E10	Sim. media	8.61	8.62	True
+Núcleo urbano E01-E10	Sim. P90	14.27	14.27	False
+Núcleo urbano E01-E10	Sesgo	-0.60	-0.61	True
+Núcleo urbano E01-E10	MAE	4.80	4.80	False
+Núcleo urbano E01-E10	RMSE	8.11	8.12	True
+Núcleo urbano E01-E10	r	0.391	0.390	True
+Núcleo urbano E01-E10	r col	0.242	0.241	True
+Núcleo urbano E01-E10	rho	0.508	0.508	False
+Núcleo urbano E01-E10	rho col	0.324	0.324	False
+Núcleo urbano E01-E10	Desfase	0	0	False
+Núcleo urbano E01-E10 (ventana completa)	n	1983	1982	True
+Núcleo urbano E01-E10 (ventana completa)	Obs. media	9.01	9.01	False
+Núcleo urbano E01-E10 (ventana completa)	Obs. P90	18.15	18.15	False
+Núcleo urbano E01-E10 (ventana completa)	Sim. media	8.46	8.46	False
+Núcleo urbano E01-E10 (ventana completa)	Sim. P90	13.94	13.94	False
+Núcleo urbano E01-E10 (ventana completa)	Sesgo	-0.55	-0.55	False
+Núcleo urbano E01-E10 (ventana completa)	MAE	4.72	4.72	False
+Núcleo urbano E01-E10 (ventana completa)	RMSE	7.91	7.91	False
+Núcleo urbano E01-E10 (ventana completa)	r	0.385	0.384	True
+Núcleo urbano E01-E10 (ventana completa)	r col	0.250	0.250	False
+Núcleo urbano E01-E10 (ventana completa)	rho	0.496	0.496	False
+Núcleo urbano E01-E10 (ventana completa)	rho col	0.342	0.341	True
+Núcleo urbano E01-E10 (ventana completa)	Desfase	0	0	False
+Cerrito E01-E10	n	1776	1774	True
+Cerrito E01-E10	Obs. media	14.59	14.60	True
+Cerrito E01-E10	Obs. P90	29.42	29.42	False
+Cerrito E01-E10	Sim. media	6.16	6.16	False
+Cerrito E01-E10	Sim. P90	10.63	10.64	True
+Cerrito E01-E10	Sesgo	-8.43	-8.44	True
+Cerrito E01-E10	MAE	10.26	10.27	True
+Cerrito E01-E10	RMSE	23.53	23.54	True
+Cerrito E01-E10	r	0.149	0.148	True
+Cerrito E01-E10	r col	0.110	0.110	False
+Cerrito E01-E10	rho	0.485	0.484	True
+Cerrito E01-E10	rho col	0.349	0.348	True
+Cerrito E01-E10	Desfase	-2	-2	False
+Núcleo urbano E01	n	144	144	False
+Núcleo urbano E01	Obs. media	7.53	7.53	False
+Núcleo urbano E01	Obs. P90	13.32	13.32	False
+Núcleo urbano E01	Sim. media	5.33	5.33	False
+Núcleo urbano E01	Sim. P90	7.78	7.78	False
+Núcleo urbano E01	Sesgo	-2.20	-2.20	False
+Núcleo urbano E01	MAE	3.45	3.45	False
+Núcleo urbano E01	RMSE	5.52	5.52	False
+Núcleo urbano E01	r	0.737	0.737	False
+Núcleo urbano E01	r col	0.181	0.181	False
+Núcleo urbano E01	rho	0.351	0.351	False
+Núcleo urbano E01	rho col	-0.067	-0.067	False
+Núcleo urbano E01	Desfase	0	0	False
+Núcleo urbano E02	n	216	216	False
+Núcleo urbano E02	Obs. media	14.67	14.67	False
+Núcleo urbano E02	Obs. P90	27.53	27.53	False
+Núcleo urbano E02	Sim. media	10.14	10.14	False
+Núcleo urbano E02	Sim. P90	17.89	17.89	False
+Núcleo urbano E02	Sesgo	-4.53	-4.53	False
+Núcleo urbano E02	MAE	7.82	7.82	False
+Núcleo urbano E02	RMSE	12.91	12.91	False
+Núcleo urbano E02	r	0.057	0.057	False
+Núcleo urbano E02	r col	-0.062	-0.062	False
+Núcleo urbano E02	rho	0.059	0.059	False
+Núcleo urbano E02	rho col	-0.173	-0.173	False
+Núcleo urbano E02	Desfase	0	0	False
+Núcleo urbano E03	n	144	144	False
+Núcleo urbano E03	Obs. media	10.05	10.05	False
+Núcleo urbano E03	Obs. P90	16.36	16.36	False
+Núcleo urbano E03	Sim. media	14.28	14.28	False
+Núcleo urbano E03	Sim. P90	23.69	23.69	False
+Núcleo urbano E03	Sesgo	4.23	4.23	False
+Núcleo urbano E03	MAE	6.24	6.24	False
+Núcleo urbano E03	RMSE	10.54	10.54	False
+Núcleo urbano E03	r	0.289	0.289	False
+Núcleo urbano E03	r col	0.326	0.326	False
+Núcleo urbano E03	rho	0.599	0.599	False
+Núcleo urbano E03	rho col	0.521	0.521	False
+Núcleo urbano E03	Desfase	0	0	False
+Núcleo urbano E04	n	168	168	False
+Núcleo urbano E04	Obs. media	13.70	13.70	False
+Núcleo urbano E04	Obs. P90	24.39	24.39	False
+Núcleo urbano E04	Sim. media	10.18	10.18	False
+Núcleo urbano E04	Sim. P90	18.15	18.15	False
+Núcleo urbano E04	Sesgo	-3.51	-3.51	False
+Núcleo urbano E04	MAE	6.54	6.54	False
+Núcleo urbano E04	RMSE	10.06	10.06	False
+Núcleo urbano E04	r	0.135	0.135	False
+Núcleo urbano E04	r col	0.027	0.027	False
+Núcleo urbano E04	rho	0.307	0.307	False
+Núcleo urbano E04	rho col	0.189	0.189	False
+Núcleo urbano E04	Desfase	0	0	False
+Núcleo urbano E05	n	144	144	False
+Núcleo urbano E05	Obs. media	11.56	11.56	False
+Núcleo urbano E05	Obs. P90	20.73	20.73	False
+Núcleo urbano E05	Sim. media	11.02	11.02	False
+Núcleo urbano E05	Sim. P90	17.49	17.49	False
+Núcleo urbano E05	Sesgo	-0.54	-0.54	False
+Núcleo urbano E05	MAE	5.57	5.57	False
+Núcleo urbano E05	RMSE	7.95	7.95	False
+Núcleo urbano E05	r	0.145	0.145	False
+Núcleo urbano E05	r col	-0.334	-0.334	False
+Núcleo urbano E05	rho	0.123	0.123	False
+Núcleo urbano E05	rho col	-0.303	-0.303	False
+Núcleo urbano E05	Desfase	0	0	False
+Núcleo urbano E06	n	144	144	False
+Núcleo urbano E06	Obs. media	6.39	6.39	False
+Núcleo urbano E06	Obs. P90	9.95	9.95	False
+Núcleo urbano E06	Sim. media	8.82	8.82	False
+Núcleo urbano E06	Sim. P90	14.18	14.18	False
+Núcleo urbano E06	Sesgo	2.43	2.43	False
+Núcleo urbano E06	MAE	3.66	3.66	False
+Núcleo urbano E06	RMSE	5.06	5.06	False
+Núcleo urbano E06	r	0.552	0.552	False
+Núcleo urbano E06	r col	0.155	0.155	False
+Núcleo urbano E06	rho	0.393	0.394	True
+Núcleo urbano E06	rho col	0.180	0.179	True
+Núcleo urbano E06	Desfase	0	0	False
+Núcleo urbano E07	n	144	144	False
+Núcleo urbano E07	Obs. media	4.05	4.05	False
+Núcleo urbano E07	Obs. P90	7.04	7.04	False
+Núcleo urbano E07	Sim. media	4.52	4.52	False
+Núcleo urbano E07	Sim. P90	6.60	6.60	False
+Núcleo urbano E07	Sesgo	0.47	0.47	False
+Núcleo urbano E07	MAE	1.64	1.64	False
+Núcleo urbano E07	RMSE	2.17	2.17	False
+Núcleo urbano E07	r	0.446	0.446	False
+Núcleo urbano E07	r col	-0.181	-0.181	False
+Núcleo urbano E07	rho	0.424	0.424	False
+Núcleo urbano E07	rho col	-0.236	-0.236	False
+Núcleo urbano E07	Desfase	0	0	False
+Núcleo urbano E08	n	144	143	True
+Núcleo urbano E08	Obs. media	6.24	6.26	True
+Núcleo urbano E08	Obs. P90	14.05	14.15	True
+Núcleo urbano E08	Sim. media	5.82	5.82	False
+Núcleo urbano E08	Sim. P90	9.37	9.42	True
+Núcleo urbano E08	Sesgo	-0.42	-0.43	True
+Núcleo urbano E08	MAE	4.21	4.22	True
+Núcleo urbano E08	RMSE	6.93	6.95	True
+Núcleo urbano E08	r	0.310	0.309	True
+Núcleo urbano E08	r col	0.183	0.183	False
+Núcleo urbano E08	rho	0.317	0.315	True
+Núcleo urbano E08	rho col	0.026	0.025	True
+Núcleo urbano E08	Desfase	-4	-4	False
+Núcleo urbano E09	n	144	144	False
+Núcleo urbano E09	Obs. media	4.47	4.47	False
+Núcleo urbano E09	Obs. P90	7.44	7.44	False
+Núcleo urbano E09	Sim. media	6.13	6.13	False
+Núcleo urbano E09	Sim. P90	8.73	8.73	False
+Núcleo urbano E09	Sesgo	1.66	1.66	False
+Núcleo urbano E09	MAE	2.62	2.62	False
+Núcleo urbano E09	RMSE	3.18	3.18	False
+Núcleo urbano E09	r	0.201	0.201	False
+Núcleo urbano E09	r col	0.286	0.286	False
+Núcleo urbano E09	rho	0.204	0.204	False
+Núcleo urbano E09	rho col	-0.013	-0.013	False
+Núcleo urbano E09	Desfase	2	2	False
+Núcleo urbano E10	n	384	384	False
+Núcleo urbano E10	Obs. media	9.54	9.54	False
+Núcleo urbano E10	Obs. P90	17.46	17.46	False
+Núcleo urbano E10	Sim. media	8.71	8.71	False
+Núcleo urbano E10	Sim. P90	11.22	11.22	False
+Núcleo urbano E10	Sesgo	-0.83	-0.83	False
+Núcleo urbano E10	MAE	4.67	4.67	False
+Núcleo urbano E10	RMSE	7.51	7.51	False
+Núcleo urbano E10	r	0.580	0.580	False
+Núcleo urbano E10	r col	0.556	0.556	False
+Núcleo urbano E10	rho	0.243	0.243	False
+Núcleo urbano E10	rho col	0.229	0.229	False
+Núcleo urbano E10	Desfase	0	0	False
+1 Campus UNA	n	597	597	False
+1 Campus UNA	Obs. media	16.65	16.65	False
+1 Campus UNA	Sim. media	7.76	7.76	False
+1 Campus UNA	Sesgo	-8.89	-8.89	False
+1 Campus UNA	MAE	10.91	10.91	False
+1 Campus UNA	RMSE	19.15	19.15	False
+1 Campus UNA	r	0.419	0.419	False
+1 Campus UNA	rho	0.442	0.442	False
+2 Zona Multiplaza	n	1776	1774	True
+2 Zona Multiplaza	Obs. media	8.76	8.77	True
+2 Zona Multiplaza	Sim. media	8.61	8.62	True
+2 Zona Multiplaza	Sesgo	-0.15	-0.15	False
+2 Zona Multiplaza	MAE	4.96	4.96	False
+2 Zona Multiplaza	RMSE	8.44	8.44	False
+2 Zona Multiplaza	r	0.283	0.283	False
+2 Zona Multiplaza	rho	0.422	0.422	False
+3 Acceso Sur	n	1776	1775	True
+3 Acceso Sur	Obs. media	14.10	14.11	True
+3 Acceso Sur	Sim. media	6.90	6.90	False
+3 Acceso Sur	Sesgo	-7.20	-7.20	False
+3 Acceso Sur	MAE	8.45	8.45	False
+3 Acceso Sur	RMSE	14.61	14.61	False
+3 Acceso Sur	r	0.282	0.282	False
+3 Acceso Sur	rho	0.389	0.389	False
+4 Perón	n	1776	1775	True
+4 Perón	Obs. media	9.28	9.29	True
+4 Perón	Sim. media	8.61	8.62	True
+4 Perón	Sesgo	-0.67	-0.67	False
+4 Perón	MAE	5.65	5.65	False
+4 Perón	RMSE	9.78	9.78	False
+4 Perón	r	0.307	0.306	True
+4 Perón	rho	0.451	0.451	False
+5 Villa Morra	n	1776	1775	True
+5 Villa Morra	Obs. media	9.42	9.42	False
+5 Villa Morra	Sim. media	8.61	8.62	True
+5 Villa Morra	Sesgo	-0.80	-0.80	False
+5 Villa Morra	MAE	5.28	5.28	False
+5 Villa Morra	RMSE	8.89	8.90	True
+5 Villa Morra	r	0.337	0.337	False
+5 Villa Morra	rho	0.476	0.476	False
+6 Barrio Jara	n	1776	1776	False
+6 Barrio Jara	Obs. media	13.74	13.74	False
+6 Barrio Jara	Sim. media	8.61	8.61	False
+6 Barrio Jara	Sesgo	-5.13	-5.13	False
+6 Barrio Jara	MAE	7.54	7.54	False
+6 Barrio Jara	RMSE	13.42	13.42	False
+6 Barrio Jara	r	0.398	0.398	False
+6 Barrio Jara	rho	0.484	0.484	False
+7 San Roque	n	1776	1775	True
+7 San Roque	Obs. media	7.80	7.80	False
+7 San Roque	Sim. media	8.61	8.62	True
+7 San Roque	Sesgo	0.81	0.81	False
+7 San Roque	MAE	4.54	4.54	False
+7 San Roque	RMSE	7.49	7.49	False
+7 San Roque	r	0.415	0.415	False
+7 San Roque	rho	0.501	0.500	True
+8 Centro de Asunción	n	1776	1774	True
+8 Centro de Asunción	Obs. media	10.48	10.49	True
+8 Centro de Asunción	Sim. media	6.82	6.82	False
+8 Centro de Asunción	Sesgo	-3.67	-3.67	False
+8 Centro de Asunción	MAE	5.61	5.62	True
+8 Centro de Asunción	RMSE	9.53	9.54	True
+8 Centro de Asunción	r	0.368	0.368	False
+8 Centro de Asunción	rho	0.502	0.501	True
+9 Ñu Guasu	n	1776	1773	True
+9 Ñu Guasu	Obs. media	8.82	8.83	True
+9 Ñu Guasu	Sim. media	7.34	7.35	True
+9 Ñu Guasu	Sesgo	-1.48	-1.48	False
+9 Ñu Guasu	MAE	6.39	6.39	False
+9 Ñu Guasu	RMSE	16.75	16.76	True
+9 Ñu Guasu	r	0.195	0.195	False
+9 Ñu Guasu	rho	0.536	0.536	False
+10 Botánico	n	1776	1775	True
+10 Botánico	Obs. media	9.20	9.21	True
+10 Botánico	Sim. media	7.56	7.56	False
+10 Botánico	Sesgo	-1.64	-1.64	False
+10 Botánico	MAE	4.94	4.95	True
+10 Botánico	RMSE	8.85	8.85	False
+10 Botánico	r	0.355	0.355	False
+10 Botánico	rho	0.538	0.537	True
+11 Cerrito	n	1776	1774	True
+11 Cerrito	Obs. media	14.59	14.60	True
+11 Cerrito	Sim. media	6.16	6.16	False
+11 Cerrito	Sesgo	-8.43	-8.44	True
+11 Cerrito	MAE	10.26	10.27	True
+11 Cerrito	RMSE	23.53	23.54	True
+11 Cerrito	r	0.149	0.148	True
+11 Cerrito	rho	0.485	0.484	True

@@ -1,0 +1,14 @@
+tipo	inicio_local	fin_local	horas	detalle
+calma	27/08 18:00	27/08 18:00	1	viento mínimo 1,2 m/s
+inversión	18/08 21:00	19/08 09:00	13	máxima a las 08:00: base 424 m, espesor 430 m, intensidad 7,7 °C
+inversión	19/08 20:00	20/08 11:00	16	máxima a las 07:00: base 132 m, espesor 389 m, intensidad 9,6 °C
+inversión	20/08 21:00	21/08 10:00	14	máxima a las 07:00: base 77 m, espesor 355 m, intensidad 6,4 °C
+inversión	21/08 20:00	22/08 13:00	18	máxima a las 07:00: base 78 m, espesor 359 m, intensidad 7,5 °C
+inversión	22/08 19:00	23/08 10:00	16	máxima a las 07:00: base 77 m, espesor 447 m, intensidad 6,9 °C
+inversión	23/08 19:00	24/08 09:00	15	máxima a las 07:00: base 78 m, espesor 195 m, intensidad 4,5 °C
+inversión	24/08 18:00	25/08 11:00	18	máxima a las 08:00: base 275 m, espesor 483 m, intensidad 5,4 °C
+inversión	25/08 18:00	26/08 10:00	17	máxima a las 04:00: base 139 m, espesor 508 m, intensidad 4,9 °C
+inversión	26/08 14:00	26/08 16:00	3	máxima a las 16:00: base 141 m, espesor 139 m, intensidad 2,0 °C
+inversión	26/08 18:00	27/08 09:00	16	máxima a las 00:00: base 80 m, espesor 684 m, intensidad 4,6 °C
+inversión	27/08 18:00	28/08 10:00	17	máxima a las 05:00: base 2 m, espesor 279 m, intensidad 5,5 °C
+inversión	28/08 18:00	28/08 19:00	2	máxima a las 19:00: base 2 m, espesor 142 m, intensidad 2,2 °C

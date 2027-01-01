@@ -1,0 +1,5 @@
+recinto	especie	n	mediana	P90
+ciudad	carbono_negro	516	0.112	0.244
+ciudad	PM2,5	516	0.316	1.045
+gran_asuncion	carbono_negro	516	0.046	0.203
+gran_asuncion	PM2,5	516	0.353	1.275

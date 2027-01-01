@@ -1,0 +1,17 @@
+tipo	inicio_local	fin_local	horas	detalle
+calma	22/07 17:00	22/07 18:00	2	viento mínimo 0,8 m/s
+inversión	18/07 20:00	19/07 15:00	20	máxima a las 02:00: base 78 m, espesor 454 m, intensidad 4,0 °C
+inversión	19/07 17:00	20/07 12:00	20	máxima a las 06:00: base 2 m, espesor 442 m, intensidad 5,8 °C
+inversión	20/07 18:00	21/07 10:00	17	máxima a las 04:00: base 80 m, espesor 460 m, intensidad 3,6 °C
+inversión	21/07 18:00	22/07 09:00	16	máxima a las 04:00: base 80 m, espesor 364 m, intensidad 2,2 °C
+inversión	22/07 16:00	23/07 10:00	19	máxima a las 08:00: base 346 m, espesor 664 m, intensidad 8,6 °C
+inversión	23/07 19:00	24/07 05:00	11	máxima a las 04:00: base 420 m, espesor 884 m, intensidad 11,4 °C
+inversión	24/07 09:00	24/07 09:00	1	máxima a las 09:00: base 264 m, espesor 875 m, intensidad 5,2 °C
+inversión	24/07 11:00	24/07 11:00	1	máxima a las 11:00: base 424 m, espesor 427 m, intensidad 4,6 °C
+inversión	24/07 18:00	24/07 18:00	1	máxima a las 18:00: base 423 m, espesor 560 m, intensidad 4,5 °C
+inversión	24/07 21:00	24/07 21:00	1	máxima a las 21:00: base 421 m, espesor 1257 m, intensidad 7,4 °C
+inversión	25/07 01:00	25/07 09:00	9	máxima a las 07:00: base 418 m, espesor 559 m, intensidad 6,7 °C
+inversión	25/07 11:00	25/07 14:00	4	máxima a las 13:00: base 336 m, espesor 1319 m, intensidad 2,8 °C
+inversión	25/07 16:00	25/07 17:00	2	máxima a las 17:00: base 419 m, espesor 421 m, intensidad 1,6 °C
+frente del sur	22/07 18:00	23/07 11:00	18	cumple; horas que cumplen presión y temperatura 6/6; dP 4,1 a 5,1 hPa; dT -2,8 a -0,8 °C
+frente del sur	23/07 14:00	25/07 19:00	54	cumple; horas que cumplen presión y temperatura 6/6; dP 7,4 a 8,8 hPa; dT -12,1 a -7,4 °C

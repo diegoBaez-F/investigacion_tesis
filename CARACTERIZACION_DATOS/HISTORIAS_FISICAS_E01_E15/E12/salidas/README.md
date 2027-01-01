@@ -1,0 +1,10 @@
+# Figuras de E12
+
+Las series y las horas de los casos de residencia usan hora oficial local UTC−4. La ventana y el huso se pasan con `--inicio-local`, `--fin-local` y `--huso`.
+
+- **Serie observada.** PM₂,₅ horario de FIUNA en escala logarítmica, viento y visibilidad en Silvio Pettirossi y AOD MODIS a 550 nm. Las flechas indican hacia dónde sopla el viento. FU indica humo y HZ indica calima cuando aparecen en los partes. La marca de 10 km representa visibilidad de al menos 10 km. Las pasadas de AOD tienen al menos diez píxeles válidos de calidad 3 dentro de 50 km. [PDF](fig_E12_series.pdf) · [PNG](fig_E12_series.png)
+- **Detalle del máximo del núcleo.** PM₂,₅, viento, temperatura, QNH y lluvia estimada del 27/08 a las 18:00 al 28/08 a las 18:00. El panel de capa límite compara las series horarias de WRF y ERA5. ERA5 corresponde a la celda de 25,25° S y 57,50° O. [PDF](fig_E12_detalle.pdf) · [PNG](fig_E12_detalle.png)
+- **Índice de humo y paso por fuegos.** El índice divide la serie archivada GFAS × HYSPLIT por su máximo en el episodio. El paso por fuegos se expresa en horas equivalentes. La llegada HYSPLIT se fecha en UTC al final de la hora de PM₂,₅. [PDF](fig_E12_indice_humo.pdf) · [PNG](fig_E12_indice_humo.png)
+- **Imágenes satelitales.** Reflectancia corregida en color natural de VIIRS Suomi NPP, NASA GIBS, para fechas con picos del núcleo o Cerrito o con partes de humo en SGAS. En orden de lectura, 26/08, 27/08, 28/08, 29/08, 30/08. Las fechas al pie proceden de la imagen diaria de GIBS. El círculo indica Asunción. [PDF](fig_E12_viirs.pdf) · [PNG](fig_E12_viirs.png)
+- **Residencia del aire.** **Izquierda**, máximo del núcleo (28/08 04:00). **Centro**, máximo de Cerrito (29/08 17:00). **Derecha**, mínimo del núcleo (24/08 02:00). La escala muestra horas equivalentes por celda bajo 2 km durante las 120 h anteriores a la llegada archivada. [PDF](fig_E12_procedencia.pdf) · [PNG](fig_E12_procedencia.png)
+- **Detecciones de fuego.** Detecciones FIRMS de vegetación por celda de 0,5°. VIIRS incluye confianza nominal y alta. MODIS incluye registros con confianza de al menos 30. [PDF](fig_E12_focos.pdf) · [PNG](fig_E12_focos.png)

@@ -1,0 +1,5 @@
+pedidas 15432 | en la serie 15430 | faltantes 2
+reloj de HYSPLIT en esta ejecución 10.75 h | total 10.86 h
+humo min 0.000 mediana 0.633 max 80.797 µg/m3
+frente al paso 3: horas comunes 504 de 504, idénticas 504, dif. máx 0.000000
+sha256 923878b693de0812104b9e3444f0fef93718215128118b18f7645a69ec8bec3d

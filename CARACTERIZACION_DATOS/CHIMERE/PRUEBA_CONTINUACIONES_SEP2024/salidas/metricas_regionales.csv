@@ -1,0 +1,25 @@
+escenario,region,dias,n,obs_mean,mod_mean,bias,mae,rmse,r,rho,obs_p50,mod_p50,obs_p90,mod_p90
+vigente,Asunción y Central,1–22,406,32.09,14.22,-17.87,21.19,30.78,0.409,0.658,20.52,9.09,70.25,26.53
+vigente,Asunción y Central,1–16,299,37.08,16.57,-20.51,24.74,34.35,0.3835,0.7088,27.26,10.92,74.89,29.8
+vigente,CDE y Hernandarias,1–22,406,27.18,9.7,-17.48,19.05,27.01,0.4651,0.7505,22.65,7.35,58.24,17.15
+vigente,CDE y Hernandarias,1–16,299,34.19,11.16,-23.02,24.42,31.26,0.4023,0.7396,33.78,8.86,61.32,19.12
++continuaciones,Asunción y Central,1–22,482,30.07,13.34,-16.73,19.66,28.98,0.4273,0.6798,19.05,8.33,68.44,24.94
++continuaciones,Asunción y Central,1–16,357,34.03,15.41,-18.63,22.36,32.04,0.4108,0.7395,23.23,10.38,73.27,27.87
++continuaciones,CDE y Hernandarias,1–22,482,25.41,9.43,-15.98,17.64,25.33,0.4556,0.7399,19.85,6.92,57.08,17.12
++continuaciones,CDE y Hernandarias,1–16,357,31.33,10.79,-20.54,22.16,29.16,0.3991,0.7303,28.99,8.34,58.88,18.87
++continuaciones+uniones,Asunción y Central,1–22,486,30.0,13.29,-16.71,19.62,28.91,0.4279,0.6802,19.05,8.31,68.37,24.94
++continuaciones+uniones,Asunción y Central,1–16,360,33.95,15.35,-18.6,22.3,31.96,0.4115,0.7406,23.12,10.36,73.26,27.8
++continuaciones+uniones,CDE y Hernandarias,1–22,486,25.36,9.43,-15.93,17.59,25.26,0.4555,0.7373,19.85,6.92,56.67,17.12
++continuaciones+uniones,CDE y Hernandarias,1–16,360,31.25,10.78,-20.46,22.09,29.08,0.3988,0.727,29.13,8.33,58.86,18.74
+solo reinicio confirmado,Asunción y Central,1–22,464,30.2,13.53,-16.67,19.72,29.27,0.4257,0.6812,19.01,8.89,68.66,25.36
+solo reinicio confirmado,Asunción y Central,1–16,356,33.86,15.31,-18.55,22.29,32.04,0.4114,0.7366,22.11,10.02,73.27,27.89
+solo reinicio confirmado,CDE y Hernandarias,1–22,464,25.73,9.62,-16.11,17.84,25.65,0.4526,0.7385,20.34,7.19,57.3,17.25
+solo reinicio confirmado,CDE y Hernandarias,1–16,356,31.22,10.84,-20.38,22.03,29.09,0.3999,0.7286,28.97,8.36,58.89,18.91
+solo confirmado y término normal,Asunción y Central,1–22,440,30.13,13.52,-16.61,19.81,29.59,0.4251,0.6712,18.48,8.3,69.17,25.57
+solo confirmado y término normal,Asunción y Central,1–16,333,33.97,15.4,-18.58,22.56,32.57,0.411,0.7269,21.62,9.68,73.56,28.77
+solo confirmado y término normal,CDE y Hernandarias,1–22,440,25.93,9.45,-16.48,18.03,26.05,0.478,0.7566,20.44,7.28,57.64,16.95
+solo confirmado y término normal,CDE y Hernandarias,1–16,333,31.83,10.68,-21.15,22.52,29.75,0.4295,0.7563,29.89,8.43,60.63,18.53
+todo lo extraíble (con 1 sep),Asunción y Central,1–22,490,29.96,13.2,-16.76,19.66,28.9,0.4276,0.6683,19.3,8.29,68.29,24.94
+todo lo extraíble (con 1 sep),Asunción y Central,1–16,364,33.85,15.19,-18.65,22.33,31.91,0.4122,0.7284,23.47,10.02,73.0,27.73
+todo lo extraíble (con 1 sep),CDE y Hernandarias,1–22,490,25.38,9.36,-16.02,17.67,25.28,0.4531,0.7238,19.97,6.82,56.25,17.12
+todo lo extraíble (con 1 sep),CDE y Hernandarias,1–16,364,31.21,10.67,-20.53,22.14,29.06,0.3985,0.7181,28.97,8.29,58.81,18.65

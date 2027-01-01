@@ -1,0 +1,2 @@
+inicio del intervalo anterior en el tiempo: filas con2asc 48110, celdas-hora no nulas del lector 48110, sin hora 0, dif. relativa máx 0.047
+límite posterior: filas con2asc 48110, celdas-hora no nulas del lector 48110, sin hora 482, dif. relativa máx 2800000000000000.000

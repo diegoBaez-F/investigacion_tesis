@@ -1,0 +1,151 @@
+control TSV publicados: 704 cifras, 0 diferencias
+control LaTeX: 257 cifras, 0 diferencias
+30 min: cifras que cambian 66 de 257
+desfases UTC usados por episodio: {'E01': array([-4.]), 'E02': array([-4.]), 'E03': array([-4.]), 'E04': array([-4.]), 'E05': array([-4.]), 'E06': array([-3.]), 'E07': array([-3.]), 'E08': array([-3.]), 'E09': array([-3.]), 'E10': array([-3.]), 'E11': array([-4.]), 'E12': array([-4.]), 'E13': array([-4., -3.]), 'E14': array([-3.]), 'E15': array([-3.])}
+horas sin HR (núcleo): 22 de 3120
+  grupo ambito    n  obs_mean  mod_mean   bias  rmse       r    rho  lag_opt_h
+    E01 nucleo  144      7.53      5.33  -2.20  5.52  0.7371 0.3512          0
+    E01     11  144     10.79      2.69  -8.09 15.38  0.7159 0.7459          1
+    E02 nucleo  216     14.67     10.14  -4.53 12.91  0.0568 0.0585          0
+    E02     11  216     28.75      7.03 -21.71 47.03 -0.0182 0.0690          0
+    E03 nucleo  144     10.05     14.28   4.23 10.54  0.2890 0.5988          0
+    E03     11  144     15.43     13.45  -1.98  8.48  0.6051 0.5693         -1
+    E04 nucleo  168     13.70     10.18  -3.51 10.06  0.1349 0.3075          0
+    E04     11  168     21.55      7.02 -14.53 24.38  0.0962 0.3084          3
+    E05 nucleo  144     11.56     11.02  -0.54  7.95  0.1455 0.1226          0
+    E05     11  144     14.24      8.53  -5.71 13.16  0.1148 0.0889         -6
+    E06 nucleo  144      6.39      8.82   2.43  5.06  0.5517 0.3932          0
+    E06     11  144     10.00      9.91  -0.09 11.09  0.1249 0.2797         -3
+    E07 nucleo  144      4.05      4.52   0.47  2.17  0.4459 0.4237          0
+    E07     11  144      3.81      2.45  -1.35  4.91  0.0852 0.2053         -4
+    E08 nucleo  144      6.24      5.82  -0.42  6.93  0.3097 0.3165         -4
+    E08     11  144     11.73      2.44  -9.30 28.20  0.2715 0.3658         -1
+    E09 nucleo  144      4.47      6.13   1.66  3.18  0.2013 0.2045          2
+    E09     11  144      5.23      3.28  -1.96  6.46  0.1946 0.2875         -6
+    E10 nucleo  384      9.54      8.71  -0.83  7.51  0.5796 0.2429          0
+    E10     11  384     15.17      5.41  -9.76 22.51  0.1043 0.0383          1
+    E11 nucleo  144      4.68      9.20   4.52  8.39  0.4048 0.7125         -6
+    E11     11  144      6.44      5.61  -0.83  7.60  0.3009 0.5489          2
+    E12 nucleo  144     10.23     31.07  20.85 90.54  0.0139 0.7131          6
+    E12     11  144     11.10     23.86  12.76 80.58  0.0347 0.4974          6
+    E13 nucleo  768     12.57     11.76  -0.81 17.69  0.1686 0.5411          6
+    E13     11  766     16.85      9.14  -7.71 31.69  0.0776 0.4264         -1
+    E14 nucleo  144      9.95      7.32  -2.63  9.48  0.0965 0.1658          3
+    E14     11  143     14.91      3.64 -11.26 22.37 -0.0760 0.0221          6
+    E15 nucleo  144      4.47      6.89   2.42  4.07  0.5214 0.5902          0
+    E15     11  140      5.22      5.25   0.04  7.35  0.1602 0.2330         -1
+E01-E10 nucleo 1776      9.22      8.61  -0.60  8.11  0.3905 0.5082          0
+E01-E10     11 1776     14.59      6.16  -8.43 23.53  0.1486 0.4847         -2
+E11-E15 nucleo 1344     10.32     12.56   2.23 32.80  0.0710 0.5760          6
+E11-E15     11 1337     13.68      9.35  -4.33 36.61  0.0264 0.4176         -6
+E01-E15 nucleo 3120      9.69     10.31   0.62 22.38  0.1129 0.5378          6
+E01-E15     11 3113     14.20      7.53  -6.67 29.86  0.0391 0.4457         -6
+     pares  pares_30min  nucleo_h  nucleo_h_30min
+E01   1440         1440       144             144
+E02   2160         2159       216             216
+E03   1440         1440       144             144
+E04   1680         1680       168             168
+E05   1440         1440       144             144
+E06   1440         1439       144             144
+E07   1440         1440       144             144
+E08   1509         1497       144             143
+E09   1584         1584       144             144
+E10   4224         4224       384             384
+E11   1584         1102       144             115
+E12   1584         1093       144             115
+E13   8446         6121       768             631
+E14   1583         1578       144             144
+E15   1416         1405       144             144
+no cumplen 48/50 %: 3 combinaciones con datos
+episodio  estacion  pares  previstos  cumple
+     E08         1     69        144   False
+     E15         7     70        144   False
+     E15        10     54        144   False
+  grupo ambito serie  dias  20-09  12-19  10-11
+    E01     11   obs     6      5      1      0
+    E01     11   sim     6      5      1      0
+    E01 nucleo   obs     6      2      4      0
+    E01 nucleo   sim     6      4      1      1
+    E02     11   obs     9      7      2      0
+    E02     11   sim     9      6      3      0
+    E02 nucleo   obs     9      4      3      2
+    E02 nucleo   sim     9      8      1      0
+    E03     11   obs     6      4      2      0
+    E03     11   sim     6      5      1      0
+    E03 nucleo   obs     6      5      1      0
+    E03 nucleo   sim     6      3      2      1
+    E04     11   obs     7      5      2      0
+    E04     11   sim     7      4      3      0
+    E04 nucleo   obs     7      4      3      0
+    E04 nucleo   sim     7      5      1      1
+    E05     11   obs     6      4      2      0
+    E05     11   sim     6      5      1      0
+    E05 nucleo   obs     6      4      1      1
+    E05 nucleo   sim     6      3      1      2
+    E06     11   obs     6      6      0      0
+    E06     11   sim     6      3      3      0
+    E06 nucleo   obs     6      6      0      0
+    E06 nucleo   sim     6      5      1      0
+    E07     11   obs     6      6      0      0
+    E07     11   sim     6      6      0      0
+    E07 nucleo   obs     6      5      1      0
+    E07 nucleo   sim     6      4      0      2
+    E08     11   obs     6      4      2      0
+    E08     11   sim     6      4      0      2
+    E08 nucleo   obs     6      5      1      0
+    E08 nucleo   sim     6      6      0      0
+    E09     11   obs     6      6      0      0
+    E09     11   sim     6      5      1      0
+    E09 nucleo   obs     6      6      0      0
+    E09 nucleo   sim     6      4      0      2
+    E10     11   obs    16     13      2      1
+    E10     11   sim    16      8      7      1
+    E10 nucleo   obs    16     14      2      0
+    E10 nucleo   sim    16     10      6      0
+    E11     11   obs     6      4      2      0
+    E11     11   sim     6      5      1      0
+    E11 nucleo   obs     6      2      4      0
+    E11 nucleo   sim     6      3      2      1
+    E12     11   obs     6      3      3      0
+    E12     11   sim     6      1      5      0
+    E12 nucleo   obs     6      3      3      0
+    E12 nucleo   sim     6      1      5      0
+    E13     11   obs    32     22      9      1
+    E13     11   sim    32     19     13      0
+    E13 nucleo   obs    32     26      6      0
+    E13 nucleo   sim    32     16     13      3
+    E14     11   obs     6      5      1      0
+    E14     11   sim     6      3      3      0
+    E14 nucleo   obs     6      4      2      0
+    E14 nucleo   sim     6      2      3      1
+    E15     11   obs     6      5      1      0
+    E15     11   sim     6      4      2      0
+    E15 nucleo   obs     6      5      1      0
+    E15 nucleo   sim     6      5      1      0
+E01-E10     11   obs    74     60     13      1
+E01-E10     11   sim    74     51     20      3
+E01-E10 nucleo   obs    74     55     16      3
+E01-E10 nucleo   sim    74     52     13      9
+E11-E15     11   obs    56     39     16      1
+E11-E15     11   sim    56     32     24      0
+E11-E15 nucleo   obs    56     40     16      0
+E11-E15 nucleo   sim    56     27     24      5
+E01-E15     11   obs   130     99     29      2
+E01-E15     11   sim   130     83     44      3
+E01-E15 nucleo   obs   130     95     32      3
+E01-E15 nucleo   sim   130     79     37     14
+fila
+Núcleo urbano E01-E10                        7
+Núcleo urbano E01-E10 (ventana completa)     3
+Cerrito E01-E10                              9
+Núcleo urbano E06                            2
+Núcleo urbano E08                           10
+2 Zona Multiplaza                            3
+3 Acceso Sur                                 2
+4 Perón                                      4
+5 Villa Morra                                3
+7 San Roque                                  3
+8 Centro de Asunción                         5
+9 Ñu Guasu                                   4
+10 Botánico                                  4
+11 Cerrito                                   7

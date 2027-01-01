@@ -1,0 +1,65 @@
+tipo	inicio_local	fin_local	horas	detalle
+calma	05/09 02:00	05/09 02:00	1	viento mínimo 1,4 m/s
+calma	05/09 05:00	05/09 05:00	1	viento mínimo 1,4 m/s
+calma	06/09 02:00	06/09 02:00	1	viento mínimo 1,1 m/s
+calma	08/09 14:00	08/09 19:00	6	viento mínimo 0,7 m/s
+calma	09/09 00:00	09/09 08:00	9	viento mínimo 1,0 m/s
+calma	09/09 11:00	09/09 16:00	6	viento mínimo 0,4 m/s
+calma	10/09 18:00	10/09 18:00	1	viento mínimo 1,2 m/s
+calma	12/09 06:00	12/09 08:00	3	viento mínimo 0,6 m/s
+calma	16/09 00:00	16/09 00:00	1	viento mínimo 0,7 m/s
+calma	16/09 08:00	16/09 08:00	1	viento mínimo 1,4 m/s
+calma	17/09 09:00	17/09 11:00	3	viento mínimo 0,8 m/s
+calma	17/09 23:00	17/09 23:00	1	viento mínimo 1,3 m/s
+calma	18/09 03:00	18/09 16:00	14	viento mínimo 0,4 m/s
+calma	19/09 00:00	19/09 03:00	4	viento mínimo 0,8 m/s
+calma	19/09 06:00	19/09 07:00	2	viento mínimo 1,0 m/s
+calma	19/09 09:00	19/09 09:00	1	viento mínimo 1,0 m/s
+calma	22/09 09:00	22/09 15:00	7	viento mínimo 0,6 m/s
+calma	22/09 18:00	22/09 20:00	3	viento mínimo 0,8 m/s
+calma	02/10 06:00	02/10 06:00	1	viento mínimo 1,5 m/s
+calma	02/10 18:00	02/10 18:00	1	viento mínimo 0,9 m/s
+inversión	01/09 20:00	02/09 14:00	19	máxima a las 02:00: base 267 m, espesor 1059 m, intensidad 6,9 °C
+inversión	02/09 20:00	03/09 12:00	17	máxima a las 00:00: base 198 m, espesor 802 m, intensidad 3,7 °C
+inversión	03/09 20:00	04/09 09:00	14	máxima a las 06:00: base 77 m, espesor 269 m, intensidad 3,5 °C
+inversión	04/09 18:00	05/09 10:00	17	máxima a las 06:00: base 25 m, espesor 421 m, intensidad 10,2 °C
+inversión	05/09 18:00	06/09 11:00	18	máxima a las 07:00: base 139 m, espesor 627 m, intensidad 9,6 °C
+inversión	06/09 21:00	07/09 09:00	13	máxima a las 06:00: base 429 m, espesor 574 m, intensidad 7,9 °C
+inversión	07/09 14:00	08/09 12:00	23	máxima a las 02:00: base 346 m, espesor 397 m, intensidad 6,2 °C
+inversión	08/09 19:00	09/09 08:00	14	máxima a las 06:00: base 2 m, espesor 276 m, intensidad 3,7 °C
+inversión	09/09 18:00	09/09 18:00	1	máxima a las 18:00: base 2 m, espesor 25 m, intensidad 0,3 °C
+inversión	09/09 20:00	09/09 22:00	3	máxima a las 21:00: base 210 m, espesor 74 m, intensidad 0,3 °C
+inversión	10/09 00:00	10/09 09:00	10	máxima a las 06:00: base 139 m, espesor 403 m, intensidad 4,1 °C
+inversión	10/09 18:00	11/09 09:00	16	máxima a las 05:00: base 2 m, espesor 363 m, intensidad 7,3 °C
+inversión	11/09 18:00	12/09 09:00	16	máxima a las 04:00: base 26 m, espesor 258 m, intensidad 9,8 °C
+inversión	12/09 20:00	13/09 09:00	14	máxima a las 06:00: base 26 m, espesor 337 m, intensidad 6,7 °C
+inversión	13/09 18:00	13/09 19:00	2	máxima a las 19:00: base 2 m, espesor 82 m, intensidad 1,8 °C
+inversión	13/09 21:00	14/09 04:00	8	máxima a las 03:00: base 442 m, espesor 738 m, intensidad 3,8 °C
+inversión	14/09 23:00	15/09 11:00	13	máxima a las 06:00: base 199 m, espesor 234 m, intensidad 6,1 °C
+inversión	15/09 19:00	16/09 09:00	15	máxima a las 03:00: base 136 m, espesor 398 m, intensidad 10,5 °C
+inversión	16/09 22:00	17/09 09:00	12	máxima a las 03:00: base 80 m, espesor 125 m, intensidad 1,7 °C
+inversión	17/09 20:00	18/09 08:00	13	máxima a las 05:00: base 26 m, espesor 179 m, intensidad 2,1 °C
+inversión	18/09 19:00	19/09 08:00	14	máxima a las 06:00: base 2 m, espesor 205 m, intensidad 3,7 °C
+inversión	20/09 01:00	20/09 01:00	1	máxima a las 01:00: base 347 m, espesor 394 m, intensidad 3,8 °C
+inversión	20/09 06:00	20/09 06:00	1	máxima a las 06:00: base 427 m, espesor 874 m, intensidad 2,7 °C
+inversión	20/09 20:00	20/09 20:00	1	máxima a las 20:00: base 200 m, espesor 70 m, intensidad 0,0 °C
+inversión	21/09 01:00	21/09 09:00	9	máxima a las 07:00: base 133 m, espesor 486 m, intensidad 3,3 °C
+inversión	21/09 20:00	22/09 10:00	15	máxima a las 06:00: base 77 m, espesor 270 m, intensidad 6,6 °C
+inversión	22/09 18:00	23/09 08:00	15	máxima a las 22:00: base 2 m, espesor 138 m, intensidad 2,7 °C
+inversión	23/09 19:00	24/09 09:00	15	máxima a las 06:00: base 26 m, espesor 333 m, intensidad 3,0 °C
+inversión	24/09 19:00	25/09 09:00	15	máxima a las 05:00: base 81 m, espesor 281 m, intensidad 3,6 °C
+inversión	25/09 18:00	26/09 08:00	15	máxima a las 06:00: base 81 m, espesor 371 m, intensidad 4,4 °C
+inversión	26/09 19:00	27/09 09:00	15	máxima a las 04:00: base 26 m, espesor 258 m, intensidad 5,6 °C
+inversión	28/09 21:00	29/09 09:00	13	máxima a las 07:00: base 138 m, espesor 397 m, intensidad 3,3 °C
+inversión	29/09 18:00	30/09 08:00	15	máxima a las 04:00: base 26 m, espesor 341 m, intensidad 6,6 °C
+inversión	30/09 19:00	01/10 08:00	14	máxima a las 03:00: base 26 m, espesor 341 m, intensidad 7,0 °C
+inversión	01/10 19:00	02/10 09:00	15	máxima a las 05:00: base 26 m, espesor 342 m, intensidad 7,6 °C
+inversión	02/10 22:00	03/10 08:00	11	máxima a las 06:00: base 436 m, espesor 588 m, intensidad 12,5 °C
+inversión	04/10 01:00	04/10 10:00	10	máxima a las 03:00: base 431 m, espesor 898 m, intensidad 9,7 °C
+cambio N-S sin cumplir	05/09 22:00	09/09 15:00	90	no cumple; horas que cumplen presión y temperatura 0/6; dP -3,4 a -1,7 hPa; dT 2,9 a 4,0 °C
+cambio N-S sin cumplir	09/09 18:00	10/09 12:00	19	no cumple; horas que cumplen presión y temperatura 0/6; dP -0,1 a 2,0 hPa; dT 5,5 a 7,3 °C
+frente del sur	12/09 18:00	12/09 23:00	6	cumple; horas que cumplen presión y temperatura 6/6; dP 1,5 a 1,9 hPa; dT -1,5 a -0,4 °C
+frente del sur	13/09 20:00	17/09 09:00	86	cumple; horas que cumplen presión y temperatura 6/6; dP 3,7 a 6,8 hPa; dT -4,5 a -1,1 °C
+cambio N-S sin cumplir	19/09 07:00	22/09 16:00	82	no cumple; horas que cumplen presión y temperatura 0/6; dP -0,9 a 0,5 hPa; dT 3,5 a 4,9 °C
+cambio N-S sin cumplir	27/09 08:00	29/09 04:00	45	no cumple; horas que cumplen presión y temperatura 5/6; dP -0,7 a 3,4 hPa; dT -7,7 a -2,4 °C
+cambio N-S sin cumplir	02/10 19:00	04/10 20:00	49	no cumple; horas que cumplen presión y temperatura 5/6; dP 3,4 a 5,5 hPa; dT -4,9 a 0,9 °C

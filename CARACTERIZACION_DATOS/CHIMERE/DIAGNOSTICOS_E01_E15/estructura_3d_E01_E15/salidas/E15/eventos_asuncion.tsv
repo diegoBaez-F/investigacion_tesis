@@ -1,0 +1,17 @@
+tipo	inicio_local	fin_local	horas	detalle
+calma	20/11 20:00	20/11 22:00	3	viento mínimo 0,9 m/s
+calma	21/11 12:00	21/11 13:00	2	viento mínimo 0,8 m/s
+calma	22/11 06:00	22/11 07:00	2	viento mínimo 1,1 m/s
+calma	22/11 10:00	22/11 11:00	2	viento mínimo 0,8 m/s
+calma	26/11 07:00	26/11 07:00	1	viento mínimo 0,8 m/s
+inversión	19/11 21:00	20/11 08:00	12	máxima a las 04:00: base 2 m, espesor 137 m, intensidad 3,5 °C
+inversión	20/11 20:00	20/11 20:00	1	máxima a las 20:00: base 2 m, espesor 24 m, intensidad 0,0 °C
+inversión	20/11 22:00	21/11 09:00	12	máxima a las 06:00: base 26 m, espesor 180 m, intensidad 3,4 °C
+inversión	21/11 21:00	22/11 08:00	12	máxima a las 06:00: base 26 m, espesor 253 m, intensidad 2,7 °C
+inversión	22/11 23:00	23/11 09:00	11	máxima a las 06:00: base 26 m, espesor 182 m, intensidad 3,7 °C
+inversión	23/11 21:00	24/11 09:00	13	máxima a las 06:00: base 26 m, espesor 337 m, intensidad 4,3 °C
+inversión	24/11 21:00	25/11 09:00	13	máxima a las 05:00: base 81 m, espesor 202 m, intensidad 4,7 °C
+inversión	25/11 20:00	26/11 13:00	18	máxima a las 11:00: base 359 m, espesor 407 m, intensidad 3,6 °C
+cambio N-S sin cumplir	21/11 13:00	22/11 08:00	20	no cumple; horas que cumplen presión y temperatura 0/6; dP -1,7 a -0,7 hPa; dT 2,9 a 3,4 °C
+cambio N-S sin cumplir	22/11 11:00	23/11 06:00	20	no cumple; horas que cumplen presión y temperatura 0/6; dP 1,5 a 1,8 hPa; dT 1,4 a 2,2 °C
+cambio N-S sin cumplir	26/11 07:00	26/11 20:00	14	no cumple; horas que cumplen presión y temperatura 5/6; dP -0,6 a 3,1 hPa; dT -11,6 a 0,5 °C

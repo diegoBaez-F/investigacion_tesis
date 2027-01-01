@@ -1,0 +1,12 @@
+# Figuras de E06
+
+Las dos series completas usan horas transcurridas desde el **29/10/2019 a las 21:00**, hora oficial UTC−3. El detalle del giro usa horas transcurridas desde el **30/10 a las 21:00**, hora oficial UTC−3. Las fechas se documentan aquí.
+
+- **Serie observada.** De arriba abajo, PM₂,₅ horario en escala logarítmica, viento y visibilidad en Silvio Pettirossi y AOD de MODIS a 550 nm. Las flechas indican hacia dónde sopla el viento. El valor de 10 km equivale a visibilidad de al menos 10 km. Los marcadores de humo corresponden al código FU. El AOD es la mediana de al menos diez píxeles de calidad 3 a menos de 50 km. [PDF](fig_E06_series.pdf) · [PNG](fig_E06_series.png)
+- **Giro del 31/10.** PM₂,₅, viento, temperatura, QNH y lluvia estimada por CMORPH. El parte de la 01:20 local registró 240° a 14 kt, 4 h y 20 min después del origen del eje. [PDF](fig_E06_giro.pdf) · [PNG](fig_E06_giro.png)
+- **Índice de humo y paso por fuegos.** El índice divide la serie archivada GFAS × HYSPLIT por su máximo en E06. El tercer panel muestra horas equivalentes de paso por zonas con fuego bajo 2 km, fuera de un radio de 100 km. La llegada UTC corresponde al fin del intervalo horario de PM₂,₅. [PDF](fig_E06_indice_humo.pdf) · [PNG](fig_E06_indice_humo.png)
+- **Imágenes satelitales de días con picos o humo.** Reflectancia corregida de VIIRS Suomi NPP. El círculo identifica Asunción. De izquierda a derecha, fila superior 30/10, 01/11 y 02/11. Fila inferior 03/11, 04/11 y 05/11. El 02/11 hubo pico del núcleo y partes con humo. El 29/10 hubo un pico de Cerrito y no se encontró una imagen archivada de ese día. [PDF](fig_E06_viirs.pdf) · [PNG](fig_E06_viirs.png)
+- **Residencia del aire.** Los paneles corresponden, de izquierda a derecha, a los picos del 30/10 a las 21:00 y del 02/11 a las 21:00, y al mínimo del núcleo del 04/11 a las 15:00. La escala representa horas equivalentes por celda bajo 2 km durante las 120 h anteriores a cada llegada archivada. [PDF](fig_E06_procedencia.pdf) · [PNG](fig_E06_procedencia.png)
+- **Detecciones satelitales de fuego.** Focos FIRMS por celda de 0,5° durante la ventana de E06. A la izquierda, VIIRS Suomi NPP de confianza nominal o alta. A la derecha, MODIS Terra/Aqua con confianza ≥30. Se incluyen detecciones de vegetación. [PDF](fig_E06_focos.pdf) · [PNG](fig_E06_focos.png)
+
+Los guiones aceptan `--inicio-local`, `--fin-local` y `--huso`. Los valores predeterminados corresponden a E06. El guion de figuras usa las salidas ya guardadas.

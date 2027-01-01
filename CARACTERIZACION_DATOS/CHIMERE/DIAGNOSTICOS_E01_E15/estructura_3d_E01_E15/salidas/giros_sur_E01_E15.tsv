@@ -1,0 +1,45 @@
+episodio	huso	tipo	cumple_frente	inicio_local	fin_local	duracion_h	detalle
+E01	UTC−4	frente del sur	sí	22/07 18:00	23/07 11:00	18	cumple; horas que cumplen presión y temperatura 6/6; dP 4,1 a 5,1 hPa; dT -2,8 a -0,8 °C
+E01	UTC−4	frente del sur	sí	23/07 14:00	25/07 19:00	54	cumple; horas que cumplen presión y temperatura 6/6; dP 7,4 a 8,8 hPa; dT -12,1 a -7,4 °C
+E03	UTC−4	cambio N-S sin cumplir	no	09/09 20:00	12/09 19:00	72	no cumple; horas que cumplen presión y temperatura 5/6; dP -0,5 a 0,8 hPa; dT -5,7 a -4,3 °C
+E04	UTC−4	frente del sur	sí	16/09 17:00	18/09 16:00	48	cumple; horas que cumplen presión y temperatura 6/6; dP 3,0 a 6,9 hPa; dT -9,0 a -1,2 °C
+E04	UTC−4	cambio N-S sin cumplir	no	19/09 13:00	19/09 19:00	7	no cumple; horas que cumplen presión y temperatura 0/6; dP -6,2 a -3,9 hPa; dT 0,5 a 2,4 °C
+E05	UTC−4	cambio N-S sin cumplir	no	27/09 16:00	27/09 22:00	7	no evaluable en las 6 h (sin día anterior completo; 2/6 h con −24 h: dP24 -5,2 a -5,0 hPa, dT24 5,6 a 9,4 °C; cambio interno 6 h: ΔP 0,4 hPa, ΔT -6,7 °C)
+E05	UTC−4	cambio N-S sin cumplir	no	28/09 18:00	29/09 01:00	8	no cumple; horas que cumplen presión y temperatura 0/6; dP -2,4 a -1,1 hPa; dT 1,6 a 3,8 °C
+E05	UTC−4	frente del sur	sí	02/10 03:00	03/10 13:00	35	cumple; horas que cumplen presión y temperatura 6/6; dP 3,4 a 5,0 hPa; dT -9,6 a -3,2 °C
+E06	UTC−3	cambio N-S sin cumplir	no	31/10 02:00	31/10 14:00	13	no cumple; horas que cumplen presión y temperatura 0/6; dP 3,3 a 4,0 hPa; dT 0,2 a 3,7 °C
+E06	UTC−3	frente del sur	sí	31/10 17:00	01/11 01:00	9	cumple; horas que cumplen presión y temperatura 6/6; dP 1,2 a 2,1 hPa; dT -2,2 a -0,4 °C
+E06	UTC−3	cambio N-S sin cumplir	no	02/11 22:00	03/11 23:00	26	no cumple; horas que cumplen presión y temperatura 0/6; dP -1,9 a -1,3 hPa; dT -4,8 a -2,0 °C
+E06	UTC−3	cambio N-S sin cumplir	no	04/11 22:00	05/11 20:00	23	no cumple; horas que cumplen presión y temperatura 0/6; dP -2,1 a 1,8 hPa; dT 0,9 a 4,5 °C
+E07	UTC−3	cambio N-S sin cumplir	no	17/12 07:00	18/12 04:00	22	no evaluable: sin día anterior (cambio interno 6 h: ΔP -0,4 hPa, ΔT 9,9 °C)
+E07	UTC−3	cambio N-S sin cumplir	no	18/12 17:00	18/12 22:00	6	no cumple; horas que cumplen presión y temperatura 0/6; dP -2,2 a -1,5 hPa; dT 2,1 a 2,8 °C
+E07	UTC−3	frente del sur	sí	21/12 08:00	23/12 20:00	61	cumple; horas que cumplen presión y temperatura 6/6; dP 3,1 a 6,4 hPa; dT -13,9 a -5,2 °C
+E08	UTC−3	cambio N-S sin cumplir	no	31/12 04:00	01/01 00:00	21	no cumple; horas que cumplen presión y temperatura 0/6; dP -1,4 a -1,1 hPa; dT -1,2 a 1,9 °C
+E08	UTC−3	cambio N-S sin cumplir	no	01/01 23:00	03/01 20:00	46	no cumple; horas que cumplen presión y temperatura 1/6; dP -0,7 a 0,5 hPa; dT -2,5 a -0,9 °C
+E09	UTC−3	cambio N-S sin cumplir	no	07/02 16:00	08/02 01:00	10	no cumple; horas que cumplen presión y temperatura 3/6; dP -0,5 a 0,6 hPa; dT -2,5 a 1,1 °C
+E09	UTC−3	cambio N-S sin cumplir	no	09/02 14:00	09/02 19:00	6	no cumple; horas que cumplen presión y temperatura 4/6; dP 0,3 a 5,0 hPa; dT -6,0 a 6,5 °C
+E09	UTC−3	cambio N-S sin cumplir	no	09/02 21:00	11/02 20:00	48	no cumple; horas que cumplen presión y temperatura 3/6; dP 2,6 a 3,6 hPa; dT -0,8 a 1,3 °C
+E10	UTC−3	cambio N-S sin cumplir	no	03/03 14:00	03/03 23:00	10	no cumple; horas que cumplen presión y temperatura 0/6; dP -1,5 a -1,3 hPa; dT 0,6 a 1,1 °C
+E10	UTC−3	cambio N-S sin cumplir	no	04/03 13:00	04/03 22:00	10	no cumple; horas que cumplen presión y temperatura 0/6; dP -0,8 a -0,3 hPa; dT 0,8 a 1,5 °C
+E10	UTC−3	cambio N-S sin cumplir	no	05/03 13:00	06/03 03:00	15	no cumple; horas que cumplen presión y temperatura 0/6; dP -0,4 a -0,0 hPa; dT 1,3 a 1,8 °C
+E10	UTC−3	cambio N-S sin cumplir	no	06/03 14:00	07/03 01:00	12	no cumple; horas que cumplen presión y temperatura 0/6; dP -2,3 a -1,8 hPa; dT 0,2 a 0,6 °C
+E10	UTC−3	cambio N-S sin cumplir	no	15/03 16:00	16/03 08:00	17	no cumple; horas que cumplen presión y temperatura 0/6; dP -0,7 a -0,0 hPa; dT -2,8 a -0,9 °C
+E10	UTC−3	cambio N-S sin cumplir	no	16/03 11:00	16/03 22:00	12	no cumple; horas que cumplen presión y temperatura 3/6; dP -0,5 a 0,6 hPa; dT -7,8 a -4,6 °C
+E10	UTC−3	frente del sur	sí	18/03 12:00	18/03 20:00	9	cumple; horas que cumplen presión y temperatura 6/6; dP 0,3 a 1,2 hPa; dT -4,8 a -2,2 °C
+E11	UTC−4	cambio N-S sin cumplir	no	27/07 19:00	30/07 10:00	64	no evaluable en las 6 h (sin día anterior completo; 5/6 h con −24 h: dP24 -5,3 a -2,5 hPa, dT24 5,2 a 9,5 °C; cambio interno 6 h: ΔP 1,9 hPa, ΔT -7,4 °C)
+E11	UTC−4	cambio N-S sin cumplir	no	30/07 13:00	31/07 01:00	13	no cumple; horas que cumplen presión y temperatura 0/6; dP -4,2 a -3,8 hPa; dT 2,9 a 5,8 °C
+E12	UTC−4	frente del sur	sí	29/08 23:00	30/08 19:00	21	cumple; horas que cumplen presión y temperatura 6/6; dP 0,3 a 3,5 hPa; dT -2,7 a -0,4 °C
+E13	UTC−4 → UTC−3	cambio N-S sin cumplir	no	05/09 22:00	09/09 15:00	90	no cumple; horas que cumplen presión y temperatura 0/6; dP -3,4 a -1,7 hPa; dT 2,9 a 4,0 °C
+E13	UTC−4 → UTC−3	cambio N-S sin cumplir	no	09/09 18:00	10/09 12:00	19	no cumple; horas que cumplen presión y temperatura 0/6; dP -0,1 a 2,0 hPa; dT 5,5 a 7,3 °C
+E13	UTC−4 → UTC−3	frente del sur	sí	12/09 18:00	12/09 23:00	6	cumple; horas que cumplen presión y temperatura 6/6; dP 1,5 a 1,9 hPa; dT -1,5 a -0,4 °C
+E13	UTC−4 → UTC−3	frente del sur	sí	13/09 20:00	17/09 09:00	86	cumple; horas que cumplen presión y temperatura 6/6; dP 3,7 a 6,8 hPa; dT -4,5 a -1,1 °C
+E13	UTC−4 → UTC−3	cambio N-S sin cumplir	no	19/09 07:00	22/09 16:00	82	no cumple; horas que cumplen presión y temperatura 0/6; dP -0,9 a 0,5 hPa; dT 3,5 a 4,9 °C
+E13	UTC−4 → UTC−3	cambio N-S sin cumplir	no	27/09 08:00	29/09 04:00	45	no cumple; horas que cumplen presión y temperatura 5/6; dP -0,7 a 3,4 hPa; dT -7,7 a -2,4 °C
+E13	UTC−4 → UTC−3	cambio N-S sin cumplir	no	02/10 19:00	04/10 20:00	49	no cumple; horas que cumplen presión y temperatura 5/6; dP 3,4 a 5,5 hPa; dT -4,9 a 0,9 °C
+E14	UTC−3	cambio N-S sin cumplir	no	11/10 14:00	14/10 08:00	67	no evaluable: sin día anterior (cambio interno 6 h: ΔP -1,1 hPa, ΔT -1,4 °C)
+E14	UTC−3	cambio N-S sin cumplir	no	14/10 12:00	14/10 17:00	6	no cumple; horas que cumplen presión y temperatura 2/6; dP -1,6 a 0,7 hPa; dT -7,6 a -2,5 °C
+E14	UTC−3	frente del sur	sí	14/10 19:00	15/10 00:00	6	cumple; horas que cumplen presión y temperatura 6/6; dP 3,1 a 4,8 hPa; dT -8,1 a -3,0 °C
+E14	UTC−3	cambio N-S sin cumplir	no	15/10 11:00	16/10 08:00	22	no cumple; horas que cumplen presión y temperatura 4/6; dP 5,0 a 8,7 hPa; dT -8,8 a 0,9 °C
+E15	UTC−3	cambio N-S sin cumplir	no	21/11 13:00	22/11 08:00	20	no cumple; horas que cumplen presión y temperatura 0/6; dP -1,7 a -0,7 hPa; dT 2,9 a 3,4 °C
+E15	UTC−3	cambio N-S sin cumplir	no	22/11 11:00	23/11 06:00	20	no cumple; horas que cumplen presión y temperatura 0/6; dP 1,5 a 1,8 hPa; dT 1,4 a 2,2 °C
+E15	UTC−3	cambio N-S sin cumplir	no	26/11 07:00	26/11 20:00	14	no cumple; horas que cumplen presión y temperatura 5/6; dP -0,6 a 3,1 hPa; dT -11,6 a 0,5 °C

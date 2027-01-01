@@ -1,0 +1,13 @@
+tramo,variable,prueba,comparacion,medida,valor,lo,hi,n_usado,n_total
+T1,humo,B3 AOD,general,Spearman,0.5119,0.3620,0.6386,339,339
+T1,humo,B3 AOD,dentro del mes,Spearman,0.5594,0.4505,0.6450,339,339
+T1,f5,B3 AOD,general,Spearman,0.4042,0.2519,0.5427,339,339
+T1,f5,B3 AOD,dentro del mes,Spearman,0.4304,0.3100,0.5271,339,339
+T1,c5,B3 AOD,general,Spearman,0.3076,0.1345,0.4686,339,339
+T1,c5,B3 AOD,dentro del mes,Spearman,0.2076,0.0801,0.3296,339,339
+T2,humo,B3 AOD,general,Spearman,0.6005,0.4159,0.7291,243,243
+T2,humo,B3 AOD,dentro del mes,Spearman,0.4253,0.2933,0.5469,243,243
+T2,f5,B3 AOD,general,Spearman,0.5516,0.3559,0.6938,243,243
+T2,f5,B3 AOD,dentro del mes,Spearman,0.3213,0.1857,0.4520,243,243
+T2,c5,B3 AOD,general,Spearman,0.4834,0.2946,0.6281,243,243
+T2,c5,B3 AOD,dentro del mes,Spearman,0.1721,0.0279,0.3214,243,243

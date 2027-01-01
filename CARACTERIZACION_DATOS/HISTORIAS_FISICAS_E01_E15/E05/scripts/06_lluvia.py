@@ -1,0 +1,15 @@
+"""Lluvia CMORPH 0,25 grados horaria (NOAA/NCEI v1.0 ajustada) en la celda de Asuncion y vecinas."""
+import sys; sys.dont_write_bytecode=True
+from pathlib import Path
+import numpy as np, pandas as pd, netCDF4 as nc
+R=Path(__file__).resolve().parents[1]; o=[]
+for f in sorted((R/'datos/cmorph').glob('*.nc')):
+    with nc.Dataset(f) as d:
+        la=d['lat'][:]; lo=d['lon'][:]
+        j=int(np.abs(la+25.29).argmin()); i=int(np.abs(lo-(360-57.63)).argmin())
+        b=np.ma.filled(d['cmorph'][0,j-1:j+2,i-1:i+2].astype(float),np.nan)
+        units=d['cmorph'].units
+        t=pd.to_datetime(f.stem[-10:],format='%Y%m%d%H')
+        assert nc.num2date(d['time'][0], d['time'].units).strftime('%Y%m%d%H') == f.stem[-10:]
+        o.append((t,t-pd.Timedelta(hours=4),b[1,1],np.nanmean(b),np.nanmax(b)))
+d=pd.DataFrame(o,columns='utc local celda media_3x3 max_3x3'.split()).round(2); print(units); d.to_csv(R/'salidas/lluvia_cmorph_asuncion.csv',index=False); print(d[d.max_3x3>0.05].to_string()); print(d.groupby(d.local.dt.date)[['celda','media_3x3']].sum())

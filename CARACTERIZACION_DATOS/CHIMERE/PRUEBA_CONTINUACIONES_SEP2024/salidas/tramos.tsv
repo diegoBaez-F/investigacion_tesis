@@ -1,0 +1,10 @@
+tramo	horas_nuevas_utc	reinicio_desde_tramo_anterior	evidencia	termino
+2024090320_4	03 20:00-23:00	sin confirmar	Reinicio con nombre propio; sin guion ni registro de su origen. Por descarte, solo el tramo fallido del día 3	normal
+2024090400_24 (unión)	04 03:00	confirmado	Enlace al reinicio de 2024090320_4	anormal
+2024090404_20	04 04:00-23:00	confirmado	Guion de relanzamiento y registro: copia del reinicio de 2024090400_24	anormal (completó las 20 h; falló el posproceso)
+2024090500_24 (unión)	05 01:00	confirmado	Enlace al reinicio de 2024090404_20	anormal
+2024090502_22	05 02:00-23:00	confirmado	Enlaces en disco y exigencia de la hora exacta	normal
+2024090600_24 (unión)	06 11:00	confirmado	Enlace; a las 00:00 solo calculó 2024090502_22	anormal
+2024090612_12	06 12:00-23:00	confirmado	Enlace al reinicio de 2024090600_24	normal
+2024091900_24 (unión)	19 05:00	confirmado	Registro: reinicio de 2024091800_24	anormal
+2024091906_18	19 06:00-23:00	sin confirmar	Reinicio ausente a las 13:26 y presente a las 13:28 del 12/06, sin registro de la copia. Por descarte, 2024091900_24	normal

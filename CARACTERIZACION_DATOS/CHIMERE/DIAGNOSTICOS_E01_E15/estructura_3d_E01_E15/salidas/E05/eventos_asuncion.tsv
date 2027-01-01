@@ -1,0 +1,18 @@
+tipo	inicio_local	fin_local	horas	detalle
+calma	27/09 04:00	27/09 07:00	4	viento mínimo 0,7 m/s
+calma	27/09 12:00	27/09 14:00	3	viento mínimo 1,1 m/s
+calma	27/09 19:00	27/09 19:00	1	viento mínimo 1,4 m/s
+calma	28/09 16:00	28/09 18:00	3	viento mínimo 0,8 m/s
+calma	02/10 10:00	02/10 10:00	1	viento mínimo 0,8 m/s
+calma	03/10 11:00	03/10 16:00	6	viento mínimo 0,8 m/s
+inversión	26/09 20:00	27/09 09:00	14	máxima a las 06:00: base 25 m, espesor 414 m, intensidad 6,1 °C
+inversión	27/09 18:00	28/09 09:00	16	máxima a las 04:00: base 2 m, espesor 277 m, intensidad 5,3 °C
+inversión	28/09 18:00	29/09 09:00	16	máxima a las 06:00: base 26 m, espesor 334 m, intensidad 4,2 °C
+inversión	29/09 18:00	30/09 08:00	15	máxima a las 22:00: base 2 m, espesor 209 m, intensidad 3,7 °C
+inversión	30/09 18:00	01/10 06:00	13	máxima a las 22:00: base 27 m, espesor 260 m, intensidad 2,8 °C
+inversión	01/10 20:00	02/10 00:00	5	máxima a las 22:00: base 27 m, espesor 187 m, intensidad 1,4 °C
+inversión	02/10 03:00	02/10 09:00	7	máxima a las 06:00: base 441 m, espesor 317 m, intensidad 5,2 °C
+inversión	02/10 17:00	03/10 12:00	20	máxima a las 01:00: base 347 m, espesor 286 m, intensidad 7,1 °C
+cambio N-S sin cumplir	27/09 16:00	27/09 22:00	7	no evaluable en las 6 h (sin día anterior completo; 2/6 h con −24 h: dP24 -5,2 a -5,0 hPa, dT24 5,6 a 9,4 °C; cambio interno 6 h: ΔP 0,4 hPa, ΔT -6,7 °C)
+cambio N-S sin cumplir	28/09 18:00	29/09 01:00	8	no cumple; horas que cumplen presión y temperatura 0/6; dP -2,4 a -1,1 hPa; dT 1,6 a 3,8 °C
+frente del sur	02/10 03:00	03/10 13:00	35	cumple; horas que cumplen presión y temperatura 6/6; dP 3,4 a 5,0 hPa; dT -9,6 a -3,2 °C

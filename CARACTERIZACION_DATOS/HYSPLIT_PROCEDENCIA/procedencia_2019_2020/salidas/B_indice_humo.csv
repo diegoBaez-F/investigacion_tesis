@@ -1,0 +1,37 @@
+tramo,variable,prueba,comparacion,medida,valor,lo,hi,n_usado,n_total
+T1,humo,B1 humo (FU),general,AUC,0.8595,0.7224,0.9331,37,37
+T1,humo,B1 humo (FU),"mismo mes, hora y viento",AUC,0.8732,0.6947,0.9623,37,37
+T1,humo,B2 visibilidad < 8 km,general,AUC,0.7967,0.723,0.8605,107,107
+T1,humo,B2 visibilidad < 8 km,"mismo mes, hora y viento",AUC,0.8197,0.7029,0.8962,105,107
+T1,f5,B1 humo (FU),general,AUC,0.6964,0.5994,0.7857,37,37
+T1,f5,B1 humo (FU),"mismo mes, hora y viento",AUC,0.5809,0.3936,0.7308,37,37
+T1,f5,B2 visibilidad < 8 km,general,AUC,0.7202,0.6382,0.7977,107,107
+T1,f5,B2 visibilidad < 8 km,"mismo mes, hora y viento",AUC,0.6287,0.4793,0.7325,105,107
+T1,c5,B1 humo (FU),general,AUC,0.306,0.1822,0.5102,37,37
+T1,c5,B1 humo (FU),"mismo mes, hora y viento",AUC,0.4891,0.2569,0.6684,37,37
+T1,c5,B2 visibilidad < 8 km,general,AUC,0.5418,0.39,0.6929,107,107
+T1,c5,B2 visibilidad < 8 km,"mismo mes, hora y viento",AUC,0.5327,0.3731,0.6707,105,107
+T2,humo,B1 humo (FU),general,AUC,0.9471,0.9002,0.9786,121,121
+T2,humo,B1 humo (FU),"mismo mes, hora y viento",AUC,0.9077,0.7894,0.9686,121,121
+T2,humo,B2 visibilidad < 8 km,general,AUC,0.9369,0.8756,0.9662,202,202
+T2,humo,B2 visibilidad < 8 km,"mismo mes, hora y viento",AUC,0.9421,0.8586,0.9733,186,202
+T2,f5,B1 humo (FU),general,AUC,0.9073,0.8607,0.9457,121,121
+T2,f5,B1 humo (FU),"mismo mes, hora y viento",AUC,0.7483,0.6386,0.8743,121,121
+T2,f5,B2 visibilidad < 8 km,general,AUC,0.9061,0.8613,0.9415,202,202
+T2,f5,B2 visibilidad < 8 km,"mismo mes, hora y viento",AUC,0.8058,0.6702,0.9,186,202
+T2,c5,B1 humo (FU),general,AUC,0.7963,0.7002,0.8778,121,121
+T2,c5,B1 humo (FU),"mismo mes, hora y viento",AUC,0.5239,0.3612,0.7143,121,121
+T2,c5,B2 visibilidad < 8 km,general,AUC,0.7911,0.7028,0.861,202,202
+T2,c5,B2 visibilidad < 8 km,"mismo mes, hora y viento",AUC,0.6127,0.4712,0.7189,186,202
+T1,humo,B3 AOD,general,Spearman,0.5119,0.362,0.6386,339,339
+T1,humo,B3 AOD,dentro del mes,Spearman,0.5594,0.4505,0.645,339,339
+T1,f5,B3 AOD,general,Spearman,0.4042,0.2519,0.5427,339,339
+T1,f5,B3 AOD,dentro del mes,Spearman,0.4304,0.31,0.5271,339,339
+T1,c5,B3 AOD,general,Spearman,0.3076,0.1345,0.4686,339,339
+T1,c5,B3 AOD,dentro del mes,Spearman,0.2076,0.0801,0.3296,339,339
+T2,humo,B3 AOD,general,Spearman,0.6005,0.4159,0.7291,243,243
+T2,humo,B3 AOD,dentro del mes,Spearman,0.4253,0.2933,0.5469,243,243
+T2,f5,B3 AOD,general,Spearman,0.5516,0.3559,0.6938,243,243
+T2,f5,B3 AOD,dentro del mes,Spearman,0.3213,0.1857,0.452,243,243
+T2,c5,B3 AOD,general,Spearman,0.4834,0.2946,0.6281,243,243
+T2,c5,B3 AOD,dentro del mes,Spearman,0.1721,0.0279,0.3214,243,243

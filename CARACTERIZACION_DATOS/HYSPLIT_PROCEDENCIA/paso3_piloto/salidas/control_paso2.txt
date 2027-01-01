@@ -1,0 +1,10 @@
+== como se pidió: celda más cercana (mallas del paso 2 y 3)
+   celdas comunes 54x63, horas 120, desfase máx. entre nodos 0.105°
+   suma paso 3 / suma paso 2 = 1.0108 | r (celdas-hora no nulas) = 0.7368
+   máx |dif| = 5.652e-13 (máx paso 2 = 5.717e-13) | celdas-hora idénticas: 0.3%
+   huella acumulada de 120 h: r = 0.9445
+== diagnóstico: nodos alineados
+   celdas comunes 54x63, horas 120, desfase máx. entre nodos 0.000°
+   suma paso 3 / suma paso 2 = 1.0064 | r (celdas-hora no nulas) = 0.9910
+   máx |dif| = 2.411e-14 (máx paso 2 = 5.717e-13) | celdas-hora idénticas: 1.3%
+   huella acumulada de 120 h: r = 0.9942

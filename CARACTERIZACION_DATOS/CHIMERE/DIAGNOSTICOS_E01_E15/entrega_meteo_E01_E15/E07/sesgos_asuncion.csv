@@ -1,0 +1,8 @@
+variable,unidad,referencia,pares,sesgo_simulado_menos_referencia,mae,rmse,pearson_r
+Temperatura a 2 m,°C,OMM 86218,168,2.45779,2.54207,3.06048,0.944672
+Humedad relativa a 2 m,%,OMM 86218,168,-15.8274,16.0651,19.2277,0.859325
+Presión al nivel del mar,hPa,OMM 86218,166,-1.83422,1.87233,2.19014,0.926622
+Rapidez del viento a 10 m,m/s,OMM 86218,168,0.776101,1.75878,2.36578,0.407424
+Procedencia del viento a 10 m,°,OMM 86218,125,-20.4264,34.0405,47.3383,
+Altura de capa límite,m,ERA5,168,281.697,396.226,559.327,0.842995
+PM₂.₅ urbano,µg/m³,LME–FIUNA,144,0.47354,1.64229,2.17195,0.44592

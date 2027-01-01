@@ -1,0 +1,34 @@
+== ciudad: 271 intervalos en que crece, de 516
+  origen: llegada neta > emisión 120 | emisión >= llegada neta 151 (de ellos sin llegada neta: 83) | dM > emisión 174
+  totales t: dM 1130 = emisión 331 - depósito 78 + neto horizontal calculado 354 + resto 523
+  emisión: antrópica 259 | incendios en el recinto 72 | polvo 0.0 | resuspensión fina (cota) 8.1
+  frente al anterior: sube entrada 64% | sube emisión 55% | baja salida 38% | baja depósito 44%
+  tamaño mediano del cambio (t): entrada 31.47 | salida 30.67 | emisión 0.24 | depósito 0.05
+  principal entrada (n=168): entra aire más cargado 95% | entra más aire 66% | solo más viento (aire sí, carga no) 9
+  principal salida (n=100): circula menos aire 73% | entra aire más cargado 25%
+  aire entrante más cargado que en el anterior: 68% | menos aire: 48%
+  la superficie también crece: 62%
+  llegada neta > emisión por episodio: {'E01': '1/13', 'E02': '6/20', 'E03': '9/9', 'E04': '7/17', 'E05': '4/14', 'E06': '10/12', 'E07': '3/12', 'E08': '3/10', 'E09': '3/13', 'E10': '17/29', 'E11': '3/13', 'E12': '7/14', 'E13': '35/64', 'E14': '7/15', 'E15': '5/16'}
+== gran_asuncion: 273 intervalos en que crece, de 516
+  origen: llegada neta > emisión 162 | emisión >= llegada neta 111 (de ellos sin llegada neta: 47) | dM > emisión 209
+  totales t: dM 6374 = emisión 1513 - depósito 323 + neto horizontal calculado 2825 + resto 2358
+  emisión: antrópica 692 | incendios en el recinto 822 | polvo 0.0 | resuspensión fina (cota) 34.9
+  frente al anterior: sube entrada 68% | sube emisión 56% | baja salida 38% | baja depósito 45%
+  tamaño mediano del cambio (t): entrada 60.69 | salida 55.04 | emisión 0.82 | depósito 0.24
+  principal entrada (n=177): entra aire más cargado 96% | entra más aire 67% | solo más viento (aire sí, carga no) 7
+  principal salida (n=88): circula menos aire 78% | entra aire más cargado 30%
+  aire entrante más cargado que en el anterior: 73% | menos aire: 48%
+  la superficie también crece: 60%
+  llegada neta > emisión por episodio: {'E01': '5/12', 'E02': '10/19', 'E03': '9/9', 'E04': '11/17', 'E05': '6/13', 'E06': '10/12', 'E07': '6/11', 'E08': '5/11', 'E09': '6/13', 'E10': '21/31', 'E11': '4/13', 'E12': '10/15', 'E13': '39/65', 'E14': '12/16', 'E15': '8/16'}
+== ciudad: masa ganada en intervalos con llegada neta > emisión: 978 t de 1130 (87%) | dM mediano 3.83 t frente a 0.81 t en el resto
+  cuarto superior de crecimientos (dM >= 3.6 t, n=68): llegada neta > emisión 63; principal {'entrada': 57, 'salida': 11}; emisión/dM mediana 0.16
+  por hora UTC de inicio (n, llegada neta > emisión): {0: (58, 29), 6: (67, 28), 12: (79, 29), 18: (67, 34)}
+== gran_asuncion: masa ganada en intervalos con llegada neta > emisión: 5617 t de 6374 (88%) | dM mediano 14.68 t frente a 3.27 t en el resto
+  cuarto superior de crecimientos (dM >= 21.1 t, n=69): llegada neta > emisión 60; principal {'entrada': 58, 'salida': 9, 'depósito': 1, 'emisión': 1}; emisión/dM mediana 0.09
+  por hora UTC de inicio (n, llegada neta > emisión): {0: (58, 39), 6: (66, 46), 12: (82, 30), 18: (67, 47)}
+ciudad todos    n=516 | resto +683 t | dM +57 | emisión 587 | depósito 147 | entrada-salida -1065 | |resto| mediano 1.25 t, |dM| mediano 1.80
+ciudad crece    n=271 | resto +523 t | dM +1130 | emisión 331 | depósito 78 | entrada-salida +354 | |resto| mediano 1.23 t, |dM| mediano 1.72
+ciudad no crece n=245 | resto +160 t | dM -1073 | emisión 256 | depósito 69 | entrada-salida -1419 | |resto| mediano 1.33 t, |dM| mediano 1.89
+gran_asuncion todos    n=516 | resto +3103 t | dM +354 | emisión 2514 | depósito 608 | entrada-salida -4656 | |resto| mediano 6.10 t, |dM| mediano 11.01
+gran_asuncion crece    n=273 | resto +2358 t | dM +6374 | emisión 1513 | depósito 323 | entrada-salida +2825 | |resto| mediano 5.27 t, |dM| mediano 10.04
+gran_asuncion no crece n=243 | resto +744 t | dM -6021 | emisión 1001 | depósito 285 | entrada-salida -7481 | |resto| mediano 6.69 t, |dM| mediano 11.79

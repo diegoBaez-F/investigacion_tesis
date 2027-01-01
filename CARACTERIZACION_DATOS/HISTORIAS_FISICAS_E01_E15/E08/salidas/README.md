@@ -1,0 +1,10 @@
+# Figuras de E08
+
+Las fechas de los ejes se expresan en hora local oficial UTC−3. Los guiones reciben `--inicio-local`, `--fin-local` y `--huso`.
+
+- **Serie observada.** PM₂,₅ horario FIUNA en escala logarítmica, viento y visibilidad en Silvio Pettirossi y AOD MODIS a 550 nm. Las flechas muestran hacia dónde sopla el viento. El marcador de humo corresponde al código FU. El valor de 10 km representa visibilidad de al menos 10 km. Se muestran las medianas archivadas de las pasadas con al menos diez píxeles válidos de calidad 3 a menos de 50 km. [PDF](fig_E08_series.pdf) · [PNG](fig_E08_series.png)
+- **Detalle del máximo del núcleo.** PM₂,₅ de FIUNA, viento, temperatura, QNH y precipitación estimada por CMORPH, del 30/12 a las 18:00 al 31/12 a las 18:00. [PDF](fig_E08_detalle.pdf) · [PNG](fig_E08_detalle.png)
+- **Índice de humo y paso por fuegos.** El índice divide la serie GFAS × HYSPLIT archivada por su máximo durante E08. El paso por fuegos se expresa en horas equivalentes. La llegada UTC corresponde al final de la hora de PM₂,₅. [PDF](fig_E08_indice_humo.pdf) · [PNG](fig_E08_indice_humo.png)
+- **Imágenes satelitales.** Reflectancia corregida de VIIRS Suomi NPP para las fechas con picos del núcleo o Cerrito o con parte de humo en SGAS. El círculo indica Asunción. Fila superior, 28, 29 y 31 de diciembre. Fila inferior, 1 y 3 de enero. La fecha está al pie de cada imagen. Fuente NASA GIBS. [PDF](fig_E08_viirs.pdf) · [PNG](fig_E08_viirs.png)
+- **Residencia del aire.** **Izquierda** 31/12 a las 04:00, máximo del núcleo. **Centro** 29/12 a las 02:00, máximo de Cerrito. **Derecha** 01/01 a las 18:00, mínimo del núcleo. La escala muestra las horas equivalentes por celda bajo 2 km durante las 120 h anteriores a la llegada archivada. [PDF](fig_E08_procedencia.pdf) · [PNG](fig_E08_procedencia.png)
+- **Detecciones de fuego.** Detecciones FIRMS de vegetación por celda de 0,5°, con confianza nominal o alta en VIIRS y de al menos 30 en MODIS. [PDF](fig_E08_focos.pdf) · [PNG](fig_E08_focos.png)

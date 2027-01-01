@@ -1,0 +1,36 @@
+Paquete meteorológico E01–E15
+
+Cobertura. Ventanas UTC de cada episodio con extremo final exclusivo. Las figuras, las tablas diarias y el campo hora_asuncion emplean America/Asuncion.
+Los mapas se tomaron a las 00 y 12 UTC y se rotularon en hora local. Isobaras de 2 hPa. La presión y la temperatura se suavizaron con σ≈30 km. El terreno por encima de 1.500 m quedó en blanco.
+WRF usa la reducción hipsométrica de E10 para la presión al nivel del mar. FNL es el análisis NCEP GDAS/FNL de 0,25° (GDEX d083003), con dominio 45–10° S y 80–40° O.
+Altura-tiempo en la celda WRF más cercana a Silvio Pettirossi. Las series incluyen esa celda y la del centro de Asunción. Para las tablas diarias se usó el centro.
+Calma: rapidez a 10 m <1,5 m/s. Inversión: aumento de temperatura con base bajo 500 m en el diagnóstico previo. La dirección diaria corresponde al promedio vectorial de u y v.
+Chorro nocturno: máximo de rapidez de niveles WRF bajo 1.500 m a las 03 locales ≥12 m/s. Las fechas parciales sin 03 locales tienen el indicador vacío.
+PM₂,₅ diario: mediana y máximo de los estados superficiales de CHIMERE archivados para la celda central. Se indica cuántas horas aportan a cada día.
+E01–E10: estación OMM 86218 para temperatura, humedad, presión y viento. Se utilizó ERA5 como reanálisis de capa límite. Comparación PM₂,₅: estaciones LME–FIUNA 2–10, al menos seis lecturas válidas por hora, al menos cinco estaciones emparejadas, medianas en las mismas estaciones y media de dos estados consecutivos de CHIMERE. El indicador de evaluación principal excluye las primeras 24 h.
+E11–E15: exclusivamente WRF y CHIMERE en las series. Los mapas proceden de WRF y del análisis FNL de forzamiento.
+E10 conserva la entrega previa. Los mapas de la nueva carpeta reutilizan las láminas originales con rótulos locales. Se agregaron la tabla diaria, PM₂,₅ y las presentaciones en hora local.
+
+Incidencias y límites de cobertura.
+E03: el último día meteorológico se conserva. El 12/09 se asigna a E04 para CHIMERE. Esto reduce la comparación química de E03 con respecto a una unión de ambos episodios.
+En las primeras y últimas fechas civiles de cada ventana solo se incluyen las horas dentro del episodio. El cambio de hora de E13 se trata con el huso de Asunción.
+Celdas vacías: horas ausentes, sin pares válidos o fuera de la ventana del episodio. La tabla de abajo cuantifica la disponibilidad.
+Se recuperaron los ciclos FNL tras los tiempos de espera del servidor. La lectura de PM₂,₅ se completó con la conversión numérica del script original. La extracción WRF de E13 se interrumpió y se recuperó por bloques.
+Sin fallos pendientes en la generación de los productos.
+
+ep	horas previstas	WRF	PM centro	mapas WRF	mapas FNL	03 locales	chorros	T obs	HR obs	PNM obs	vel obs	dir obs	ERA5	PM pares	PM evaluación principal
+E01	168	168	167	14	14	7	6	166	166	165	166	138	168	167	144
+E02	240	240	239	20	20	10	10	240	240	238	240	184	240	239	216
+E03	168	168	144	14	14	7	6	166	166	164	166	158	168	143	120
+E04	192	192	191	16	16	8	6	192	192	190	192	156	192	191	168
+E05	168	168	167	14	14	7	6	167	167	166	166	147	168	167	144
+E06	168	168	167	14	14	7	6	168	168	167	168	152	168	167	144
+E07	168	168	167	14	14	7	4	168	168	166	168	125	168	167	144
+E08	168	168	167	14	14	7	3	168	168	168	167	118	168	167	144
+E09	168	168	167	14	14	7	4	166	166	162	166	144	168	167	144
+E10	408	408	407	34	34	17	11	403	403	403	401	349	408	407	384
+E11	168	168	167	14	14	7	6	—	—	—	—	—	—	—	—
+E12	168	168	167	14	14	7	7	—	—	—	—	—	—	—	—
+E13	792	792	791	66	66	33	27	—	—	—	—	—	—	—	—
+E14	168	168	167	14	14	7	6	—	—	—	—	—	—	—	—
+E15	168	168	167	14	14	7	4	—	—	—	—	—	—	—	—
