@@ -10,6 +10,12 @@ Este expediente reúne los guiones, informes, tablas resumidas y figuras de los 
 - `origen_penacho_E12/`: copiado de `/home/dbaez/origen_penacho_E12_20261228`.
 - `recorrido_E10_E12/` y `recorrido_E13_E15/`: copiados de `/home/dbaez/recorrido_E10_E12_20261231` y `/home/dbaez/recorrido_E13_E15_20261231`.
 
+## Recorrido del penacho simulado en E12
+
+El subexpediente [recorrido del 30 de agosto de 2020](origen_penacho_E12/recorrido_30-08-2020/) archiva el atlas horario de PM₂,₅, viento y cortes verticales, el inventario de detecciones FIRMS y las tablas y figuras de GFAS y de emisiones preprocesadas. Sus 13 productos son copias del paquete entregado. `LEEME.txt` describe la ventana temporal, las fuentes guardadas, las transformaciones y el alcance del diagnóstico. `tiempos.txt` registra la ejecución original.
+
+Se incluyen los cinco guiones originales. Para reproducir el análisis, copie el subexpediente a un directorio de trabajo y ejecute `firms.py`, `emisiones.py` y `recorrido.py` en el entorno de análisis de `cluster`. `malla.py` reúne las rutas y la geometría compartidas. Se requieren los archivos locales archivados, las bibliotecas del entorno `chimere-analysis` y `grib_get_data` de ecCodes. `empaquetar.py` arma el paquete de entrega y actualiza los tiempos de la copia de trabajo. Las sumas del subexpediente se verifican con `sha256sum -c SHA256SUMS.txt` desde su propio directorio.
+
 ## Archivos pesados conservados fuera de Git
 
 | Producto excluido | Ubicación en disco local | Tamaño aprox. | Cómo se regenera |
