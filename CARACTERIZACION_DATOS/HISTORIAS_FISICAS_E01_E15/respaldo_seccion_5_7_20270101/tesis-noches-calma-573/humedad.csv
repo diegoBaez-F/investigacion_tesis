@@ -1,0 +1,7 @@
+episodio,máximo,hora local,estaciones núcleo,mediana de HR media por estación (%),mínimo de HR media por estación (%),máximo de HR media por estación (%),"lecturas emparejadas de PM2,5 y HR",lecturas con HR > 80 %,lecturas con HR > 85 %,lecturas de HR de Cerrito
+E08,núcleo,2019-12-31 04:00,9,76.23,72.08,96.33,108,32,12,0
+E08,Cerrito,2019-12-29 02:00,9,58.08,52.72,67.77,108,0,0,0
+E11,núcleo,2020-07-30 19:00,9,42.65,40.42,47.98,70,0,0,0
+E11,Cerrito,2020-08-02 18:00,9,42.15,37.24,54.96,62,0,0,0
+E14,núcleo,2020-10-16 02:00,9,100.0,87.58,100.0,78,78,78,0
+E14,Cerrito,2020-10-16 05:00,9,100.0,85.41,100.0,77,77,73,0

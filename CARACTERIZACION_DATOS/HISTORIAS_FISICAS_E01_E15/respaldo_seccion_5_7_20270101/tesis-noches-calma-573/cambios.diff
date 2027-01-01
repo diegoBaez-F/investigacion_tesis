@@ -1,0 +1,50 @@
+diff --git a/ESTADO_TESIS.md b/ESTADO_TESIS.md
+index 8bf5760..d0c0fac 100644
+--- a/ESTADO_TESIS.md
++++ b/ESTADO_TESIS.md
+@@ -175,6 +175,16 @@ Este mapa actualiza los estados históricos de las entradas siguientes. Registro
+ - Las figuras adaptan `cronologia_viento_sur_09sep.png` y `fig_E06_giro.pdf` a partir de sus series guardadas. La de E06 expresa el eje en hora local oficial. No se recalcularon HYSPLIT ni WRF–CHIMERE.
+ - XeLaTeX mediante `latexmk` produjo 183 páginas con las referencias resueltas y los avisos preexistentes. Codex inspeccionó las páginas impresas 162–164 (PDF 163–165), incluidas las Figuras 5.26 y 5.27 y sus pies.
+ 
++## Noches con viento débil (§5.7.3) · 1 de enero de 2027
++
++- Codex cotejó el borrador con las fichas, cronologías horarias, partes del aeropuerto, sondeos y series guardadas de E08, E11 y E14 de `CARACTERIZACION_DATOS/HISTORIAS_FISICAS_E01_E15/`. Se conservaron las cifras con la precisión de las fuentes. En E14, el paso por zonas con fuego fue de 14,0303 h equivalentes en el máximo del núcleo y de 12,8282 h en el máximo de Cerrito. En E08, el máximo de Cerrito ocurrió con viento de 2,1 m/s en el aeropuerto. Se retiró la atribución de ese máximo a emisiones locales porque la diferencia espacial y el viento disponible no identifican una fuente.
++- La tabla de `sintesis/tabla_comparativa_E01_E15/` compara el viento observado en la estación OMM 86218, a partir de Meteostat, con WRF en horas comunes. El tiempo por debajo de 1,5 m/s se expresa como 24 veces la fracción de esas horas. Los máximos de CHIMERE se tomaron de las series emparejadas del mismo expediente. En el núcleo los pares de máximos observado y simulado fueron 41,77 y 15,65 µg/m³ en E08, 27,63 y 42,94 en E11, y 43,84 y 28,41 en E14. En Cerrito fueron 215,52 y 4,19, 71,82 y 21,79, y 113,21 y 7,14, respectivamente.
++- Se revisaron las lecturas de cinco minutos con PM₂,₅ y humedad registrados simultáneamente. En los máximos del núcleo de E08, E11 y E14, las medianas de la humedad horaria por estación fueron 76,23, 42,65 y 100 %. Superaron el 85 % 12 de 108, 0 de 70 y 78 de 78 lecturas, respectivamente. En E08, al retener lecturas con humedad de hasta el 85 % y al menos seis por estación, la mediana del PM₂,₅ de las ocho estaciones elegibles fue 40,39 µg/m³. Este recorte descriptivo cambia la composición del núcleo y no corrige el efecto de la humedad. En E14 no quedaron estaciones con la cobertura requerida para el mismo contraste. En la hora del máximo de Cerrito en E14, 73 de 77 lecturas del núcleo superaron el 85 %, pero Cerrito carece de observaciones válidas de humedad y no es posible trasladar esa proporción a su emplazamiento.
++- Se consultó el texto completo de Crilley et al. (2018), clave `crilley2018eaopc`, pp. 715–716, secciones 3.2.2 y 3.3 (PDF 7–8), para interpretar la posible respuesta del OPC--N2 al crecimiento higroscópico. El efecto es plausible en E14, con evidencia menos generalizada en E08 y sin señal de humedad alta en los registros del núcleo de E11 durante el máximo. No se estimó una corrección.
++- La figura del máximo de E14 conserva la ventana del detalle archivado y sustituye el panel de QNH por la mediana y el rango de humedad horaria de las estaciones del núcleo. Por indicación del autor se retiró el panel de lluvia. El texto informa que CMORPH estimó 0,00 mm en la celda de Asunción durante las 24 horas representadas, de las 16 h del 15 a las 16 h del 16 de octubre de 2020. Se usaron solo series guardadas de HYSPLIT, WRF y CHIMERE.
++- XeLaTeX mediante `latexmk` produjo 185 páginas con las referencias resueltas y los avisos preexistentes. Codex inspeccionó las páginas impresas 165–166 (PDF 166–167), incluida la Figura 5.28.
++- Tiempo de trabajo hasta la revisión en la hora local de Asunción (UTC−3). Cotejo de cifras y humedad de 17:57:04 a 17:58:43 (1 min 39 s). Adaptación de la figura de 17:58:43 a 18:00:11 (1 min 28 s). Integración, compilación y revisión de 18:00:11 a 18:01:45 (1 min 34 s). Total de 4 min 41 s. Tras la revisión del autor, el ajuste de la figura y el texto tomó 23 s (18:07:32–18:07:55) y la recompilación y comprobación, 49 s (18:07:55–18:08:44).
++
+ ## Estado actual de la redacción
+ 
+ - Portada provisional configurada en `main.tex` (título de trabajo del proyecto, autor, tutor, programa e indicación *Borrador de trabajo*) y soporte matemático `amsmath` incorporado. Compilación con XeLaTeX + Biber operativa en `cluster`, sin errores ni advertencias de LaTeX/Biber; queda registrado más abajo el aviso preexistente de `xdvipdfmx` para una futura revisión técnica de la plantilla.
+diff --git a/capitulos/04_resultados.tex b/capitulos/04_resultados.tex
+index 4f8623c..121e981 100644
+--- a/capitulos/04_resultados.tex
++++ b/capitulos/04_resultados.tex
+@@ -1068,3 +1068,24 @@ CMORPH estimó precipitación nula en la celda de Asunción durante el giro del
+   \caption{Giro del viento del 31 de octubre de 2019 en Asunción. De arriba abajo se muestran el \(\mathrm{PM}_{2{,}5}\) horario del núcleo urbano y Cerrito, el viento, la temperatura y el QNH del aeropuerto Silvio Pettirossi, y la lluvia estimada por CMORPH. Las flechas indican el sentido del flujo.}
+   \label{fig:res_e06_giro}
+ \end{figure}
++
++\clearpage
++\subsection{Noches con viento débil}
++\label{sec:res_episodios_calma}
++
++Los máximos del núcleo urbano durante los episodios de diciembre de 2019 (E08), julio de 2020 (E11) y octubre de 2020 (E14) se registraron de noche o al anochecer, con calma o viento débil en el aeropuerto Silvio Pettirossi. Las horas se expresan en hora local e indican el inicio del intervalo para las concentraciones horarias.
++
++El 31 de diciembre de 2019, a las 4~h, el núcleo urbano registró \(41{,}77\,\mu\mathrm{g}\,\mathrm{m}^{-3}\) y Cerrito \(6{,}70\,\mu\mathrm{g}\,\mathrm{m}^{-3}\). El aeropuerto informó calma y neblina. Para esa llegada, el paso previo del aire por zonas con fuego fue de \(0{,}49\) horas equivalentes. Dos días antes, a las 2~h, Cerrito había registrado \(215{,}52\,\mu\mathrm{g}\,\mathrm{m}^{-3}\) y el núcleo \(11{,}05\,\mu\mathrm{g}\,\mathrm{m}^{-3}\), con viento del este de \(2{,}1\,\mathrm{m}\,\mathrm{s}^{-1}\) en el aeropuerto.
++
++El 30 de julio de 2020, el núcleo alcanzó \(27{,}63\,\mu\mathrm{g}\,\mathrm{m}^{-3}\) a las 19~h, con viento de \(1{,}0\,\mathrm{m}\,\mathrm{s}^{-1}\) en el aeropuerto. El sondeo de esa mañana mostró una inversión cerca de la superficie. El 16 de octubre de 2020, el núcleo registró \(43{,}84\,\mu\mathrm{g}\,\mathrm{m}^{-3}\) a las 2~h y Cerrito \(113{,}21\,\mu\mathrm{g}\,\mathrm{m}^{-3}\) a las 5~h. El aeropuerto informó calma a ambas horas y el paso del aire por zonas con fuego fue de \(14{,}03\) y \(12{,}83\) horas equivalentes, respectivamente (Figura~\ref{fig:res_e14_detalle}). CMORPH estimó precipitación nula en la celda de Asunción entre las 16~h del 15 y las 16~h del 16 de octubre.
++
++La humedad elevada puede aumentar las concentraciones estimadas por los contadores ópticos OPC--N2 debido al crecimiento higroscópico de las partículas \cite{crilley2018eaopc}. A las 2~h del 16 de octubre, la mediana de la humedad relativa horaria de las estaciones del núcleo fue del 100\,\% y todas las lecturas subhorarias emparejadas con \(\mathrm{PM}_{2{,}5}\) superaron el 85\,\%. Una contribución de la humedad a ese máximo es plausible, aunque su magnitud queda indeterminada. El 31 de diciembre, la mediana fue del 76,2\,\%. Al restringir el cálculo a las lecturas con humedad de hasta el 85\,\%, las ocho estaciones elegibles dieron una mediana de \(40{,}39\,\mu\mathrm{g}\,\mathrm{m}^{-3}\). El 30 de julio, la mediana de humedad fue del 42,7\,\% y ninguna lectura emparejada del máximo superó el 80\,\%. La falta de registros válidos de humedad en Cerrito impide evaluar este efecto en sus máximos.
++
++En las horas comparadas, la estación meteorológica de Asunción registró más tiempo por debajo de \(1{,}5\,\mathrm{m}\,\mathrm{s}^{-1}\) que WRF. El promedio diario fue de \(5{,}6\) frente a \(2{,}0\)~h en E08, \(5{,}0\) frente a \(1{,}1\)~h en E11 y \(3{,}5\) frente a \(1{,}6\)~h en E14. En las series horarias emparejadas, CHIMERE presentó máximos de \(\mathrm{PM}_{2{,}5}\) menores que los observados en Cerrito en los tres episodios. En el núcleo, el máximo simulado fue menor en E08 y E14 y mayor en E11.
++
++\begin{figure}[!p]
++  \centering
++  \includegraphics[width=\textwidth]{figuras/fig_05_E14_detalle.pdf}
++  \caption{Máximos de \(\mathrm{PM}_{2{,}5}\) del 16 de octubre de 2020 en Asunción. De arriba abajo se muestran las concentraciones horarias del núcleo urbano y Cerrito, el viento y la temperatura en el aeropuerto Silvio Pettirossi, la humedad relativa del núcleo y la altura de la capa límite según WRF y ERA5. La banda de humedad abarca el mínimo y el máximo de las medias horarias por estación y la línea muestra su mediana. Las flechas indican el sentido del flujo.}
++  \label{fig:res_e14_detalle}
++\end{figure}

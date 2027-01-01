@@ -1,0 +1,68 @@
+5.7.4.    Contraste entre simulación y observaciones en superficie
+    Los episodios de agosto (E12) y de septiembre a octubre de 2020 (E13) muestran
+diferencias entre las concentraciones horarias simuladas por CHIMERE y las registradas
+por los sensores. Las horas se expresan en hora local e indican el inicio del intervalo de
+observación.
+    CHIMERE alcanzó su máximo horario en el núcleo urbano a las 14 h del 30 de
+agosto de 2020, con 560,13 µg m−3 . En esa hora, el núcleo registró 9,23 µg m−3 y Cerrito
+18,52 µg m−3 . El máximo simulado en Cerrito se produjo a las 15 h y fue de 605,63 µg m−3 ,
+frente a una concentración observada de 12,29 µg m−3 (Figura 5.29).
+    En superficie, el campo simulado mostró una franja de concentraciones elevadas que
+se extendía desde el sur hasta Asunción. Dentro de un radio de 30 km alrededor del centro
+del conjunto de celdas emisoras situado al sur de la ciudad, la tasa media diaria de emisión
+de PM2,5 de GFAS pasó de 9,16 a 82,05 t h−1 entre los días 29 y 30 de agosto en UTC.
+Al distribuir el flujo diario según el perfil diurno, la emisión horaria preprocesada del
+conjunto de celdas alcanzó su máximo a las 13 h locales del día 30. Entre las pasadas
+satelitales archivadas en ese radio, la mayor potencia radiativa de una detección fue de
+1 580 MW, registrada por MODIS a bordo de Terra a las 22 h 56 min locales del día 29.
+Las pasadas aportan observaciones puntuales de la actividad del fuego.
+    El 2 de octubre de 2020, a las 16 h, el máximo horario de CHIMERE para el nú-
+cleo urbano fue de 179,32 µg m−3 . En esa hora el núcleo registró 16,98 µg m−3 y Cerrito
+22,96 µg m−3 .
+    El 18 de septiembre, el núcleo registró 184,05 µg m−3 a las 5 h y Cerrito 346,37 µg m−3
+a las 2 h. En esas horas CHIMERE simuló 14,37 y 2,94 µg m−3 , respectivamente. El
+aeropuerto informó calma y niebla a ambas horas y el índice de humo fue inferior a 0,02
+para las dos llegadas. Todas las lecturas de humedad relativa del núcleo emparejadas con
+PM2,5 indicaron 100 % en ambas horas. El crecimiento higroscópico pudo contribuir a
+las concentraciones estimadas por los sensores ópticos del núcleo [7]. La magnitud de esa
+contribución queda indeterminada. En Cerrito faltan registros válidos de humedad para
+evaluar el efecto.
+
+
+
+
+                                            167
+                                  LME–FIUNA           CHIMERE
+                 1 000
+
+
+Núcleo urbano     100
+         PM2,5
+     (µg m−3)      10
+
+
+                    1
+                 1 000
+
+
+       Cerrito    100
+        PM2,5
+     (µg m−3)      10
+
+
+                    1
+                    29/08     29/08           30/08         30/08    30/08       30/08
+                     12 h      18 h            00 h          06 h     12 h        18 h
+                                                Hora local (UTC−4)
+
+
+Figura 5.29: Concentraciones horarias de PM2,5 observadas por LME–FIUNA y simuladas
+por CHIMERE en el núcleo urbano y Cerrito entre el 29 y el 30 de agosto de 2020. La
+escala de concentración es logarítmica. La línea de puntos marca la primera salida de
+WRF con viento del sector sur en Asunción durante el giro de la noche del 29 de agosto.
+
+
+
+
+                                          168
+

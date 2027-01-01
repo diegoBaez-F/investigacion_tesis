@@ -1,0 +1,132 @@
+5.7.     Episodios de concentración elevada
+5.7.1.    Episodios con humo
+    En marzo de 2020 (E10) y septiembre de 2019 (E04), el aeropuerto Silvio Pettirossi
+informó humo durante períodos de concentración elevada de PM2,5 . Los diagnósticos re-
+trospectivos situaron la procedencia del aire al sur de Asunción en el primer episodio y
+al norte en el segundo. Las horas se expresan en hora local oficial e indican el inicio del
+intervalo para las concentraciones horarias.
+    El 5 de marzo de 2020 el PM2,5 del núcleo urbano aumentó de 3,71 µg m−3 a las 11 h a
+75,42 µg m−3 a las 19 h. En Cerrito alcanzó 174,76 µg m−3 a esa misma hora. El parte del
+aeropuerto de las 19 h informó humo, viento del sur de 4,6 m s−1 y visibilidad de 1,5 km.
+Para la llegada asociada a ese máximo, la dispersión retrospectiva situó al sur de Asunción
+el 99,9 % de la residencia del aire bajo 2 km y a más de 100 km del receptor. El núcleo
+descendió hasta 5,40 µg m−3 a las 2 h del día siguiente. CMORPH estimó precipitación
+nula en la celda de Asunción desde el máximo hasta esa hora (Figura 5.24).
+    Ese mismo día, MODIS a bordo de Aqua registró doce detecciones de fuegos de vege-
+tación al sur-sudeste de Asunción, entre 64 y 74 km, en la pasada de la 1 h 41 min. En la
+pasada de las 15 h 26 min registró nueve detecciones en ese sector, entre 60 y 64 km de
+la ciudad, con una potencia radiativa de hasta 1 757,9 MW por detección.
+    CHIMERE simuló un máximo de 101,09 µg m−3 en el núcleo a las 18 h, una hora antes
+del máximo observado. En Cerrito, la concentración simulada fue de 5,63 µg m−3 a las 19 h
+y alcanzó 15,03 µg m−3 como máximo en las horas comparadas.
+    En septiembre de 2019 las retrotrayectorias con alturas de llegada de 100 y 500 m
+procedían del norte durante el máximo de Cerrito del día 15 y el máximo del núcleo del
+día 16 al mediodía. A las 18 h del día 15 Cerrito registró 156,54 µg m−3 y el aeropuerto
+informó humo. El 16 de septiembre, el sondeo de las 8 h registró viento del noroeste de
+18,5 m s−1 a 507 m, por encima de una inversión térmica de superficie. La profundidad
+óptica de aerosoles de MODIS fue de 1,369 a las 10 h 20 min. A las 13 h el PM2,5 del
+núcleo fue de 24,30 µg m−3 .
+    Entre los partes de las 17 h y las 17 h 20 min, el viento del aeropuerto giró del
+este-nordeste al sudoeste. La temperatura mediana registrada por los sensores del núcleo
+descendió unos 9 ◦ C entre las 16 h 30 min y las 18 h 30 min. El PM2,5 del núcleo pasó de
+22,94 µg m−3 a las 16 h a 5,36 µg m−3 a las 22 h. CMORPH estimó precipitación nula en
+la celda de Asunción ese día (Figura 5.25).
+
+
+
+
+                                           159
+                                 Núcleo urbano              Cerrito
+                   200
+                   150
+         PM2,5
+                   100
+      (µg m฀3)
+                    50
+                     0
+                    15
+         Viento     10
+        (m s฀1)      5
+                     0
+                    40
+  Temperatura
+                    30
+         (°C)
+                    20
+
+                1015
+           QNH
+          (hPa) 1010
+                  1005
+                   0,1
+Lluvia estimada
+                  0,05
+       (mm h฀1)
+                     0
+
+                4000
+    Capa límite
+            (m) 2000
+
+                     0
+                         05/03      05/03           05/03             06/03   06/03   06/03
+                          12 h       16 h            20 h              00 h    04 h    08 h
+                                                  Hora local (UTC฀3)
+                                      WRF             ERA5
+
+
+
+Figura 5.24: Evolución del episodio del 5 al 6 de marzo de 2020. De arriba abajo se
+muestran el PM2,5 horario del núcleo urbano y Cerrito, el viento, la temperatura y el
+QNH del aeropuerto Silvio Pettirossi, la lluvia estimada por CMORPH y la altura de la
+capa límite según WRF y ERA5. Las flechas indican el sentido del flujo.
+
+
+
+
+                                            160
+                             Estaciones del núcleo           Núcleo urbano           Cerrito
+
+                    160
+
+                    120
+       PM2,5
+           ฀3
+   (µg m        )   80
+
+                    40
+
+                     0
+
+                    15
+      Viento        10
+     (m s฀1)
+                     5
+                     0
+                    10
+  Visibilidad
+        (km)         5
+
+                     0
+
+                    40
+Temperatura         30
+       (°C)
+                    20
+                    10
+                     15/09        16/09        16/09           17/09         17/09             18/09   18/09
+                      12 h         00 h         12 h            00 h          12 h              00 h    12 h
+                                                       Hora local (UTC฀4)
+
+
+Figura 5.25: Paso frontal del 16 de septiembre de 2019 en Asunción. De arriba abajo se
+muestran el PM2,5 horario de las estaciones del núcleo, su mediana y la serie de Cerrito,
+el viento y la visibilidad en el aeropuerto Silvio Pettirossi, y la temperatura mediana del
+núcleo. Las flechas indican el sentido del flujo y los puntos naranjas marcan los partes con
+humo.
+
+
+
+
+                                                       161
+
