@@ -4,7 +4,7 @@ Actualiza las cifras de la §4.6.4 del manuscrito para las particiones y el nive
 
 ## Índice de humo para la predicción
 
-`indice_humo_prediccion.py` toma las 9.504 dispersiones archivadas del desarrollo y reemplaza la emisión del día UTC en curso por la del último día completo, `W_{min(d(h), d(t)-1)}`. No se ejecutó HYSPLIT. El índice retrospectivo, recalculado en la misma pasada, coincide con la serie archivada en las 9.504 horas. La correlación de Spearman entre ambos índices es 0,924. El cálculo tardó unos 3 min con 48 procesos. Se supone que la emisión de un día está disponible al terminar ese día; no se descuenta el retraso de publicación de GFAS.
+`indice_humo_prediccion.py` toma las 9.504 dispersiones archivadas del desarrollo y reemplaza la emisión de los días todavía no publicados por la del último día disponible, `W_{min(d(h), δ(t))}`. La emisión del día D se usa desde las 07 UTC de D+1: `δ(t) = d(t)-1` desde las 07 UTC y `d(t)-2` antes de esa hora. No se ejecutó HYSPLIT. El índice retrospectivo, recalculado en la misma pasada, coincide con la serie archivada en las 9.504 horas. La correlación de Spearman entre ambos índices es 0,891. En una primera versión, que usaba `d(t)-1` a toda hora, era 0,924; las dos versiones coinciden desde las 07 UTC y difieren en 2.581 de los 2.772 orígenes anteriores a esa hora. Dos orígenes (10/9/2019, 06 y 07 UTC) se comprobaron con un cálculo directo. El cálculo tardó unos 3 min con 48 procesos. Las 07 UTC proceden de la documentación de GFAS v1.2 del ECMWF (datos garantizados a esa hora), conocida por el resumen de un buscador: la página (https://confluence.ecmwf.int/x/to1CBQ) rechazó el acceso automático y falta su lectura directa.
 
 ## Tamaño efectivo
 
@@ -29,9 +29,9 @@ Desarrollo, horizonte de 1 h, ventana de 48 h, detecciones con retraso de 3 h. N
 | Cobertura | N4 | λ = 0 | 0,01 | 0,1 | 1 | 10 | 100 |
 |---|---|---:|---:|---:|---:|---:|---:|
 | Completa | anterior | 75 | 71,99 | 56,65 | 27,22 | 7,12 | 1,79 |
-| Completa | índice de humo | 73 | 70,06 | 55,14 | 26,58 | 6,97 | 1,78 |
+| Completa | índice de humo | 73 | 70,06 | 55,17 | 26,61 | 6,98 | 1,78 |
 | 75 % y mediana | anterior | 83 | 72,00 | 56,66 | 27,23 | 7,12 | 1,79 |
-| 75 % y mediana | índice de humo | 81 | 70,07 | 55,15 | 26,59 | 6,97 | 1,78 |
+| 75 % y mediana | índice de humo | 81 | 70,07 | 55,18 | 26,62 | 6,98 | 1,78 |
 
 La cifra del manuscrito corresponde a ventanas completas, igual que la anterior. Con 75 % de cobertura, completar huecos rompe la dependencia exacta entre la historia y sus medias y diferencias, y el valor sin penalización sube a 81; con λ = 1 no cambia.
 
