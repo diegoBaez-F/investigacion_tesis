@@ -1,4 +1,6 @@
-bc8b34901ba1a19422857afaa8b95bb0613f1f39e0207fdaa267e68b72185e4c  ./README.md
+03df9cc7050ec97190cdc235504bda9507baa56324e57571ae468c7ea508d095  ./figura_E03_nucleo/fig_05_E03_giro.pdf
+eef732e6f00fe5c8454d61eee39cd3e5aee9ff8cf06c958cdd28714a23eea78a  ./figura_E03_nucleo/figura.py
+6fca9d5b9b04c2c4ce50b310135327a28c8b8a9d6cd3370bdcaaaf3ba1d880a1  ./README.md
 c9bb9c5fcd7c1acb579fbfbb8e869790eba70593fa042c9a2b9c4c55af9eb06d  ./tesis-episodios-57/base.log
 022b326e409a17d6134c9edde0942e3bc7f7357622e9ac179b6dd8be24f0a3e8  ./tesis-episodios-57/cambios.diff
 6f09ea0529a2ac8234043b1b27a58c090401788426ee752c3f4fe8f19c6c4e67  ./tesis-episodios-57/compilacion-final.log

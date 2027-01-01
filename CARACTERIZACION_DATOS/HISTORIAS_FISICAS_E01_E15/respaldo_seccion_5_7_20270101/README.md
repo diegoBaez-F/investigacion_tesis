@@ -11,6 +11,7 @@ Copia hecha el 1 de enero de 2027, de cuatro carpetas de `/tmp` con los guiones 
 
 - `cotejo.py` comprueba las cifras del texto. El de 5.7.1 contiene el sector de focos de E10 y el de 5.7.3, el filtro de humedad.
 - `figuras.py` y `figura.py` generan las figuras en su propia carpeta. Los seis PDF son idénticos a los de `figuras/` del manuscrito en el commit `898373d`.
+- `figura_E03_nucleo/` contiene la versión posterior de `fig_05_E03_giro`, con CHIMERE calculado para el núcleo urbano (mediana de las estaciones 2 a 10 y promedio de los estados que delimitan la hora).
 - Los guiones leen datos de `/home/dbaez` que no están en esta carpeta.
 - El texto extraído de Crilley et al. (2018), `tesis-noches-calma-573/crilley.txt`, no se versiona ni figura en las sumas. Los guiones no lo usan.
 
